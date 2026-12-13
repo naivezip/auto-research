@@ -1,0 +1,82 @@
+{
+  "paper_id": "arxiv:2608.21381",
+  "dedup_key": "arxiv:2608.21381",
+  "title": "PersonaMem-v3: Toward Omni-Platform Personal Intelligence for Holistic User Understanding, Recommendation, and Agentic Tasks",
+  "authors": [
+    "Bowen Jiang",
+    "Yuan Yuan",
+    "Zhuoqun Hao",
+    "Yuchen Liu",
+    "Maohao Shen",
+    "Sihao Chen",
+    "Gregory Wornell",
+    "Chris Callison-Burch",
+    "Lyle Ungar",
+    "Dan Roth",
+    "Iordanis Fostiropoulos",
+    "Qi Guo",
+    "Xiangjun Fan",
+    "Camillo J. Taylor",
+    "Hanchao Yu"
+  ],
+  "year": 2026,
+  "venue": "arXiv preprint",
+  "venue_url": null,
+  "source_url": "https://arxiv.org/abs/2608.21381v2",
+  "arxiv_version": "v2",
+  "arxiv_history": "[Submitted on 16 Jul 2026 (v1), last revised 7 Oct 2026 (this version, v2)]",
+  "arxiv_first_date": "2026/07/16",
+  "secondary": {
+    "kind": "openalex-preprint",
+    "url": "https://openalex.org/W7204206201",
+    "title": "PersonaMem-v3: Toward Omni-Platform Personal Intelligence for Holistic User Understanding, Recommendation, and Agentic Tasks",
+    "doi": "https://doi.org/10.48550/arxiv.2608.21381",
+    "publication_date": "2026-07-16"
+  },
+  "abstract": "Personal intelligence is becoming a central frontier for user-facing AI agents. To be helpful in everyday life, agents must understand users across the digital contexts where their preferences, intents, habits, social relationships, and needs unfold over time. Today's systems can personalize within individual apps or tasks, but personal intelligence as a whole remains under-measured: how agents build cross-context user understanding, support steerable recommendation systems, act proactively across platforms, and avoid over-personalization. We introduce PersonaMem-v3, a real-world-grounded benchmark and evaluation harness for omni-platform personal intelligence. PersonaMem-v3 is seeded from more than one million anonymized real-world engagement histories, most of which are implicit signals, and uses them to construct time-indexed user digital worlds across social media, chatbot, calendar, and AI-companion with preference evolvement over time. The benchmark brings personalization, LLM-powered recommendation, proactiveness, agentic tool use, and geo-temporal reasoning into one framework, anchored in psychology, social-linguistics, and user-behavior theories. It evaluates whether AI agents can infer holistic user understanding from cross-platform evidence, personalize responses, rerank recommendations on social media, follow user steering through natural language, and hold back when personalization would be inappropriate, repetitive, outdated, or unnecessary. PersonaMem-v3 points toward LLM-powered personal intelligent agents that work with existing scalable recommendation infrastructure while making personalization more interactive, agentic, and aligned with how real users experience their digital lives.",
+  "source_excerpt": [
+    {
+      "heading": "4.2 Overall performance and efficiency",
+      "locator": "https://arxiv.org/html/2608.21381v2#S4.SS2.p1",
+      "passage": "The headline scores show that there is still a large gap for current state-of-the-art models and agents on personalization tasks. As shown in Figure 3, the best-performing configuration is Claude Opus 4.8 with Claude Code High, at 53.7% overall accuracy, followed closely by GPT-5.5 Long Context at 53.4% and GPT-5.5 Codex High at 53.2%. This means that even the strongest setting solves only a little over half of the benchmark, leaving substantial room for improvement in omni-platform user understanding, recommendation, over-personalization, and agentic task completion."
+    },
+    {
+      "heading": "4.2 Overall performance and efficiency",
+      "locator": "https://arxiv.org/html/2608.21381v2#S4.SS2.p2",
+      "passage": "We then compare how each model-mode configuration changes efficiency and task behavior. Long-context modes read roughly 410k tokens per query, giving the model direct access to the raw history but at very high prompt cost, unrealistic to the real-world scales. As shown in Figure 4, Textual Memory and Mem0 are much cheaper, typically around 3k-5k tokens per query, and remain competitive on broad preference tasks, while losing exact details needed for refinding, ranking, and evidence-grounded action. For latency, we compare systems under the same Internet conditions as much as possible, using the official APIs for API-based modes and the coding-harness subscriptions for agentic modes. As shown in Figure 5, GPT-5.5 Long Context, Textual Memory, and Mem0 take 22.4s, 24.4s, and 22.2s per query, respectively; Gemini-3.5-Flash Long Context and Textual Memory take 29.0s and 15.1s per query. Gemini-3.5-Flash is the fastest model in our runs, and shows the clearest benefit from memory compression: its Textual Memory setting improves over its Long Context setting while using far fewer tokens and the lowest latency among the evaluated settings."
+    },
+    {
+      "heading": "7 Limitations",
+      "locator": "https://arxiv.org/html/2608.21381v2#S7.p1",
+      "passage": "PersonaMem-v3 is designed for privacy-preserving release, which necessarily shapes the form of the benchmark. Since original multimodal user data and raw social-media posts cannot be released, images, videos, and platform activities are represented through textual annotations and structured metadata rather than native media or internal platform records. Generating multimodal data at this scale is also too unrealistic and expensive. This design enables an open, inspectable, and reproducible benchmark while still preserving many key personalization signals across modalities and platforms."
+    },
+    {
+      "heading": "7 Limitations",
+      "locator": "https://arxiv.org/html/2608.21381v2#S7.p2",
+      "passage": "The psychological and social-linguistic frameworks used in PersonaMem-v3 are intended as generation and evaluation scaffolds rather than diagnostic claims. Traits, motives, coping patterns, audience design, self-presentation, and parasocial attachment provide useful structure for making hidden preferences, social context, and restraint requirements more explicit and auditable. However, the benchmark does not aim to validate clinical labels or prove any psychological theory as a complete account of user behavior."
+    },
+    {
+      "heading": "6 Conclusion",
+      "locator": "https://arxiv.org/html/2608.21381v2#S6.p1",
+      "passage": "PersonaMem-v3 shows that omni-platform personal intelligence is an open and under-measured capability frontier. By grounding user worlds in million-scale anonymized engagement histories and extending them across social media, chatbot, companion-chat, calendar, and geo-locations over time, the benchmark evaluates personalization as a holistic user understanding problem rather than a single-app recommendation or memory-retrieval task, together with fine-grained preference evolution from real-world records. Our results show that even the strongest evaluated agents solve only slightly more than half of the benchmark, revealing substantial gaps in cross-platform personalization, over-personalization, neural recommendation, proactiveness, temporal preference tracking, personalized agentic tasks, and socially appropriate restraint."
+    },
+    {
+      "heading": "6 Conclusion",
+      "locator": "https://arxiv.org/html/2608.21381v2#S6.p2",
+      "passage": "Across different evaluation modes, we find that long context, textual memory, vector-based memory retrieval, and agentic search each offer different tradeoffs. Long context exposes the raw evidence but remains costly and vulnerable to lost-in-the-middle failures. Textual Memory and Mem0 greatly improve efficiency and preserve broad, stable preferences, but they can also omit exact details, stale or negative evidence, and privacy constraints. Agentic search gives models a more realistic way to inspect structured user databases through agentic search and tool calls, and is especially useful for evidence-grounded tasks such as refinding past content, summarizing message threads, drafting in the user’s community voice, and acting across platforms. However, tool access alone does not solve the harder parts of personal intelligence: the agent still has to decide what evidence matters, whether it is still valid, how much to personalize, whether an action would be socially appropriate, and when it should stay silent. In particular, agentic harnesses improve evidence access for search-heavy tasks, but remain weak on recommendation reranking, proactive timing, mistake-prevention alerts, and hidden-persona reasoning, where the bottleneck is judgment rather than retrieval."
+    }
+  ],
+  "primary_sha256": "cfd5f5c5b4649ccf0e1cff969bb2b85de3e46efef18ce85605c17c4f4fbea990",
+  "enrichment_source": "alphaxiv-overview",
+  "enrichment_url": "https://www.alphaxiv.org/overview/2608.21381.md",
+  "enrichment_attempts": [
+    [
+      "alphaxiv-overview",
+      "ok"
+    ]
+  ],
+  "evidence_status": "READABLE_PRIMARY_EVIDENCE",
+  "verification_status": "PRIMARY_ID_TITLE_AUTHORS_AND_SECOND_RECORD_MATCH",
+  "local_note_paths": [],
+  "local_pdf_path": null
+}

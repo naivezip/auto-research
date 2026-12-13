@@ -1,0 +1,30 @@
+{
+  "shard_id": "shard-01",
+  "abstract_field": "Executor paraphrase of the linked primary-source abstract; source_excerpt is a short quotation.",
+  "papers": [
+    {
+      "paper_id": "arxiv:2210.03629", "title": "ReAct: Synergizing Reasoning and Acting in Language Models", "citation": "Yao et al., ICLR 2023 (v1: 2022)",
+      "verification_status": "Primary arXiv record, conference index and downloaded paper matched", "source_url": "https://arxiv.org/abs/2210.03629", "venue_url": "https://iclr.cc/virtual/2023/poster/11003",
+      "abstract": "ReAct interleaves natural-language reasoning with actions and lets the next step use external observations. The authors evaluate knowledge tasks and two interactive decision-making environments. With one or two in-context examples they report absolute success-rate improvements over the compared imitation/reinforcement-learning methods of 34 points on ALFWorld and 10 points on WebShop.",
+      "source_excerpt": "an absolute success rate of 34% and 10% respectively", "source_locator": "PDF p. 1, abstract", "local_pdf_path": "D:/research/papers/2210.03629.pdf", "local_note_paths": [], "evidence_status": "READABLE"
+    },
+    {
+      "paper_id": "arxiv:2309.02427", "title": "Cognitive Architectures for Language Agents", "citation": "Sumers et al., TMLR 2024 (v1: 2023)",
+      "verification_status": "Primary arXiv record and TMLR OpenReview publication metadata matched", "source_url": "https://arxiv.org/abs/2309.02427", "venue_url": "https://openreview.net/forum?id=1i6ZCvflQJ",
+      "abstract": "CoALA organizes language agents around modular memories, a space of actions on memories and the external environment, and the decision process that chooses actions. It retrospectively classifies earlier systems and identifies design options; it is a survey and framework, not a benchmark result or evidence that adding modules improves performance.",
+      "source_excerpt": "a structured action space to interact with internal memory and external environments", "source_locator": "arXiv abstract and TMLR abstract", "local_pdf_path": null, "local_note_paths": [], "evidence_status": "READABLE"
+    },
+    {
+      "paper_id": "arxiv:2404.07972", "title": "OSWorld: Benchmarking Multimodal Agents for Open-Ended Tasks in Real Computer Environments", "citation": "Xie et al., NeurIPS 2024",
+      "verification_status": "Primary arXiv record and conference index matched", "source_url": "https://arxiv.org/abs/2404.07972", "venue_url": "https://neurips.cc/virtual/2024/poster/97468",
+      "abstract": "OSWorld sets up real desktop and web applications and checks the resulting state with custom execution-based evaluators. On the original 369-task benchmark, the best agent evaluated in the paper solved 12.24%, whereas humans completed over 72.36%. Grounding GUI elements and knowing the operations were difficulties. These are historical baselines, not a current leaderboard.",
+      "source_excerpt": "While humans can accomplish over 72.36% of the tasks, the best model achieves only 12.24% success", "source_locator": "arXiv and conference abstracts", "local_pdf_path": null, "local_note_paths": [], "evidence_status": "READABLE"
+    },
+    {
+      "paper_id": "arxiv:2411.02337", "title": "WebRL: Training LLM Web Agents via Self-Evolving Online Curriculum Reinforcement Learning", "citation": "Qi et al., ICLR 2025 (v1: 2024)",
+      "verification_status": "Primary arXiv record and conference index matched", "source_url": "https://arxiv.org/abs/2411.02337", "venue_url": "https://iclr.cc/virtual/2025/poster/28354",
+      "abstract": "WebRL makes new browser tasks from unsuccessful attempts, uses an outcome-supervised reward model, and adapts online reinforcement learning to changing policies. The Llama-3.1-8B agent's task success rose from 4.8% to 42.4% on WebArena-Lite. This is a within-benchmark browser result, not a general desktop success rate.",
+      "source_excerpt": "from an initial 4.8\\% success rate to 42.4\\%", "source_locator": "ICLR 2025 abstract; same result in the arXiv abstract", "local_pdf_path": null, "local_note_paths": [], "evidence_status": "READABLE"
+    }
+  ]
+}

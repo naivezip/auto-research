@@ -1,0 +1,90 @@
+{
+  "run_id": "harness-evolution-20261201",
+  "executor_model": "newapi/gpt-6.2-astra",
+  "executor_family": "openai",
+  "policy": {
+    "provisional_advances": true
+  },
+  "created": "2026-12-01T12:43:36Z",
+  "updated": "2026-12-01T13:23:24Z",
+  "gates": {
+    "idea-discovery-evidence": {
+      "verdict": "PASS",
+      "reasons": [],
+      "updated": "2026-12-01T13:23:24Z"
+    }
+  },
+  "phases": [
+    {
+      "phase": "research-lit",
+      "status": "done",
+      "artifact": "idea-stage/IDEA_REPORT.md#literature-landscape",
+      "verdict_id": null,
+      "reviewer": null,
+      "reviewer_family": null,
+      "review_independence": null,
+      "acceptance_status": null,
+      "executor_model": "newapi/gpt-6.2-astra",
+      "executor_family": "openai",
+      "updated": "2026-12-01T12:50:33Z"
+    },
+    {
+      "phase": "idea-creator",
+      "status": "done",
+      "artifact": "idea-stage/IDEA_REPORT.md#ranked-ideas",
+      "verdict_id": null,
+      "reviewer": null,
+      "reviewer_family": null,
+      "review_independence": null,
+      "acceptance_status": null,
+      "executor_model": "newapi/gpt-6.2-astra",
+      "executor_family": "openai",
+      "updated": "2026-12-01T12:55:18Z"
+    },
+    {
+      "phase": "novelty-check",
+      "status": "provisional",
+      "artifact": "idea-stage/IDEA_REPORT.md#novelty-verification",
+      "verdict_id": "01a231ac-dc88-7c92-8cfe-c45665fc8f3a",
+      "reviewer": "newapi/gpt-6.2-astra",
+      "reviewer_family": "openai",
+      "review_independence": "same-family",
+      "acceptance_status": "provisional",
+      "executor_model": "newapi/gpt-6.2-astra",
+      "executor_family": "openai",
+      "updated": "2026-12-01T13:04:24Z"
+    },
+    {
+      "phase": "research-review",
+      "status": "provisional",
+      "artifact": "idea-stage/IDEA_REPORT.md#external-critical-review",
+      "verdict_id": "01a231ba-1afa-77c1-bb14-35ddb5b67eb6",
+      "reviewer": "newapi/gpt-6.2-astra",
+      "reviewer_family": "openai",
+      "review_independence": "same-family",
+      "acceptance_status": "provisional",
+      "executor_model": "newapi/gpt-6.2-astra",
+      "executor_family": "openai",
+      "updated": "2026-12-01T13:12:14Z"
+    },
+    {
+      "phase": "research-refine-pipeline",
+      "status": "done",
+      "artifact": "refine-logs/FINAL_PROPOSAL.md",
+      "verdict_id": null,
+      "reviewer": null,
+      "reviewer_family": null,
+      "review_independence": null,
+      "acceptance_status": null,
+      "executor_model": "newapi/gpt-6.2-astra",
+      "executor_family": "openai",
+      "updated": "2026-12-01T13:22:54Z"
+    }
+  ],
+  "pilot": {
+    "empirical_count": 0,
+    "status": "deferred",
+    "description": "0 项实证 / 待后续验证",
+    "evidence": "RESEARCH_BRIEF.md"
+  }
+}

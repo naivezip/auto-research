@@ -1,0 +1,54 @@
+---
+type: paper
+node_id: paper:liu2026_perma_benchmarking_personalized
+title: "PERMA: Benchmarking Personalized Memory Agents via Event-Driven Preference and Realistic Task Environments"
+authors: ["Shuochen Liu", "Junyi Zhu", "Long Shu", "Junda Lin", "Yuhao Chen", "Haotian Zhang", "Chao Zhang", "Derong Xu", "Jia Li", "Bo Tang", "Zhiyu Li", "Feiyu Xiong", "Enhong Chen", "Tong Xu"]
+year: 2026
+venue: "arXiv preprint"
+external_ids:
+  arxiv: "2603.23231"
+  doi: null
+  s2: null
+tags: ["personal-agent-memory", "updates", "agentic-evaluation", "preferences"]
+added: 2026-11-24T08:03:46Z
+---
+
+# PERMA: Benchmarking Personalized Memory Agents via Event-Driven Preference and Realistic Task Environments
+
+## One-line thesis
+PERMA 既测偏好随事件演变时的判断，也测互动任务；找到相关文本仍可能得到不一致的画像。
+
+## Problem / Gap
+把一条显式偏好藏在无关对话中，测不到偏好由多个相关事件逐步形成以及不同领域互相干扰。
+
+## Method
+组织按时间排列、跨会话跨领域的事件，加入输入变体与个人语言风格。在时间线上穿插选择题和交互任务，观察能否应用当时的偏好。
+
+## Key Results
+在作者的设置中，关联交互事件的记忆系统优于直接对原始对话做语义检索，同时减少 token；时间跨度增加、跨域信号互相干扰时，一致性仍下降。[论文](https://arxiv.org/abs/2603.23231v2) · [结论](https://arxiv.org/html/2603.23231v2#S6.p1)
+
+## Assumptions
+事件序列和当前偏好相互对应，评测可在时间线上设定可判定的任务目标。
+
+## Limitations / Failure Modes
+引入表达噪声和事件演变的模拟环境并不等于跟踪真实用户；不同领域相近词可能对应不同的偏好。
+
+## Reusable Ingredients
+对同一段时间序列使用判断题和交互终点，分开看冲突、跨域切换和读取成本。
+
+## Open Questions
+当一条新指令仅在当前领域有效，系统能否在此次任务遵循它而不改写其他领域的画像？
+
+## Claims
+_No claims tracked yet — populate via /proof-checker._
+
+## Connections
+_Edges are recorded in `graph/edges.jsonl`; summarize here for human readers._
+
+## Relevance to This Project
+G1、G4 的直接证据：已有评测联结偏好与行动，剩余问题是如何归因和外推，并非「没人测过」。
+
+## Abstract (original)
+
+> Empowering large language models with long-term memory is crucial for building agents that adapt to users' evolving needs. Existing evaluations of this capability typically interleave preference-related dialogues with irrelevant conversations, reducing the task to needle-in-a-haystack retrieval while ignoring relationships between events driving user preference evolution. Such settings overlook a fundamental characteristic of real-world personalization: preferences emerge gradually and accumulate across interactions within noisy contexts. To bridge this gap, we introduce PERMA, a benchmark designed to evaluate persona consistency over time beyond static preference recall. Additionally, we incorporate (1) text variability and (2) linguistic alignment to simulate erratic user inputs and individual idiolects in real-world data. PERMA consists of temporally ordered interaction events spanning multiple sessions and domains, with preference-related queries inserted over time. We design both multiple-choice and interactive tasks to probe the model's understanding of persona along the interaction timeline. Experiments demonstrate that by linking related interactions, advanced memory systems extract precise preferences and reduce token consumption, outperforming traditional semantic retrieval of raw dialogues. Nevertheless, they still struggle to maintain a coherent persona across temporal depth and cross-domain interference, highlighting the need for more robust personalized memory management in agents. Our code and data are open-sourced at https://github.com/PolarisLiu1/PERMA.
+

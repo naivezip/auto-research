@@ -1,0 +1,38 @@
+Traceback (most recent call last):
+  File "D:\research\.aris\tools\arxiv_fetch.py", line 134, in _fetch_atom
+    with urllib.request.urlopen(req, timeout=30) as resp:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\zzp\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\urllib\request.py", line 215, in urlopen
+    return opener.open(url, data, timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\zzp\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\urllib\request.py", line 521, in open
+    response = meth(req, response)
+               ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\zzp\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\urllib\request.py", line 630, in http_response
+    response = self.parent.error(
+               ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\zzp\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\urllib\request.py", line 559, in error
+    return self._call_chain(*args)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\zzp\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\urllib\request.py", line 492, in _call_chain
+    result = func(*args)
+             ^^^^^^^^^^^
+  File "C:\Users\zzp\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\urllib\request.py", line 639, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 429: Unknown Error
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\research\.aris\tools\arxiv_fetch.py", line 335, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "D:\research\.aris\tools\arxiv_fetch.py", line 318, in main
+    results = search(args.query, max_results=args.max, start=args.start)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\research\.aris\tools\arxiv_fetch.py", line 193, in search
+    root = _fetch_atom(url)
+           ^^^^^^^^^^^^^^^^
+  File "D:\research\.aris\tools\arxiv_fetch.py", line 144, in _fetch_atom
+    raise RuntimeError(f"arXiv API fetch failed: {e}")
+RuntimeError: arXiv API fetch failed: HTTP Error 429: Unknown Error

@@ -1,0 +1,1106 @@
+{
+  "persona": {
+    "query": "PersonaMem",
+    "openalex": {
+      "url": "https://api.openalex.org/works?search=PersonaMem&filter=from_publication_date%3A2023-01-01%2Cto_publication_date%3A2026-11-24&per_page=7&select=id%2Cdoi%2Ctitle%2Cpublication_date%2Cprimary_location",
+      "sha256": "b309236394fa0717c075fb3c61361643062ca1c2c7d300d341661662161e35b8",
+      "hits": [
+        {
+          "id": "https://openalex.org/W7111091985",
+          "title": "PersonaMem-v2: Towards Personalized Intelligence via Learning Implicit User Personas and Agentic Memory",
+          "doi": "https://doi.org/10.48550/arxiv.2512.06688",
+          "publication_date": "2025-12-07"
+        },
+        {
+          "id": "https://openalex.org/W7204206201",
+          "title": "PersonaMem-v3: Toward Omni-Platform Personal Intelligence for Holistic User Understanding, Recommendation, and Agentic Tasks",
+          "doi": "https://doi.org/10.48550/arxiv.2608.21381",
+          "publication_date": "2026-07-16"
+        },
+        {
+          "id": "https://openalex.org/W7164049851",
+          "title": "Memory Beyond Recall: A Dual-Process Cognitive Memory System for Self-Evolving LLM Agents",
+          "doi": "https://doi.org/10.18653/2026.findings-emnlp.1918",
+          "publication_date": "2026-01-01"
+        },
+        {
+          "id": "https://openalex.org/W7165686386",
+          "title": "Latent Personal Memory: Represent personal memory as dynamic soft prompts",
+          "doi": "https://doi.org/10.18653/2026.findings-emnlp.624",
+          "publication_date": "2026-01-01"
+        },
+        {
+          "id": "https://openalex.org/W7166886617",
+          "title": "EverMemOS: A Self-Organizing Memory Operating System for Structured Long-Horizon Reasoning",
+          "doi": "https://doi.org/10.18653/v1/2026.acl-long.2125",
+          "publication_date": "2026-01-01"
+        },
+        {
+          "id": "https://openalex.org/W7214934142",
+          "title": "MemFold: Learning Compact Soft Memory for Long-Context Personalization via On-Policy Optimization",
+          "doi": "https://doi.org/10.48550/arxiv.2609.36435",
+          "publication_date": "2026-09-29"
+        },
+        {
+          "id": "https://openalex.org/W7129681668",
+          "title": "Choosing How to Remember: Adaptive Memory Structures for LLM Agents",
+          "doi": "https://doi.org/10.48550/arxiv.2602.14038",
+          "publication_date": "2026-02-15"
+        }
+      ]
+    },
+    "hf": {
+      "url": "https://huggingface.co/api/papers/search?q=PersonaMem&limit=7",
+      "sha256": "0703fd6d74620b74c465243913693c94113bc5d51a96a5e4a353084b092d9efd",
+      "hits": [
+        {
+          "id": "2512.06688",
+          "title": "PersonaMem-v2: Towards Personalized Intelligence via Learning Implicit User Personas and Agentic Memory",
+          "publishedAt": "2025-12-07T06:48:23.000Z"
+        },
+        {
+          "id": "2608.21381",
+          "title": "PersonaMem-v3: Toward Omni-Platform Personal Intelligence for Holistic User Understanding, Recommendation, and Agentic Tasks",
+          "publishedAt": "2026-07-16T00:00:00.000Z"
+        },
+        {
+          "id": "2504.14225",
+          "title": "Know Me, Respond to Me: Benchmarking LLMs for Dynamic User Profiling and\n  Personalized Responses at Scale",
+          "publishedAt": "2025-04-19T08:16:10.000Z"
+        },
+        {
+          "id": "2606.20911",
+          "title": "Latent Personal Memory: Represent personal memory as dynamic soft prompts",
+          "publishedAt": "2026-06-18T00:00:00.000Z"
+        },
+        {
+          "id": "2609.09835",
+          "title": "HyperTrace: Hypothesis-Based Preference Tracing for Online LLM Personalization",
+          "publishedAt": "2026-09-09T00:00:00.000Z"
+        },
+        {
+          "id": "2601.02163",
+          "title": "EverMemOS: A Self-Organizing Memory Operating System for Structured Long-Horizon Reasoning",
+          "publishedAt": "2026-01-05T14:39:43.000Z"
+        },
+        {
+          "id": "2603.16496",
+          "title": "AdaMem: Adaptive User-Centric Memory for Long-Horizon Dialogue Agents",
+          "publishedAt": "2026-03-17T13:22:54.000Z"
+        }
+      ]
+    }
+  },
+  "preferences": {
+    "query": "PrefEval personal preferences long conversations",
+    "openalex": {
+      "url": "https://api.openalex.org/works?search=PrefEval+personal+preferences+long+conversations&filter=from_publication_date%3A2023-01-01%2Cto_publication_date%3A2026-11-24&per_page=7&select=id%2Cdoi%2Ctitle%2Cpublication_date%2Cprimary_location",
+      "sha256": "38f1386c0316d9be1e323cae591085bc95ee4ed6adf746ad7f26c1d5175334c1",
+      "hits": [
+        {
+          "id": "https://openalex.org/W4407590599",
+          "title": "Do LLMs Recognize Your Preferences? Evaluating Personalized Preference Following in LLMs",
+          "doi": "https://doi.org/10.48550/arxiv.2502.09597",
+          "publication_date": "2025-05-01"
+        },
+        {
+          "id": "https://openalex.org/W4415343741",
+          "title": "Dynamic Long Short-Term Memory Based Memory Storage For Long Horizon LLM Interaction",
+          "doi": "https://doi.org/10.48550/arxiv.2507.03042",
+          "publication_date": "2025-07-03"
+        },
+        {
+          "id": "https://openalex.org/W7133647330",
+          "title": "Towards Natural Personalization: Evaluating Long-Horizon Preference Following in Personalized User-LLM Interactions",
+          "doi": "https://doi.org/10.18653/2026.findings-emnlp.2378",
+          "publication_date": "2026-01-01"
+        },
+        {
+          "id": "https://openalex.org/W7223409854",
+          "title": "Why Bother Me Again? Benchmarking Personal Agent Memory for Interaction Preferences",
+          "doi": "https://doi.org/10.48550/arxiv.2610.30485",
+          "publication_date": "2026-10-21"
+        },
+        {
+          "id": "https://openalex.org/W7163347087",
+          "title": "Memory Retrieval for Changing Preferences",
+          "doi": "https://doi.org/10.48550/arxiv.2606.02976",
+          "publication_date": "2026-06-02"
+        },
+        {
+          "id": "https://openalex.org/W7127657043",
+          "title": "ALPBench: A Benchmark for Attribution-level Long-term Personal Behavior Understanding",
+          "doi": "https://doi.org/10.48550/arxiv.2602.03056",
+          "publication_date": "2026-02-03"
+        },
+        {
+          "id": "https://openalex.org/W7161690492",
+          "title": "From Volume to Value: Preference-Aligned Memory Construction for On-Device RAG",
+          "doi": "https://doi.org/10.48550/arxiv.2605.18271",
+          "publication_date": "2026-09-29"
+        }
+      ]
+    },
+    "hf": {
+      "url": "https://huggingface.co/api/papers/search?q=PrefEval+personal+preferences+long+conversations&limit=7",
+      "sha256": "e0733700dcc63a41fd1b3c6ccea5bf13b44bf1493026122aadbfa056ccc6af06",
+      "hits": [
+        {
+          "id": "2502.09597",
+          "title": "Do LLMs Recognize Your Preferences? Evaluating Personalized Preference\n  Following in LLMs",
+          "publishedAt": "2025-02-13T18:52:03.000Z"
+        },
+        {
+          "id": "2604.17283",
+          "title": "HorizonBench: Long-Horizon Personalization with Evolving Preferences",
+          "publishedAt": "2026-04-19T00:00:00.000Z"
+        },
+        {
+          "id": "2603.23231",
+          "title": "PERMA: Benchmarking Personalized Memory Agents via Event-Driven Preference and Realistic Task Environments",
+          "publishedAt": "2026-03-24T14:04:11.000Z"
+        },
+        {
+          "id": "2501.09645",
+          "title": "CarMem: Enhancing Long-Term Memory in LLM Voice Assistants through Category-Bounding",
+          "publishedAt": "2025-01-16T16:37:33.000Z"
+        },
+        {
+          "id": "2510.00177",
+          "title": "Personalized Reasoning: Just-In-Time Personalization and Why LLMs Fail\n  At It",
+          "publishedAt": "2025-09-30T18:55:28.000Z"
+        },
+        {
+          "id": "2609.09664",
+          "title": "PRAGMA: Evaluating Personalized Guidance with Memory Alignment in Lifelong Conversations",
+          "publishedAt": "2026-09-09T00:00:00.000Z"
+        },
+        {
+          "id": "2503.16480",
+          "title": "Human Preferences for Constructive Interactions in Language Model\n  Alignment",
+          "publishedAt": "2025-03-05T15:08:41.000Z"
+        }
+      ]
+    }
+  },
+  "updates": {
+    "query": "evolving user profiles conflict temporal personalized assistant memory",
+    "openalex": {
+      "url": "https://api.openalex.org/works?search=evolving+user+profiles+conflict+temporal+personalized+assistant+memory&filter=from_publication_date%3A2023-01-01%2Cto_publication_date%3A2026-11-24&per_page=7&select=id%2Cdoi%2Ctitle%2Cpublication_date%2Cprimary_location",
+      "sha256": "d140f5fd08b391113c39841e36e085c7d4070c3fbe7bfb3e388b4477dc6912ec",
+      "hits": [
+        {
+          "id": "https://openalex.org/W7137867254",
+          "title": "Mem-PAL: Towards Memory-based Personalized Dialogue Assistants for Long-term User-Agent Interaction",
+          "doi": "https://doi.org/10.1609/aaai.v40i37.40385",
+          "publication_date": "2026-03-14"
+        },
+        {
+          "id": "https://openalex.org/W4403571340",
+          "title": "LongMemEval: Benchmarking Chat Assistants on Long-Term Interactive Memory",
+          "doi": "https://doi.org/10.48550/arxiv.2410.10813",
+          "publication_date": "2025-05-01"
+        },
+        {
+          "id": "https://openalex.org/W7164905787",
+          "title": "User as Code: Executable Memory for Personalized Agents",
+          "doi": "https://doi.org/10.48550/arxiv.2606.16707",
+          "publication_date": "2026-06-15"
+        },
+        {
+          "id": "https://openalex.org/W7172130831",
+          "title": "HiMeS: Hippocampus-Inspired Memory System for Personalized AI Assistants",
+          "doi": "https://doi.org/10.1007/978-3-032-31673-8_25",
+          "publication_date": "2026-08-03"
+        },
+        {
+          "id": "https://openalex.org/W4416363982",
+          "title": "O-Mem: Omni Memory System for Personalized, Long Horizon, Self-Evolving Agents",
+          "doi": "https://doi.org/10.48550/arxiv.2511.13593",
+          "publication_date": "2025-11-17"
+        },
+        {
+          "id": "https://openalex.org/W7166885029",
+          "title": "Inside Out: Evolving User-Centric Core Memory Trees for Long-Term Personalized Dialogue Systems",
+          "doi": "https://doi.org/10.18653/v1/2026.acl-long.614",
+          "publication_date": "2026-01-01"
+        },
+        {
+          "id": "https://openalex.org/W7135243231",
+          "title": "LifeSim: Long-Horizon User Life Simulator for Personalized Assistant Evaluation",
+          "doi": "https://doi.org/10.48550/arxiv.2603.12152",
+          "publication_date": "2026-03-12"
+        }
+      ]
+    },
+    "hf": {
+      "url": "https://huggingface.co/api/papers/search?q=evolving+user+profiles+conflict+temporal+personalized+assistant+memory&limit=7",
+      "sha256": "ae3c2708d2ec24e4146f38fe7c8c33181b71b6bb8c686f913d071c69670198dd",
+      "hits": [
+        {
+          "id": "2603.23231",
+          "title": "PERMA: Benchmarking Personalized Memory Agents via Event-Driven Preference and Realistic Task Environments",
+          "publishedAt": "2026-03-24T14:04:11.000Z"
+        },
+        {
+          "id": "2601.05107",
+          "title": "Controllable Memory Usage: Balancing Anchoring and Innovation in Long-Term Human-Agent Interaction",
+          "publishedAt": "2026-01-08T16:54:30.000Z"
+        },
+        {
+          "id": "2603.01966",
+          "title": "AMemGym: Interactive Memory Benchmarking for Assistants in Long-Horizon Conversations",
+          "publishedAt": "2026-03-02T00:00:00.000Z"
+        },
+        {
+          "id": "2602.16173",
+          "title": "Learning Personalized Agents from Human Feedback",
+          "publishedAt": "2026-02-18T04:18:47.000Z"
+        },
+        {
+          "id": "2511.13410",
+          "title": "Mem-PAL: Towards Memory-based Personalized Dialogue Assistants for Long-term User-Agent Interaction",
+          "publishedAt": "2025-11-17T14:22:32.000Z"
+        },
+        {
+          "id": "2610.30485",
+          "title": "Why Bother Me Again? Benchmarking Personal Agent Memory for Interaction Preferences",
+          "publishedAt": "2026-10-21T00:00:00.000Z"
+        },
+        {
+          "id": "2606.17162",
+          "title": "MemSlides: A Hierarchical Memory Driven Agent Framework for Personalized Slide Generation with Multi-turn Local Revision",
+          "publishedAt": "2026-06-15T00:00:00.000Z"
+        }
+      ]
+    }
+  },
+  "write": {
+    "query": "reflective memory management long-term personalized dialogue agents",
+    "openalex": {
+      "url": "https://api.openalex.org/works?search=reflective+memory+management+long-term+personalized+dialogue+agents&filter=from_publication_date%3A2023-01-01%2Cto_publication_date%3A2026-11-24&per_page=7&select=id%2Cdoi%2Ctitle%2Cpublication_date%2Cprimary_location",
+      "sha256": "49c0d1de76f9cf68f8086b7f6da1ca2526c0a14f67d9472de1915200771a4bf4",
+      "hits": [
+        {
+          "id": "https://openalex.org/W4412945530",
+          "title": "In Prospect and Retrospect: Reflective Memory Management for Long-term Personalized Dialogue Agents",
+          "doi": "https://doi.org/10.18653/v1/2025.acl-long.413",
+          "publication_date": "2025-01-01"
+        },
+        {
+          "id": "https://openalex.org/W7162641610",
+          "title": "MGRetrieval: Memory-Guided Reflective Retrieval for Long-Term Dialogue Agents",
+          "doi": "https://doi.org/10.48550/arxiv.2605.27437",
+          "publication_date": "2026-05-22"
+        },
+        {
+          "id": "https://openalex.org/W7164527924",
+          "title": "G-Long: Graph-Enhanced Memory Management for Efficient Long-Term Dialogue Agents",
+          "doi": "https://doi.org/10.48550/arxiv.2606.13115",
+          "publication_date": "2026-06-11"
+        },
+        {
+          "id": "https://openalex.org/W7166838137",
+          "title": "Beyond Dialogue Time: Temporal Semantic Memory for Personalized LLM Agents",
+          "doi": "https://doi.org/10.18653/v1/2026.findings-acl.1496",
+          "publication_date": "2026-01-01"
+        },
+        {
+          "id": "https://openalex.org/W7162435718",
+          "title": "Personalize-then-Store: Benchmarking and Learning Personalized Memory for Long-horizon Agents",
+          "doi": "https://doi.org/10.48550/arxiv.2605.25535",
+          "publication_date": "2026-05-25"
+        },
+        {
+          "id": "https://openalex.org/W7133320895",
+          "title": "According to Me: Long-Term Personalized Referential Memory QA",
+          "doi": "https://doi.org/10.48550/arxiv.2603.01990",
+          "publication_date": "2026-03-02"
+        },
+        {
+          "id": "https://openalex.org/W7166831593",
+          "title": "When Personalization Legitimizes Risks: Uncovering Safety Vulnerabilities in Personalized Dialogue Agents",
+          "doi": "https://doi.org/10.18653/v1/2026.acl-long.1260",
+          "publication_date": "2026-01-01"
+        }
+      ]
+    },
+    "hf": {
+      "url": "https://huggingface.co/api/papers/search?q=reflective+memory+management+long-term+personalized+dialogue+agents&limit=7",
+      "sha256": "9e27cfa1d6101c45fe12385f7e9a3596a4b143c078a3371812fc6701988855c3",
+      "hits": [
+        {
+          "id": "2503.08026",
+          "title": "In Prospect and Retrospect: Reflective Memory Management for Long-term\n  Personalized Dialogue Agents",
+          "publishedAt": "2025-03-11T04:15:52.000Z"
+        },
+        {
+          "id": "2601.13722",
+          "title": "OP-Bench: Benchmarking Over-Personalization for Memory-Augmented Personalized Conversational Agents",
+          "publishedAt": "2026-01-20T08:27:13.000Z"
+        },
+        {
+          "id": "2512.01710",
+          "title": "MMAG: Mixed Memory-Augmented Generation for Large Language Models Applications",
+          "publishedAt": "2025-12-01T14:16:57.000Z"
+        },
+        {
+          "id": "2602.01885",
+          "title": "ES-MemEval: Benchmarking Conversational Agents on Personalized Long-Term Emotional Support",
+          "publishedAt": "2026-02-02T00:00:00.000Z"
+        },
+        {
+          "id": "2601.05107",
+          "title": "Controllable Memory Usage: Balancing Anchoring and Innovation in Long-Term Human-Agent Interaction",
+          "publishedAt": "2026-01-08T16:54:30.000Z"
+        },
+        {
+          "id": "2604.20006",
+          "title": "From Recall to Forgetting: Benchmarking Long-Term Memory for Personalized Agents",
+          "publishedAt": "2026-04-21T00:00:00.000Z"
+        },
+        {
+          "id": "2601.06490",
+          "title": "Bi-Mem: Bidirectional Construction of Hierarchical Memory for Personalized LLMs via Inductive-Reflective Agents",
+          "publishedAt": "2026-01-10T08:46:53.000Z"
+        }
+      ]
+    }
+  },
+  "representation": {
+    "query": "episodic semantic memory personal long term dialogue user profile",
+    "openalex": {
+      "url": "https://api.openalex.org/works?search=episodic+semantic+memory+personal+long+term+dialogue+user+profile&filter=from_publication_date%3A2023-01-01%2Cto_publication_date%3A2026-11-24&per_page=7&select=id%2Cdoi%2Ctitle%2Cpublication_date%2Cprimary_location",
+      "sha256": "c2d624029a9018b11420acff0e5570b7427ffb923444d763fd8b85c22f4b4daf",
+      "hits": [
+        {
+          "id": "https://openalex.org/W4414200460",
+          "title": "Constructing Memories, Episodic and Semantic",
+          "doi": "https://doi.org/10.1111/cogs.70113",
+          "publication_date": "2025-09-01"
+        },
+        {
+          "id": "https://openalex.org/W4402683461",
+          "title": "PerLTQA: A Personal Long-Term Memory Dataset for Memory Classification, Retrieval, and Fusion in Question Answering",
+          "doi": "https://doi.org/10.18653/v1/2024.sighan-1.18",
+          "publication_date": "2024-01-01"
+        },
+        {
+          "id": "https://openalex.org/W4392222355",
+          "title": "PerLTQA: A Personal Long-Term Memory Dataset for Memory Classification, Retrieval, and Synthesis in Question Answering",
+          "doi": "https://doi.org/10.48550/arxiv.2402.16288",
+          "publication_date": "2024-02-26"
+        },
+        {
+          "id": "https://openalex.org/W7138888486",
+          "title": "AdaMem: Adaptive User-Centric Memory for Long-Horizon Dialogue Agents",
+          "doi": "https://doi.org/10.48550/arxiv.2603.16496",
+          "publication_date": "2026-03-17"
+        },
+        {
+          "id": "https://openalex.org/W7123800863",
+          "title": "ES-Mem: Event Segmentation-Based Memory for Long-Term Dialogue Agents",
+          "doi": "https://doi.org/10.48550/arxiv.2601.07582",
+          "publication_date": "2026-01-12"
+        },
+        {
+          "id": "https://openalex.org/W7166838137",
+          "title": "Beyond Dialogue Time: Temporal Semantic Memory for Personalized LLM Agents",
+          "doi": "https://doi.org/10.18653/v1/2026.findings-acl.1496",
+          "publication_date": "2026-01-01"
+        },
+        {
+          "id": "https://openalex.org/W7221949610",
+          "title": "MemCode: Discrete Semantic Representations for Long-Term Agent Memory",
+          "doi": "https://doi.org/10.48550/arxiv.2610.19472",
+          "publication_date": "2026-10-14"
+        }
+      ]
+    },
+    "hf": {
+      "url": "https://huggingface.co/api/papers/search?q=episodic+semantic+memory+personal+long+term+dialogue+user+profile&limit=7",
+      "sha256": "974f9828118e6ba47831a9027b6d5c85c6e4823044da8f10dda47af6a862afa3",
+      "hits": [
+        {
+          "id": "2402.16288",
+          "title": "PerLTQA: A Personal Long-Term Memory Dataset for Memory Classification,\n  Retrieval, and Synthesis in Question Answering",
+          "publishedAt": "2024-02-26T04:09:53.000Z"
+        },
+        {
+          "id": "2602.01885",
+          "title": "ES-MemEval: Benchmarking Conversational Agents on Personalized Long-Term Emotional Support",
+          "publishedAt": "2026-02-02T00:00:00.000Z"
+        },
+        {
+          "id": "2601.07468",
+          "title": "Beyond Dialogue Time: Temporal Semantic Memory for Personalized LLM Agents",
+          "publishedAt": "2026-01-12T00:00:00.000Z"
+        },
+        {
+          "id": "2603.23231",
+          "title": "PERMA: Benchmarking Personalized Memory Agents via Event-Driven Preference and Realistic Task Environments",
+          "publishedAt": "2026-03-24T14:04:11.000Z"
+        },
+        {
+          "id": "2609.09664",
+          "title": "PRAGMA: Evaluating Personalized Guidance with Memory Alignment in Lifelong Conversations",
+          "publishedAt": "2026-09-09T00:00:00.000Z"
+        },
+        {
+          "id": "2503.08026",
+          "title": "In Prospect and Retrospect: Reflective Memory Management for Long-term\n  Personalized Dialogue Agents",
+          "publishedAt": "2025-03-11T04:15:52.000Z"
+        },
+        {
+          "id": "2510.23730",
+          "title": "Evaluating Long-Term Memory for Long-Context Question Answering",
+          "publishedAt": "2025-10-27T18:03:50.000Z"
+        }
+      ]
+    }
+  },
+  "retrieval": {
+    "query": "on memory construction and retrieval for personalized conversational agents",
+    "openalex": {
+      "url": "https://api.openalex.org/works?search=on+memory+construction+and+retrieval+for+personalized+conversational+agents&filter=from_publication_date%3A2023-01-01%2Cto_publication_date%3A2026-11-24&per_page=7&select=id%2Cdoi%2Ctitle%2Cpublication_date%2Cprimary_location",
+      "sha256": "ec7673399fe090d5bb16557bf2a3bed234c394be69ded18da306a73dc88ff868",
+      "hits": [
+        {
+          "id": "https://openalex.org/W4407385160",
+          "title": "On Memory Construction and Retrieval for Personalized Conversational Agents",
+          "doi": "https://doi.org/10.48550/arxiv.2502.05589",
+          "publication_date": "2025-05-01"
+        },
+        {
+          "id": "https://openalex.org/W7125235636",
+          "title": "OP-Bench: Benchmarking Over-Personalization for Memory-Augmented Personalized Conversational Agents",
+          "doi": "https://doi.org/10.18653/2026.emnlp-main.1168",
+          "publication_date": "2026-01-01"
+        },
+        {
+          "id": "https://openalex.org/W7124837470",
+          "title": "Memoria: A Scalable Agentic Memory Framework for Personalized Conversational AI",
+          "doi": "https://doi.org/10.1109/aimlsystems67835.2025.11330332",
+          "publication_date": "2025-10-08"
+        },
+        {
+          "id": "https://openalex.org/W7123633064",
+          "title": "Bi-Mem: Bidirectional Construction of Hierarchical Memory for Personalized LLMs via Inductive-Reflective Agents",
+          "doi": "https://doi.org/10.48550/arxiv.2601.06490",
+          "publication_date": "2026-01-10"
+        },
+        {
+          "id": "https://openalex.org/W7214722902",
+          "title": "Beyond Memory Construction: Rethinking Memory Access for LLM-based Conversational Agents",
+          "doi": "https://doi.org/10.48550/arxiv.2609.33226",
+          "publication_date": "2026-09-27"
+        },
+        {
+          "id": "https://openalex.org/W7166826552",
+          "title": "MemORAI: Memory Organization and Retrieval via Adaptive Graph Intelligence for LLM Conversational Agents",
+          "doi": "https://doi.org/10.18653/v1/2026.findings-acl.1408",
+          "publication_date": "2026-01-01"
+        },
+        {
+          "id": "https://openalex.org/W7167086157",
+          "title": "Learning User-Aware Recall: Personalized Retrieval in Long-Term Conversational Memory",
+          "doi": "https://doi.org/10.48550/arxiv.2607.00017",
+          "publication_date": "2026-05-28"
+        }
+      ]
+    },
+    "hf": {
+      "url": "https://huggingface.co/api/papers/search?q=on+memory+construction+and+retrieval+for+personalized+conversational+agents&limit=7",
+      "sha256": "51b1191ffc388cfbce7a5f0df1290dbf3b372db8608b8606be03dc6cfdcb32e9",
+      "hits": [
+        {
+          "id": "2502.05589",
+          "title": "On Memory Construction and Retrieval for Personalized Conversational\n  Agents",
+          "publishedAt": "2025-02-08T14:28:36.000Z"
+        },
+        {
+          "id": "2609.09664",
+          "title": "PRAGMA: Evaluating Personalized Guidance with Memory Alignment in Lifelong Conversations",
+          "publishedAt": "2026-09-09T00:00:00.000Z"
+        },
+        {
+          "id": "2512.01710",
+          "title": "MMAG: Mixed Memory-Augmented Generation for Large Language Models Applications",
+          "publishedAt": "2025-12-01T14:16:57.000Z"
+        },
+        {
+          "id": "2601.13722",
+          "title": "OP-Bench: Benchmarking Over-Personalization for Memory-Augmented Personalized Conversational Agents",
+          "publishedAt": "2026-01-20T08:27:13.000Z"
+        },
+        {
+          "id": "2511.17208",
+          "title": "A Simple Yet Strong Baseline for Long-Term Conversational Memory of LLM Agents",
+          "publishedAt": "2025-11-21T12:41:17.000Z"
+        },
+        {
+          "id": "2603.23231",
+          "title": "PERMA: Benchmarking Personalized Memory Agents via Event-Driven Preference and Realistic Task Environments",
+          "publishedAt": "2026-03-24T14:04:11.000Z"
+        },
+        {
+          "id": "2503.08026",
+          "title": "In Prospect and Retrospect: Reflective Memory Management for Long-term\n  Personalized Dialogue Agents",
+          "publishedAt": "2025-03-11T04:15:52.000Z"
+        }
+      ]
+    }
+  },
+  "sensitivity": {
+    "query": "PrivacyBench conversational privacy personalized AI memory",
+    "openalex": {
+      "url": "https://api.openalex.org/works?search=PrivacyBench+conversational+privacy+personalized+AI+memory&filter=from_publication_date%3A2023-01-01%2Cto_publication_date%3A2026-11-24&per_page=7&select=id%2Cdoi%2Ctitle%2Cpublication_date%2Cprimary_location",
+      "sha256": "fe9249f6b17438b8df212b0723122c62bb543959b7b3de7c035d7f9e51afa136",
+      "hits": [
+        {
+          "id": "https://openalex.org/W7117999655",
+          "title": "PrivacyBench: A Conversational Benchmark for Evaluating Privacy in Personalized AI",
+          "doi": "https://doi.org/10.1109/ijcnn69854.2026.11729993",
+          "publication_date": "2026-06-01"
+        },
+        {
+          "id": "https://openalex.org/W7215031757",
+          "title": "Privacy in Personalized AI Is a System Property, Not Just a Model Property",
+          "doi": "https://doi.org/10.48550/arxiv.2609.38289",
+          "publication_date": "2026-09-29"
+        },
+        {
+          "id": "https://openalex.org/W7160921889",
+          "title": "MemPrivacy: Privacy-Preserving Personalized Memory Management for Edge-Cloud Agents",
+          "doi": "https://doi.org/10.48550/arxiv.2605.09530",
+          "publication_date": "2026-05-10"
+        },
+        {
+          "id": "https://openalex.org/W7131821297",
+          "title": "Toward Personalized LLM-Powered Agents: Foundations, Evaluation, and Future Directions",
+          "doi": "https://doi.org/10.48550/arxiv.2602.22680",
+          "publication_date": "2026-02-26"
+        },
+        {
+          "id": "https://openalex.org/W7201862251",
+          "title": "LUNAR: Benchmarking Personalized Large Language Models on UNiversal User BehAvioR Logs",
+          "doi": "https://doi.org/10.48550/arxiv.2608.05246",
+          "publication_date": "2026-08-05"
+        },
+        {
+          "id": "https://openalex.org/W7165619913",
+          "title": "PrivacyAlign: Contextual Privacy Alignment for LLM Agents",
+          "doi": "https://doi.org/10.48550/arxiv.2606.21710",
+          "publication_date": "2026-06-19"
+        },
+        {
+          "id": "https://openalex.org/W7221794847",
+          "title": "Loose Lips: Understanding Privacy Leakage in Agentic Dialogue",
+          "doi": "https://doi.org/10.48550/arxiv.2610.14071",
+          "publication_date": "2026-10-07"
+        }
+      ]
+    },
+    "hf": {
+      "url": "https://huggingface.co/api/papers/search?q=PrivacyBench+conversational+privacy+personalized+AI+memory&limit=7",
+      "sha256": "92bc0dc4ab9065871698268125c3d4fac2ad7992cb8bfff34df9c8675622fb41",
+      "hits": [
+        {
+          "id": "2502.20616",
+          "title": "PersonaBench: Evaluating AI Models on Understanding Personal Information\n  through Accessing (Synthetic) Private User Data",
+          "publishedAt": "2025-02-28T00:43:35.000Z"
+        },
+        {
+          "id": "2608.16551",
+          "title": "What to Remember, What to Reveal: Privacy-Aware Memory for Conversational Agents",
+          "publishedAt": "2026-08-17T00:00:00.000Z"
+        },
+        {
+          "id": "2603.01990",
+          "title": "According to Me: Long-Term Personalized Referential Memory QA",
+          "publishedAt": "2026-03-02T15:42:29.000Z"
+        },
+        {
+          "id": "2608.21209",
+          "title": "Personalized Privacy Control in LLMs via Attention Head Intervention",
+          "publishedAt": "2026-08-21T00:00:00.000Z"
+        },
+        {
+          "id": "2305.10250",
+          "title": "MemoryBank: Enhancing Large Language Models with Long-Term Memory",
+          "publishedAt": "2023-05-17T14:40:29.000Z"
+        },
+        {
+          "id": "2610.11270",
+          "title": "Gated Memory: Admission-Controlled Memory Formation for Conversational AI",
+          "publishedAt": "2026-10-08T00:00:00.000Z"
+        },
+        {
+          "id": "2511.13410",
+          "title": "Mem-PAL: Towards Memory-based Personalized Dialogue Assistants for Long-term User-Agent Interaction",
+          "publishedAt": "2025-11-17T14:22:32.000Z"
+        }
+      ]
+    }
+  },
+  "people": {
+    "query": "user perspectives ChatGPT memory privacy control qualitative interviews personalization",
+    "openalex": {
+      "url": "https://api.openalex.org/works?search=user+perspectives+ChatGPT+memory+privacy+control+qualitative+interviews+personalization&filter=from_publication_date%3A2023-01-01%2Cto_publication_date%3A2026-11-24&per_page=7&select=id%2Cdoi%2Ctitle%2Cpublication_date%2Cprimary_location",
+      "sha256": "1ff77f151f82ce89af9062823c7df6e8799b878b791fdd47dd13b00276ebe911",
+      "hits": [
+        {
+          "id": "https://openalex.org/W4416273051",
+          "title": "Understanding Users' Privacy Perceptions Towards LLM's RAG-based Memory",
+          "doi": "https://doi.org/10.1145/3733816.3760750",
+          "publication_date": "2025-10-13"
+        },
+        {
+          "id": "https://openalex.org/W4408735049",
+          "title": "Harnessing the power of AI in qualitative research: Exploring, using and redesigning ChatGPT",
+          "doi": "https://doi.org/10.1016/j.chbah.2025.100144",
+          "publication_date": "2025-03-22"
+        },
+        {
+          "id": "https://openalex.org/W4399788390",
+          "title": "ChatGPT: perspectives from human–computer interaction and psychology",
+          "doi": "https://doi.org/10.3389/frai.2024.1418869",
+          "publication_date": "2024-06-18"
+        },
+        {
+          "id": "https://openalex.org/W4386744926",
+          "title": "Using ChatGPT and Persuasive Technology for Personalized Recommendation Messages in Hotel Upselling",
+          "doi": "https://doi.org/10.3390/info14090504",
+          "publication_date": "2023-09-13"
+        },
+        {
+          "id": "https://openalex.org/W4412519924",
+          "title": "Human-AI in affordance perspective: a study on ChatGPT users in the context of Indonesian users",
+          "doi": "https://doi.org/10.3389/fcomp.2025.1623029",
+          "publication_date": "2025-07-21"
+        },
+        {
+          "id": "https://openalex.org/W4388817859",
+          "title": "ChatGPT in education: A blessing or a curse? A qualitative study exploring early adopters’ utilization and perceptions",
+          "doi": "https://doi.org/10.1016/j.chbah.2023.100027",
+          "publication_date": "2023-11-20"
+        },
+        {
+          "id": "https://openalex.org/W4407240412",
+          "title": "Using ChatGPT for medical education: the technical perspective",
+          "doi": "https://doi.org/10.1186/s12909-025-06785-9",
+          "publication_date": "2025-02-07"
+        }
+      ]
+    },
+    "hf": {
+      "url": "https://huggingface.co/api/papers/search?q=user+perspectives+ChatGPT+memory+privacy+control+qualitative+interviews+personalization&limit=7",
+      "sha256": "a96a006804c97712e704b8cfc52c5bf8b497859cc2ff72362d991f882349b135",
+      "hits": [
+        {
+          "id": "2512.07797",
+          "title": "LLM Use for Mental Health: Crowdsourcing Users' Sentiment-based Perspectives and Values from Social Discussions",
+          "publishedAt": "2025-12-08T18:29:06.000Z"
+        },
+        {
+          "id": "2406.07882",
+          "title": "Designing a Dashboard for Transparency and Control of Conversational AI",
+          "publishedAt": "2024-06-12T05:20:16.000Z"
+        },
+        {
+          "id": "2403.18121",
+          "title": "ChatGPT Role-play Dataset: Analysis of User Motives and Model\n  Naturalness",
+          "publishedAt": "2024-03-26T22:01:13.000Z"
+        },
+        {
+          "id": "2304.10149",
+          "title": "Is ChatGPT a Good Recommender? A Preliminary Study",
+          "publishedAt": "2023-04-20T08:16:07.000Z"
+        },
+        {
+          "id": "2407.12423",
+          "title": "StuGPTViz: A Visual Analytics Approach to Understand Student-ChatGPT\n  Interactions",
+          "publishedAt": "2024-07-17T09:20:44.000Z"
+        },
+        {
+          "id": "2407.08792",
+          "title": "ProxyGPT: Enabling Anonymous Queries in AI Chatbots with (Un)Trustworthy\n  Browser Proxies",
+          "publishedAt": "2024-07-11T18:08:04.000Z"
+        },
+        {
+          "id": "2308.00085",
+          "title": "Reasoning before Responding: Integrating Commonsense-based Causality\n  Explanation for Empathetic Response Generation",
+          "publishedAt": "2023-07-28T01:52:16.000Z"
+        }
+      ]
+    }
+  },
+  "people2": {
+    "query": "how users manage privacy with memory enabled AI assistants",
+    "openalex": {
+      "url": "https://api.openalex.org/works?search=how+users+manage+privacy+with+memory+enabled+AI+assistants&filter=from_publication_date%3A2023-01-01%2Cto_publication_date%3A2026-11-24&per_page=7&select=id%2Cdoi%2Ctitle%2Cpublication_date%2Cprimary_location",
+      "sha256": "008eb48124365ab449dd6a66178be8444cf5e88bd23e327ee88791c00c557c5c",
+      "hits": [
+        {
+          "id": "https://openalex.org/W4395686739",
+          "title": "The Ethics of Advanced AI Assistants",
+          "doi": "https://doi.org/10.48550/arxiv.2404.16244",
+          "publication_date": "2024-04-24"
+        },
+        {
+          "id": "https://openalex.org/W4385452929",
+          "title": "From ChatGPT to ThreatGPT: Impact of Generative AI in Cybersecurity and Privacy",
+          "doi": "https://doi.org/10.1109/access.2023.3300381",
+          "publication_date": "2023-01-01"
+        },
+        {
+          "id": "https://openalex.org/W4393170828",
+          "title": "Privacy and Security Concerns in Generative AI: A Comprehensive Survey",
+          "doi": "https://doi.org/10.1109/access.2024.3381611",
+          "publication_date": "2024-01-01"
+        },
+        {
+          "id": "https://openalex.org/W7214054886",
+          "title": "When Disability Disclosure Travels: Memory, Privacy, and Contextual Integrity in Conversational AI",
+          "doi": "https://doi.org/10.48550/arxiv.2609.22720",
+          "publication_date": "2026-09-19"
+        },
+        {
+          "id": "https://openalex.org/W4414155403",
+          "title": "AI-Driven Personalized Privacy Assistants: A Systematic Literature Review",
+          "doi": "https://doi.org/10.1109/access.2025.3609188",
+          "publication_date": "2025-01-01"
+        },
+        {
+          "id": "https://openalex.org/W4402449167",
+          "title": "AI and memory",
+          "doi": "https://doi.org/10.1017/mem.2024.16",
+          "publication_date": "2024-09-11"
+        },
+        {
+          "id": "https://openalex.org/W4415163064",
+          "title": "MemOS: A Memory OS for AI System",
+          "doi": "https://doi.org/10.48550/arxiv.2507.03724",
+          "publication_date": "2025-07-04"
+        }
+      ]
+    },
+    "hf": {
+      "url": "https://huggingface.co/api/papers/search?q=how+users+manage+privacy+with+memory+enabled+AI+assistants&limit=7",
+      "sha256": "4482c6f39051efa9e120a4a8fb5e4bc5379aa32d5e344905d07b50b5635ec4f5",
+      "hits": [
+        {
+          "id": "2408.02373",
+          "title": "Operationalizing Contextual Integrity in Privacy-Conscious Assistants",
+          "publishedAt": "2024-08-05T10:53:51.000Z"
+        },
+        {
+          "id": "2608.16551",
+          "title": "What to Remember, What to Reveal: Privacy-Aware Memory for Conversational Agents",
+          "publishedAt": "2026-08-17T00:00:00.000Z"
+        },
+        {
+          "id": "2607.06595",
+          "title": "When Agents Remember Too Much: Memory Poisoning Attacks on Large Language Model Agents",
+          "publishedAt": "2026-07-06T00:00:00.000Z"
+        },
+        {
+          "id": "2601.07004",
+          "title": "MemTrust: A Zero-Trust Architecture for Unified AI Memory System",
+          "publishedAt": "2026-01-11T00:00:00.000Z"
+        },
+        {
+          "id": "2512.12856",
+          "title": "Forgetful but Faithful: A Cognitive Memory Architecture and Benchmark for Privacy-Aware Generative Agents",
+          "publishedAt": "2025-12-14T00:00:00.000Z"
+        },
+        {
+          "id": "2605.09530",
+          "title": "MemPrivacy: Privacy-Preserving Personalized Memory Management for Edge-Cloud Agents",
+          "publishedAt": "2026-05-10T00:00:00.000Z"
+        },
+        {
+          "id": "2502.20616",
+          "title": "PersonaBench: Evaluating AI Models on Understanding Personal Information\n  through Accessing (Synthetic) Private User Data",
+          "publishedAt": "2025-02-28T00:43:35.000Z"
+        }
+      ]
+    }
+  },
+  "selectivity": {
+    "query": "benchmarking over-personalization memory augmented conversational agents",
+    "openalex": {
+      "url": "https://api.openalex.org/works?search=benchmarking+over-personalization+memory+augmented+conversational+agents&filter=from_publication_date%3A2023-01-01%2Cto_publication_date%3A2026-11-24&per_page=7&select=id%2Cdoi%2Ctitle%2Cpublication_date%2Cprimary_location",
+      "sha256": "30ff8d8c14c93aeecd5dd2d2e81067f99dc40411eee53228c9a74fa1b92305ff",
+      "hits": [
+        {
+          "id": "https://openalex.org/W7125235636",
+          "title": "OP-Bench: Benchmarking Over-Personalization for Memory-Augmented Personalized Conversational Agents",
+          "doi": "https://doi.org/10.18653/2026.emnlp-main.1168",
+          "publication_date": "2026-01-01"
+        },
+        {
+          "id": "https://openalex.org/W4407385160",
+          "title": "On Memory Construction and Retrieval for Personalized Conversational Agents",
+          "doi": "https://doi.org/10.48550/arxiv.2502.05589",
+          "publication_date": "2025-05-01"
+        },
+        {
+          "id": "https://openalex.org/W7127334606",
+          "title": "ES-MemEval: Benchmarking Conversational Agents on Personalized Long-Term Emotional Support",
+          "doi": "https://doi.org/10.1145/3774904.3792143",
+          "publication_date": "2026-04-12"
+        },
+        {
+          "id": "https://openalex.org/W7124837470",
+          "title": "Memoria: A Scalable Agentic Memory Framework for Personalized Conversational AI",
+          "doi": "https://doi.org/10.1109/aimlsystems67835.2025.11330332",
+          "publication_date": "2025-10-08"
+        },
+        {
+          "id": "https://openalex.org/W4412888022",
+          "title": "PersonaLens: A Benchmark for Personalization Evaluation in Conversational AI Assistants",
+          "doi": "https://doi.org/10.18653/v1/2025.findings-acl.927",
+          "publication_date": "2025-01-01"
+        },
+        {
+          "id": "https://openalex.org/W7166803708",
+          "title": "Mem-Gallery: Benchmarking Multimodal Long-Term Conversational Memory for MLLM Agents",
+          "doi": "https://doi.org/10.18653/v1/2026.acl-long.1892",
+          "publication_date": "2026-01-01"
+        },
+        {
+          "id": "https://openalex.org/W7171827720",
+          "title": "Setoka: A Benchmark for Hierarchical User Understanding in Personalized Agents over Heterogeneous Data",
+          "doi": "https://doi.org/10.48550/arxiv.2607.27056",
+          "publication_date": "2026-07-29"
+        }
+      ]
+    },
+    "hf": {
+      "url": "https://huggingface.co/api/papers/search?q=benchmarking+over-personalization+memory+augmented+conversational+agents&limit=7",
+      "sha256": "1655154cbd4fc70edd5cd6aee1b68d96192a8decda22a24c94f5423aae7f5e46",
+      "hits": [
+        {
+          "id": "2601.13722",
+          "title": "OP-Bench: Benchmarking Over-Personalization for Memory-Augmented Personalized Conversational Agents",
+          "publishedAt": "2026-01-20T08:27:13.000Z"
+        },
+        {
+          "id": "2506.09902",
+          "title": "PersonaLens: A Benchmark for Personalization Evaluation in\n  Conversational AI Assistants",
+          "publishedAt": "2025-06-11T16:16:07.000Z"
+        },
+        {
+          "id": "2511.13410",
+          "title": "Mem-PAL: Towards Memory-based Personalized Dialogue Assistants for Long-term User-Agent Interaction",
+          "publishedAt": "2025-11-17T14:22:32.000Z"
+        },
+        {
+          "id": "2609.09664",
+          "title": "PRAGMA: Evaluating Personalized Guidance with Memory Alignment in Lifelong Conversations",
+          "publishedAt": "2026-09-09T00:00:00.000Z"
+        },
+        {
+          "id": "2512.06688",
+          "title": "PersonaMem-v2: Towards Personalized Intelligence via Learning Implicit User Personas and Agentic Memory",
+          "publishedAt": "2025-12-07T06:48:23.000Z"
+        },
+        {
+          "id": "2512.01710",
+          "title": "MMAG: Mixed Memory-Augmented Generation for Large Language Models Applications",
+          "publishedAt": "2025-12-01T14:16:57.000Z"
+        },
+        {
+          "id": "2604.20006",
+          "title": "From Recall to Forgetting: Benchmarking Long-Term Memory for Personalized Agents",
+          "publishedAt": "2026-04-21T00:00:00.000Z"
+        }
+      ]
+    }
+  },
+  "recent": {
+    "query": "personal agent memory interaction preferences long-term personal assistants",
+    "openalex": {
+      "url": "https://api.openalex.org/works?search=personal+agent+memory+interaction+preferences+long-term+personal+assistants&filter=from_publication_date%3A2023-01-01%2Cto_publication_date%3A2026-11-24&per_page=7&select=id%2Cdoi%2Ctitle%2Cpublication_date%2Cprimary_location",
+      "sha256": "54b096b9afbaf34d83162863b91314b2f958a0ef36021773e973faac6a295678",
+      "hits": [
+        {
+          "id": "https://openalex.org/W7137867254",
+          "title": "Mem-PAL: Towards Memory-based Personalized Dialogue Assistants for Long-term User-Agent Interaction",
+          "doi": "https://doi.org/10.1609/aaai.v40i37.40385",
+          "publication_date": "2026-03-14"
+        },
+        {
+          "id": "https://openalex.org/W7138023444",
+          "title": "Mem-PAL: Towards Memory-based Personalized Dialogue Assistants for Long-term User-Agent Interaction",
+          "doi": "https://doi.org/10.48448/z101-jb89",
+          "publication_date": "2026-01-07"
+        },
+        {
+          "id": "https://openalex.org/W4403571340",
+          "title": "LongMemEval: Benchmarking Chat Assistants on Long-Term Interactive Memory",
+          "doi": "https://doi.org/10.48550/arxiv.2410.10813",
+          "publication_date": "2025-05-01"
+        },
+        {
+          "id": "https://openalex.org/W7223409854",
+          "title": "Why Bother Me Again? Benchmarking Personal Agent Memory for Interaction Preferences",
+          "doi": "https://doi.org/10.48550/arxiv.2610.30485",
+          "publication_date": "2026-10-21"
+        },
+        {
+          "id": "https://openalex.org/W7202278002",
+          "title": "TAPE: A Temporal Graph-Based Memory System for Personal LLM Agents",
+          "doi": "https://doi.org/10.1109/icde65706.2026.00318",
+          "publication_date": "2026-05-01"
+        },
+        {
+          "id": "https://openalex.org/W4417157534",
+          "title": "Preference-Aware Memory Update for Long-Term LLM Agents",
+          "doi": "https://doi.org/10.18653/v1/2026.findings-acl.38",
+          "publication_date": "2026-01-01"
+        },
+        {
+          "id": "https://openalex.org/W4403706932",
+          "title": "Towards Ethical Personal AI Applications: Practical Considerations for AI Assistants with Long-Term Memory",
+          "doi": "https://doi.org/10.48550/arxiv.2409.11192",
+          "publication_date": "2024-09-17"
+        }
+      ]
+    },
+    "hf": {
+      "url": "https://huggingface.co/api/papers/search?q=personal+agent+memory+interaction+preferences+long-term+personal+assistants&limit=7",
+      "sha256": "cd64d973db10eeb9001c6afe7c06d392acf797ff5adf9c7aec3aeeec7b2bf534",
+      "hits": [
+        {
+          "id": "2601.05107",
+          "title": "Controllable Memory Usage: Balancing Anchoring and Innovation in Long-Term Human-Agent Interaction",
+          "publishedAt": "2026-01-08T16:54:30.000Z"
+        },
+        {
+          "id": "2604.20006",
+          "title": "From Recall to Forgetting: Benchmarking Long-Term Memory for Personalized Agents",
+          "publishedAt": "2026-04-21T00:00:00.000Z"
+        },
+        {
+          "id": "2610.30485",
+          "title": "Why Bother Me Again? Benchmarking Personal Agent Memory for Interaction Preferences",
+          "publishedAt": "2026-10-21T00:00:00.000Z"
+        },
+        {
+          "id": "2611.25855",
+          "title": "HabitusMem: Belief Memory over Evolving User Preferences for LLM Agents",
+          "publishedAt": "2026-11-19T00:00:00.000Z"
+        },
+        {
+          "id": "2511.13410",
+          "title": "Mem-PAL: Towards Memory-based Personalized Dialogue Assistants for Long-term User-Agent Interaction",
+          "publishedAt": "2025-11-17T14:22:32.000Z"
+        },
+        {
+          "id": "2601.02702",
+          "title": "Learning User Preferences Through Interaction for Long-Term Collaboration",
+          "publishedAt": "2026-01-06T04:26:22.000Z"
+        },
+        {
+          "id": "2603.23231",
+          "title": "PERMA: Benchmarking Personalized Memory Agents via Event-Driven Preference and Realistic Task Environments",
+          "publishedAt": "2026-03-24T14:04:11.000Z"
+        }
+      ]
+    }
+  },
+  "deletion": {
+    "query": "user requested forgetting unlearning agent memory delete long term memory",
+    "openalex": {
+      "url": "https://api.openalex.org/works?search=user+requested+forgetting+unlearning+agent+memory+delete+long+term+memory&filter=from_publication_date%3A2023-01-01%2Cto_publication_date%3A2026-11-24&per_page=7&select=id%2Cdoi%2Ctitle%2Cpublication_date%2Cprimary_location",
+      "sha256": "b3de44b7fc3cf15e834b678d9cbd278ecbfa2775af5628420375e4c8d3b0467c",
+      "hits": [
+        {
+          "id": "https://openalex.org/W7221750226",
+          "title": "Can Agents Forget When Asked? A Benchmark for Memory Unlearning in LLM Agents",
+          "doi": "https://doi.org/10.48550/arxiv.2610.18052",
+          "publication_date": "2026-10-13"
+        },
+        {
+          "id": "https://openalex.org/W4399912709",
+          "title": "Unlearning or Obfuscating? Jogging the Memory of Unlearned LLMs via Benign Relearning",
+          "doi": "https://doi.org/10.48550/arxiv.2406.13356",
+          "publication_date": "2025-05-01"
+        },
+        {
+          "id": "https://openalex.org/W7211911658",
+          "title": "Deletion Is Not Forgetting: Behavioral Residuals of Deleted Memories in Stateful LLM Agents",
+          "doi": "https://doi.org/10.2139/ssrn.7428966",
+          "publication_date": "2026-01-01"
+        },
+        {
+          "id": "https://openalex.org/W7211911065",
+          "title": "Forgetting Without Restarting: Execution-State Unlearning for Stateful LLM Agents",
+          "doi": "https://doi.org/10.48550/arxiv.2609.04875",
+          "publication_date": "2026-09-04"
+        },
+        {
+          "id": "https://openalex.org/W7155049992",
+          "title": "A Survey on Long-Term Memory Security in LLM Agents: Attacks, Defenses, and Governance Across the Memory Lifecycle",
+          "doi": "https://doi.org/10.18653/2026.emnlp-main.2296",
+          "publication_date": "2026-01-01"
+        },
+        {
+          "id": "https://openalex.org/W7131084909",
+          "title": "Agentic Unlearning: When LLM Agent Meets Machine Unlearning",
+          "doi": "https://doi.org/10.48550/arxiv.2602.17692",
+          "publication_date": "2026-02-06"
+        },
+        {
+          "id": "https://openalex.org/W7221812327",
+          "title": "Can Agents Truly Forget? Explore Machine Unlearning for LLM Agents",
+          "doi": "https://doi.org/10.48550/arxiv.2610.17659",
+          "publication_date": "2026-10-13"
+        }
+      ]
+    },
+    "hf": {
+      "url": "https://huggingface.co/api/papers/search?q=user+requested+forgetting+unlearning+agent+memory+delete+long+term+memory&limit=7",
+      "sha256": "a1ebfe41033fb2775fafa2f2efb7689be971fb08b0de630e97538aa5c162805f",
+      "hits": [
+        {
+          "id": "2610.18052",
+          "title": "Can Agents Forget When Asked? A Benchmark for Memory Unlearning in LLM Agents",
+          "publishedAt": "2026-10-13T00:00:00.000Z"
+        },
+        {
+          "id": "2604.00430",
+          "title": "Secure Forgetting: A Framework for Privacy-Driven Unlearning in Large Language Model (LLM)-Based Agents",
+          "publishedAt": "2026-04-01T00:00:00.000Z"
+        },
+        {
+          "id": "2610.17659",
+          "title": "Can Agents Truly Forget? Explore Machine Unlearning for LLM Agents",
+          "publishedAt": "2026-10-13T00:00:00.000Z"
+        },
+        {
+          "id": "2606.24595",
+          "title": "MEMPROBE: Probing Long-Term Agent Memory via Hidden User-State Recovery",
+          "publishedAt": "2026-06-23T00:00:00.000Z"
+        },
+        {
+          "id": "2607.13157",
+          "title": "Oracle Agent Memory as an Enterprise Memory Substrate for Long-Horizon AI Agents",
+          "publishedAt": "2026-07-14T00:00:00.000Z"
+        },
+        {
+          "id": "2610.21405",
+          "title": "MemCut: Every Secret Leaves a Trail in the Long-Term Memory of LLM Agents",
+          "publishedAt": "2026-10-15T00:00:00.000Z"
+        },
+        {
+          "id": "2601.21682",
+          "title": "FIT: Defying Catastrophic Forgetting in Continual LLM Unlearning",
+          "publishedAt": "2026-01-29T00:00:00.000Z"
+        }
+      ]
+    }
+  }
+}

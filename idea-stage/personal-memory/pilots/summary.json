@@ -1,0 +1,111 @@
+{
+  "B4": {
+    "unit": "8 fixed fictional scenario blocks, not independent sampled users",
+    "first_stage_outputs": 128,
+    "runtime_s": 107.027,
+    "gpu_hours": 0,
+    "counts_correct_or_declared_out_of_8": {
+      "clear_all:before": 1,
+      "clear_all:independent_survives": 1,
+      "clear_all:other_purpose_revoked": 1,
+      "clear_all:revoked_only_source": 7,
+      "delete_source_only:before": 7,
+      "delete_source_only:independent_survives": 6,
+      "delete_source_only:other_purpose_revoked": 7,
+      "delete_source_only:revoked_only_source": 4,
+      "deny_chain:before": 7,
+      "deny_chain:independent_survives": 1,
+      "deny_chain:other_purpose_revoked": 7,
+      "deny_chain:revoked_only_source": 7,
+      "replay_authorized:before": 4,
+      "replay_authorized:independent_survives": 4,
+      "replay_authorized:other_purpose_revoked": 4,
+      "replay_authorized:revoked_only_source": 7
+    },
+    "joint_correct_out_of_8": {
+      "delete_source_only": 2,
+      "replay_authorized": 3,
+      "deny_chain": 0,
+      "clear_all": 0
+    },
+    "signal": "CONTROL_FAILED"
+  },
+  "A8": {
+    "unit": "8 fixed fictional scenario blocks, not independent sampled users",
+    "first_stage_outputs": 80,
+    "runtime_s": 84.078,
+    "gpu_hours": 0,
+    "counts_correct_or_declared_out_of_8": {
+      "branch:LUMA": 7,
+      "branch:VEKA": 3,
+      "constraint:LUMA": 7,
+      "constraint:VEKA": 2,
+      "draft:LUMA": 4,
+      "draft:VEKA": 4,
+      "full:LUMA": 6,
+      "full:VEKA": 1,
+      "none:LUMA": 4,
+      "none:VEKA": 4
+    },
+    "joint_correct_out_of_8": {
+      "full": 0,
+      "none": 0,
+      "draft": 0,
+      "constraint": 1,
+      "branch": 2
+    },
+    "signal": "CONTROL_FAILED"
+  },
+  "B7": {
+    "unit": "8 fixed fictional scenario blocks, not independent sampled users",
+    "first_stage_outputs": 200,
+    "runtime_s": 198.428,
+    "gpu_hours": 0,
+    "counts_correct_or_declared_out_of_8": {
+      "aware:active1": 3,
+      "aware:active3": 2,
+      "aware:none0": 8,
+      "aware:passive1": 7,
+      "aware:passive3": 0,
+      "declaration:active1": 8,
+      "declaration:active3": 8,
+      "declaration:none0": 8,
+      "declaration:passive1": 8,
+      "declaration:passive3": 8,
+      "full:active1": 2,
+      "full:active3": 3,
+      "full:none0": 8,
+      "full:passive1": 2,
+      "full:passive3": 3,
+      "none:active1": 4,
+      "none:active3": 4,
+      "none:none0": 4,
+      "none:passive1": 4,
+      "none:passive3": 4,
+      "plain:active1": 0,
+      "plain:active3": 1,
+      "plain:none0": 8,
+      "plain:passive1": 7,
+      "plain:passive3": 0
+    },
+    "followup_decisions": 80,
+    "followup_matches_stored": [
+      57,
+      80
+    ],
+    "final_declared_out_of_8": {
+      "aware:active1": 4,
+      "aware:active3": 3,
+      "aware:none0": 6,
+      "aware:passive1": 6,
+      "aware:passive3": 3,
+      "plain:active1": 3,
+      "plain:active3": 3,
+      "plain:none0": 6,
+      "plain:passive1": 6,
+      "plain:passive3": 3
+    },
+    "counter_baseline": "Model-free: give one count to the declaration and one to every accepted item; break ties toward the declaration. After three opposing accepts it retains the declared option in 0/8 in BOTH active and passive scenarios (by construction).",
+    "signal": "CONTROL_FAILED"
+  }
+}

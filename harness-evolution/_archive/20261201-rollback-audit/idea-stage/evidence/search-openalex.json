@@ -1,0 +1,14 @@
+{
+  "query": [
+    "search",
+    "agent harness evolution",
+    "--max",
+    "12",
+    "--year",
+    "2024-2026",
+    "--json"
+  ],
+  "returncode": 1,
+  "stdout": "",
+  "stderr": "Rate limit exceeded. Consider using an API key or reducing request frequency.\nError: 429 Client Error: Too Many Requests for url: https://api.openalex.org/works?search=agent+harness+evolution&per_page=12&sort=relevance_score%3Adesc&filter=publication_year%3A2024-2026\n"
+}

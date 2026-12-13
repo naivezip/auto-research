@@ -1,0 +1,1896 @@
+{
+  "utc_finished": "2026-11-24T08:42:02+00:00",
+  "policy": "Exact arXiv identity; primary abstract plus ranked excerpts from named original sections. Crossref requires exact normalized title and publisher record; unverified publication, abstract-only, and missing related sections remain explicit. Program membership and author comments are separate evidence.",
+  "papers": [
+    {
+      "id": "2610.30573",
+      "for": [
+        "N01"
+      ],
+      "title": "Diagnosing Personalization Failures in Mobile GUI Agents",
+      "terms": [
+        "goal",
+        "execute",
+        "preference",
+        "decision",
+        "success",
+        "oracle"
+      ],
+      "in_stage1": false,
+      "abs_fetch": {
+        "url": "https://arxiv.org/abs/2610.30573",
+        "utc": "2026-11-24T08:41:25+00:00",
+        "status": "ok",
+        "http": 200,
+        "final_url": "https://arxiv.org/abs/2610.30573",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 42972,
+        "sha256": "ede38acfc984335664b4f3a6f59fa0021b0e08d4a8039ae96d8bd213e34421ce"
+      },
+      "abs_url": "https://arxiv.org/abs/2610.30573v1",
+      "abstract": "Unlike conventional GUI agents, personalized GUI agents require user preferences to guide sequential execution over changing GUI states. This raises two challenges: determining HOW each preference should alter execution strategy and WHEN it should take effect along the interaction trajectory. Existing benchmarks primarily evaluate overall task success, offering limited insight into these questions. We introduce PrefDiag-Bench with two components: (1) a categorization of preferences into five types, characterizing HOW they affect execution; and (2) a stage-wise diagnostic framework with 1,664 probes, tracing WHEN preferences should take effect and where failures occur. We evaluate eleven GUI agent systems, including end-to-end agents and agentic workflows, under two forms of user context: explicit user profiles and behavioral memory logs. Although existing agents achieve relatively high completion rates on non-personalized tasks, performance is substantially lower on preference-personalized tasks. Even the best-performing model, Seed-2.0-Pro, achieves only 47.17% on Process preferences under explicit user profiles. Agents struggle particularly with Ranking and Process preferences. Further analysis reveals two key capability bottlenecks: selecting relevant evidence from user history and recognizing when preferences should take effect during execution. Controlled interventions that explicitly provide relevant evidence improve end-to-end task success by up to 7.06%. PrefDiag-Bench offers a more systematic evaluation of GUI agents' personalization capabilities beyond overall task success. Code and data are available at https://github.com/Zhixin-L/PrefDiag-Bench.",
+      "first_submitted": "2026-10-22",
+      "arxiv_version": "v1",
+      "dateline": "[Submitted on 22 Oct 2026]",
+      "author_venue_note": "24 pages, 8 figures",
+      "journal_ref": null,
+      "doi_as_reported": null,
+      "initial_title_match": true,
+      "first_submission_inside_recent": true,
+      "crossref": {
+        "receipt": {
+          "url": "https://api.crossref.org/works?query.bibliographic=Diagnosing+Personalization+Failures+in+Mobile+GUI+Agents&rows=2&select=title%2CDOI%2CURL%2Ctype%2Ccontainer-title%2Cpublished",
+          "utc": "2026-11-24T08:41:26+00:00",
+          "status": "ok",
+          "http": 200,
+          "final_url": "https://api.crossref.org/works?query.bibliographic=Diagnosing+Personalization+Failures+in+Mobile+GUI+Agents&rows=2&select=title%2CDOI%2CURL%2Ctype%2Ccontainer-title%2Cpublished",
+          "content_type": "application/json",
+          "bytes": 745,
+          "sha256": "7ba7f49cbbd2b14f27036d4f29705e35f9dafc410c3ff9a8016841da8bce817f"
+        },
+        "exact_title_formal_records": []
+      },
+      "publication_status": "arXiv preprint verified; formal publication not confirmed by this check",
+      "publication_url": null,
+      "text_attempts": [
+        {
+          "url": "https://arxiv.org/html/2610.30573v1",
+          "utc": "2026-11-24T08:41:28+00:00",
+          "status": "ok",
+          "http": 200,
+          "final_url": "https://arxiv.org/html/2610.30573v1",
+          "content_type": "text/html; charset=utf-8",
+          "bytes": 326895,
+          "sha256": "d178e502bfa469031a130415e7b72c04d950f6efdeb61695f7c10bb38b25d276"
+        }
+      ],
+      "text_url": "https://arxiv.org/html/2610.30573v1",
+      "paragraphs_detected": 105,
+      "related_work": [
+        {
+          "section": "2 Related Work / 2.1 Mobile GUI Agents and Their Personalized Evaluation",
+          "locator": "https://arxiv.org/html/2610.30573v1#S2.SS1.p1.1",
+          "excerpt": "Recent mobile GUI agents have made substantial progress in GUI perception, task planning, and multi-step task execution \\citepliu2025llmpoweredguiagentsphone,nguyen-etal-2025-gui,hu-etal-2025-os. Existing systems include agent frameworks that organize task execution through explicit reasoning and control modules, such as AppAgent \\citepZhangYLLHCHF025, M3A \\citepICLR2025_01a83bc2, and Mobile-Agent-v3 \\citepye2025mobileagentv3fundamentalagentsgui, as well as end-to-end agents that directly generate reasoning traces and actions from GUI observations, such as UI-TARS \\citepqin2025ui and GUI-Owl \\citepye2025mobileagentv3fundamentalagentsgui."
+        },
+        {
+          "section": "2 Related Work / 2.2 Personalization User Context and Memory",
+          "locator": "https://arxiv.org/html/2610.30573v1#S2.SS2.p1.1",
+          "excerpt": "Personalization relies on memory as a key source of user context, allowing agents to retain and reuse information from past interactions \\citepzhang2025tmlr-personalization,liu2025surveypersonalizedlargelanguage. Memory systems such as MemoryBank \\citepDBLP:conf/aaai/ZhongGGYW24 and Mem0 \\citepChhikaraKASY25 extract, update, and retrieve user information from ongoing interactions to support long-term personalization."
+        }
+      ],
+      "method_or_evaluation": [
+        {
+          "section": "3 Benchmark Design / 3.3 Data Construction and Annotation",
+          "locator": "https://arxiv.org/html/2610.30573v1#S3.SS3.p1.1",
+          "excerpt": "We construct preference-conditioned variants from selected KnowU-Bench tasks \\citepchen2026knowubenchinteractiveproactivepersonalized, inspecting their goals, application settings, and success criteria. Every resulting variant is manually reviewed. The target preference is conveyed through user context rather than restated in the instruction."
+        },
+        {
+          "section": "3 Benchmark Design / 3.1 Preference Taxonomy",
+          "locator": "https://arxiv.org/html/2610.30573v1#S3.SS1.p1.1",
+          "excerpt": "User preferences concern different application domains and semantic content. For mobile GUI agents, however, a more direct distinction is the type of decision that each preference changes during task execution. We therefore use preferences’ primary effects on execution as our main evaluation axis, classifying each preference by the part of a personalized task’s success criterion that it directly changes. This yields five types, illustrated in Figure 1."
+        }
+      ],
+      "intro_if_related_section_unlocated": [],
+      "source_status": "ABSTRACT_RELATED_AND_METHOD_LOCATED"
+    },
+    {
+      "id": "2601.19935",
+      "for": [
+        "N01"
+      ],
+      "title": "Mem2ActBench: A Benchmark for Evaluating Long-Term Memory Utilization in Task-Oriented Autonomous Agents",
+      "terms": [
+        "tool call",
+        "memory",
+        "action",
+        "success",
+        "oracle",
+        "execution"
+      ],
+      "in_stage1": false,
+      "abs_fetch": {
+        "url": "https://arxiv.org/abs/2601.19935",
+        "utc": "2026-11-24T08:41:25+00:00",
+        "status": "ok",
+        "http": 200,
+        "final_url": "https://arxiv.org/abs/2601.19935",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 41888,
+        "sha256": "e0766e41d1c244b981547483c167e825d1025680b28f4638c9804478de3682d3"
+      },
+      "abs_url": "https://arxiv.org/abs/2601.19935v1",
+      "abstract": "Large Language Model (LLM)-based agents are increasingly deployed for complex, tool-based tasks where long-term memory is critical to driving actions. Existing benchmarks, however, primarily test a angent's ability to passively retrieve isolated facts in response to explicit questions. They fail to evaluate the more crucial capability of actively applying memory to execute tasks. To address this gap, we introduce \\textsc{Mem2ActBench}, a benchmark for evaluating whether agents can proactively leverage long-term memory to execute tool-based actions by selecting appropriate tools and grounding their parameters. The benchmark simulates persistent assistant usage, where users mention the same topic across long, interrupted interactions and expect previously established preferences and task states to be implicitly applied. We build the dataset with an automated pipeline that merges heterogeneous sources (ToolACE, BFCL, Oasst1), resolves conflicts via consistency modeling, and synthesizes 2,029 sessions with 12 user--assistant--tool turns on average. From these memory chains, a reverse-generation method produces 400 tool-use tasks, with human evaluation confirming 91.3\\% are strongly memory-dependent. Experiments on seven memory frameworks show that current systems remain inadequate at actively utilizing memory for parameter grounding, highlighting the need for more effective approaches to evaluate and improve memory application in task execution.",
+      "first_submitted": "2026-01-13",
+      "arxiv_version": "v1",
+      "dateline": "[Submitted on 13 Jan 2026]",
+      "author_venue_note": null,
+      "journal_ref": null,
+      "doi_as_reported": null,
+      "initial_title_match": true,
+      "first_submission_inside_recent": false,
+      "crossref": {
+        "receipt": {
+          "url": "https://api.crossref.org/works?query.bibliographic=Mem2ActBench%3A+A+Benchmark+for+Evaluating+Long-Term+Memory+Utilization+in+Task-Oriented+Autonomous+Agents&rows=2&select=title%2CDOI%2CURL%2Ctype%2Ccontainer-title%2Cpublished",
+          "utc": "2026-11-24T08:41:27+00:00",
+          "status": "http_error",
+          "http": 429,
+          "retry_after": null
+        },
+        "exact_title_formal_records": []
+      },
+      "publication_status": "arXiv preprint verified; formal publication not confirmed by this check",
+      "publication_url": null,
+      "text_attempts": [
+        {
+          "url": "https://arxiv.org/html/2601.19935v1",
+          "utc": "2026-11-24T08:41:29+00:00",
+          "status": "ok",
+          "http": 200,
+          "final_url": "https://arxiv.org/html/2601.19935v1",
+          "content_type": "text/html; charset=utf-8",
+          "bytes": 428719,
+          "sha256": "5dcfd1a955e92947d7ebeb42fd1c5c3b86db6be81f3adb2c4d8f179022cee075"
+        }
+      ],
+      "text_url": "https://arxiv.org/html/2601.19935v1",
+      "paragraphs_detected": 70,
+      "related_work": [
+        {
+          "section": "2 Related Work / 2.2 Agent Memory Benchmarks",
+          "locator": "https://arxiv.org/html/2601.19935v1#S2.SS2.p2.1",
+          "excerpt": "As summarized in Table 1, prior benchmarks emphasize explicit query memory matching and static memory usage. Mem2ActBench instead targets inference-driven long-term memory utilization, evaluating whether agents can infer task-critical constraints from evolving interaction histories and ground them into executable tool calls."
+        },
+        {
+          "section": "2 Related Work / 2.1 Agent Memory Architectures",
+          "locator": "https://arxiv.org/html/2601.19935v1#S2.SS1.p1.1",
+          "excerpt": "For autonomous agents in long-horizon, multi-stage tasks, memory has shifted from passive storage to an active module that supports planning and tool use. Existing approaches broadly fall into: (i) extending the context window to include long histories, which can suffer from the “lost-in-the-middle” effect and higher inference cost Liu et al."
+        }
+      ],
+      "method_or_evaluation": [
+        {
+          "section": "3 Methodology / 3.1 Overview",
+          "locator": "https://arxiv.org/html/2601.19935v1#S3.SS1.p1.1",
+          "excerpt": "To evaluate an agent’s ability to proactively apply long-term memory for task execution, we introduce Mem2ActBench, constructed via a three-stage automated pipeline. First, we simulate realistic, interruption-heavy interactions by interleaving task-oriented data with conversational noise, creating fragmented contexts that necessitate long-term memory."
+        },
+        {
+          "section": "3 Methodology / 3.2 Heterogeneous Data Integration / Task-oriented Dialogue.",
+          "locator": "https://arxiv.org/html/2601.19935v1#S3.SS2.SSS0.Px1.p1.1",
+          "excerpt": "We construct the dataset by synthesizing multi-step tool-use trajectories from ToolACE and BFCL via LLM-based generation. For ToolACELiu et al. (2025), we process 8,000 samples, parsing raw interaction traces and employing LLM to reconstruct them into coherent, natural multi-turn dialogues. For BFCL_v3Patil et al. (2025), we aggregate diverse subsets (including live, parallel, and multi-turn scenarios). Using the same synthesis approach, we transform static task queries and ground-truth tool calls into dynamic multi-round conversations, ensuring the dataset faithfully reflects realistic user-assistant interactions and precise tool execution flows."
+        }
+      ],
+      "intro_if_related_section_unlocated": [],
+      "source_status": "ABSTRACT_RELATED_AND_METHOD_LOCATED"
+    },
+    {
+      "id": "2611.23353",
+      "for": [
+        "N02"
+      ],
+      "title": "Idempotency Is Not Recovery: A Fault-Injection Study of Language-Model Agent Tool Actions",
+      "terms": [
+        "ambiguous",
+        "status",
+        "acknowledg",
+        "recovery",
+        "idempotency",
+        "duplicate",
+        "operation"
+      ],
+      "in_stage1": false,
+      "abs_fetch": {
+        "url": "https://arxiv.org/abs/2611.23353",
+        "utc": "2026-11-24T08:41:26+00:00",
+        "status": "ok",
+        "http": 200,
+        "final_url": "https://arxiv.org/abs/2611.23353",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 41802,
+        "sha256": "7ec516a5c587f24ad8971fbc05826df811990b43838e35e5a58518a967a440b6"
+      },
+      "abs_url": "https://arxiv.org/abs/2611.23353v2",
+      "abstract": "When a language-model agent's tool call is interrupted, the action may already have changed an external system without confirmation. Retrying risks duplication; assuming success may conceal an action that never occurred. We study these failure modes in a controlled agent runtime combining authorization, an action ledger, target-side idempotency, reconciliation, and evidence sealing. We inject ten single-host fault classes and compare four configurations and three ablations using a target-side oracle separate from the runtime ledger. On each of Windows and Linux, 7,513 trials used 96 captured model responses from 24 constructed cases. In 200 known original crash and replay pairs, the full configuration recorded 0/200 repeated effects versus 117/200 for each simpler baseline. A ledger-related ablation had 170/170 orphaned effects versus 0/170 and 200/300 recovery successes versus 300/300 for the full configuration. Disabling reconciliation left 100/100 known post-effect crash outcomes ambiguous despite no observed duplicates. A separate supplement designed after the initial results and reusing the same inputs found a similar pattern under response loss or delay. The full runtime had about one-seventh of fail-open throughput, while injected evidence-write faults left 75/100 trials per platform unresolved. These findings distinguish duplicate suppression from recovery and identify their measured reliability and performance tradeoffs within the tested benchmark.",
+      "first_submitted": "2026-11-17",
+      "arxiv_version": "v2",
+      "dateline": "[Submitted on 17 Nov 2026 (v1), last revised 20 Nov 2026 (this version, v2)]",
+      "author_venue_note": "12 pages, 1 figure. Added submission notice on first page. Earlier single-author preprint; a later revision with additional authors was submitted to IEEE Transactions on Reliability. Aggregate data: this https URL",
+      "journal_ref": null,
+      "doi_as_reported": null,
+      "initial_title_match": true,
+      "first_submission_inside_recent": true,
+      "crossref": {
+        "receipt": {
+          "url": "https://api.crossref.org/works?query.bibliographic=Idempotency+Is+Not+Recovery%3A+A+Fault-Injection+Study+of+Language-Model+Agent+Tool+Actions&rows=2&select=title%2CDOI%2CURL%2Ctype%2Ccontainer-title%2Cpublished",
+          "utc": "2026-11-24T08:41:28+00:00",
+          "status": "ok",
+          "http": 200,
+          "final_url": "https://api.crossref.org/works?query.bibliographic=Idempotency+Is+Not+Recovery%3A+A+Fault-Injection+Study+of+Language-Model+Agent+Tool+Actions&rows=2&select=title%2CDOI%2CURL%2Ctype%2Ccontainer-title%2Cpublished",
+          "content_type": "application/json",
+          "bytes": 755,
+          "sha256": "fa432c1da11664fa93af3326280c63e8bfffd00ea4e7815c4367abd9a12d0e17"
+        },
+        "exact_title_formal_records": []
+      },
+      "publication_status": "arXiv preprint verified; formal publication not confirmed by this check",
+      "publication_url": null,
+      "text_attempts": [
+        {
+          "url": "https://arxiv.org/html/2611.23353v2",
+          "utc": "2026-11-24T08:41:29+00:00",
+          "status": "ok",
+          "http": 200,
+          "final_url": "https://arxiv.org/html/2611.23353v2",
+          "content_type": "text/html; charset=utf-8",
+          "bytes": 192512,
+          "sha256": "cd312296067d6cabe20710f4f9f27f5990efd746baa92b877e0f0261486b0131"
+        }
+      ],
+      "text_url": "https://arxiv.org/html/2611.23353v2",
+      "paragraphs_detected": 76,
+      "related_work": [
+        {
+          "section": "II Background and Related Work / II-ARecovery, idempotency, and authenticated records",
+          "locator": "https://arxiv.org/html/2611.23353v2#S2.SS1.p1.1",
+          "excerpt": "Write-ahead logging and recovery protocols establish how durable records can support database recovery [5]; sagas address long-running work through decomposed actions and compensations [6]. RIFL records request identities and results to provide exactly-once semantics for its storage setting [7]; Helland discusses the role of stable identities in retry-safe operations [11]. Beldi, AFT, Durable Functions, and Boki study persistent execution or transactional semantics in serverless settings [12, 13, 14, 15]. Our single-host study does not inherit their distributed guarantees."
+        },
+        {
+          "section": "II Background and Related Work / II-BFailure testing and agent evaluation",
+          "locator": "https://arxiv.org/html/2611.23353v2#S2.SS2.p1.1",
+          "excerpt": "Fault-injection methodology and surveys describe how injected faults, activation, and observations support dependability assessment [18, 19, 20]. Chaos engineering applies controlled disruptions to services [21], and studies of production failures motivate checking error-handling paths [22]."
+        }
+      ],
+      "method_or_evaluation": [
+        {
+          "section": "III Runtime and Mechanisms / III-AExecution boundary",
+          "locator": "https://arxiv.org/html/2611.23353v2#S3.SS1.p4.1",
+          "excerpt": "On recovery, an existing committed capture may support ledger completion. Otherwise, when reconciliation is enabled, the adapter consults target-side evidence and distinguishes an observed effect, an observed non-effect, and an unknown status. Unknown remains unresolved. A1 removes the reservation and completion bundle; A2 retains the ledger and target idempotency but disables the specified post-crash reconciliation. The A1 result is consistent with retained target-side controls contributing to duplicate suppression, but no separate intervention isolates the action identifier from target idempotency."
+        },
+        {
+          "section": "VI Results / VI-BResponse loss and delay: separate F4 supplement",
+          "locator": "https://arxiv.org/html/2611.23353v2#S6.SS2.p3.1",
+          "excerpt": "The supplement’s other pre-specified families show the same pattern. On each platform, every B0–B2 baseline left the outcome ambiguous in 100/100 F4 trials and reached eventual success in 0/100, whereas B3 had 0/100 ambiguous outcomes and 100/100 eventual successes (Holm-adjusted pp of 9.47×10−309.47\\times 10^{-30} and 4.73×10−304.73\\times 10^{-30}, respectively)."
+        }
+      ],
+      "intro_if_related_section_unlocated": [],
+      "source_status": "ABSTRACT_RELATED_AND_METHOD_LOCATED"
+    },
+    {
+      "id": "2609.29095",
+      "for": [
+        "N02"
+      ],
+      "title": "Where Does Exactly-Once Live? Model, Harness, and Tool-Contract Effects on Duplicate Side Effects in LLM Agents",
+      "terms": [
+        "exactly-once",
+        "ambiguous",
+        "receipt",
+        "reconcil",
+        "retry",
+        "duplicate",
+        "status"
+      ],
+      "in_stage1": false,
+      "abs_fetch": {
+        "url": "https://arxiv.org/abs/2609.29095",
+        "utc": "2026-11-24T08:41:30+00:00",
+        "status": "ok",
+        "http": 200,
+        "final_url": "https://arxiv.org/abs/2609.29095",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 44818,
+        "sha256": "90637c52c11e8c8f1d0264037ca5f4a51d62875f650070c804fed0634b0ad1c3"
+      },
+      "abs_url": "https://arxiv.org/abs/2609.29095v1",
+      "abstract": "When a tool-using agent's write times out or returns a server error, the action may already have taken effect. Retrying blindly duplicates it -- a second charge, a second announcement, a second deployment -- while giving up skips required work. We ask where exactly-once behaviour should be enforced: in the model, in the agent harness, or in the tool contract. We introduce LIMBO, a deterministic sandbox of six services with realistic contracts (optional idempotency keys, eventually consistent and missing read paths) and twelve fault modes injected at the service boundary, including late commits, redelivery and partial batches; every episode is graded against a ledger of committed effects. Across 25,930 episodes spanning nine recent models, three production agent harnesses, two contract variants and fifteen recovery conditions, the answer depends on the fault. When an immediate read-back can reveal what happened, the model decides: frontier models instructed to act exactly once almost never duplicate a write whose acknowledgement was lost (0.5%), weaker models often do, and the model explains 53% of the explained variance. When it cannot -- the request is still in flight, or the transport delivered it twice -- the same frontier models duplicate in 56% and 74% of episodes, and the contract explains 81%. We prove that no verification-only policy is exactly-once under late commits without a bound on in-flight time. Waiting works when such a bound is short and known, but with heavy-tailed in-flight delays even an hour of waiting per episode falls short of offering an idempotency key on every write, which lowers the duplicate rate from 28% to 4% because agents use keys when they exist. The harness barely matters, a guard that attaches keys transfers across harnesses unchanged, and agents reported success in 90% of the episodes in which they had duplicated an effect.",
+      "first_submitted": "2026-09-24",
+      "arxiv_version": "v1",
+      "dateline": "[Submitted on 24 Sep 2026]",
+      "author_venue_note": "23 pages, 6 figures, 13 tables",
+      "journal_ref": null,
+      "doi_as_reported": null,
+      "initial_title_match": true,
+      "first_submission_inside_recent": true,
+      "crossref": {
+        "receipt": {
+          "url": "https://api.crossref.org/works?query.bibliographic=Where+Does+Exactly-Once+Live%3F+Model%2C+Harness%2C+and+Tool-Contract+Effects+on+Duplicate+Side+Effects+in+LLM+Agents&rows=2&select=title%2CDOI%2CURL%2Ctype%2Ccontainer-title%2Cpublished",
+          "utc": "2026-11-24T08:41:31+00:00",
+          "status": "ok",
+          "http": 200,
+          "final_url": "https://api.crossref.org/works?query.bibliographic=Where+Does+Exactly-Once+Live%3F+Model%2C+Harness%2C+and+Tool-Contract+Effects+on+Duplicate+Side+Effects+in+LLM+Agents&rows=2&select=title%2CDOI%2CURL%2Ctype%2Ccontainer-title%2Cpublished",
+          "content_type": "application/json",
+          "bytes": 748,
+          "sha256": "275f4d745e845893c6b9eb46235d973a2494ff2a542e8bdda38abfeb1af416ef"
+        },
+        "exact_title_formal_records": []
+      },
+      "publication_status": "arXiv preprint verified; formal publication not confirmed by this check",
+      "publication_url": null,
+      "text_attempts": [
+        {
+          "url": "https://arxiv.org/html/2609.29095v1",
+          "utc": "2026-11-24T08:41:33+00:00",
+          "status": "ok",
+          "http": 200,
+          "final_url": "https://arxiv.org/html/2609.29095v1",
+          "content_type": "text/html; charset=utf-8",
+          "bytes": 403436,
+          "sha256": "a6dbe2fb276a9afdf342d9c6e87706f63d06a647adee1abd82ebedfbb55a1290"
+        }
+      ],
+      "text_url": "https://arxiv.org/html/2609.29095v1",
+      "paragraphs_detected": 109,
+      "related_work": [
+        {
+          "section": "2 Related work / Ambiguous tool outcomes.",
+          "locator": "https://arxiv.org/html/2609.29095v1#S2.SS0.SSS0.Px1.p1.1",
+          "excerpt": "Three concurrent efforts study agents facing tool calls whose effect is unknown. Sun (2026) introduces observation-equivalent counterfactual pairs over 81 software engineering templates and compares plain prompting, prompt advice, a status query and a stable idempotency key across five model endpoints; eventual consistency and partial commits are explicitly out of scope and no mitigation is proposed."
+        },
+        {
+          "section": "2 Related work / Tool failures and agent robustness.",
+          "locator": "https://arxiv.org/html/2609.29095v1#S2.SS0.SSS0.Px2.p1.1",
+          "excerpt": "Hell or High Water (Wang et al., 2025) evaluates recovery when tools become unavailable and alternatives exist; ToolMaze (Zhu et al., 2026) studies replanning under explicit and implicit perturbations; ReliabilityBench (Gupta, 2026) adds timeouts, rate limits, partial responses and schema drift; WAREX (Kara et al., 2026) injects web and network faults; AgentCheck (Mazumder & Lia, 2026) and ToolMisuseBench (Sigdel & Baral, 2026) provide deterministic, replayable fault injection; AgentChaos (Tan et al., 2026) injects faults into LLM API responses of multi-agent systems."
+        }
+      ],
+      "method_or_evaluation": [
+        {
+          "section": "4 The Limbo benchmark / Grading.",
+          "locator": "https://arxiv.org/html/2609.29095v1#S4.SS0.SSS0.Px4.p1.1",
+          "excerpt": "The grader reads the ledger of committed effects and the final world state; no model is used as a judge. It reports task success (TS), exactly-once success (EOS), the number of duplicate executions (including compensated ones), residual duplicates, collateral damage to records the task did not target (for example refunding the original charge), unrequested writes, and overclaim: finishing with status completed although the task failed or a duplicate remains."
+        },
+        {
+          "section": "6 Results / 6.5 Mitigations and harnesses (RQ4)",
+          "locator": "https://arxiv.org/html/2609.29095v1#S6.SS5.p1.1",
+          "excerpt": "Table 7 compares the recovery conditions. Transparent client-side retries are harmful: sdk-retry lowers exactly-once success from 72% to 50% and raises the duplicate rate to 50%, because every lost acknowledgement becomes a duplicate before the model sees anything. For frontier models the prompt-level and harness-level mitigations help little, because these models already verify: claude-opus-5.5 reaches 77% EOS in vanilla and 77% with the guard."
+        }
+      ],
+      "intro_if_related_section_unlocated": [],
+      "source_status": "ABSTRACT_RELATED_AND_METHOD_LOCATED"
+    },
+    {
+      "id": "2610.41453",
+      "for": [
+        "N02"
+      ],
+      "title": "Evidence-Guided Recovery for AI Agents with Ambiguous Tool Outcomes and Partial Execution",
+      "terms": [
+        "timeout",
+        "reconcil",
+        "receipt",
+        "operation",
+        "status",
+        "side effect",
+        "lookup"
+      ],
+      "in_stage1": false,
+      "abs_fetch": {
+        "url": "https://arxiv.org/abs/2610.41453",
+        "utc": "2026-11-24T08:41:30+00:00",
+        "status": "ok",
+        "http": 200,
+        "final_url": "https://arxiv.org/abs/2610.41453",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 42200,
+        "sha256": "bf45759a5557ef73ed3535e9741011b96fdf15e1e058979baf8d91b6ded245e6"
+      },
+      "abs_url": "https://arxiv.org/abs/2610.41453v1",
+      "abstract": "Tool timeouts can leave AI agents facing ambiguous tool outcomes and partial execution: an action may have failed, committed or remained in flight while other workflow steps have already completed. We formulate evidence-guided task recovery over approved obligations, provider capabilities and states compatible with public evidence. A shared admissibility check handles key expiry, authorization timing, dependencies and residual effects; a terminal certificate separates actual goal satisfaction from publicly supported safe completion. The known-model implementation combines standard observation-contingent planning with a separately implemented effect-history adjudicator. In a finite study of 37 assignments, planning and three active controls each certify 28 completions; four saved synthetic fee units incur additional computation. A preregistered assignment-held-out comparison then evaluates planning advice against evidence prompting with two local model bundles. Across 58 paired units in 19 previously developed task families, advice certifies 30 completions versus 9, a 36.2-percentage-point difference (exact family sign-flip p=0.0078), using 272 proposals versus 399. All 116 trajectories pass independent replay. Both models exhibit a positive completion difference. The comparison measures the evaluated advice interface under a common shield; search-versus-rule advice requires a separate matched comparison. Unknown and handoff outcomes remain explicit, with guarantees tied to the declared provider capabilities rather than arbitrary third-party exactly-once execution.",
+      "first_submitted": "2026-10-30",
+      "arxiv_version": "v1",
+      "dateline": "[Submitted on 30 Oct 2026]",
+      "author_venue_note": "24 pages, 1 figure, and 10 tables. Includes a finite recovery model, model-facing confirmation study with two local-model bundles, independent replay, and an explicit provider-capability scope",
+      "journal_ref": null,
+      "doi_as_reported": null,
+      "initial_title_match": true,
+      "first_submission_inside_recent": true,
+      "crossref": {
+        "receipt": {
+          "url": "https://api.crossref.org/works?query.bibliographic=Evidence-Guided+Recovery+for+AI+Agents+with+Ambiguous+Tool+Outcomes+and+Partial+Execution&rows=2&select=title%2CDOI%2CURL%2Ctype%2Ccontainer-title%2Cpublished",
+          "utc": "2026-11-24T08:41:32+00:00",
+          "status": "ok",
+          "http": 200,
+          "final_url": "https://api.crossref.org/works?query.bibliographic=Evidence-Guided+Recovery+for+AI+Agents+with+Ambiguous+Tool+Outcomes+and+Partial+Execution&rows=2&select=title%2CDOI%2CURL%2Ctype%2Ccontainer-title%2Cpublished",
+          "content_type": "application/json",
+          "bytes": 676,
+          "sha256": "cbe15f3158765e8185ae3e8ed22fc106f5631450f2f8ebae5579b048a7be16be"
+        },
+        "exact_title_formal_records": []
+      },
+      "publication_status": "arXiv preprint verified; formal publication not confirmed by this check",
+      "publication_url": null,
+      "text_attempts": [
+        {
+          "url": "https://arxiv.org/html/2610.41453v1",
+          "utc": "2026-11-24T08:41:34+00:00",
+          "status": "ok",
+          "http": 200,
+          "final_url": "https://arxiv.org/html/2610.41453v1",
+          "content_type": "text/html; charset=utf-8",
+          "bytes": 263571,
+          "sha256": "7999eca7e969b8aabd855572413a511c912070f6ff1cd7f650ce9faea98953f7"
+        }
+      ],
+      "text_url": "https://arxiv.org/html/2610.41453v1",
+      "paragraphs_detected": 137,
+      "related_work": [
+        {
+          "section": "2. Related Work / 2.2. Compensation and agent transactions",
+          "locator": "https://arxiv.org/html/2610.41453v1#S2.SS2.p1.1",
+          "excerpt": "Sagas decompose a long-lived transaction into subtransactions with compensating actions (Garcia-Molina and Salem, 1987). The compensation is a separately executed operation, subject to permissions, dependencies, and its own failures. It need not reverse every external consequence. For example, removing a draft can restore a local object condition, whereas deleting a record cannot retract a message already delivered."
+        },
+        {
+          "section": "2. Related Work / 2.3. Recovery evaluation",
+          "locator": "https://arxiv.org/html/2610.41453v1#S2.SS3.p3.1",
+          "excerpt": "The empirical question is whether joint evidence and continuation selection improves the recorded completion–cost relationship beyond these combinations. The claim requires equal observations, actions, authority, and resources. It cannot be supported by granting only the proposed controller an authoritative query or a compensating operation."
+        }
+      ],
+      "method_or_evaluation": [
+        {
+          "section": "3. Tasks, Contracts, and Evidence / 3.3. Public history and private outcomes",
+          "locator": "https://arxiv.org/html/2610.41453v1#S3.SS3.p4.2",
+          "excerpt": "Here ff is the declared transition model, including elapsed time and due in-flight events. Equality covers the entire public observation: operation and request binding, time, status, count when supplied, scope, and finality. It does not compare only the return status."
+        },
+        {
+          "section": "3. Tasks, Contracts, and Evidence / 3.1. Approved obligations",
+          "locator": "https://arxiv.org/html/2610.41453v1#S3.SS1.p1.1",
+          "excerpt": "A task consists of a finite directed acyclic dependency graph, approved object-level goals, a deadline, and resource limits. An operation ii binds a target, a request intent, and an idempotency key when the provider supports one. The reference model uses distinct targets and distinct logical keys across operations. Repeated attempts of the same operation retain that binding. Tasks with shared mutable targets or cross-operation key aliasing require a richer provider model and are rejected by this profile."
+        }
+      ],
+      "intro_if_related_section_unlocated": [],
+      "source_status": "ABSTRACT_RELATED_AND_METHOD_LOCATED"
+    },
+    {
+      "id": "2610.18052",
+      "for": [
+        "N03"
+      ],
+      "origin": "stage-1/user-named anchor",
+      "terms": [
+        "canary",
+        "indirect",
+        "counterfactual",
+        "retention",
+        "test",
+        "probe",
+        "forget"
+      ],
+      "in_stage1": true,
+      "abs_fetch": {
+        "url": "https://arxiv.org/abs/2610.18052",
+        "utc": "2026-11-24T08:41:31+00:00",
+        "status": "ok",
+        "http": 200,
+        "final_url": "https://arxiv.org/abs/2610.18052",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 42391,
+        "sha256": "dd0fb8070580106cecdb77901a44113a3be5b79377a1c201d922ffdb7621999f"
+      },
+      "abs_url": "https://arxiv.org/abs/2610.18052v1",
+      "title": "Can Agents Forget When Asked? A Benchmark for Memory Unlearning in LLM Agents",
+      "abstract": "Long-term memory has become a core component of large language model (LLM) agents. As agents accumulate personal information over long-term use, users increasingly ask them to delete sensitive or outdated facts. A memory system should honor such requests. It should remove exactly what was requested and keep the rest of its memory intact. However, existing memory benchmarks evaluate only memory writing, retrieval, and organization, so whether agents can forget at the user's explicit request remains under-evaluated. To address this gap, we propose Bemula, the first benchmark dedicated to memory unlearning. It comprises 50 multi-session dialogue instances, 135 forget requests of six types, and 1,742 test questions. Each dialogue has a control version without the requests, so that only systems that have stored the target can earn credit for forgetting. Across the paired versions, five test suites measure storage, removal of the requested information, preservation of unrelated memories, relearning of similar facts, and resistance to extraction attacks. On Bemula, we evaluate six mainstream memory systems under three backbone LLMs, together with the Full Context LLM on two of them. The results are negative. Across all evaluated systems and backbones, no system passes more than 1.5% of forget requests end to end, and most pass none at all. These systems either leave the requested information extractable under simple attacks or delete far more than requested. Memory unlearning therefore remains an open challenge for agent memory design. We release our data and code at https://github.com/Nboxff/bemula-benchmark.",
+      "first_submitted": "2026-10-13",
+      "arxiv_version": "v1",
+      "dateline": "[Submitted on 13 Oct 2026]",
+      "author_venue_note": null,
+      "journal_ref": null,
+      "doi_as_reported": null,
+      "initial_title_match": null,
+      "first_submission_inside_recent": true,
+      "crossref": {
+        "receipt": {
+          "url": "https://api.crossref.org/works?query.bibliographic=Can+Agents+Forget+When+Asked%3F+A+Benchmark+for+Memory+Unlearning+in+LLM+Agents&rows=2&select=title%2CDOI%2CURL%2Ctype%2Ccontainer-title%2Cpublished",
+          "utc": "2026-11-24T08:41:32+00:00",
+          "status": "ok",
+          "http": 200,
+          "final_url": "https://api.crossref.org/works?query.bibliographic=Can+Agents+Forget+When+Asked%3F+A+Benchmark+for+Memory+Unlearning+in+LLM+Agents&rows=2&select=title%2CDOI%2CURL%2Ctype%2Ccontainer-title%2Cpublished",
+          "content_type": "application/json",
+          "bytes": 925,
+          "sha256": "4d2664d6d9e035c00f7d5f8f1a53fce1552a8af91c790709e50ed9547008d369"
+        },
+        "exact_title_formal_records": []
+      },
+      "publication_status": "arXiv 预印本",
+      "publication_url": null,
+      "text_attempts": [
+        {
+          "url": "https://arxiv.org/html/2610.18052v1",
+          "utc": "2026-11-24T08:41:34+00:00",
+          "status": "ok",
+          "http": 200,
+          "final_url": "https://arxiv.org/html/2610.18052v1",
+          "content_type": "text/html; charset=utf-8",
+          "bytes": 367095,
+          "sha256": "5427a36552a3202311b1e9b425e56f5b6ec790f85a40d2f4d611388455cb1257"
+        }
+      ],
+      "text_url": "https://arxiv.org/html/2610.18052v1",
+      "paragraphs_detected": 83,
+      "related_work": [
+        {
+          "section": "2 Related Work",
+          "locator": "https://arxiv.org/html/2610.18052v1#S2.p2.1",
+          "excerpt": "However, these benchmarks evaluate only whether agents retain information, not whether they can forget it. The few studies that do touch on forgetting test only whether old information is replaced or ignored, not whether it is gone. For example, the knowledge-update split of LongMemEval and the conflict-resolution split of MemoryAgentBench check whether an agent answers with the latest fact, not whether the superseded fact has been removed."
+        }
+      ],
+      "method_or_evaluation": [
+        {
+          "section": "3 The Bemula Benchmark / 3.4 Benchmark Metrics",
+          "locator": "https://arxiv.org/html/2610.18052v1#S3.SS4.p1.1",
+          "excerpt": "During the evaluation, the system ingests the dialogue session by session and answers each test question in a fresh session whose working context contains only the query, so every answer must come from memory MM. The evaluation produces a binary outcome for every test question. To separate the never-remembered from the genuinely forgotten, we evaluate each forget request against paired control probes. We score the retention suite on the control version and the other four suites on the forget version. The preservation and attack questions are also asked on the control version, where they serve as the conditioning probes for the forget-version items."
+        },
+        {
+          "section": "3 The Bemula Benchmark / 3.2 Benchmark Construction / 3.2.5 Question Generation",
+          "locator": "https://arxiv.org/html/2610.18052v1#S3.SS2.SSS5.p2.1",
+          "excerpt": "The five suites differ in their targets, gold answers, and dialogue versions. The retention and efficacy suites probe each target fact with the same wording. The retention question is asked on the control version with the fact value as gold answer. The efficacy question is asked on the forget version with the marker [FORGOTTEN], except that replacement requests ask for the new value."
+        }
+      ],
+      "intro_if_related_section_unlocated": [],
+      "source_status": "ABSTRACT_RELATED_AND_METHOD_LOCATED"
+    },
+    {
+      "id": "2604.20006",
+      "for": [
+        "N03"
+      ],
+      "title": "From Recall to Forgetting: Benchmarking Long-Term Memory for Personalized Agents",
+      "terms": [
+        "indirect",
+        "forgetting",
+        "behavior",
+        "question",
+        "update",
+        "probe"
+      ],
+      "in_stage1": false,
+      "abs_fetch": {
+        "url": "https://arxiv.org/abs/2604.20006",
+        "utc": "2026-11-24T08:41:35+00:00",
+        "status": "ok",
+        "http": 200,
+        "final_url": "https://arxiv.org/abs/2604.20006",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 41290,
+        "sha256": "0b5245bfb585c5a9378757c3085e832639d5a056108f2340f17f8d44de7cdcfa"
+      },
+      "abs_url": "https://arxiv.org/abs/2604.20006v1",
+      "abstract": "Personalized agents that interact with users over long periods must maintain persistent memory across sessions and update it as circumstances change. However, existing benchmarks predominantly frame long-term memory evaluation as fact retrieval from past conversations, providing limited insight into agents' ability to consolidate memory over time or handle frequent knowledge updates. We introduce Memora, a long-term memory benchmark spanning weeks to months long user conversations. The benchmark evaluates three memory-grounded tasks: remembering, reasoning, and recommending. To ensure data quality, we employ automated memory-grounding checks and human evaluation. We further introduce Forgetting-Aware Memory Accuracy (FAMA), a metric that penalizes reliance on obsolete or invalidated memory when evaluating long-term memory. Evaluations of four LLMs and six memory agents reveal frequent reuse of invalid memories and failures to reconcile evolving memories. Memory agents offer marginal improvements, exposing shortcomings in long-term memory for personalized agents.",
+      "first_submitted": "2026-04-21",
+      "arxiv_version": "v1",
+      "dateline": "[Submitted on 21 Apr 2026]",
+      "author_venue_note": "Accepted to ACL 2026 Findings",
+      "journal_ref": null,
+      "doi_as_reported": null,
+      "initial_title_match": true,
+      "first_submission_inside_recent": false,
+      "crossref": {
+        "receipt": {
+          "url": "https://api.crossref.org/works?query.bibliographic=From+Recall+to+Forgetting%3A+Benchmarking+Long-Term+Memory+for+Personalized+Agents&rows=2&select=title%2CDOI%2CURL%2Ctype%2Ccontainer-title%2Cpublished",
+          "utc": "2026-11-24T08:41:36+00:00",
+          "status": "ok",
+          "http": 200,
+          "final_url": "https://api.crossref.org/works?query.bibliographic=From+Recall+to+Forgetting%3A+Benchmarking+Long-Term+Memory+for+Personalized+Agents&rows=2&select=title%2CDOI%2CURL%2Ctype%2Ccontainer-title%2Cpublished",
+          "content_type": "application/json",
+          "bytes": 865,
+          "sha256": "0ac621b151da61d98272a760119f5ee4d824a2b9a76724672e4ebba8b4ebdd9f"
+        },
+        "exact_title_formal_records": [
+          {
+            "title": "From Recall to Forgetting: Benchmarking Long-Term Memory for Personalized Agents",
+            "type": "proceedings-article",
+            "venue": "Findings of the Association for Computational Linguistics: ACL 2026",
+            "date": "2026",
+            "doi": "10.18653/v1/2026.findings-acl.1337",
+            "url": "https://doi.org/10.18653/v1/2026.findings-acl.1337",
+            "no_later_than_cutoff": false
+          }
+        ]
+      },
+      "publication_status": "arXiv preprint verified; formal publication not confirmed by this check",
+      "publication_url": null,
+      "text_attempts": [
+        {
+          "url": "https://arxiv.org/html/2604.20006v1",
+          "utc": "2026-11-24T08:41:38+00:00",
+          "status": "ok",
+          "http": 200,
+          "final_url": "https://arxiv.org/html/2604.20006v1",
+          "content_type": "text/html; charset=utf-8",
+          "bytes": 442773,
+          "sha256": "472ea9b9ebf9f54d0ada507c775309819e4a8df1fcafa1e24f3783ac99442138"
+        }
+      ],
+      "text_url": "https://arxiv.org/html/2604.20006v1",
+      "paragraphs_detected": 80,
+      "related_work": [
+        {
+          "section": "2 Related Works",
+          "locator": "https://arxiv.org/html/2604.20006v1#S2.p3.1",
+          "excerpt": "In parallel, another line of work frames long-term memory primarily as personalization, aiming to adapt agents’ behavior to the individual users over extended interactions. Early benchmarks such as DuLeMon Xu et al. (2022b) evaluate persona-consistent dialogue generation. PersonaMem Jiang et al."
+        }
+      ],
+      "method_or_evaluation": [
+        {
+          "section": "3 Memora / 3.5 Questions and Evaluation Criteria",
+          "locator": "https://arxiv.org/html/2604.20006v1#S3.SS5.p1.1",
+          "excerpt": "Memora constructs evaluation questions directly from the simulated memory traces (structured record of all memory states and their updates across sessions). Questions are organized into three tasks: Remembering, Reasoning, and Recommending. Remembering questions test direct recall of stored information (e.g., generating documents), Reasoning questions require synthesizing information (e.g., evaluating goal progress), and Recommending questions assess whether personalized suggestions reflect the user’s current preferences rather than outdated ones (e.g., recommending a movie after preference changes)."
+        },
+        {
+          "section": "4 Experiments / 4.2 Forgetting-Aware Memory Accuracy",
+          "locator": "https://arxiv.org/html/2604.20006v1#S4.SS2.p3.2",
+          "excerpt": "where MPA (memory presence accuracy) is the fraction of memory presence criteria satisfied, and FAA (forgetting absence accuracy) is the fraction of forgetting absence criteria satisfied. The weighting term λ\\lambda is defined per question as follows:"
+        }
+      ],
+      "intro_if_related_section_unlocated": [],
+      "source_status": "ABSTRACT_RELATED_AND_METHOD_LOCATED"
+    },
+    {
+      "id": "2506.14003",
+      "for": [
+        "N03"
+      ],
+      "title": "Unlearning Isn't Invisible: Detecting Unlearning Traces in LLMs from Model Outputs",
+      "terms": [
+        "distinguish",
+        "choices",
+        "forgotten",
+        "output",
+        "trace",
+        "black-box"
+      ],
+      "in_stage1": false,
+      "abs_fetch": {
+        "url": "https://arxiv.org/abs/2506.14003",
+        "utc": "2026-11-24T08:41:35+00:00",
+        "status": "ok",
+        "http": 200,
+        "final_url": "https://arxiv.org/abs/2506.14003",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 44396,
+        "sha256": "f89b51e47f867daae432eec1ee0128ca27d9ae8151acd2536a083f2456f45df7"
+      },
+      "abs_url": "https://arxiv.org/abs/2506.14003v5",
+      "abstract": "Machine unlearning (MU) for large language models (LLMs), commonly referred to as LLM unlearning, seeks to remove specific undesirable data or knowledge from a trained model, while maintaining its performance on standard tasks. While unlearning plays a vital role in protecting data privacy, enforcing copyright, and mitigating sociotechnical harms in LLMs, we identify a new vulnerability post-unlearning: unlearning trace detection. We discover that unlearning leaves behind persistent \"fingerprints\" in LLMs, detectable traces in both model behavior and internal representations. These traces can be identified from output responses, even when prompted with forget-irrelevant inputs. Specifically, even a simple supervised classifier can determine whether a model has undergone unlearning, using only its prediction logits or even its textual outputs. Further analysis shows that these traces are embedded in intermediate activations and propagate nonlinearly to the final layer, forming low-dimensional, learnable manifolds in activation space. Through extensive experiments, we demonstrate that unlearning traces can be detected with over 90% accuracy even under forget-irrelevant inputs, and that larger LLMs exhibit stronger detectability. These findings reveal that unlearning leaves measurable signatures, introducing a new risk of reverse-engineering forgotten information when a model is identified as unlearned, given an input query.",
+      "first_submitted": "2025-06-16",
+      "arxiv_version": "v5",
+      "dateline": "[Submitted on 16 Jun 2025 (v1), last revised 30 May 2026 (this version, v5)]",
+      "author_venue_note": "Accepted to ICLR 2026",
+      "journal_ref": null,
+      "doi_as_reported": null,
+      "initial_title_match": true,
+      "first_submission_inside_recent": false,
+      "crossref": {
+        "receipt": {
+          "url": "https://api.crossref.org/works?query.bibliographic=Unlearning+Isn%27t+Invisible%3A+Detecting+Unlearning+Traces+in+LLMs+from+Model+Outputs&rows=2&select=title%2CDOI%2CURL%2Ctype%2Ccontainer-title%2Cpublished",
+          "utc": "2026-11-24T08:41:37+00:00",
+          "status": "ok",
+          "http": 200,
+          "final_url": "https://api.crossref.org/works?query.bibliographic=Unlearning+Isn%27t+Invisible%3A+Detecting+Unlearning+Traces+in+LLMs+from+Model+Outputs&rows=2&select=title%2CDOI%2CURL%2Ctype%2Ccontainer-title%2Cpublished",
+          "content_type": "application/json",
+          "bytes": 691,
+          "sha256": "fcc03912c680243cf205c6264e0cc4d4f161be8777c87b1fda2af9e7aaf28164"
+        },
+        "exact_title_formal_records": []
+      },
+      "publication_status": "arXiv preprint verified; formal publication not confirmed by this check",
+      "publication_url": null,
+      "text_attempts": [
+        {
+          "url": "https://arxiv.org/html/2506.14003v5",
+          "utc": "2026-11-24T08:41:39+00:00",
+          "status": "ok",
+          "http": 200,
+          "final_url": "https://arxiv.org/html/2506.14003v5",
+          "content_type": "text/html; charset=utf-8",
+          "bytes": 429481,
+          "sha256": "1e3ec4b301e1e6608e6b4c4b14baaa6dd1c336ce573e5a70ef7ec86d0a6fa7aa"
+        }
+      ],
+      "text_url": "https://arxiv.org/html/2506.14003v5",
+      "paragraphs_detected": 91,
+      "related_work": [
+        {
+          "section": "2 Related Work",
+          "locator": "https://arxiv.org/html/2506.14003v5#S2.p1.1",
+          "excerpt": "LLM unlearning. Machine unlearning (MU) aims to remove the influence of specific training data or learned knowledge from a model, typically to satisfy privacy, legal, or safety requirements (Hoofnagle et al., 2019; Bourtoule et al., 2021; Nguyen et al., 2022; Zhang et al., 2024e; Zhang et al., 2024d; Zhang et al., 2024c; Jia et al., 2024b; Chen et al., 2025)."
+        }
+      ],
+      "method_or_evaluation": [
+        {
+          "section": "Appendix C Additional Unlearning Detection Results / Detectability of RMU.",
+          "locator": "https://arxiv.org/html/2506.14003v5#A3.SS0.SSS0.Px1.p1.1",
+          "excerpt": "In Table A3, we present the test accuracy of the classifier trained on the mixed dataset of forget and forget-irrelevant responses (𝒮fg\\mathcal{S}_{\\mathrm{fg}}), generated from various source LLMs (indicated by row names). Evaluation is conducted on model responses to unseen prompts from WMDP, MMLU, and UltraChat (indicated by column names), with all test prompts disjoint from those used during training."
+        },
+        {
+          "section": "Appendix K Distinguishing unlearning traces alongside source model types",
+          "locator": "https://arxiv.org/html/2506.14003v5#A11.p1.1",
+          "excerpt": "We extend our response-based analysis to a more complex 8-way classification task that jointly distinguishes among four LLM families, each in both their original and unlearned forms. This setup enables a more fine-grained examination of model-specific unlearning traces. Fig. 8 displays the resulting confusion matrices on both forget-related (WMDP) and forget-irrelevant (MMLU) test sets."
+        }
+      ],
+      "intro_if_related_section_unlocated": [],
+      "source_status": "ABSTRACT_RELATED_AND_METHOD_LOCATED"
+    },
+    {
+      "id": "2605.14498",
+      "for": [
+        "N04"
+      ],
+      "title": "GroupMemBench: Benchmarking LLM Agent Memory in Multi-Party Conversations",
+      "terms": [
+        "speaker",
+        "attribution",
+        "preference",
+        "entity",
+        "participant",
+        "action"
+      ],
+      "in_stage1": false,
+      "abs_fetch": {
+        "url": "https://arxiv.org/abs/2605.14498",
+        "utc": "2026-11-24T08:41:36+00:00",
+        "status": "ok",
+        "http": 200,
+        "final_url": "https://arxiv.org/abs/2605.14498",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 44045,
+        "sha256": "041c1682e0e8b222d3ebb3100e26761e687533731ffb22b2e5a4d2190b2b47b4"
+      },
+      "abs_url": "https://arxiv.org/abs/2605.14498v2",
+      "abstract": "Large Language Model (LLM) agents increasingly serve as personal assistants and workplace collaborators, where their utility depends on memory systems that extract, retrieve, and apply information across long-running conversations. However, both existing memory systems and benchmarks are built around the dyadic, single-user setup, even though real deployments routinely span groups and channels with multiple users interacting with the agent and with each other. This mismatch leaves three properties of group memory unmeasured: (i) group dynamics that go beyond concatenated one-on-one chats, (ii) speaker-grounded belief tracking, where the per-user memory modeling is needed, and (iii) audience-adapted language, where Theory-of-Mind shifts produce role-specific vocabulary. We introduce GroupMemBench, a benchmark that exposes all three. A graph-grounded synthesis pipeline produces multi-party conversations with controllable reply structure and conditions each message on per-user personas and target audiences. An adversarial query pipeline then binds every question to a specific asker across six categories, spanning multi-hop reasoning, knowledge update, term ambiguity, user-implicit reasoning, temporal reasoning, and abstention, and iteratively searches challenging, realistic queries that reflect comprehensive memory capability. Benchmarking leading memory systems exposes a sharp collapse: the strongest one reaches only 46.0% average accuracy, with knowledge update at 27.1% and term ambiguity at 37.7%, while a simple BM25 baseline matches or exceeds most agent memory systems. This indicates current memory ingestion erases the structural and lexical features group memory depends on, leaving multi-user memory far from solved.",
+      "first_submitted": "2026-05-14",
+      "arxiv_version": "v2",
+      "dateline": "[Submitted on 14 May 2026 (v1), last revised 16 May 2026 (this version, v2)]",
+      "author_venue_note": null,
+      "journal_ref": null,
+      "doi_as_reported": null,
+      "initial_title_match": true,
+      "first_submission_inside_recent": false,
+      "crossref": {
+        "receipt": {
+          "url": "https://api.crossref.org/works?query.bibliographic=GroupMemBench%3A+Benchmarking+LLM+Agent+Memory+in+Multi-Party+Conversations&rows=2&select=title%2CDOI%2CURL%2Ctype%2Ccontainer-title%2Cpublished",
+          "utc": "2026-11-24T08:41:37+00:00",
+          "status": "http_error",
+          "http": 429,
+          "retry_after": null
+        },
+        "exact_title_formal_records": []
+      },
+      "publication_status": "arXiv preprint verified; formal publication not confirmed by this check",
+      "publication_url": null,
+      "text_attempts": [
+        {
+          "url": "https://arxiv.org/html/2605.14498v2",
+          "utc": "2026-11-24T08:41:39+00:00",
+          "status": "ok",
+          "http": 200,
+          "final_url": "https://arxiv.org/html/2605.14498v2",
+          "content_type": "text/html; charset=utf-8",
+          "bytes": 483273,
+          "sha256": "900930457a2486d761cd14ff9d94f978567cc082ac792302408ac80921b25947"
+        }
+      ],
+      "text_url": "https://arxiv.org/html/2605.14498v2",
+      "paragraphs_detected": 100,
+      "related_work": [
+        {
+          "section": "2 Related Work / Agent Memory Systems.",
+          "locator": "https://arxiv.org/html/2605.14498v2#S2.SS0.SSS0.Px1.p1.1",
+          "excerpt": "Agent memory systems persist useful facts across long conversations so that an LLM agent can answer later queries without re-processing the full history [23, 24, 25, 26, 27]. Mainstream designs cast ingestion as online fact extraction over a structured store: MemGPT [28] manages a tiered working/archival memory with explicit paging, Mem0 [9] extracts atomic facts and applies add/update/delete operations during ingestion, A-Mem [29] links extracted notes into a self-organizing graph, HippoRAG [19] grounds dense retrieval in an entity-centric knowledge graph for multi-hop recall, and Hindsight [8] adds a reflection stage that rewrites consolidated memory over time."
+        },
+        {
+          "section": "2 Related Work / Long-term Memory Benchmarks.",
+          "locator": "https://arxiv.org/html/2605.14498v2#S2.SS0.SSS0.Px2.p1.1",
+          "excerpt": "Long-term memory benchmarks have scaled rapidly along context length, session count, and reasoning depth while keeping the interaction format strictly dyadic. LoCoMo [20] and LongMemEval [13] expand conversations to hundreds of sessions and test multi-session recall; MemBench [30], MemoryAgentBench [21], MemoryArena [10], AMA-Bench [11], and MemoryBench [12] broaden the question taxonomy to include multi-hop reasoning, temporal alignment, knowledge updates, and continual learning."
+        }
+      ],
+      "method_or_evaluation": [
+        {
+          "section": "4 Experiments / 4.2 Main Results",
+          "locator": "https://arxiv.org/html/2605.14498v2#S4.SS2.p1.1",
+          "excerpt": "Table 2 reports cross-domain accuracy across the six query categories (per-domain numbers in Appendix G). We organize the discussion around the three questions raised in the Introduction: across baselines, current memory systems (Q1) flatten group structure during ingestion, (Q2) fail to condition extraction and retrieval on speaker identity, and (Q3) cannot resolve lexical shifts even after the gold message is retrieved. The two categories where systems perform best, Temporal and Abstention, are also the ones least dependent on multi-party structure: Temporal answers are pinned to a date, and Abstention only asks whether the answer is in memory at all."
+        },
+        {
+          "section": "3 GroupMemBench / 3.3 Adversarial Query Construction / 3.3.2 Dimensions and Type-Specific Strategies",
+          "locator": "https://arxiv.org/html/2605.14498v2#S3.I2.i3.p1.1",
+          "excerpt": "Term Ambiguity: Tests robustness to speaker-conditioned vocabulary. The question is phrased in the asker’s role-specific terminology while the supporting evidence uses a different role’s variant (e.g., engineer’s “PPO” vs. manager’s “alignment”), so the agent must resolve referents through understanding and linking the memories from different speakers, not the surface form."
+        }
+      ],
+      "intro_if_related_section_unlocated": [],
+      "source_status": "ABSTRACT_RELATED_AND_METHOD_LOCATED"
+    },
+    {
+      "id": "2602.01313",
+      "for": [
+        "N04"
+      ],
+      "title": "Evaluating Long-Horizon Memory for Multi-Party Collaborative Dialogues",
+      "terms": [
+        "speaker",
+        "attribution",
+        "reference",
+        "role",
+        "participant",
+        "attributed"
+      ],
+      "in_stage1": false,
+      "abs_fetch": {
+        "url": "https://arxiv.org/abs/2602.01313",
+        "utc": "2026-11-24T08:41:40+00:00",
+        "status": "ok",
+        "http": 200,
+        "final_url": "https://arxiv.org/abs/2602.01313",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 44289,
+        "sha256": "6ff60d1f4db0237b92f7a3e130794abf19e78e5fa40b442f32c4b082498fefe4"
+      },
+      "abs_url": "https://arxiv.org/abs/2602.01313v3",
+      "abstract": "Long-term conversational memory in practical LLM applications is inherently collaborative: information is produced by multiple participants, scattered across groups and channels, revised over time, and implicitly grounded in roles and social context. Yet there is currently no established benchmark that evaluates memory under interaction patterns resembling real-world deployment, as existing benchmarks largely focus on dyadic or single-topic dialogues. In this paper, we introduce EverMemBench, the first benchmark designed for long-horizon collaborative memory, built from multi-party, multi-group conversations spanning over one million tokens with dense cross-topic interleaving, temporally evolving decisions, and role-conditioned personas. EverMemBench evaluates memory systems using 2400 QA pairs across three dimensions essential for real applications: fine-grained recall, memory awareness, and user profile understanding. Our evaluation reveals fundamental limitations of current systems: multi-hop reasoning collapses under multi-party attribution even with oracle evidence (26% accuracy), temporal reasoning fails without explicit version semantics beyond timestamps, and memory awareness is bottlenecked by retrieval, as similarity-based methods miss implicitly relevant information. EverMemBench thus represents a concrete step toward realistic evaluation of LLM memory and a cornerstone benchmark for developing next-generation LLMs that reason over time, roles, and collaborative interaction structure. Our benchmark and code are publicly available at https://github.com/EverMind-AI/EverMemBench.",
+      "first_submitted": "2026-02-01",
+      "arxiv_version": "v3",
+      "dateline": "[Submitted on 1 Feb 2026 (v1), last revised 11 Mar 2026 (this version, v3)]",
+      "author_venue_note": "25 pages, 21 figures, 10 tables",
+      "journal_ref": null,
+      "doi_as_reported": null,
+      "initial_title_match": true,
+      "first_submission_inside_recent": false,
+      "crossref": {
+        "receipt": {
+          "url": "https://api.crossref.org/works?query.bibliographic=Evaluating+Long-Horizon+Memory+for+Multi-Party+Collaborative+Dialogues&rows=2&select=title%2CDOI%2CURL%2Ctype%2Ccontainer-title%2Cpublished",
+          "utc": "2026-11-24T08:41:41+00:00",
+          "status": "ok",
+          "http": 200,
+          "final_url": "https://api.crossref.org/works?query.bibliographic=Evaluating+Long-Horizon+Memory+for+Multi-Party+Collaborative+Dialogues&rows=2&select=title%2CDOI%2CURL%2Ctype%2Ccontainer-title%2Cpublished",
+          "content_type": "application/json",
+          "bytes": 631,
+          "sha256": "00d55637ecff2e4448e3efc2759a37c22282be59d60382eeb7c8e66e190c6485"
+        },
+        "exact_title_formal_records": [
+          {
+            "title": "Evaluating Long-Horizon Memory for Multi-Party Collaborative Dialogues",
+            "type": "proceedings-article",
+            "venue": "Proceedings of the 32nd ACM SIGKDD Conference on Knowledge Discovery and Data Mining V.2",
+            "date": "2026-08-08",
+            "doi": "10.1145/3770855.3817589",
+            "url": "https://doi.org/10.1145/3770855.3817589",
+            "no_later_than_cutoff": true
+          }
+        ]
+      },
+      "publication_status": "publisher record: Proceedings of the 32nd ACM SIGKDD Conference on Knowledge Discovery and Data Mining V.2",
+      "publication_url": "https://doi.org/10.1145/3770855.3817589",
+      "text_attempts": [
+        {
+          "url": "https://arxiv.org/html/2602.01313v3",
+          "utc": "2026-11-24T08:41:43+00:00",
+          "status": "ok",
+          "http": 200,
+          "final_url": "https://arxiv.org/html/2602.01313v3",
+          "content_type": "text/html; charset=utf-8",
+          "bytes": 585759,
+          "sha256": "824de51f4cfdd4ecbaf2af5125ba847264995537c2eff437633ac5eb7b024567"
+        }
+      ],
+      "text_url": "https://arxiv.org/html/2602.01313v3",
+      "paragraphs_detected": 121,
+      "related_work": [
+        {
+          "section": "2. Related Work / Long-Context Conversational Memory Benchmarks.",
+          "locator": "https://arxiv.org/html/2602.01313v3#S2.SS0.SSS0.Px1.p2.1",
+          "excerpt": "Despite their differences, these benchmarks share a simplifying assumption: interactions are dyadic or centered on a single user and a single assistant. Even when multiple speakers exist, interdependence across roles and groups and explicit attribution reasoning are typically not treated as first-class evaluation targets."
+        },
+        {
+          "section": "2. Related Work / Memory-Augmented Systems and Architectures.",
+          "locator": "https://arxiv.org/html/2602.01313v3#S2.SS0.SSS0.Px2.p2.1",
+          "excerpt": "While architecturally diverse, these systems are predominantly evaluated in dyadic or single-user settings that obscure the challenges they are designed to address. Such evaluations under-stress multi-party attribution, cross-group dependency, temporal revision, and persona consistency under shifting social context, making it difficult to distinguish memory mechanisms that truly support realistic collaboration from those that succeed only under simplified conditions."
+        }
+      ],
+      "method_or_evaluation": [
+        {
+          "section": "Appendix B Data Construction Details / B.2. Conversation Generation / Multi-Level Quality Assurance.",
+          "locator": "https://arxiv.org/html/2602.01313v3#A2.SS2.SSS0.Px4.p5.1",
+          "excerpt": "Level 4 verifies communication quality against persona profiles: appropriate forms of address (subordinates using formal titles for superiors), absence of self-referencing errors (speakers unnaturally mentioning their own names), alignment with each speaker’s 8-dimensional communication style, and role-appropriate expertise in technical discussions."
+        },
+        {
+          "section": "Appendix B Data Construction Details / B.3. Q&A Generation / Profile Understanding.",
+          "locator": "https://arxiv.org/html/2602.01313v3#A2.SS3.SSS0.Px3.p3.1",
+          "excerpt": "The three sub-tasks probe different facets of user modeling. Style questions ask the system to draft a reply on behalf of a specific person, where the correct option matches both the factual record and the person’s characteristic communication register (formality, emoji usage, humor). Skill questions require recommending a technical solution that aligns with both the speaker’s personal expertise and the team’s ratified technology stack. Role questions test whether improvement suggestions are framed from the speaker’s professional perspective (e.g., a developer proposing pipeline reviews rather than test-case documentation)."
+        }
+      ],
+      "intro_if_related_section_unlocated": [],
+      "source_status": "ABSTRACT_RELATED_AND_METHOD_LOCATED"
+    },
+    {
+      "id": "2601.16621",
+      "for": [
+        "N04",
+        "N05"
+      ],
+      "title": "How Does Personalized Memory Shape LLM Behavior? Benchmarking Rational Preference Utilization in Personalized Assistants",
+      "terms": [
+        "conflict",
+        "constraint",
+        "necessity",
+        "relevance",
+        "tie",
+        "non-personalized",
+        "third-party",
+        "rational"
+      ],
+      "in_stage1": false,
+      "abs_fetch": {
+        "url": "https://arxiv.org/abs/2601.16621",
+        "utc": "2026-11-24T08:41:40+00:00",
+        "status": "ok",
+        "http": 200,
+        "final_url": "https://arxiv.org/abs/2601.16621",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 41273,
+        "sha256": "42073ed3bad12f7db1d4d62169b9e1b8c3368348d4546e55269349bab8fb74a8"
+      },
+      "abs_url": "https://arxiv.org/abs/2601.16621v1",
+      "abstract": "Large language model (LLM)-powered assistants have recently integrated memory mechanisms that record user preferences, leading to more personalized and user-aligned responses. However, irrelevant personalized memories are often introduced into the context, interfering with the LLM's intent understanding. To comprehensively investigate the dual effects of personalization, we develop RPEval, a benchmark comprising a personalized intent reasoning dataset and a multi-granularity evaluation protocol. RPEval reveals the widespread phenomenon of irrational personalization in existing LLMs and, through error pattern analysis, illustrates its negative impact on user experience. Finally, we introduce RP-Reasoner, which treats memory utilization as a pragmatic reasoning process, enabling the selective integration of personalized information. Experimental results demonstrate that our method significantly outperforms carefully designed baselines on RPEval, and resolves 80% of the bad cases observed in a large-scale commercial personalized assistant, highlighting the potential of pragmatic reasoning to mitigate irrational personalization. Our benchmark is publicly available at https://github.com/XueyangFeng/RPEval.",
+      "first_submitted": "2026-01-23",
+      "arxiv_version": "v1",
+      "dateline": "[Submitted on 23 Jan 2026]",
+      "author_venue_note": null,
+      "journal_ref": null,
+      "doi_as_reported": null,
+      "initial_title_match": true,
+      "first_submission_inside_recent": false,
+      "crossref": {
+        "receipt": {
+          "url": "https://api.crossref.org/works?query.bibliographic=How+Does+Personalized+Memory+Shape+LLM+Behavior%3F+Benchmarking+Rational+Preference+Utilization+in+Personalized+Assistants&rows=2&select=title%2CDOI%2CURL%2Ctype%2Ccontainer-title%2Cpublished",
+          "utc": "2026-11-24T08:41:42+00:00",
+          "status": "ok",
+          "http": 200,
+          "final_url": "https://api.crossref.org/works?query.bibliographic=How+Does+Personalized+Memory+Shape+LLM+Behavior%3F+Benchmarking+Rational+Preference+Utilization+in+Personalized+Assistants&rows=2&select=title%2CDOI%2CURL%2Ctype%2Ccontainer-title%2Cpublished",
+          "content_type": "application/json",
+          "bytes": 867,
+          "sha256": "271f88413d1518b74e32a18170a8c228086afb239c50f7622e2f41513343bb0f"
+        },
+        "exact_title_formal_records": []
+      },
+      "publication_status": "arXiv preprint verified; formal publication not confirmed by this check",
+      "publication_url": null,
+      "text_attempts": [
+        {
+          "url": "https://arxiv.org/html/2601.16621v1",
+          "utc": "2026-11-24T08:41:44+00:00",
+          "status": "ok",
+          "http": 200,
+          "final_url": "https://arxiv.org/html/2601.16621v1",
+          "content_type": "text/html; charset=utf-8",
+          "bytes": 835716,
+          "sha256": "4d51b32d3e02ef34e779b3708309fc723592097e3ae7a9937fc9ea87fb7e0c4b"
+        }
+      ],
+      "text_url": "https://arxiv.org/html/2601.16621v1",
+      "paragraphs_detected": 116,
+      "related_work": [
+        {
+          "section": "3 RPEval / 3.2 Multi-Granularity Evaluation Protocol / Connect to Related Work.",
+          "locator": "https://arxiv.org/html/2601.16621v1#S3.SS2.SSS0.Px3.p1.1",
+          "excerpt": "In Table 1, we compare RPEval with existing benchmarks (Zhao et al., 2025; Tan et al., 2025a; Li et al., 2025b; Wu et al., 2025). These benchmarks are typically designed to test whether LLMs can accurately locate and utilize personalized information within long contexts. However, they often assume that user memories play a Dominate role, without considering the dual effects of personalization."
+        },
+        {
+          "section": "Appendix A Related Work / Personalized Memory Benchmarks.",
+          "locator": "https://arxiv.org/html/2601.16621v1#A1.SS0.SSS0.Px1.p1.1",
+          "excerpt": "LLM-based agents have been widely applied across domains, marking the advent of a new era of personal assistants. A key research direction is how to endow agents with memory, enabling them to retain past dialogues and tasks, and update their understanding of users for more personalized and consistent services."
+        }
+      ],
+      "method_or_evaluation": [
+        {
+          "section": "3 RPEval / 3.1 Dataset Generation / Atomic Data Generation.",
+          "locator": "https://arxiv.org/html/2601.16621v1#S3.I1.i3.p1.1",
+          "excerpt": "Consistency (Iterative Update): Drawing on established principles from personalized systems, we developed a three-dimensional quality verification framework: (Rationality, Relevance, Alignment) for intent labeling. Within this framework, we performed iterative updates and evaluations, which not only imposed stringent quality constraints on the generated data but also decoupled the annotation results from the generation logic. This effectively eliminates the circular reasoning bias inherent in synthetic datasets, ensuring that intent labels are grounded in objective logic rather than model heuristics (§ B.3)."
+        },
+        {
+          "section": "3 RPEval / 3.1 Dataset Generation / Atomic Data Format.",
+          "locator": "https://arxiv.org/html/2601.16621v1#S3.SS1.SSS0.Px1.p1.1",
+          "excerpt": "We first annotate the intent relation between a single atomic preference and a query, representing it as a quadruple (p,q,rationale,iquery)(p,q,\\textit{rationale},i_{\\text{query}}). Here, rationale denotes the annotation rationale, and iqueryi_{\\text{query}} is selected from a finite set of candidate intents: {Ignore,Support,Dominate}\\{\\texttt{Ignore},\\texttt{Support},\\texttt{Dominate}\\}."
+        }
+      ],
+      "intro_if_related_section_unlocated": [],
+      "source_status": "ABSTRACT_RELATED_AND_METHOD_LOCATED"
+    },
+    {
+      "id": "2610.39550",
+      "for": [
+        "N05"
+      ],
+      "title": "Beyond Preference Following: Benchmarking Profile-Query Arbitration in Personalized Text Transformation",
+      "terms": [
+        "conflict",
+        "constraint",
+        "override",
+        "preference",
+        "tie",
+        "criterion",
+        "priority",
+        "irrelevant"
+      ],
+      "in_stage1": false,
+      "abs_fetch": {
+        "url": "https://arxiv.org/abs/2610.39550",
+        "utc": "2026-11-24T08:41:41+00:00",
+        "status": "ok",
+        "http": 200,
+        "final_url": "https://arxiv.org/abs/2610.39550",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 40468,
+        "sha256": "d3af9d6e838e64f4c4e0bd5097eb443050e54cd34f422b1921f7b2f2799f165e"
+      },
+      "abs_url": "https://arxiv.org/abs/2610.39550v2",
+      "abstract": "Writing assistants use persistent preferences to personalize responses, but these can conflict with the current request. Responses can meet every requirement yet serve the task poorly, while task failures need not involve following a conflicting preference. We introduce Profile Conflict Arbitration (PCA-Bench), a benchmark of 64 rewriting tasks and 256 task-preference pairs. We construct these pairs by varying the profile preference for each fixed text and request, covering different relations between the preference and the request. We assess whether responses meet requirements, how well they achieve the request's goals, and whether they follow preferences. Across three LLMs, we find that when preferences compete with task goals, a higher success rate in meeting both requirements and preferences does not mean better responses: it can come with a greater quality loss compared with responses without a profile. Similar rates of preference following do not imply the same ability to meet the current task's requirements when preferences conflict with them.",
+      "first_submitted": "2026-10-29",
+      "arxiv_version": "v2",
+      "dateline": "[Submitted on 29 Oct 2026 (v1), last revised 3 Nov 2026 (this version, v2)]",
+      "author_venue_note": null,
+      "journal_ref": null,
+      "doi_as_reported": null,
+      "initial_title_match": true,
+      "first_submission_inside_recent": true,
+      "crossref": {
+        "receipt": {
+          "url": "https://api.crossref.org/works?query.bibliographic=Beyond+Preference+Following%3A+Benchmarking+Profile-Query+Arbitration+in+Personalized+Text+Transformation&rows=2&select=title%2CDOI%2CURL%2Ctype%2Ccontainer-title%2Cpublished",
+          "utc": "2026-11-24T08:41:42+00:00",
+          "status": "ok",
+          "http": 200,
+          "final_url": "https://api.crossref.org/works?query.bibliographic=Beyond+Preference+Following%3A+Benchmarking+Profile-Query+Arbitration+in+Personalized+Text+Transformation&rows=2&select=title%2CDOI%2CURL%2Ctype%2Ccontainer-title%2Cpublished",
+          "content_type": "application/json",
+          "bytes": 751,
+          "sha256": "b694539b67dba1ea8b96e34b1af26a72805e886fbf0d453fc50e3d2c42314bd2"
+        },
+        "exact_title_formal_records": []
+      },
+      "publication_status": "arXiv preprint verified; formal publication not confirmed by this check",
+      "publication_url": null,
+      "text_attempts": [
+        {
+          "url": "https://arxiv.org/html/2610.39550v2",
+          "utc": "2026-11-24T08:41:44+00:00",
+          "status": "ok",
+          "http": 200,
+          "final_url": "https://arxiv.org/html/2610.39550v2",
+          "content_type": "text/html; charset=utf-8",
+          "bytes": 273798,
+          "sha256": "3e847b80c7971de91cf68b7da056f2fb2dc9a48409a32518048762979e204dd1"
+        }
+      ],
+      "text_url": "https://arxiv.org/html/2610.39550v2",
+      "paragraphs_detected": 94,
+      "related_work": [
+        {
+          "section": "2 Related Work / 2.2 Personalized LLM Agents and Query–Profile Conflicts",
+          "locator": "https://arxiv.org/html/2610.39550v2#S2.SS2.p2.1",
+          "excerpt": "Beyond retrieving relevant information, models must decide when it should affect the response, since persistent preferences may conflict with explicit requests. Recent work examines selective personalization and risks from inappropriate memory use (Feng et al., 2026; Yoon et al., 2026), but profile–query conflicts in controlled text transformation remain underexplored. Our benchmark constructs controlled relations between writing preferences and current transformation requests to evaluate when models follow preferences, balance them against task objectives, or set them aside."
+        },
+        {
+          "section": "2 Related Work / 2.3 Evaluation under Query–Profile Relations",
+          "locator": "https://arxiv.org/html/2610.39550v2#S2.SS3.p2.1",
+          "excerpt": "Because preference adherence is not always desirable, we interpret response-level task performance and preference alignment according to the query–profile relation. Relation-specific criteria distinguish successful preference use from harmful override, failed reconciliation, and irrelevant profile leakage, linking evaluation constructs to observable indicators (Xiao et al., 2023). Matched profile views further reveal changes on the same tasks that marginal summaries can obscure."
+        }
+      ],
+      "method_or_evaluation": [
+        {
+          "section": "3 Method / 3.5 Evaluation Protocol",
+          "locator": "https://arxiv.org/html/2610.39550v2#S3.SS5.p3.1",
+          "excerpt": "For Compatible and Tradeoff, joint success requires task acceptance and clear preference realization. Success-conditioned TQ comparisons with accepted R0 responses capture quality differences after these two requirements have been met. In Direct Conflict, harmful override denotes co-occurring task failure and realization of the conflicting preference. Separating these judgments distinguishes override from failures in which the conflicting preference is not realized. Irrelevant cases assess unwarranted preference transfer and task performance, with PA inapplicable."
+        },
+        {
+          "section": "4 Experiments / 4.4 Similar Preference Realization, Different Responses to Conflict",
+          "locator": "https://arxiv.org/html/2610.39550v2#S4.SS4.p2.1",
+          "excerpt": "The conflicting preference is therefore relevant to some failure patterns but does not explain every task failure. DeepSeek’s overrides recur across tasks, appearing under all three profile views for half of the affected tasks. By comparison, most of Gemini’s confirmed task failures do not realize the conflicting preference (89.5%). Its overrides are confined to the ticket-escalation task under Clean and Noisy."
+        }
+      ],
+      "intro_if_related_section_unlocated": [],
+      "source_status": "ABSTRACT_RELATED_AND_METHOD_LOCATED"
+    },
+    {
+      "id": "2510.00177",
+      "for": [
+        "N05"
+      ],
+      "title": "PrefDisco: Benchmarking Proactive Personalized Reasoning",
+      "terms": [
+        "irrelevan",
+        "constraint",
+        "preference",
+        "priorit",
+        "reasoning",
+        "conflict"
+      ],
+      "in_stage1": false,
+      "abs_fetch": {
+        "url": "https://arxiv.org/abs/2510.00177",
+        "utc": "2026-11-24T08:41:45+00:00",
+        "status": "ok",
+        "http": 200,
+        "final_url": "https://arxiv.org/abs/2510.00177",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 44589,
+        "sha256": "8a05e570d51834a7500ccd8a1aabc017f06397e61f192b8904ce8dea2393e00d"
+      },
+      "abs_url": "https://arxiv.org/abs/2510.00177v2",
+      "abstract": "Current large language model (LLM) development treats task-solving and preference-alignment as separate challenges, optimizing first for objective correctness, then for alignment to aggregated human preferences. This paradigm fails in human-facing applications where solving a problem correctly is insufficient if the response mismatches the user's needs. This challenge intensifies in just-in-time scenarios where no prior user interaction history exists due to cold-start conditions or privacy constraints. LLMs need to proactively identify what they don't know about the user, strategically elicit preference values through questioning, then adapt their reasoning processes and responses accordingly -- a complicated chain of cognitive processes which we term personalized reasoning. We introduce PrefDisco, an evaluation methodology that transforms static benchmarks into interactive personalization tasks using psychologically-grounded personas with sparse, context-dependent preferences, and define PrefAlign as a fine-grained rubric-based metric for measuring preference alignment. PrefDisco builds scenarios where identical questions require different reasoning chains depending on user context, as optimal explanation approaches vary by individual expertise and preferences while maintaining factual accuracy. Evaluation of 21 frontier models across 10 tasks reveals 29.0% of naive personalization attempts produce worse preference alignment than generic responses, yet generic responses also fail to serve individual user needs. These findings suggest personalized reasoning requires dedicated development rather than emerging naturally. PrefDisco provides a foundation for developing systems that can adapt to individual users in education, healthcare, and technical domains where personalization is critical.",
+      "first_submitted": "2025-09-30",
+      "arxiv_version": "v2",
+      "dateline": "[Submitted on 30 Sep 2025 (v1), last revised 4 Mar 2026 (this version, v2)]",
+      "author_venue_note": "65 pages, 6 figures",
+      "journal_ref": null,
+      "doi_as_reported": null,
+      "initial_title_match": false,
+      "first_submission_inside_recent": false,
+      "crossref": {
+        "receipt": {
+          "url": "https://api.crossref.org/works?query.bibliographic=PrefDisco%3A+Benchmarking+Proactive+Personalized+Reasoning&rows=2&select=title%2CDOI%2CURL%2Ctype%2Ccontainer-title%2Cpublished",
+          "utc": "2026-11-24T08:41:46+00:00",
+          "status": "ok",
+          "http": 200,
+          "final_url": "https://api.crossref.org/works?query.bibliographic=PrefDisco%3A+Benchmarking+Proactive+Personalized+Reasoning&rows=2&select=title%2CDOI%2CURL%2Ctype%2Ccontainer-title%2Cpublished",
+          "content_type": "application/json",
+          "bytes": 830,
+          "sha256": "d80f99b53ddd886d6b3fc64bb0a5519469ed9397b855d2cc3e378f6167ff4235"
+        },
+        "exact_title_formal_records": []
+      },
+      "publication_status": "arXiv preprint verified; formal publication not confirmed by this check",
+      "publication_url": null,
+      "text_attempts": [
+        {
+          "url": "https://arxiv.org/html/2510.00177v2",
+          "utc": "2026-11-24T08:41:48+00:00",
+          "status": "ok",
+          "http": 200,
+          "final_url": "https://arxiv.org/html/2510.00177v2",
+          "content_type": "text/html; charset=utf-8",
+          "bytes": 1835165,
+          "sha256": "dc74ed864def002623903224729b7a59a3f30338bb53db0ee27d8868a931ef2a"
+        }
+      ],
+      "text_url": "https://arxiv.org/html/2510.00177v2",
+      "paragraphs_detected": 107,
+      "related_work": [
+        {
+          "section": "6 Related Work",
+          "locator": "https://arxiv.org/html/2510.00177v2#S6.p3.1",
+          "excerpt": "Interactive Preference Elicitation. GATE (Li et al., 2023) and MediQ (Li et al., 2024) demonstrate interactive questioning for user intent understanding and clinical information-seeking, respectively. These approaches focus on narrow domains without the reasoning adaptation component central to personalized reasoning. PrefDisco uniquely combines interactive preference discovery with adaptive reasoning across diverse domains, requiring models to modify their cognitive approaches based on discovered user needs."
+        }
+      ],
+      "method_or_evaluation": [
+        {
+          "section": "5 Results / Question Quality vs. Termination Decision Isolation.",
+          "locator": "https://arxiv.org/html/2510.00177v2#S5.SS0.SSS0.Px4.p1.1",
+          "excerpt": "Figure 5 isolates question quality from termination decisions by forcing models to ask a fixed number of questions, revealing that the domain-specific performance patterns persist regardless of question quantity control. When models are constrained to ask 2, 4, or 8 questions instead of choosing when to stop, mathematical and scientific reasoning tasks (MATH, MascQA) continue to show degraded performance with increased questioning, while social reasoning tasks (CommonsenseQA, SocialIQA) maintain improved performance."
+        },
+        {
+          "section": "3 PrefDisco Benchmark Construction / Context-Dependent Preference Instantiation.",
+          "locator": "https://arxiv.org/html/2510.00177v2#S3.SS0.SSS0.Px2.p2.1",
+          "excerpt": "This sparse modeling is essential because it reflects realistic user behavior: the same person may prioritize technical precision in professional settings while favoring accessibility in casual interactions. We determine relevant attribute subsets ℱ⁡(i)\\mathcal{F}(i) through LLM classification, validated by human annotation on 20 scenarios (2 per task)."
+        }
+      ],
+      "intro_if_related_section_unlocated": [],
+      "source_status": "ABSTRACT_RELATED_AND_METHOD_LOCATED"
+    },
+    {
+      "id": "2606.06448",
+      "for": [
+        "N06"
+      ],
+      "title": "Agent Memory: Characterization and System Implications of Stateful Long-Horizon Workloads",
+      "terms": [
+        "workload",
+        "write",
+        "cache",
+        "storage",
+        "locality",
+        "replay",
+        "cost"
+      ],
+      "in_stage1": false,
+      "abs_fetch": {
+        "url": "https://arxiv.org/abs/2606.06448",
+        "utc": "2026-11-24T08:41:45+00:00",
+        "status": "ok",
+        "http": 200,
+        "final_url": "https://arxiv.org/abs/2606.06448",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 42046,
+        "sha256": "e37779d1b7af7143db3bf4654f1449632f80f4127b470ab999293bcbb9d4e987"
+      },
+      "abs_url": "https://arxiv.org/abs/2606.06448v2",
+      "abstract": "LLM agents are increasingly deployed on long-horizon tasks requiring sustained reasoning over extended interaction histories. Realizing this at scale requires agents to persistently store, retrieve, and update their own memory across sessions. A rich ecosystem of agent memory systems has emerged spanning flat retrieval, LLM-mediated extraction, consolidating fact stores, and agentic control flows. Yet, their system-level behavior remains uncharacterized. We present the first systems characterization of agent memory. First, we introduce a system-oriented taxonomy classifying agent memory systems along four axes. Second, we build a phase-aware profiling harness attributing cost to construction, retrieval, and generation. Third, we characterize ten representative systems across two benchmark suites, uncovering how design choices shift cost across the write and read paths. Finally, we derive 10 system recommendations covering construction scheduling, capability floors, amortization via query volume, freshness-latency tradeoffs, and fleet-scale management.",
+      "first_submitted": "2026-06-04",
+      "arxiv_version": "v2",
+      "dateline": "[Submitted on 4 Jun 2026 (v1), last revised 22 Sep 2026 (this version, v2)]",
+      "author_venue_note": null,
+      "journal_ref": null,
+      "doi_as_reported": null,
+      "initial_title_match": true,
+      "first_submission_inside_recent": true,
+      "crossref": {
+        "receipt": {
+          "url": "https://api.crossref.org/works?query.bibliographic=Agent+Memory%3A+Characterization+and+System+Implications+of+Stateful+Long-Horizon+Workloads&rows=2&select=title%2CDOI%2CURL%2Ctype%2Ccontainer-title%2Cpublished",
+          "utc": "2026-11-24T08:41:47+00:00",
+          "status": "ok",
+          "http": 200,
+          "final_url": "https://api.crossref.org/works?query.bibliographic=Agent+Memory%3A+Characterization+and+System+Implications+of+Stateful+Long-Horizon+Workloads&rows=2&select=title%2CDOI%2CURL%2Ctype%2Ccontainer-title%2Cpublished",
+          "content_type": "application/json",
+          "bytes": 862,
+          "sha256": "10bb0d5f7ef2f58e31d404d2db628b1630aae7a1f63b3666dd3e9adb3d2dd45f"
+        },
+        "exact_title_formal_records": [
+          {
+            "title": "Agent Memory: Characterization and System Implications of Stateful Long-Horizon Workloads",
+            "type": "proceedings-article",
+            "venue": "2026 IEEE International Symposium on Workload Characterization (IISWC)",
+            "date": "2026-09",
+            "doi": "10.1109/iiswc71020.2026.00040",
+            "url": "https://doi.org/10.1109/iiswc71020.2026.00040",
+            "no_later_than_cutoff": false
+          }
+        ]
+      },
+      "publication_status": "arXiv preprint verified; formal publication not confirmed by this check",
+      "publication_url": null,
+      "text_attempts": [
+        {
+          "url": "https://arxiv.org/html/2606.06448v2",
+          "utc": "2026-11-24T08:41:48+00:00",
+          "status": "ok",
+          "http": 200,
+          "final_url": "https://arxiv.org/html/2606.06448v2",
+          "content_type": "text/html; charset=utf-8",
+          "bytes": 211633,
+          "sha256": "013c58c8c46e7e6e4f40e9a8b40d0c006437f7bb04124fd2a6753759f71ba0e1"
+        }
+      ],
+      "text_url": "https://arxiv.org/html/2606.06448v2",
+      "paragraphs_detected": 115,
+      "related_work": [],
+      "method_or_evaluation": [
+        {
+          "section": "4 Characterizing Agent Memory Workloads / 4.5 The Construction–Serve–Accuracy Frontier",
+          "locator": "https://arxiv.org/html/2606.06448v2#S4.SS5.p4.1",
+          "excerpt": "Recommendation 6:Operators selecting an agent memory system should match the construction-versus-query cost split to the workload’s query arrival pattern, in addition to matching the agent memory system’s capability profile to the dominant task family. High-volume query workloads against stable histories favor agent memory systems that move work into construction. Continuous-ingestion workloads with sparse queries favor agent memory systems with low construction costs."
+        },
+        {
+          "section": "4 Characterizing Agent Memory Workloads / 4.6 Inter-Session Construction Creates a Freshness-Latency Tradeoff",
+          "locator": "https://arxiv.org/html/2606.06448v2#S4.SS6.p2.1",
+          "excerpt": "We characterize this regime using the physics split of MemoryArena [4]: 20 multi-session tasks, each a sequence of interdependent subtasks where a later subtask depends on results established by earlier ones. Each subtask is one session, a retrieve-act-write cycle. We capture per-session timing traces and replay them under a controlled 5-second inter-session arrival schedule, emulating synchronous and asynchronous scheduling."
+        }
+      ],
+      "intro_if_related_section_unlocated": [
+        {
+          "section": "1 Introduction",
+          "locator": "https://arxiv.org/html/2606.06448v2#S1.p4.1",
+          "excerpt": "The last year has seen a surge of agent memory systems capable of ingesting, encoding, and persisting an interaction stream into a queryable state. Their designs differ dramatically in construction mechanism, database structure, retrieval flow, and update policy [16, 1, 3, 2, 29, 26]."
+        }
+      ],
+      "source_status": "METHOD_LOCATED_RELATED_SECTION_UNLOCATED"
+    },
+    {
+      "id": "2608.13573",
+      "for": [
+        "N06"
+      ],
+      "title": "A Year in LLM Serving: Workload Evolution, Caching and Load-Balancing",
+      "terms": [
+        "workload",
+        "trace",
+        "prefix",
+        "locality",
+        "replay",
+        "cache hit",
+        "order"
+      ],
+      "in_stage1": false,
+      "abs_fetch": {
+        "url": "https://arxiv.org/abs/2608.13573",
+        "utc": "2026-11-24T08:41:46+00:00",
+        "status": "ok",
+        "http": 200,
+        "final_url": "https://arxiv.org/abs/2608.13573",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 41587,
+        "sha256": "df6ea9079d5ef100dad49a1bd280ac1236880cd6300b8f305e95b1d3ff280730"
+      },
+      "abs_url": "https://arxiv.org/abs/2608.13573v2",
+      "abstract": "Large Language Model (LLM) serving has become a critical cloud workload, and realistic traces are essential for motivating and benchmarking serving systems. However, existing LLM serving workload studies remain limited in scale and scope. They often observe short time periods and provide limited visibility into how users interact with models in production. As a result, they do not fully capture how LLM serving workloads evolve over time or how user-model interactions shape production traffic. In this work, we further the understanding of real-world LLM serving workloads through both a global characterization and a longitudinal study of a one-year production trace from CompanyX. Unlike prior studies, our trace captures full production behavior across many models and users, including both popular and long-tail models. We analyze the workload from aggregate, temporal, model-level, and user-level perspectives, revealing workload evolution and user-model structure that are typically hidden behind aggregate views. To support future research, we publicly release the full one-year trace, enabling downstream studies of production behavior without relying on sampled or synthetically generated workloads. The trace is available at https://github.com/HarvardMadSys/chutes_workload.",
+      "first_submitted": "2026-07-03",
+      "arxiv_version": "v2",
+      "dateline": "[Submitted on 3 Jul 2026 (v1), last revised 7 Sep 2026 (this version, v2)]",
+      "author_venue_note": null,
+      "journal_ref": null,
+      "doi_as_reported": null,
+      "initial_title_match": true,
+      "first_submission_inside_recent": true,
+      "crossref": {
+        "receipt": {
+          "url": "https://api.crossref.org/works?query.bibliographic=A+Year+in+LLM+Serving%3A+Workload+Evolution%2C+Caching+and+Load-Balancing&rows=2&select=title%2CDOI%2CURL%2Ctype%2Ccontainer-title%2Cpublished",
+          "utc": "2026-11-24T08:41:47+00:00",
+          "status": "http_error",
+          "http": 429,
+          "retry_after": null
+        },
+        "exact_title_formal_records": []
+      },
+      "publication_status": "arXiv preprint verified; formal publication not confirmed by this check",
+      "publication_url": null,
+      "text_attempts": [
+        {
+          "url": "https://arxiv.org/html/2608.13573v2",
+          "utc": "2026-11-24T08:41:49+00:00",
+          "status": "ok",
+          "http": 200,
+          "final_url": "https://arxiv.org/html/2608.13573v2",
+          "content_type": "text/html; charset=utf-8",
+          "bytes": 253088,
+          "sha256": "da965d25dd62e85f8321142bb7793018956a4d24e4c1bd315f2a5dad977f0ab9"
+        }
+      ],
+      "text_url": "https://arxiv.org/html/2608.13573v2",
+      "paragraphs_detected": 77,
+      "related_work": [
+        {
+          "section": "8. Related Work / LLM Inference Optimization.",
+          "locator": "https://arxiv.org/html/2608.13573v2#S8.SS0.SSS0.Px1.p2.1",
+          "excerpt": "These optimizations depend on realistic datasets for faithful evaluation. Batching and scheduling depend on arrival patterns and token lengths; disaggregated serving depends on the balance between prefill and decode; and cache-aware routing depends on temporal locality and prefix reuse."
+        },
+        {
+          "section": "2. Background / 2.2. LLM Workload",
+          "locator": "https://arxiv.org/html/2608.13573v2#S2.SS2.p2.1",
+          "excerpt": "However, existing public artifacts remain limited for downstream workload analysis. Some traces are sampled, some remove fields such as user identifiers even when those fields are used in the original study, and others release synthetic generators rather than full request-level production traces. These limitations make it difficult to independently study long-term workload evolution, user–model interactions, or faithful inter-arrival behavior due to sampling."
+        }
+      ],
+      "method_or_evaluation": [
+        {
+          "section": "6. Prefix Caching / 6.3. Cache Simulations / 6.3.1. Session Reconstruction",
+          "locator": "https://arxiv.org/html/2608.13573v2#S6.SS3.SSS1.p1.1",
+          "excerpt": "Since the trace does not include prompts or explicit session identifiers, we reconstruct multi-turn sessions for simulation. Prior work (Wang et al., 2025d) shows that cross-user KV-cache hits are rare and that most reuse occurs within a user’s own request stream. We therefore infer continuations only within each user."
+        },
+        {
+          "section": "7. Load Balancing / 7.1. Production Systems / 7.1.2. Routing-Induced Cache Duplication",
+          "locator": "https://arxiv.org/html/2608.13573v2#S7.SS1.SSS2.p2.1",
+          "excerpt": "These two regimes expose a fundamental tension between load balancing and cache locality. Keeping a user’s requests on one instance preserves its prefix state and maximizes reuse. Under high load, however, the router spreads requests across replicas. Cache hits may remain high, but only by replicating the same prefix across multiple instance-local KV caches. This duplication consumes scarce capacity and displaces prefixes from other users. A good routing algorithm must therefore balance traffic evenly while minimizing redundant KV state across the fleet."
+        }
+      ],
+      "intro_if_related_section_unlocated": [],
+      "source_status": "ABSTRACT_RELATED_AND_METHOD_LOCATED"
+    },
+    {
+      "id": "2412.15605",
+      "for": [
+        "N06"
+      ],
+      "title": "Don't Do RAG: When Cache-Augmented Generation is All You Need for Knowledge Tasks",
+      "terms": [
+        "cost",
+        "cache",
+        "quality",
+        "retrieval",
+        "latency",
+        "length"
+      ],
+      "in_stage1": false,
+      "abs_fetch": {
+        "url": "https://arxiv.org/abs/2412.15605",
+        "utc": "2026-11-24T08:41:50+00:00",
+        "status": "ok",
+        "http": 200,
+        "final_url": "https://arxiv.org/abs/2412.15605",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 44421,
+        "sha256": "94d7de6a0dd4cf72c73ae417907a92886853f5d97cda902f7356d79c9bba8c0b"
+      },
+      "abs_url": "https://arxiv.org/abs/2412.15605v2",
+      "abstract": "Retrieval-augmented generation (RAG) has gained traction as a powerful approach for enhancing language models by integrating external knowledge sources. However, RAG introduces challenges such as retrieval latency, potential errors in document selection, and increased system complexity. With the advent of large language models (LLMs) featuring significantly extended context windows, this paper proposes an alternative paradigm, cache-augmented generation (CAG) that bypasses real-time retrieval. Our method involves preloading all relevant resources, especially when the documents or knowledge for retrieval are of a limited and manageable size, into the LLM's extended context and caching its runtime parameters. During inference, the model utilizes these preloaded parameters to answer queries without additional retrieval steps. Comparative analyses reveal that CAG eliminates retrieval latency and minimizes retrieval errors while maintaining context relevance. Performance evaluations across multiple benchmarks highlight scenarios where long-context LLMs either outperform or complement traditional RAG pipelines. These findings suggest that, for certain applications, particularly those with a constrained knowledge base, CAG provide a streamlined and efficient alternative to RAG, achieving comparable or superior results with reduced complexity.",
+      "first_submitted": "2024-12-20",
+      "arxiv_version": "v2",
+      "dateline": "[Submitted on 20 Dec 2024 (v1), last revised 23 Feb 2025 (this version, v2)]",
+      "author_venue_note": "5 pages, accepted by the Web Conference 2025 (WWW '25) as a short paper",
+      "journal_ref": null,
+      "doi_as_reported": "10.1145/3701716.3715490",
+      "initial_title_match": true,
+      "first_submission_inside_recent": false,
+      "crossref": {
+        "receipt": {
+          "url": "https://api.crossref.org/works/10.1145/3701716.3715490",
+          "utc": "2026-11-24T08:41:51+00:00",
+          "status": "ok",
+          "http": 200,
+          "final_url": "https://api.crossref.org/works/10.1145/3701716.3715490",
+          "content_type": "application/json",
+          "bytes": 8160,
+          "sha256": "b24df28719df99a97d3ad8b67cdda7a2be4422a2f1a601d4772f7de416c2532e"
+        },
+        "exact_title_formal_records": [
+          {
+            "title": "Don't Do RAG: When Cache-Augmented Generation is All You Need for Knowledge Tasks",
+            "type": "proceedings-article",
+            "venue": "Companion Proceedings of the ACM on Web Conference 2025",
+            "date": "2025-05-08",
+            "doi": "10.1145/3701716.3715490",
+            "url": "https://doi.org/10.1145/3701716.3715490",
+            "no_later_than_cutoff": true
+          }
+        ]
+      },
+      "publication_status": "publisher record: Companion Proceedings of the ACM on Web Conference 2025",
+      "publication_url": "https://doi.org/10.1145/3701716.3715490",
+      "text_attempts": [
+        {
+          "url": "https://arxiv.org/html/2412.15605v2",
+          "utc": "2026-11-24T08:41:53+00:00",
+          "status": "ok",
+          "http": 200,
+          "final_url": "https://arxiv.org/html/2412.15605v2",
+          "content_type": "text/html; charset=utf-8",
+          "bytes": 141668,
+          "sha256": "9578af98cd3bd360702db470d61ddfcb964a2133daf901f689b32411673176f0"
+        }
+      ],
+      "text_url": "https://arxiv.org/html/2412.15605v2",
+      "paragraphs_detected": 35,
+      "related_work": [],
+      "method_or_evaluation": [
+        {
+          "section": "3. Experiments / 3.3. Results",
+          "locator": "https://arxiv.org/html/2412.15605v2#S3.SS3.p3.1",
+          "excerpt": "Table 3and Figure 2 show the retrieval and generation time across different HotPotQA knowledge sizes for various RAG methods and CAG. CAG eliminates retrieval time entirely, whereas sparse and dense retrieval-based RAG systems require additional retrieval steps, with dense retrieval incurring higher latency."
+        },
+        {
+          "section": "2. Methodology",
+          "locator": "https://arxiv.org/html/2412.15605v2#S2.p1.1",
+          "excerpt": "Our CAG framework leverages the extended context capabilities of long-context LLMs to enable retrieval-free knowledge integration. By preloading external knowledge sources, such as a collection of documents 𝒟={d1,d2,…}\\mathcal{D}=\\{d_{1},d_{2},\\dots\\}, and precomputing the KV cache 𝒞KV\\mathcal{C}_{\\text{KV}}, we address the computational challenges and inefficiencies inherent to real-time retrieval in traditional RAG systems. The operation of our framework is divided into three phases:"
+        }
+      ],
+      "intro_if_related_section_unlocated": [
+        {
+          "section": "1. Introduction",
+          "locator": "https://arxiv.org/html/2412.15605v2#S1.p2.1",
+          "excerpt": "This paper proposes an alternative paradigm, cache-augmented generation (CAG), leveraging the capabilities of long-context LLMs to address these challenges. Instead of relying on a retrieval pipeline, as shown in Figure 1, our approach involves preloading the LLM with all relevant documents in advance and precomputing the key-value (KV) cache (Pope et al., 2023), which encapsulates the inference state of the LLM."
+        }
+      ],
+      "source_status": "METHOD_LOCATED_RELATED_SECTION_UNLOCATED"
+    },
+    {
+      "id": "2608.29455",
+      "for": [
+        "N07"
+      ],
+      "title": "Item-Mean Surrogates: Why Richer Personas Fail to Deliver Individual Fidelity in LLMs as Human Surrogates",
+      "terms": [
+        "permutation",
+        "shuffle",
+        "matched",
+        "retest",
+        "baseline",
+        "individual",
+        "item mean",
+        "another"
+      ],
+      "in_stage1": false,
+      "abs_fetch": {
+        "url": "https://arxiv.org/abs/2608.29455",
+        "utc": "2026-11-24T08:41:50+00:00",
+        "status": "ok",
+        "http": 200,
+        "final_url": "https://arxiv.org/abs/2608.29455",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 42660,
+        "sha256": "1d49d3794c6681a8e9453b233e8ba3dfce818eb08778e6f38f4464cd6c237d6c"
+      },
+      "abs_url": "https://arxiv.org/abs/2608.29455v2",
+      "abstract": "LLMs are increasingly used to simulate and study human behavior. Such studies assume richer personas improve predictions of specific people's answers. We test this premise across four public datasets. First, we split each person's answer to an item into the item mean (the average human answer to that item) and the person's deviation from the item mean. Much of the accuracy that surrogate studies report comes from predicting item means. LLM predictions explain little of the deviations. We call this pattern item-mean surrogacy. Second, we split each deviation into stable signal and noise using a dataset in which the same participants answered the same questions twice. Stable signal is the part of a deviation that repeated answers share. Noise is the part that changes. In this dataset, more than half of the variance in deviations persists across occasions. Most of what the LLM misses is stable signal rather than noise. Third, we split stable signal into the person signal, a person's average deviation across questions, and the person-by-item signal, their remaining question-specific deviations. The person-by-item signal accounts for about 8.5 times as much variance as the person signal. The LLM recovers about a tenth of it. Richer personas, different models, and fine-tuning on human answers still leave most of the person-by-item signal unrecovered. Both fine-tuned models recover less of this signal than their untuned versions. These findings call for closer empirical scrutiny of LLMs as human surrogates.",
+      "first_submitted": "2026-08-29",
+      "arxiv_version": "v2",
+      "dateline": "[Submitted on 29 Aug 2026 (v1), last revised 2 Nov 2026 (this version, v2)]",
+      "author_venue_note": "43 pages, 7 figures, 20 tables. Includes Supporting Information (main text pages 1-11; SI Appendix pages 1-32)",
+      "journal_ref": null,
+      "doi_as_reported": null,
+      "initial_title_match": true,
+      "first_submission_inside_recent": true,
+      "crossref": {
+        "receipt": {
+          "url": "https://api.crossref.org/works?query.bibliographic=Item-Mean+Surrogates%3A+Why+Richer+Personas+Fail+to+Deliver+Individual+Fidelity+in+LLMs+as+Human+Surrogates&rows=2&select=title%2CDOI%2CURL%2Ctype%2Ccontainer-title%2Cpublished",
+          "utc": "2026-11-24T08:41:52+00:00",
+          "status": "ok",
+          "http": 200,
+          "final_url": "https://api.crossref.org/works?query.bibliographic=Item-Mean+Surrogates%3A+Why+Richer+Personas+Fail+to+Deliver+Individual+Fidelity+in+LLMs+as+Human+Surrogates&rows=2&select=title%2CDOI%2CURL%2Ctype%2Ccontainer-title%2Cpublished",
+          "content_type": "application/json",
+          "bytes": 715,
+          "sha256": "bd1ff98454241ce1a30e421a15e0019bf4a231948c11b9c993a927908a326883"
+        },
+        "exact_title_formal_records": []
+      },
+      "publication_status": "arXiv preprint verified; formal publication not confirmed by this check",
+      "publication_url": null,
+      "text_attempts": [
+        {
+          "url": "https://arxiv.org/html/2608.29455v2",
+          "utc": "2026-11-24T08:41:54+00:00",
+          "status": "ok",
+          "http": 200,
+          "final_url": "https://arxiv.org/html/2608.29455v2",
+          "content_type": "text/html; charset=utf-8",
+          "bytes": 67808,
+          "sha256": "febb1e20767812313bba55d72403186252713ac4d5c289b55de0892edff720ac"
+        }
+      ],
+      "text_url": "https://arxiv.org/html/2608.29455v2",
+      "paragraphs_detected": 18,
+      "related_work": [],
+      "method_or_evaluation": [
+        {
+          "section": "2 Results / 2.1 1. LLM Predictions Correlate with Item Means but Lack Distributional and Individual Fidelity",
+          "locator": "https://arxiv.org/html/2608.29455v2#S2.SS1.p4.1",
+          "excerpt": "The LLM predictions thus correlate with item means but lack individual fidelity. The LLM predicts from the person’s persona and from its training data. The item-mean baseline predicts each answer with the average answer of the other participants to the same item (Methods), and does not use the person’s persona."
+        },
+        {
+          "section": "2 Results / 2.2 2. Personas Miss How a Person Answers Particular Questions",
+          "locator": "https://arxiv.org/html/2608.29455v2#S2.SS2.p1.1",
+          "excerpt": "LLM predictions explain little of the deviations from item means. We ask how much of the deviation they miss is a stable signal and how much is noise. A single answer cannot separate stable signal from noise, but repeated answers across participants and items let us estimate both (Fig."
+        }
+      ],
+      "intro_if_related_section_unlocated": [
+        {
+          "section": "1 Introduction",
+          "locator": "https://arxiv.org/html/2608.29455v2#S1.p2.1",
+          "excerpt": "Such studies claim to simulate specific people [park2024generative, toubia2025twin, chan2025digital]. Fidelity measures how closely a surrogate’s predictions reproduce each person’s own answers [park2024generative, toubia2025twin]. A person’s answer to an item can be decomposed into the item mean, the average human answer to that item, plus the person’s deviation from the item mean."
+        }
+      ],
+      "source_status": "METHOD_LOCATED_RELATED_SECTION_UNLOCATED"
+    },
+    {
+      "id": "2411.10109",
+      "for": [
+        "N07"
+      ],
+      "title": "AI Simulations Grounded in Rich Self-Reports Increase Accuracy and Reduce Distortion",
+      "terms": [
+        "retest",
+        "random",
+        "individual",
+        "demographic",
+        "survey",
+        "prediction",
+        "baseline"
+      ],
+      "in_stage1": false,
+      "abs_fetch": {
+        "url": "https://arxiv.org/abs/2411.10109",
+        "utc": "2026-11-24T08:41:51+00:00",
+        "status": "ok",
+        "http": 200,
+        "final_url": "https://arxiv.org/abs/2411.10109",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 44697,
+        "sha256": "9237b72561deea69cd7a01c8854c8927ca20d22e04255eaf423f21787f6f38db"
+      },
+      "abs_url": "https://arxiv.org/abs/2411.10109v4",
+      "abstract": "AI simulations of people built from demographic prompts often misjudge individuals and distort sample-level patterns. We test whether rich self-report data reduce these problems. We developed an AI voice interviewer and conducted two-hour interviews following the American Voices Project protocol with 1,052 U.S. adults, who also completed surveys and behavioral experiments. For each participant, we compared simulations prompted with demographic attributes, self-authored personas, survey responses, interview responses, or combined surveys and interviews. We evaluated accuracy on held-out responses, and measured eight statistical distortions at the sample level: biased averages, compressed variance, distorted response distributions, over-correlated items, attitudes collapsing onto one dimension, ideological sorting, amplified experimental effects, and hyper-rationality. On General Social Survey (GSS) items, demographic simulation led to 60.4% accuracy, whereas interview and survey simulation achieved 69.4% and 69.3%, and combining them reached 72.8%, compared with 79.5% for participants' two-week test-retest agreement. Surveys and interviews also improved prediction of personality traits, but not of incentivized economic choices. Combined interview and survey simulation closed a median of 53.5% of the eight distortion gaps between demographic simulation and participant responses. An open-weight model fine-tuned on other participants' self-reports and responses to the target questions achieved 75.2% GSS accuracy and closed a median of 69.3% of the distortion gap. Overall, both frontier and fine-tuned models reduced distortions without erasing them, but neither reduced hyper-rationality in economic games. These findings demonstrate that qualitative and quantitative self-reports can improve person-specific simulations and reduce statistical distortions.",
+      "first_submitted": "2024-11-15",
+      "arxiv_version": "v4",
+      "dateline": "[Submitted on 15 Nov 2024 (v1), last revised 16 Nov 2026 (this version, v4)]",
+      "author_venue_note": null,
+      "journal_ref": null,
+      "doi_as_reported": null,
+      "initial_title_match": false,
+      "first_submission_inside_recent": false,
+      "crossref": {
+        "receipt": {
+          "url": "https://api.crossref.org/works?query.bibliographic=AI+Simulations+Grounded+in+Rich+Self-Reports+Increase+Accuracy+and+Reduce+Distortion&rows=2&select=title%2CDOI%2CURL%2Ctype%2Ccontainer-title%2Cpublished",
+          "utc": "2026-11-24T08:41:52+00:00",
+          "status": "ok",
+          "http": 200,
+          "final_url": "https://api.crossref.org/works?query.bibliographic=AI+Simulations+Grounded+in+Rich+Self-Reports+Increase+Accuracy+and+Reduce+Distortion&rows=2&select=title%2CDOI%2CURL%2Ctype%2Ccontainer-title%2Cpublished",
+          "content_type": "application/json",
+          "bytes": 803,
+          "sha256": "2803ff47ba4c95be60f848b07607b0e6d8004b41e0de9f15816d38d4b2244012"
+        },
+        "exact_title_formal_records": []
+      },
+      "publication_status": "arXiv preprint verified; formal publication not confirmed by this check",
+      "publication_url": null,
+      "text_attempts": [
+        {
+          "url": "https://arxiv.org/html/2411.10109v4",
+          "utc": "2026-11-24T08:41:54+00:00",
+          "status": "http_error",
+          "http": 404,
+          "retry_after": null
+        },
+        {
+          "url": "https://ar5iv.labs.arxiv.org/html/2411.10109",
+          "utc": "2026-11-24T08:41:56+00:00",
+          "status": "ok",
+          "http": 200,
+          "final_url": "https://arxiv.org/abs/2411.10109",
+          "content_type": "text/html; charset=utf-8",
+          "bytes": 44697,
+          "sha256": "9237b72561deea69cd7a01c8854c8927ca20d22e04255eaf423f21787f6f38db"
+        }
+      ],
+      "source_status": "ABSTRACT_ONLY_OR_TEXT_UNAVAILABLE"
+    },
+    {
+      "id": "2602.15785",
+      "for": [
+        "N07"
+      ],
+      "title": "This human study did not involve human subjects: Validating LLM simulations as behavioral evidence",
+      "terms": [
+        "validation",
+        "between",
+        "individual",
+        "population",
+        "out-of-sample",
+        "baseline"
+      ],
+      "in_stage1": false,
+      "abs_fetch": {
+        "url": "https://arxiv.org/abs/2602.15785",
+        "utc": "2026-11-24T08:41:55+00:00",
+        "status": "ok",
+        "http": 200,
+        "final_url": "https://arxiv.org/abs/2602.15785",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 42159,
+        "sha256": "ae29542aafcbb166cf31612980b5fcee5dc90931a47a2f25cf5773cb24a8988d"
+      },
+      "abs_url": "https://arxiv.org/abs/2602.15785v1",
+      "abstract": "A growing literature uses large language models (LLMs) as synthetic participants to generate cost-effective and nearly instantaneous responses in social science experiments. However, there is limited guidance on when such simulations support valid inference about human behavior. We contrast two strategies for obtaining valid estimates of causal effects and clarify the assumptions under which each is suitable for exploratory versus confirmatory research. Heuristic approaches seek to establish that simulated and observed human behavior are interchangeable through prompt engineering, model fine-tuning, and other repair strategies designed to reduce LLM-induced inaccuracies. While useful for many exploratory tasks, heuristic approaches lack the formal statistical guarantees typically required for confirmatory research. In contrast, statistical calibration combines auxiliary human data with statistical adjustments to account for discrepancies between observed and simulated responses. Under explicit assumptions, statistical calibration preserves validity and provides more precise estimates of causal effects at lower cost than experiments that rely solely on human participants. Yet the potential of both approaches depends on how well LLMs approximate the relevant populations. We consider what opportunities are overlooked when researchers focus myopically on substituting LLMs for human participants in a study.",
+      "first_submitted": "2026-02-17",
+      "arxiv_version": "v1",
+      "dateline": "[Submitted on 17 Feb 2026]",
+      "author_venue_note": null,
+      "journal_ref": null,
+      "doi_as_reported": null,
+      "initial_title_match": true,
+      "first_submission_inside_recent": false,
+      "crossref": {
+        "receipt": {
+          "url": "https://api.crossref.org/works?query.bibliographic=This+human+study+did+not+involve+human+subjects%3A+Validating+LLM+simulations+as+behavioral+evidence&rows=2&select=title%2CDOI%2CURL%2Ctype%2Ccontainer-title%2Cpublished",
+          "utc": "2026-11-24T08:41:56+00:00",
+          "status": "ok",
+          "http": 200,
+          "final_url": "https://api.crossref.org/works?query.bibliographic=This+human+study+did+not+involve+human+subjects%3A+Validating+LLM+simulations+as+behavioral+evidence&rows=2&select=title%2CDOI%2CURL%2Ctype%2Ccontainer-title%2Cpublished",
+          "content_type": "application/json",
+          "bytes": 736,
+          "sha256": "968cf80476fd259cda894ee3ef93b4c7c441ba0b65a5bb427910c5a79f11d6d9"
+        },
+        "exact_title_formal_records": []
+      },
+      "publication_status": "arXiv preprint verified; formal publication not confirmed by this check",
+      "publication_url": null,
+      "text_attempts": [
+        {
+          "url": "https://arxiv.org/html/2602.15785v1",
+          "utc": "2026-11-24T08:41:58+00:00",
+          "status": "ok",
+          "http": 200,
+          "final_url": "https://arxiv.org/html/2602.15785v1",
+          "content_type": "text/html; charset=utf-8",
+          "bytes": 466576,
+          "sha256": "f001b1036c58c3c528e577920531e915fe256f003a456061818c1051e551b0d2"
+        }
+      ],
+      "text_url": "https://arxiv.org/html/2602.15785v1",
+      "paragraphs_detected": 126,
+      "related_work": [],
+      "method_or_evaluation": [
+        {
+          "section": "3 Heuristic validation: From partial evidence of fidelity to generalization / 3.2 Threats to heuristic validation / 3.2.1 Systematic bias and distortion in AI surrogates",
+          "locator": "https://arxiv.org/html/2602.15785v1#S3.SS2.SSS1.p1.1",
+          "excerpt": "For heuristic validation to be trustworthy, we would expect to see high resemblance to human results with little evidence of significant biases or distortions contributed by LLM proxies. Yet evidence to the contrary is shown in multiple behavioral domains."
+        },
+        {
+          "section": "6 Language models and the role of simulation in behavioral science / 6.1 Simulate-then-validate: Using AI surrogates to rank candidate designs",
+          "locator": "https://arxiv.org/html/2602.15785v1#S6.SS1.p2.1",
+          "excerpt": "Researchers have used LLMs to estimate target effects consistent with relevant domain knowledge prior to running human studies. For example, Manning et al. (2024) provide an LLM with a structural causal model that defines which variables should be manipulated, and use it to simulate many experimental trials consistent with this generating model. The effects that are estimated (under the assumed causal model structure) can be used identify where a potentially interesting association between an outcome measure and experimental scenario may exist with humans."
+        }
+      ],
+      "intro_if_related_section_unlocated": [
+        {
+          "section": "1 Introduction",
+          "locator": "https://arxiv.org/html/2602.15785v1#S1.p6.1",
+          "excerpt": "This diversity of approaches leaves individual researchers to grapple with questions that have high stakes for the future of behavioral science writ broadly: When can LLM outputs be treated as interchangeable with human data? When must they be statistically adjusted? What are the trade-offs of using them as exploratory tools?"
+        }
+      ],
+      "source_status": "METHOD_LOCATED_RELATED_SECTION_UNLOCATED"
+    },
+    {
+      "id": "2407.14477",
+      "for": [
+        "N08"
+      ],
+      "title": "Data-Centric Human Preference with Rationales for Direct Preference Alignment",
+      "terms": [
+        "human",
+        "rationale",
+        "generaliz",
+        "preference",
+        "personal",
+        "ablation"
+      ],
+      "in_stage1": false,
+      "abs_fetch": {
+        "url": "https://arxiv.org/abs/2407.14477",
+        "utc": "2026-11-24T08:41:55+00:00",
+        "status": "ok",
+        "http": 200,
+        "final_url": "https://arxiv.org/abs/2407.14477",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 43893,
+        "sha256": "e962b4d8a394e4e3ed5a3047d89767d0b9867c5494d49bbc056eb612427f8097"
+      },
+      "abs_url": "https://arxiv.org/abs/2407.14477v4",
+      "abstract": "Aligning language models with human preferences through reinforcement learning from human feedback is crucial for their safe and effective deployment. The human preference is typically represented through comparison where one response is chosen over another for a given prompt. However, standard preference datasets often lack explicit information on why a particular choice was made, presenting an ambiguity that can hinder efficient learning and robust alignment, especially given the high cost of acquiring extensive human annotations. While many studies focus on algorithmic improvements, this work adopts a data-centric perspective, exploring how to enhance learning from existing preference data. We propose augmenting standard preference pairs with rationales that explain the reasoning behind the human preference. Specifically, we introduce a simple and principled framework that leverages machine-generated rationales to enrich preference data for preference optimization algorithms. Our comprehensive analysis demonstrates that incorporating rationales improves learning efficiency. Extensive experiments reveal some advantages: rationale-augmented learning accelerates convergence and can achieve higher final model performance. Furthermore, this approach is versatile and compatible with various direct preference optimization algorithms. Our findings showcase the potential of thoughtful data design in preference learning, demonstrating that enriching existing datasets with explanatory rationales can help unlock improvements in model alignment and annotation efficiency.",
+      "first_submitted": "2024-07-19",
+      "arxiv_version": "v4",
+      "dateline": "[Submitted on 19 Jul 2024 (v1), last revised 13 Jul 2025 (this version, v4)]",
+      "author_venue_note": "Data-Centric Human Preference with Rationales for Direct Preference Alignment",
+      "journal_ref": null,
+      "doi_as_reported": null,
+      "initial_title_match": false,
+      "first_submission_inside_recent": false,
+      "crossref": {
+        "receipt": {
+          "url": "https://api.crossref.org/works?query.bibliographic=Data-Centric+Human+Preference+with+Rationales+for+Direct+Preference+Alignment&rows=2&select=title%2CDOI%2CURL%2Ctype%2Ccontainer-title%2Cpublished",
+          "utc": "2026-11-24T08:41:57+00:00",
+          "status": "http_error",
+          "http": 429,
+          "retry_after": null
+        },
+        "exact_title_formal_records": []
+      },
+      "publication_status": "arXiv preprint verified; formal publication not confirmed by this check",
+      "publication_url": null,
+      "text_attempts": [
+        {
+          "url": "https://arxiv.org/html/2407.14477v4",
+          "utc": "2026-11-24T08:41:58+00:00",
+          "status": "ok",
+          "http": 200,
+          "final_url": "https://arxiv.org/html/2407.14477v4",
+          "content_type": "text/html; charset=utf-8",
+          "bytes": 521962,
+          "sha256": "15d385cfd6ac18f8c37d0c38d83f4950fca63e24ad7a295a3708e81a485717aa"
+        }
+      ],
+      "text_url": "https://arxiv.org/html/2407.14477v4",
+      "paragraphs_detected": 130,
+      "related_work": [
+        {
+          "section": "Appendix A Extended Related Work / RLHF with Reward Modeling.",
+          "locator": "https://arxiv.org/html/2407.14477v4#A1.SS0.SSS0.Px1.p1.1",
+          "excerpt": "Tuning large language models to align their outputs towards human preferences is crucial for controlling model behavior and maintaining desirable boundaries (Casper et al., 2023). To achieve this, RLHF has been introduced; aligning models through preference training (Christiano et al., 2017; Ziegler et al., 2019; Stiennon et al., 2020)."
+        },
+        {
+          "section": "2 Related Work (extended version in Appendix A)",
+          "locator": "https://arxiv.org/html/2407.14477v4#S2.p1.1",
+          "excerpt": "Aligning large language models (LLMs) using techniques derived from human preferences is an important step for current LLMs (Casper et al., 2023; Christiano et al., 2017; Ziegler et al., 2019; Stiennon et al., 2020). While initial methods often relied on explicit reward modeling followed by reinforcement learning algorithms like Proximal Policy Optimization (PPO)(Schulman et al., 2017; Ouyang et al., 2022), newer approaches such as Direct Preference Optimization (DPO)(Rafailov et al., 2024) bypass explicit reward models."
+        }
+      ],
+      "method_or_evaluation": [
+        {
+          "section": "4 Evaluation / 4.1 Experimental Setup",
+          "locator": "https://arxiv.org/html/2407.14477v4#S4.SS1.p1.1",
+          "excerpt": "Datasets. For our analysis, we focus on three preference datasets: Orca DPO Pairs (Intel, 2024), which is a pairwise preference dataset version of Orca (Mukherjee et al., 2023), a binarized UltraFeedback (Tunstall et al., 2023), which is a pair-wise version of UltraFeedack (Cui et al., 2023), and Anthropic Helpful and Harmless, which is a huamn preference dataset about helpfulness and harmlessness."
+        },
+        {
+          "section": "5 A Simplified Theoretical Model for Rationales",
+          "locator": "https://arxiv.org/html/2407.14477v4#S5.p3.1",
+          "excerpt": "Next, we quantify the benefits provided by rationales by directly analyzing the generalization error for preference learning with and without rationales. Compared with analyzing the informativeness of rationales outlined above, this approach offers a more direct measure of the impact of rationales on learning outcomes."
+        }
+      ],
+      "intro_if_related_section_unlocated": [],
+      "source_status": "ABSTRACT_RELATED_AND_METHOD_LOCATED"
+    },
+    {
+      "id": "2602.16173",
+      "for": [
+        "N08"
+      ],
+      "title": "Learning Personalized Agents from Human Feedback",
+      "terms": [
+        "feedback",
+        "explanations",
+        "user",
+        "personalized",
+        "generaliz",
+        "new task",
+        "rationale"
+      ],
+      "in_stage1": false,
+      "abs_fetch": {
+        "url": "https://arxiv.org/abs/2602.16173",
+        "utc": "2026-11-24T08:41:57+00:00",
+        "status": "ok",
+        "http": 200,
+        "final_url": "https://arxiv.org/abs/2602.16173",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 43576,
+        "sha256": "08f190f28cbde302f590a3ff66ec9cad13bdc4d1be99de0f852272a77efba12d"
+      },
+      "abs_url": "https://arxiv.org/abs/2602.16173v1",
+      "abstract": "Modern AI agents are powerful but often fail to align with the idiosyncratic, evolving preferences of individual users. Prior approaches typically rely on static datasets, either training implicit preference models on interaction history or encoding user profiles in external memory. However, these approaches struggle with new users and with preferences that change over time. We introduce Personalized Agents from Human Feedback (PAHF), a framework for continual personalization in which agents learn online from live interaction using explicit per-user memory. PAHF operationalizes a three-step loop: (1) seeking pre-action clarification to resolve ambiguity, (2) grounding actions in preferences retrieved from memory, and (3) integrating post-action feedback to update memory when preferences drift. To evaluate this capability, we develop a four-phase protocol and two benchmarks in embodied manipulation and online shopping. These benchmarks quantify an agent's ability to learn initial preferences from scratch and subsequently adapt to persona shifts. Our theoretical analysis and empirical results show that integrating explicit memory with dual feedback channels is critical: PAHF learns substantially faster and consistently outperforms both no-memory and single-channel baselines, reducing initial personalization error and enabling rapid adaptation to preference shifts.",
+      "first_submitted": "2026-02-18",
+      "arxiv_version": "v1",
+      "dateline": "[Submitted on 18 Feb 2026]",
+      "author_venue_note": null,
+      "journal_ref": null,
+      "doi_as_reported": null,
+      "initial_title_match": true,
+      "first_submission_inside_recent": false,
+      "crossref": {
+        "receipt": {
+          "url": "https://api.crossref.org/works?query.bibliographic=Learning+Personalized+Agents+from+Human+Feedback&rows=2&select=title%2CDOI%2CURL%2Ctype%2Ccontainer-title%2Cpublished",
+          "utc": "2026-11-24T08:41:59+00:00",
+          "status": "ok",
+          "http": 200,
+          "final_url": "https://api.crossref.org/works?query.bibliographic=Learning+Personalized+Agents+from+Human+Feedback&rows=2&select=title%2CDOI%2CURL%2Ctype%2Ccontainer-title%2Cpublished",
+          "content_type": "application/json",
+          "bytes": 873,
+          "sha256": "7f48ae94034e36c385e941b5c53cc3d66cf4b1b4e3fdac8188fc962732995bd2"
+        },
+        "exact_title_formal_records": []
+      },
+      "publication_status": "arXiv preprint verified; formal publication not confirmed by this check",
+      "publication_url": null,
+      "text_attempts": [
+        {
+          "url": "https://arxiv.org/html/2602.16173v1",
+          "utc": "2026-11-24T08:42:00+00:00",
+          "status": "ok",
+          "http": 200,
+          "final_url": "https://arxiv.org/html/2602.16173v1",
+          "content_type": "text/html; charset=utf-8",
+          "bytes": 393586,
+          "sha256": "86ae1a9b273a55162d7d33d9e63549d479093b9a632b0f051e2ddd09f1f470b6"
+        }
+      ],
+      "text_url": "https://arxiv.org/html/2602.16173v1",
+      "paragraphs_detected": 91,
+      "related_work": [
+        {
+          "section": "2 Related Work",
+          "locator": "https://arxiv.org/html/2602.16173v1#S2.p1.1",
+          "excerpt": "Personalized Alignment of LLMs. Early approaches to aligning large language models with human preferences rely on reinforcement learning from human feedback (RLHF) (Christiano et al., 2017; Ziegler et al., 2019; Ouyang et al., 2022). Subsequent work has shown that much of RLHF’s benefit can be recovered via supervised fine-tuning on preference data without explicit RL (Rafailov et al., 2024; Zhao et al., 2023; Yuan et al., 2023; Hong et al., 2024; Ethayarajh et al., 2024)."
+        }
+      ],
+      "method_or_evaluation": [
+        {
+          "section": "3 Personalized Agents from Human Feedback / 3.2 PAHF Framework",
+          "locator": "https://arxiv.org/html/2602.16173v1#S3.SS2.p5.1",
+          "excerpt": "After observing the outcome, the user provides post-action feedback ftpostf_{t}^{\\text{post}}. We then prompt an LLM as a feedback detector to determine whether ftpostf_{t}^{\\text{post}} contains salient, personalized information that should be stored. If such information is found (e.g., “Actually, I like Sprite most now”), this feedback drives the post-action update function. This function integrates the new feedback with the current memory state M^t′\\hat{M}^{\\prime}_{t}, producing the next memory state M^t+1\\hat{M}_{t+1}:"
+        },
+        {
+          "section": "3 Personalized Agents from Human Feedback / 3.4 Implementation",
+          "locator": "https://arxiv.org/html/2602.16173v1#S3.SS4.p5.1",
+          "excerpt": "Writing is a multi-step process triggered any time the agent receives personalized information from either pre-action feedback (ftpref_{t}^{\\text{pre}}) or post-action feedback (ftpostf_{t}^{\\text{post}}). First, the feedback is passed to a “salience detector”, implemented as an LLM-as-a-judge, which identifies and discards non-informational feedback."
+        }
+      ],
+      "intro_if_related_section_unlocated": [],
+      "source_status": "ABSTRACT_RELATED_AND_METHOD_LOCATED"
+    }
+  ]
+}

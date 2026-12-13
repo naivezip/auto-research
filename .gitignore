@@ -1,0 +1,20 @@
+# ARIS local runtime, upstream git clone, and machine-local junctions
+.aris/local-runtime/
+.aris/upstream/
+.aris/repo
+.aris/installed-skills-codex.txt.prev
+**/.aris/tools
+**/.agents
+
+# Python caches & virtualenvs
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db

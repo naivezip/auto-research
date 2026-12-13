@@ -1,0 +1,65 @@
+{
+  "paper_id": "arxiv:2502.12110",
+  "dedup_key": "arxiv:2502.12110",
+  "title": "A-MEM: Agentic Memory for LLM Agents",
+  "authors": [
+    "Wujiang Xu",
+    "Zujie Liang",
+    "Kai Mei",
+    "Hang Gao",
+    "Juntao Tan",
+    "Yongfeng Zhang"
+  ],
+  "year": 2025,
+  "venue": "NeurIPS 2025",
+  "venue_url": "https://neurips.cc/virtual/2025/poster/119020",
+  "source_url": "https://arxiv.org/abs/2502.12110v11",
+  "arxiv_version": "v11",
+  "arxiv_history": "[Submitted on 17 Feb 2025 (v1), last revised 8 Oct 2025 (this version, v11)]",
+  "arxiv_first_date": "2025/02/17",
+  "secondary": {
+    "kind": "archived-openalex-title + fresh arxiv author list",
+    "url": "https://openalex.org/W4407759090",
+    "title": "A-Mem: Agentic Memory for LLM Agents",
+    "doi": "https://doi.org/10.52202/085713-0593",
+    "checked_on": "2026-11-22"
+  },
+  "abstract": "While large language model (LLM) agents can effectively use external tools for complex real-world tasks, they require memory systems to leverage historical experiences. Current memory systems enable basic storage and retrieval but lack sophisticated memory organization, despite recent attempts to incorporate graph databases. Moreover, these systems' fixed operations and structures limit their adaptability across diverse tasks. To address this limitation, this paper proposes a novel agentic memory system for LLM agents that can dynamically organize memories in an agentic way. Following the basic principles of the Zettelkasten method, we designed our memory system to create interconnected knowledge networks through dynamic indexing and linking. When a new memory is added, we generate a comprehensive note containing multiple structured attributes, including contextual descriptions, keywords, and tags. The system then analyzes historical memories to identify relevant connections, establishing links where meaningful similarities exist. Additionally, this process enables memory evolution - as new memories are integrated, they can trigger updates to the contextual representations and attributes of existing historical memories, allowing the memory network to continuously refine its understanding. Our approach combines the structured organization principles of Zettelkasten with the flexibility of agent-driven decision making, allowing for more adaptive and context-aware memory management. Empirical experiments on six foundation models show superior improvement against existing SOTA baselines. The source code for evaluating performance is available at https://github.com/WujiangXu/A-mem, while the source code of the agentic memory system is available at https://github.com/WujiangXu/A-mem-sys.",
+  "source_excerpt": [
+    {
+      "locator": "https://arxiv.org/abs/2502.12110",
+      "passage": [
+        "Empirical experiments on six foundation models show superior improvement against existing SOTA baselines.",
+        "The source code for evaluating performance is available at https://github.com/WujiangXu/A-mem, while the source code of the agentic memory system is available at https://github.com/WujiangXu/A-mem-sys."
+      ]
+    },
+    {
+      "heading": "4.4 Ablation Study",
+      "locator": "https://arxiv.org/html/2502.12110v11#S4.SS4.p1",
+      "passage": "To evaluate the effectiveness of the Link Generation (LG) and Memory Evolution (ME) modules, we conduct the ablation study by systematically removing key components of our model. When both LG and ME modules are removed, the system exhibits substantial performance degradation, particularly in Multi Hop reasoning and Open Domain tasks. The system with only LG active (w/o ME) shows intermediate performance levels, maintaining significantly better results than the version without both modules, which demonstrates the fundamental importance of link generation in establishing memory connections. Our full model, A-Mem, consistently achieves the best performance across all evaluation categories, with particularly strong results in complex reasoning tasks. These results reveal that while the link generation module serves as a critical foundation for memory organization, the memory evolution module provides essential refinements to the memory structure. The ablation study validates our architectural design choices and highlights the complementary nature of these two modules in creating an effective memory system."
+    },
+    {
+      "heading": "6 Limitations",
+      "locator": "https://arxiv.org/html/2502.12110v11#S6.p1",
+      "passage": "While our agentic memory system achieves promising results, we acknowledge several areas for potential future exploration. First, although our system dynamically organizes memories, the quality of these organizations may still be influenced by the inherent capabilities of the underlying language models. Different LLMs might generate slightly different contextual descriptions or establish varying connections between memories. Additionally, while our current implementation focuses on text-based interactions, future work could explore extending the system to handle multimodal information, such as images or audio, which could provide richer contextual representations."
+    },
+    {
+      "heading": "5 Conclusions",
+      "locator": "https://arxiv.org/html/2502.12110v11#S5.p1",
+      "passage": "In this work, we introduced A-Mem, a novel agentic memory system that enables LLM agents to dynamically organize and evolve their memories without relying on predefined structures. Drawing inspiration from the Zettelkasten method, our system creates an interconnected knowledge network through dynamic indexing and linking mechanisms that adapt to diverse real-world tasks. The system’s core architecture features autonomous generation of contextual descriptions for new memories and intelligent establishment of connections with existing memories based on shared attributes. Furthermore, our approach enables continuous evolution of historical memories by incorporating new experiences and developing higher-order attributes through ongoing interactions. Through extensive empirical evaluation across six foundation models, we demonstrated that A-Mem achieves superior performance compared to existing state-of-the-art baselines in long-term conversational tasks. Visualization analysis further validates the effectiveness of our memory organization approach. These results suggest that agentic memory systems can significantly enhance LLM agents’ ability to utilize long-term knowledge in complex environments."
+    }
+  ],
+  "primary_sha256": "50dc7e37e201f44798c0c14fc2ed80172645364c085398d1ed382662d5ae07ac",
+  "enrichment_source": "alphaxiv-overview",
+  "enrichment_url": "https://www.alphaxiv.org/overview/2502.12110.md",
+  "enrichment_attempts": [
+    [
+      "alphaxiv-overview",
+      "ok"
+    ]
+  ],
+  "evidence_status": "READABLE_PRIMARY_EVIDENCE",
+  "verification_status": "PRIMARY_ID_TITLE_AUTHORS_AND_SECOND_RECORD_MATCH",
+  "local_note_paths": [],
+  "local_pdf_path": null
+}

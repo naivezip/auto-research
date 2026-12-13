@@ -1,0 +1,312 @@
+[
+  {
+    "arxiv_id": "2606.02994v2",
+    "title": "Learning Reusable Agent Subroutines from Experience",
+    "published": "2026-06-02",
+    "authors": [
+      "Zhihan Lei",
+      "Jiarui Yan",
+      "Joshua Momo",
+      "William W. Cohen"
+    ],
+    "abstract": "Existing methods induce various forms of knowledge from agent traces, from sample workflows to programmatic skills. We propose ARISE (Agent Routine Induction from Successful Experience), which identifies recurring procedures in agent traces and synthesizes them into a reusable library of agent subroutines. Across five tasks in narrative deduction, rule application, and constraint planning, it is shown to be a more effective learning strategy than prompting methods and prose and code artifact induction methods. ARISE outperforms chain-of-thought in all ten model-task settings of the main evalua"
+  },
+  {
+    "arxiv_id": "2606.26669v1",
+    "title": "SKILL-DISCO: Distilling and Compiling Agent Traces into Reusable Procedural Skills",
+    "published": "2026-06-25",
+    "authors": [
+      "Zhongxin Guo",
+      "Danrui Qi",
+      "Hanwen Gu",
+      "Peng Cheng",
+      "Yongqiang Xiong"
+    ],
+    "abstract": "Agents often repeatedly solve similar task instances from scratch, leading to unnecessary reasoning cost and long execution traces. Prior work has explored workflow reuse and executable skill induction, but it remains unclear which task scenarios admit procedural skills and how the shared procedural structure should be represented across successful traces. We study this problem in FSM-defined scenarios, where successful traces can be viewed as paths in an unknown transition graph, and formulate procedural skills as reusable parameterized control-flow subgraphs. Based on this view, we introduce"
+  },
+  {
+    "arxiv_id": "2601.03509v2",
+    "title": "Evolving Programmatic Skill Networks",
+    "published": "2026-01-07",
+    "authors": [
+      "Haochen Shi",
+      "Xingdi Yuan",
+      "Bang Liu"
+    ],
+    "abstract": "We study continual skill acquisition in open-ended embodied environments where an agent must construct, refine, and reuse an expanding library of executable skills. We introduce the Programmatic Skill Network (PSN), a framework in which skills are executable symbolic programs forming a compositional network that evolves through experience. PSN defines three core mechanisms instantiated via large language models: (1)~\\opreflect for structured fault localization over skill compositions, (2)~progressive optimization with maturity-aware update gating that stabilizes reliable skills while maintaini"
+  },
+  {
+    "arxiv_id": "2607.16745v2",
+    "title": "RELIC: Revealed Principles for Learning Interpretable Composable Skills in Multi-Agent Planning",
+    "published": "2026-07-18",
+    "authors": [
+      "Nguyen Viet Tuan Kiet",
+      "Bui Dinh Pham",
+      "Duong Quoc Chinh",
+      "Dao Van Tung",
+      "Tran Cong Dao"
+    ],
+    "abstract": "Multi-agent planning becomes substantially harder when agents must improve specialized decision-making skills while keeping their executable implementations private. This setting arises when independently developed agents expose heterogeneous interfaces, observations, and capabilities, yet must coordinate under a shared team objective. Existing approaches commonly rely on centralized optimization, shared policy access, or common skill representations, assumptions that limit knowledge reuse when function signatures differ. We introduce RELIC, a framework for learning interpretable and composabl"
+  },
+  {
+    "arxiv_id": "2610.12984v1",
+    "title": "Work2Skill: Capturing Human GUI Experience for Reusable Agent Skill Induction",
+    "published": "2026-10-09",
+    "authors": [
+      "Yuqi Huang",
+      "Hui Li",
+      "Yifei Cao",
+      "Zikun Cai",
+      "Tianci Xie"
+    ],
+    "abstract": "Computer-use agents can perform increasingly complex GUI tasks, yet unfamiliar software and workflows requiring human domain knowledge remain challenging. Human demonstrations convey procedural knowledge through the same GUI interaction space, but reuse requires interpreting actions in context and separating workflow rules from task-specific details. We thus introduce Work2Skill, a framework that captures human GUI experience for reusable agent skill induction. WorkRecorder provides the framework's infrastructure for collecting this experience, aligning screen recordings, mouse and keyboard ev"
+  },
+  {
+    "arxiv_id": "2605.01293v1",
+    "title": "Lifting Traces to Logic: Programmatic Skill Induction with Neuro-Symbolic Learning for Long-Horizon Agentic Tasks",
+    "published": "2026-05-02",
+    "authors": [
+      "Jie-Jing Shao",
+      "Haiyan Yin",
+      "Yueming Lyu",
+      "Xingrui Yu",
+      "Lan-Zhe Guo"
+    ],
+    "abstract": "Foundation model-driven agents often struggle with long-horizon planning due to the transient nature of purely prompting-based reasoning. While existing skill induction methods mitigate this by distilling experience into state-blind parameterized scripts, they fail to capture the conditional logic required for robust execution in dynamic environments. In this paper, we propose Neuro-Symbolic Skill Induction (NSI), a framework that lifts interaction traces into modular, \\textit{logic-grounded} programs. By synthesizing explicit control flows and dynamic variable binding, NSI empowers agents to "
+  },
+  {
+    "arxiv_id": "2609.02042v1",
+    "title": "Act More, Decide Less: Skill-Guided Adaptive Action Chunking for Long-Horizon LLM Agents",
+    "published": "2026-09-02",
+    "authors": [
+      "Yanting Yang",
+      "Can Jin",
+      "Jinman Zhao",
+      "Jiahao Wu",
+      "Yang Zhou"
+    ],
+    "abstract": "Large language model (LLM) agents for long-horizon interactive tasks typically follow a ReAct-style protocol, issuing one primitive action per LLM round. While this enables frequent replanning, it is inefficient for long-horizon tasks where many rounds are spent on routine action sequences. A natural alternative is to let the agent emit variable-length action chunks. However, naively training such policies with standard reinforcement learning fails: the agent either collapses to single-action behavior or over-commits to excessively long sequences. Both failures share a common root cause: the i"
+  },
+  {
+    "arxiv_id": "2603.22386v1",
+    "title": "From Static Templates to Dynamic Runtime Graphs: A Survey of Workflow Optimization for LLM Agents",
+    "published": "2026-03-23",
+    "authors": [
+      "Ling Yue",
+      "Kushal Raj Bhandari",
+      "Ching-Yun Ko",
+      "Dhaval Patel",
+      "Shuxin Lin"
+    ],
+    "abstract": "Large language model (LLM)-based systems are becoming increasingly popular for solving tasks by constructing executable workflows that interleave LLM calls, information retrieval, tool use, code execution, memory updates, and verification. This survey reviews recent methods for designing and optimizing such workflows, which we treat as agentic computation graphs (ACGs). We organize the literature based on when workflow structure is determined, where structure refers to which components or agents are present, how they depend on each other, and how information flows between them. This lens disti"
+  },
+  {
+    "arxiv_id": "2606.01993v1",
+    "title": "MMG2Skill: Can Agents Distill In-the-Wild Guides into Self-Evolving Skills?",
+    "published": "2026-06-01",
+    "authors": [
+      "Xinyu Che",
+      "Junqi Xiong",
+      "Yunfei Ge",
+      "Xinping Lei",
+      "Shihao Li"
+    ],
+    "abstract": "Abundant procedural knowledge on the Web holds great potential for helping agents solve long-horizon tasks. However, such knowledge is often multimodal, heterogeneous, noisy, and implicitly assumes human executors, making it difficult to use directly as the skills required by agents. To bridge the gap between human-oriented guides and agent-executable skills, we formalize this problem as guide-to-skill learning: converting in-the-wild guides into executable skills and continuously improving them from trajectories observable to the agent. To evaluate the capability of existing agents on this ta"
+  },
+  {
+    "arxiv_id": "2608.24747v1",
+    "title": "SkillForge: Evolving Verifiable Skills for Reinforcement Learning Agents",
+    "published": "2026-08-25",
+    "authors": [
+      "Shidong Yang",
+      "Ziyu Ma",
+      "Tongwen Huang",
+      "Xucong Wang",
+      "Renda Li"
+    ],
+    "abstract": "Large language model (LLM) agents are trained with reinforcement learning (RL) for complex decision-making tasks. However, most RL-trained agents remain episodic and cannot accumulate reusable knowledge across episodes. Recent skill-based approaches, such as SkillRL, attempt to address this issue by extracting skills from raw trajectories, but treat the skill bank as an append-only repository without verifying whether stored skills remain effective. In this paper, we propose SkillForge, a framework for continuous skill evolution that enables skills to be verified and refined through environmen"
+  },
+  {
+    "arxiv_id": "2611.31794v1",
+    "title": "AGL-SKILL: Coding Harnesses as Agentic Optimizers",
+    "published": "2026-11-24",
+    "authors": [
+      "Ryan Tsui",
+      "Yuge Zhang",
+      "Yuqing Yang"
+    ],
+    "abstract": "Frontier models are increasingly used through harnesses as agents, with growing autonomy to do useful work. Agent performance can often be enhanced by the use of skills: reusable workflows, code, and prompts that provide task-related information or guide the behaviour of the model. Skills, being textual in nature, present themselves as another editable surface to be optimized; current methods have improved on handcrafting and one-shot generation by treating skill development as an iterative process, using score-driven search to tweak and improve performance. In this paper, we demonstrate the e"
+  },
+  {
+    "arxiv_id": "2311.15209v3",
+    "title": "See and Think: Embodied Agent in Virtual Environment",
+    "published": "2023-11-26",
+    "authors": [
+      "Zhonghan Zhao",
+      "Wenhao Chai",
+      "Xuan Wang",
+      "Li Boyi",
+      "Shengyu Hao"
+    ],
+    "abstract": "Large language models (LLMs) have achieved impressive pro-gress on several open-world tasks. Recently, using LLMs to build embodied agents has been a hotspot. This paper proposes STEVE, a comprehensive and visionary embodied agent in the Minecraft virtual environment. STEVE comprises three key components: vision perception, language instruction, and code action. Vision perception involves interpreting visual information in the environment, which is then integrated into the LLMs component with agent state and task instruction. Language instruction is responsible for iterative reasoning and deco"
+  },
+  {
+    "arxiv_id": "2504.06821v2",
+    "title": "Inducing Programmatic Skills for Agentic Tasks",
+    "published": "2025-04-09",
+    "authors": [
+      "Zora Zhiruo Wang",
+      "Apurva Gandhi",
+      "Graham Neubig",
+      "Daniel Fried"
+    ],
+    "abstract": "To succeed in common digital tasks such as web navigation, agents must carry out a variety of specialized tasks such as searching for products or planning a travel route. To tackle these tasks, agents can bootstrap themselves by learning task-specific skills online through interaction with the web environment. In this work, we demonstrate that programs are an effective representation for skills. We propose agent skill induction (ASI), which allows agents to adapt themselves by inducing, verifying, and utilizing program-based skills on the fly. We start with an evaluation on the WebArena agent "
+  },
+  {
+    "arxiv_id": "2611.14492v1",
+    "title": "ReTrace: Distilling Tool-Using Agents into Planner-Free Workflows",
+    "published": "2026-11-10",
+    "authors": [
+      "Kaiyuan Hou",
+      "Yang Ping Kuo",
+      "Indranil Bhattacharya",
+      "Rohith Nama",
+      "Arushi Gupta"
+    ],
+    "abstract": "Business process automation runs the same Standard Operating Procedure (SOP) again and again on new inputs. Large Language Model (LLM) agents can follow an SOP written in natural language, but they call an LLM to choose every step of every run, which adds latency and cost at scale. We present ReTrace, which turns an SOP and a few logged agent runs into a reusable workflow in which code, not an LLM, selects the next step. The agent's reasoning, the explanation it writes with each tool call, often states why it took an action; the tool calls alone do not. ReTrace extracts the condition behind ea"
+  },
+  {
+    "arxiv_id": "2605.14771v1",
+    "title": "MediaClaw: Multimodal Intelligent-Agent Platform Technical Report",
+    "published": "2026-05-14",
+    "authors": [
+      "Shaoan Zhao",
+      "Huanlin Gao",
+      "Qiang Hui",
+      "Ting Lu",
+      "Xueqiang Guo"
+    ],
+    "abstract": "MediaClaw is a multimodal agent platform built on the OpenClaw ecosystem. Its core design follows a three-layer architecture of unified abstraction, pluginized extension, and workflow orchestration. The system is intended to address practical deployment pain points in AIGC adoption, including fragmented capabilities, heterogeneous interfaces, disconnected production processes, and limited reuse of high-quality production workflows. \\system{} abstracts full-category AIGC capabilities into a unified invocation model, uses plugins to support hot-pluggable capability expansion, and uses task-orien"
+  },
+  {
+    "arxiv_id": "2608.11588v1",
+    "title": "CoAdapt-GUI: Joint Workflow Context and Policy Adaptation for Unseen GUI Applications",
+    "published": "2026-08-12",
+    "authors": [
+      "Linqiang Guo",
+      "Li Gu",
+      "Zihuan Jiang",
+      "Zhixiang Chi",
+      "Siobhan Reid"
+    ],
+    "abstract": "Mobile GUI agents remain brittle when deployed to applications absent from source training. We study novel-app generalization under a limited target interaction budget and without target demonstrations. We introduce CoAdapt-GUI, a test-time adaptation (TTA) framework that jointly adapts structured workflow context and policy from the agent's own target-app rollouts and rewards. The workflow context retains transferable procedures, failure modes, and verification rules while excluding app-bound source details. This separation allows reusable workflow knowledge to guide adaptation without transf"
+  },
+  {
+    "arxiv_id": "2608.20274v2",
+    "title": "Break It Down, Pass It On: Cross-Task Skill Transfer in LLM Agents",
+    "published": "2026-08-20",
+    "authors": [
+      "Yiyang Feng",
+      "Biddut Sarker Bijoy",
+      "Niranjan Balasubramanian",
+      "Jiawei Zhou"
+    ],
+    "abstract": "Large language model (LLM) agents can induce skills from completed tasks and reuse them later to grow more capable with experience. In practice, induced skills may transfer unreliably and can even harm the agent that retrieves them. When agent-induced skills transfer reliably across tasks remains an open question. We conduct a comprehensive and controlled study of how the way skills are induced shapes their transfer across tasks. Specifically, we compare task-level with subtask-level skill induction and text with code skill formats, the two axes along which existing methods differ. Task-level "
+  },
+  {
+    "arxiv_id": "2604.03964v1",
+    "title": "SKILLFOUNDRY: Building Self-Evolving Agent Skill Libraries from Heterogeneous Scientific Resources",
+    "published": "2026-04-05",
+    "authors": [
+      "Shuaike Shen",
+      "Wenduo Cheng",
+      "Mingqian Ma",
+      "Alistair Turcan",
+      "Martin Jinye Zhang"
+    ],
+    "abstract": "Modern scientific ecosystems are rich in procedural knowledge across repositories, APIs, scripts, notebooks, documentation, databases, and papers, yet much of this knowledge remains fragmented across heterogeneous artifacts that agents cannot readily operationalize. This gap between abundant scientific know-how and usable agent capabilities is a key bottleneck for building effective scientific agents. We present SkillFoundry, a self-evolving framework that converts such resources into validated agent skills, reusable packages that encode task scope, inputs and outputs, execution steps, environ"
+  },
+  {
+    "arxiv_id": "2611.08865v2",
+    "title": "Rethinking Agent Trajectory Compression: A Workflow-Aware Perspective",
+    "published": "2026-11-06",
+    "authors": [
+      "Qijia Zhuang",
+      "Rui Liu",
+      "Wenqi Hu",
+      "Yuxiang Ren"
+    ],
+    "abstract": "As long-horizon agents increasingly rely on multi-step tool interactions to accomplish complex tasks, their execution trajectories continuously accumulate structured outputs and intermediate artifacts, leading to growing context overhead. Existing compression methods primarily rely on text importance or fixed truncation rules, often overlooking cross-step dependencies within workflows and potentially discarding critical information required for subsequent task execution. To address this challenge, we propose WAAC, a workflow-aware framework for agent trajectory compression. WAAC structurally m"
+  },
+  {
+    "arxiv_id": "2608.02356v2",
+    "title": "SkillTrace: Traversing a Query-Skill Graph for Composable LLM Agents",
+    "published": "2026-08-03",
+    "authors": [
+      "Yue Yao",
+      "Shengyuan Wang",
+      "Xin Chen",
+      "Minke Zhang",
+      "Jia He"
+    ],
+    "abstract": "Large language model agents increasingly solve complex tasks by composing reusable skills from a library. To address this, the key challenge is not merely to retrieve individually relevant skills, but to identify a complete and executable skill composition. In this paper, we argue that this problem can be solved in a graph with three levels: compositional relations among skill queries, similarity between queries and candidates in the skill library, and the dependencies among the selected candidates. We introduce SkillTrace, which organizes the user query into a semantic hierarchy, matches skil"
+  },
+  {
+    "arxiv_id": "2608.16502v1",
+    "title": "When Tool-Backed Skill Retrieval Fails: Source-Style Collapse in Executable Capability Retrieval",
+    "published": "2026-08-17",
+    "authors": [
+      "Yiqi Liu",
+      "Joseph James",
+      "Yang Wang",
+      "Chenghao Xiao",
+      "Chenghua Lin"
+    ],
+    "abstract": "Large-scale agents increasingly rely on retrieval to access external capabilities. We study this retrieval gate in structured tools and APIs, a measurable class of tool-backed executable skills that must be surfaced before an agent can plan, incorporate, or act. In this setting the retrieval layer can silently fail even when the capability corpus is fixed: on ToolRet, a retriever fine-tuned on one source-specific slice collapses on another source-specific slice of the same benchmark, with FT-1100 despite its higher lexical overlap with the gold tools. We call this failure mode source-style col"
+  },
+  {
+    "arxiv_id": "2607.25637v2",
+    "title": "F(AI)2R: Who Did What, and Who Checked? Verifiable AI Provenance as an Executable Skill",
+    "published": "2026-07-28",
+    "authors": [
+      "Florian Krebs"
+    ],
+    "abstract": "F(AI)2R is FAIR research with AI in the loop, twice: an AI-assisted authoring pass and a machine-readable audit pass over every artefact. AI systems now draft, refactor, and verify research artefacts, yet their contributions are rarely recorded in a form a later human or machine can audit. Building on the original F(AI)2R experiment, we generalize its provenance model beyond scholarly writing into aiprov, a PROV-O extension covering any AI-in-the-loop artefact, and we package the method as an executable skill that an AI agent operates itself: setup asks the human operator for their ORCID ID, r"
+  },
+  {
+    "arxiv_id": "2607.23942v1",
+    "title": "From Cognitive Architectures to Language Agents: A Mechanism-Level Review of Lineage, Convergence, and Migration Gaps",
+    "published": "2026-07-27",
+    "authors": [
+      "Haodi Fan",
+      "Zucong Lan"
+    ],
+    "abstract": "Memory, planning, reflection, and tool use are often compared as feature labels, obscuring the control semantics that determine how an agent actually runs. This review connects ten historical cognitive architectures, eight language-agent runtime families, and forty-two mechanism-focused modern systems. We reconstruct each mechanism through state, control, transition, persistence, failure, learning, and resource governance, then code evidence relation (E1-E4) separately from migration depth (D0-D4). The resulting landscape is uneven. Modern agents have operationalized substantial parts of adapt"
+  },
+  {
+    "arxiv_id": "2605.10907v3",
+    "title": "Engineering Robustness into Personal Agents with the AI Workflow Store",
+    "published": "2026-05-11",
+    "authors": [
+      "Roxana Geambasu",
+      "Mariana Raykova",
+      "Pierre Tholoniat",
+      "Trishita Tiwari",
+      "Lillian Tsai"
+    ],
+    "abstract": "The dominant paradigm for AI agents is an \"on-the-fly\" loop in which agents synthesize plans and execute actions within seconds or minutes in response to user prompts. We argue that this paradigm short-circuits disciplined software engineering (SE) processes -- iterative design, rigorous testing, adversarial evaluation, staged deployment, and more -- that have delivered the (relatively) reliable and secure systems we use today. By focusing on rapid, real-time synthesis, are AI agents effectively delivering users improvised prototypes rather than systems fit for high-stakes scenarios in which u"
+  },
+  {
+    "arxiv_id": "2611.10542v1",
+    "title": "When Experience Becomes a Backdoor: Poisoning Self-Evolving LLM Agents via Failure-Aware Task Optimization",
+    "published": "2026-11-07",
+    "authors": [
+      "Minhua Lin",
+      "Zongyu Wu",
+      "Hanqing Lu",
+      "Xianfeng Tang",
+      "Xiang Zhang"
+    ],
+    "abstract": "Large language model (LLM) agents increasingly improve themselves through self-evolution, distilling execution experience into persistent, reusable skills. However, this persistence creates a new attack surface: malicious rules implanted into skills can compromise subsequent agent behavior. Existing skill backdoor attacks typically assume direct manipulation of the victim's skills, which is impractical when skills are constructed internally by a trusted evolver. In this paper, we study a novel problem of task-level backdoor attacks, where the attacker can only inject poisoned evolution tasks, "
+  }
+]

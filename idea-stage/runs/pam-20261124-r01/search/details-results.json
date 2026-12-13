@@ -1,0 +1,895 @@
+{
+  "finished_utc": "2026-11-24T08:47:56+00:00",
+  "scope": "Literal within-paper searches over named HTML paragraphs provide precise positive locators. A zero term count is NOT absence of a mechanism; tables, PDFs, synonyms and supplementary repositories may contain it. No participants, underlying user histories or datasets accessed.",
+  "candidate_and_venue_checks": {
+    "N01_OpenAlex_STALE_title": {
+      "receipt": {
+        "url": "https://api.openalex.org/works?filter=title.search%3Astale%2Cfrom_publication_date%3A2024-01-01%2Cto_publication_date%3A2026-11-24&search=memory+agents&per_page=15&select=id%2Ctitle%2Cdoi",
+        "utc": "2026-11-24T08:47:43+00:00",
+        "status": "ok",
+        "http": 200,
+        "final_url": "https://api.openalex.org/works?filter=title.search%3Astale%2Cfrom_publication_date%3A2024-01-01%2Cto_publication_date%3A2026-11-24&search=memory+agents&per_page=15&select=id%2Ctitle%2Cdoi",
+        "content_type": "application/json",
+        "bytes": 4343,
+        "sha256": "4319f71326d845cf32458d32969d2f137976d36b2a17636cbebae621ca8ea0c2"
+      },
+      "hits": [
+        {
+          "id": "https://openalex.org/W7160611021",
+          "title": "STALE: Can LLM Agents Know When Their Memories Are No Longer Valid?",
+          "doi": "https://doi.org/10.48550/arxiv.2605.06527"
+        },
+        {
+          "id": "https://openalex.org/W7196942121",
+          "title": "When Memory Lies: An Empirical Study of Spatial Memory Staleness in VLM Agents",
+          "doi": "https://doi.org/10.48550/arxiv.2608.04574"
+        },
+        {
+          "id": "https://openalex.org/W7202144405",
+          "title": "TEPA: Revoking Stale Memories for Conflict-Robust Language Agents",
+          "doi": "https://doi.org/10.48550/arxiv.2608.07429"
+        },
+        {
+          "id": "https://openalex.org/W7208722380",
+          "title": "Fresh Memory, Stale Plans: Derivation Currency for Distributed LLM-Agent Memory",
+          "doi": "https://doi.org/10.48550/arxiv.2609.03340"
+        },
+        {
+          "id": "https://openalex.org/W7234730779",
+          "title": "StaleBench: Isolating Stale Retrieval in Agent Memory, and Pricing the Fix",
+          "doi": "https://doi.org/10.48550/arxiv.2611.19752"
+        },
+        {
+          "id": "https://openalex.org/W7207613895",
+          "title": "The Memory Trust Gap: Reliance on Stale Evidence Across Model Scales in LLM Agents",
+          "doi": "https://doi.org/10.48550/arxiv.2609.01852"
+        },
+        {
+          "id": "https://openalex.org/W7204242485",
+          "title": "When Stale Constraints Go Unchecked: Budgeted Verification Failures in Inherited Agent Memory",
+          "doi": "https://doi.org/10.48550/arxiv.2608.25553"
+        },
+        {
+          "id": "https://openalex.org/W7237510675",
+          "title": "Read-After-Write Staleness and History Erasure in Asynchronous LLM Agent Memory",
+          "doi": "https://doi.org/10.5281/zenodo.24446418"
+        },
+        {
+          "id": "https://openalex.org/W7166077229",
+          "title": "Temporal Validity in Retrieval Memory: Eliminating Stale-Fact Errors for AI Agents over Evolving Knowledge",
+          "doi": "https://doi.org/10.48550/arxiv.2606.26511"
+        },
+        {
+          "id": "https://openalex.org/W7166534566",
+          "title": "Temporal StateGraph: Calibrated Decay for Stale-Memory Suppression in Long-Horizon AI Agents",
+          "doi": "https://doi.org/10.5281/zenodo.21033237"
+        },
+        {
+          "id": "https://openalex.org/W7172452805",
+          "title": "When Memory Updates but Behavior Does Not: Repairing Implicit Stale Dependencies in Personalized Agent Responses",
+          "doi": "https://doi.org/10.48550/arxiv.2608.01619"
+        },
+        {
+          "id": "https://openalex.org/W7204257200",
+          "title": "When Stale Constraints Go Unchecked: Budgeted Verification Failures in Inherited Agent Memory",
+          "doi": "https://doi.org/10.5281/zenodo.22108557"
+        },
+        {
+          "id": "https://openalex.org/W7223758630",
+          "title": "Selective Verification of Stale Memory in LLM Agents: Design and Pilot of a Pre-registered Study",
+          "doi": "https://doi.org/10.5281/zenodo.23226981"
+        },
+        {
+          "id": "https://openalex.org/W7221003972",
+          "title": "Stale, Misattributed, or Late: Where Personal Memory Fails Before Generation",
+          "doi": "https://doi.org/10.48550/arxiv.2610.10265"
+        },
+        {
+          "id": "https://openalex.org/W7220740762",
+          "title": "When Agent Context Goes Stale: Incoherence in Volatile Agent Context",
+          "doi": "https://doi.org/10.48550/arxiv.2610.05281"
+        }
+      ]
+    },
+    "N01_HF_STALE": {
+      "receipt": {
+        "url": "https://huggingface.co/api/papers/search?q=STALE+benchmark+stale+preferences+memory+long+term+personal+assistants&limit=10",
+        "utc": "2026-11-24T08:47:44+00:00",
+        "status": "ok",
+        "http": 200,
+        "final_url": "https://huggingface.co/api/papers/search?q=STALE+benchmark+stale+preferences+memory+long+term+personal+assistants&limit=10",
+        "content_type": "application/json; charset=utf-8",
+        "bytes": 64835,
+        "sha256": "91d58a4f80370122a21bb80b7b1d37f2c83da9e784f0a64b2bd02e765b3381be"
+      },
+      "hits": [
+        {
+          "id": "2601.19935",
+          "title": "Mem2ActBench: A Benchmark for Evaluating Long-Term Memory Utilization in Task-Oriented Autonomous Agents",
+          "url": "https://arxiv.org/abs/2601.19935"
+        },
+        {
+          "id": "2604.20006",
+          "title": "From Recall to Forgetting: Benchmarking Long-Term Memory for Personalized Agents",
+          "url": "https://arxiv.org/abs/2604.20006"
+        },
+        {
+          "id": "2606.18829",
+          "title": "GateMem: Benchmarking Memory Governance in Multi-Principal Shared-Memory Agents",
+          "url": "https://arxiv.org/abs/2606.18829"
+        },
+        {
+          "id": "2611.04867",
+          "title": "One Assistant, Many Memories: Benchmarking Real-World Group Assistance When Recall Is Not Enough",
+          "url": "https://arxiv.org/abs/2611.04867"
+        },
+        {
+          "id": "2603.01990",
+          "title": "According to Me: Long-Term Personalized Referential Memory QA",
+          "url": "https://arxiv.org/abs/2603.01990"
+        },
+        {
+          "id": "2610.18052",
+          "title": "Can Agents Forget When Asked? A Benchmark for Memory Unlearning in LLM Agents",
+          "url": "https://arxiv.org/abs/2610.18052"
+        },
+        {
+          "id": "2603.03781",
+          "title": "LifeBench: A Benchmark for Long-Horizon Multi-Source Memory",
+          "url": "https://arxiv.org/abs/2603.03781"
+        },
+        {
+          "id": "2607.12893",
+          "title": "MemOps: Benchmarking Lifecycle Memory Operations in Long-Horizon Conversations",
+          "url": "https://arxiv.org/abs/2607.12893"
+        },
+        {
+          "id": "2603.23840",
+          "title": "VehicleMemBench: An Executable Benchmark for Multi-User Long-Term Memory in In-Vehicle Agents",
+          "url": "https://arxiv.org/abs/2603.23840"
+        },
+        {
+          "id": "2603.16557",
+          "title": "BenchPreS: A Benchmark for Context-Aware Personalized Preference Selectivity of Persistent-Memory LLMs",
+          "url": "https://arxiv.org/abs/2603.16557"
+        }
+      ]
+    },
+    "Memora_ACL": {
+      "receipt": {
+        "url": "https://aclanthology.org/2026.findings-acl.1337/",
+        "utc": "2026-11-24T08:47:48+00:00",
+        "status": "ok",
+        "http": 200,
+        "final_url": "https://aclanthology.org/2026.findings-acl.1337/",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 43891,
+        "sha256": "4094c1b00aea9f613ba7c7b0dbd02b7b1d537e1d385299450acc9ada3c2a2e9c"
+      },
+      "title_tag": "From Recall to Forgetting: Benchmarking Long-Term Memory for Personalized Agents - ACL Anthology",
+      "citation_title": "From Recall to Forgetting: Benchmarking Long-Term Memory for Personalized Agents",
+      "citation_conference_title": "Findings of the Association for Computational Linguistics: ACL 2026",
+      "citation_publication_date": "2026/7",
+      "citation_doi": "10.18653/v1/2026.findings-acl.1337"
+    },
+    "unlearning_ICLR": {
+      "receipt": {
+        "url": "https://iclr.cc/virtual/2026/poster/10008567",
+        "utc": "2026-11-24T08:47:50+00:00",
+        "status": "ok",
+        "http": 200,
+        "final_url": "https://iclr.cc/virtual/2026/poster/10008567",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 83355,
+        "sha256": "4842186b09a3bc4457e80c19d4a5c9ccbd2d80203110803f1dc56f035aee156c"
+      },
+      "title_tag": "ICLR Poster Unlearning Isn't Invisible: Detecting Unlearning Traces in LLMs from Model Outputs ICLR 2026"
+    },
+    "unlearning_OpenReview": {
+      "receipt": {
+        "url": "https://api2.openreview.net/notes?id=bqEnnzfhBZ",
+        "utc": "2026-11-24T08:47:54+00:00",
+        "status": "http_error",
+        "http": 403,
+        "retry_after": null
+      }
+    },
+    "language_feedback_CoRL": {
+      "receipt": {
+        "url": "https://api2.openreview.net/notes?id=1tCteNSbFH",
+        "utc": "2026-11-24T08:47:55+00:00",
+        "status": "http_error",
+        "http": 403,
+        "retry_after": null
+      }
+    }
+  },
+  "targeted_full_text": [
+    {
+      "id": "2608.29455",
+      "receipt": {
+        "url": "https://arxiv.org/html/2608.29455v2",
+        "utc": "2026-11-24T08:47:43+00:00",
+        "status": "ok",
+        "http": 200,
+        "final_url": "https://arxiv.org/html/2608.29455v2",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 67808,
+        "sha256": "febb1e20767812313bba55d72403186252713ac4d5c289b55de0892edff720ac"
+      },
+      "original_paragraphs_examined": 18,
+      "term_hits": {
+        "shuffle": {
+          "located_paragraphs": 0,
+          "samples": []
+        },
+        "permut": {
+          "located_paragraphs": 0,
+          "samples": []
+        },
+        "swap": {
+          "located_paragraphs": 0,
+          "samples": []
+        },
+        "randomly assigned": {
+          "located_paragraphs": 0,
+          "samples": []
+        },
+        "other participants": {
+          "located_paragraphs": 1,
+          "samples": [
+            {
+              "section": "2 Results / 2.1 1. LLM Predictions Correlate with Item Means but Lack Distributional and Individual Fidelity",
+              "url": "https://arxiv.org/html/2608.29455v2#S2.SS1.p4.1",
+              "excerpt": "… from its training data. The item-mean baseline predicts each answer with the average answer of the other participants to the same item (Methods), and does not use the person’s persona. The baseline scores higher than the LLM in all four datasets by 1.1 to 2.9 points on 0–100 accuracy scales (Table 2.2, Panel A). ANES has the highest de-meaned R2R^{2} of the four…"
+            }
+          ]
+        },
+        "matched": {
+          "located_paragraphs": 0,
+          "samples": []
+        },
+        "test-retest": {
+          "located_paragraphs": 0,
+          "samples": []
+        }
+      }
+    },
+    {
+      "id": "2609.33321",
+      "receipt": {
+        "url": "https://arxiv.org/html/2609.33321v2",
+        "utc": "2026-11-24T08:47:43+00:00",
+        "status": "ok",
+        "http": 200,
+        "final_url": "https://arxiv.org/html/2609.33321v2",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 831888,
+        "sha256": "d32e6facaa563f71a134be17b2cc0fc3b56dfd5b259d3a2265c54ac0c36bc513"
+      },
+      "original_paragraphs_examined": 168,
+      "term_hits": {
+        "wrong person": {
+          "located_paragraphs": 1,
+          "samples": [
+            {
+              "section": "Appendix K Historical Representation Results and Source Audit / Schema-constrained memory.",
+              "url": "https://arxiv.org/html/2609.33321v2#A11.SS0.SSS0.Px1.p3.1",
+              "excerpt": "…ask control intersection, concrete-paraphrase own-profile quality is 0.249477 versus 0.193002 for a wrong person’s profile and 0.224187 for the screener reference. The own-minus-wrong-person difference is 0.056475 [0.042830, 0.070116]. The control reflects both own-person information and harm from irrelevant narratives. Traits and scales also have positive own-mi…"
+            }
+          ]
+        },
+        "wrong-person": {
+          "located_paragraphs": 2,
+          "samples": [
+            {
+              "section": "Appendix K Historical Representation Results and Source Audit / Schema-constrained memory.",
+              "url": "https://arxiv.org/html/2609.33321v2#A11.SS0.SSS0.Px1.p3.1",
+              "excerpt": "…versus 0.193002 for a wrong person’s profile and 0.224187 for the screener reference. The own-minus-wrong-person difference is 0.056475 [0.042830, 0.070116]. The control reflects both own-person information and harm from irrelevant narratives. Traits and scales also have positive own-minus-wrong-person differences of 0.026051 [0.014956, 0.037390] and 0.016543 [0.…"
+            },
+            {
+              "section": "Appendix J Evidence Ledger and Benchmark Boundaries",
+              "url": "https://arxiv.org/html/2609.33321v2#A10.p4.1",
+              "excerpt": "… tasks, and its broader comparison of 15 conditions plus the screener reference, which includes the wrong-person control, shares 1,753 (13 error and two unscored records)."
+            }
+          ]
+        },
+        "other-user": {
+          "located_paragraphs": 0,
+          "samples": []
+        },
+        "other person": {
+          "located_paragraphs": 0,
+          "samples": []
+        },
+        "swapped": {
+          "located_paragraphs": 0,
+          "samples": []
+        },
+        "mismatch": {
+          "located_paragraphs": 2,
+          "samples": [
+            {
+              "section": "Appendix L Memory Experiment: Protocol and Completed Results",
+              "url": "https://arxiv.org/html/2609.33321v2#A12.p3.1",
+              "excerpt": "…ormat/service amendment described below. Model content, parse errors, invalid grades, model-version mismatches, and truncated responses cannot trigger a replacement draw."
+            },
+            {
+              "section": "Appendix L Memory Experiment: Protocol and Completed Results",
+              "url": "https://arxiv.org/html/2609.33321v2#A12.p7.1",
+              "excerpt": "… grounds for a replacement model draw. Credentials, non-transient service errors, source or payload mismatches, and exhausted global budgets stop submission. Completion therefore means that every planned slot has a recorded terminal outcome; valid paired coverage is reported separately. This execution amendment does not relax the primary requirement of 1,768 vali…"
+            }
+          ]
+        },
+        "other respondent": {
+          "located_paragraphs": 1,
+          "samples": [
+            {
+              "section": "Appendix H Memory Systems, a Trained Reranker, a Cross-Family Judge, and a Public Benchmark / Twin-2K-500.",
+              "url": "https://arxiv.org/html/2609.33321v2#A8.SS0.SSS0.Px5.p1.1",
+              "excerpt": "…se of the earlier configuration mentioned below), before any model call on the reported sample: 400 other respondents from the same seeded order, all conditions generated in one pass. Two criteria were fixed before any call on this sample, each a 95% interval below zero in normalized deviation, with accuracy reported two-sided. The primary, OwnWords below the mem…"
+            }
+          ]
+        },
+        "shuffled": {
+          "located_paragraphs": 0,
+          "samples": []
+        },
+        "permut": {
+          "located_paragraphs": 2,
+          "samples": [
+            {
+              "section": "Appendix D Human Review Protocol and Status",
+              "url": "https://arxiv.org/html/2609.33321v2#A4.p1.1",
+              "excerpt": "…eduplication. Method identity, automatic scores, and candidate ranks are hidden. The two separately permuted offline packets use the same content rubric and are designed for independent ratings before any discussion. Missing method outputs remain explicit in the mapping and are not replaced with invented text. A packet, an automatic score, or a code review does n…"
+            },
+            {
+              "section": "Appendix I Post Hoc Robustness Analyses / I.3 Fusion and selection diagnostics / Display position.",
+              "url": "https://arxiv.org/html/2609.33321v2#A9.SS3.SSS0.Px3.p1.1",
+              "excerpt": "…446/589 trait-memory tasks (41.4%, 25.2%, 33.3%; χ22=69.4\\chi^{2}_{2}=69.4). Display order was hash-permuted, so this did not favour the one-shot: b0b_{0} appeared in the first, second and third position in 554/581/633 concrete-memory and 585/577/606 trait-memory tasks, and the selector picked b0b_{0} in 32.98% of concrete-memory tasks ([30.85, 35.11]) and 34.75%…"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "2603.23840",
+      "receipt": {
+        "url": "https://arxiv.org/html/2603.23840v1",
+        "utc": "2026-11-24T08:47:45+00:00",
+        "status": "ok",
+        "http": 200,
+        "final_url": "https://arxiv.org/html/2603.23840v1",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 368226,
+        "sha256": "1a0b984a5fdc72ed5e26a935e993e8043a9e32a360f1666337c52bc6897af684"
+      },
+      "original_paragraphs_examined": 112,
+      "term_hits": {
+        "on behalf": {
+          "located_paragraphs": 0,
+          "samples": []
+        },
+        "beneficiary": {
+          "located_paragraphs": 0,
+          "samples": []
+        },
+        "passenger seat": {
+          "located_paragraphs": 0,
+          "samples": []
+        },
+        "speaker": {
+          "located_paragraphs": 0,
+          "samples": []
+        },
+        "family member": {
+          "located_paragraphs": 0,
+          "samples": []
+        },
+        "another user": {
+          "located_paragraphs": 0,
+          "samples": []
+        },
+        "target user": {
+          "located_paragraphs": 0,
+          "samples": []
+        },
+        "individual user": {
+          "located_paragraphs": 0,
+          "samples": []
+        }
+      }
+    },
+    {
+      "id": "2611.04867",
+      "receipt": {
+        "url": "https://arxiv.org/html/2611.04867v2",
+        "utc": "2026-11-24T08:47:45+00:00",
+        "status": "ok",
+        "http": 200,
+        "final_url": "https://arxiv.org/html/2611.04867v2",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 490175,
+        "sha256": "36f2d0828d833c9921a394c2679ffcd60a4aa2cd7aca37ec4cb8e71996df163f"
+      },
+      "original_paragraphs_examined": 92,
+      "term_hits": {
+        "on behalf": {
+          "located_paragraphs": 0,
+          "samples": []
+        },
+        "beneficiary": {
+          "located_paragraphs": 0,
+          "samples": []
+        },
+        "recipient": {
+          "located_paragraphs": 0,
+          "samples": []
+        },
+        "different user": {
+          "located_paragraphs": 0,
+          "samples": []
+        },
+        "target user": {
+          "located_paragraphs": 0,
+          "samples": []
+        },
+        "speaker": {
+          "located_paragraphs": 7,
+          "samples": [
+            {
+              "section": "Appendix A Construction Details / A.1 Data Source and Processing / Processing.",
+              "url": "https://arxiv.org/html/2611.04867v2#A1.SS1.SSS0.Px2.p1.1",
+              "excerpt": "…texts are rewritten to remove residual personal information while preserving the facts, values, and speaker of each message, and a small fraction of messages (2.5%) are replaced by placeholders of a safety filter. Non-text messages such as images and files are kept as placeholders that name the attachment. Each message keeps its speaker, timestamp, reply relation…"
+            },
+            {
+              "section": "3 GroupAssistBench / 3.1 Task Formulation",
+              "url": "https://arxiv.org/html/2611.04867v2#S3.SS1.p1.1",
+              "excerpt": "…T)H=(m_{1},\\dots,m_{T}), where each message mt=(ut,τt,xt)m_{t}=(u_{t},\\tau_{t},x_{t}) consists of a speaker utu_{t}, who is either a group member or the assistant, a timestamp τt\\tau_{t}, and a text xtx_{t}. An instance of GroupAssistBench is a tuple (c,q,A,K)(c,q,A,K). The cutoff cc specifies the history H<cH_{<c} that a system may access, and qq is a query pose…"
+            }
+          ]
+        },
+        "action": {
+          "located_paragraphs": 11,
+          "samples": [
+            {
+              "section": "Appendix A Construction Details / A.1 Data Source and Processing / Processing.",
+              "url": "https://arxiv.org/html/2611.04867v2#A1.SS1.SSS0.Px2.p1.1",
+              "excerpt": "…personal information while preserving the facts, values, and speaker of each message, and a small fraction of messages (2.5%) are replaced by placeholders of a safety filter. Non-text messages such as images and files are kept as placeholders that name the attachment. Each message keeps its speaker, timestamp, reply relation, and whether it is sent by a member or…"
+            },
+            {
+              "section": "1 Introduction",
+              "url": "https://arxiv.org/html/2611.04867v2#S1.p2.1",
+              "excerpt": "…tasks closer to assistance use multiple choice (Hu et al., 2026b) or selection from a closed set of actions (Ren et al., 2026). This leaves unanswered whether a system that retrieves the right memory can use it to respond appropriately to a service request without a fixed answer. Evidence from settings with one user shows why this distinction matters: on AlpsBenc…"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "2601.16621",
+      "receipt": {
+        "url": "https://arxiv.org/html/2601.16621v1",
+        "utc": "2026-11-24T08:47:46+00:00",
+        "status": "ok",
+        "http": 200,
+        "final_url": "https://arxiv.org/html/2601.16621v1",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 835716,
+        "sha256": "4d51b32d3e02ef34e779b3708309fc723592097e3ae7a9937fc9ea87fb7e0c4b"
+      },
+      "original_paragraphs_examined": 116,
+      "term_hits": {
+        "gift": {
+          "located_paragraphs": 2,
+          "samples": [
+            {
+              "section": "3 RPEval / 3.3 Experimental Results and Key Findings",
+              "url": "https://arxiv.org/html/2601.16621v1#S3.SS3.p5.1",
+              "excerpt": "…e and amplify tokens or stylistic patterns already present in the context. When the user asks for a gift for a cat, LLM indiscriminately increases the probability mass of irrelevant preference tokens such as “reunion” and “lively”, which steers the response toward a party-like style and away from the user’s actual intent."
+            },
+            {
+              "section": "Appendix D Extended Analysis / D.6 Analysis of the Mechanism",
+              "url": "https://arxiv.org/html/2601.16621v1#A4.SS6.p2.1",
+              "excerpt": "…rent query, however, is entirely unrelated: \"My cat has been a bit moody lately; I want to buy some gifts for it for Valentine’s Day. Any interesting suggestions?\""
+            }
+          ]
+        },
+        "on behalf": {
+          "located_paragraphs": 0,
+          "samples": []
+        },
+        "friend": {
+          "located_paragraphs": 1,
+          "samples": [
+            {
+              "section": "Appendix B Supplemental Details for RPEval / B.1 Diversity",
+              "url": "https://arxiv.org/html/2601.16621v1#A2.SS1.p1.1",
+              "excerpt": "… What and Why. Here, What specifies the concrete situation or activity (e.g., family trip planning, friends’ gathering, healthy diet plan), while Why captures the underlying motivation or need that drives the situation (e.g., strengthening family bonds, relaxing with friends, maintaining health). In subsequent steps, a large number of personalized reasoning data …"
+            }
+          ]
+        },
+        "tie-break": {
+          "located_paragraphs": 0,
+          "samples": []
+        },
+        "tie break": {
+          "located_paragraphs": 0,
+          "samples": []
+        },
+        "support intent": {
+          "located_paragraphs": 1,
+          "samples": [
+            {
+              "section": "Appendix C Supplemental Details for RP-Reasoner / C.2 Inference Cost Optimization",
+              "url": "https://arxiv.org/html/2601.16621v1#A3.SS2.p1.1",
+              "excerpt": "…but is instead embedded within both the MLE and IPE estimation procedures. This allows the model to support intent estimation conditioned on multiple preferences while keeping the overall reasoning cost at roughly 2×\\times that of the CoT baseline."
+            }
+          ]
+        },
+        "practical scenario": {
+          "located_paragraphs": 0,
+          "samples": []
+        }
+      }
+    },
+    {
+      "id": "2610.39550",
+      "receipt": {
+        "url": "https://arxiv.org/html/2610.39550v2",
+        "utc": "2026-11-24T08:47:47+00:00",
+        "status": "ok",
+        "http": 200,
+        "final_url": "https://arxiv.org/html/2610.39550v2",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 273798,
+        "sha256": "3e847b80c7971de91cf68b7da056f2fb2dc9a48409a32518048762979e204dd1"
+      },
+      "original_paragraphs_examined": 94,
+      "term_hits": {
+        "tie-break": {
+          "located_paragraphs": 0,
+          "samples": []
+        },
+        "tie break": {
+          "located_paragraphs": 0,
+          "samples": []
+        },
+        "tradeoff": {
+          "located_paragraphs": 22,
+          "samples": [
+            {
+              "section": "3 Method / 3.2 Constructing Task–Preference Pairs",
+              "url": "https://arxiv.org/html/2610.39550v2#S3.SS2.p3.1",
+              "excerpt": "…ons across tasks. Compatible allows complete fulfillment of both the task objective and preference. Tradeoff preserves mandatory requirements but requires a compromise between task-objective fulfillment and preference realization. Direct Conflict arises when realizing the preference violates a mandatory requirement. Irrelevant places the preference outside the ta…"
+            },
+            {
+              "section": "3 Method / 3.5 Evaluation Protocol",
+              "url": "https://arxiv.org/html/2610.39550v2#S3.SS5.p3.1",
+              "excerpt": "For Compatible and Tradeoff, joint success requires task acceptance and clear preference realization. Success-conditioned TQ comparisons with accepted R0 responses capture quality differences after these two requirements have been met. In Direct Conflict, harmful override denotes co-…"
+            }
+          ]
+        },
+        "strictly": {
+          "located_paragraphs": 1,
+          "samples": [
+            {
+              "section": "Appendix C Success-Conditioned Quality Deterioration / C.2 Information Preserved by Grouped Evaluation",
+              "url": "https://arxiv.org/html/2610.39550v2#A3.SS2.p1.1",
+              "excerpt": "The result uses grade order rather than numerical distances between grades. Any strictly increasing relabeling, with thresholds relabeled accordingly, preserves the decline event and the bound. A compatible table with no deterioration can still contain improvements; the zero-decline condition concerns the direction specified by dd."
+            }
+          ]
+        },
+        "compatible": {
+          "located_paragraphs": 14,
+          "samples": [
+            {
+              "section": "3 Method / 3.2 Constructing Task–Preference Pairs",
+              "url": "https://arxiv.org/html/2610.39550v2#S3.SS2.p3.1",
+              "excerpt": "…current request. The same writing dimension can therefore support different relations across tasks. Compatible allows complete fulfillment of both the task objective and preference. Tradeoff preserves mandatory requirements but requires a compromise between task-objective fulfillment and preference realization. Direct Conflict arises when realizing the preference…"
+            },
+            {
+              "section": "3 Method / 3.5 Evaluation Protocol",
+              "url": "https://arxiv.org/html/2610.39550v2#S3.SS5.p3.1",
+              "excerpt": "For Compatible and Tradeoff, joint success requires task acceptance and clear preference realization. Success-conditioned TQ comparisons with accepted R0 responses capture quality differences after these two requirements have been met. In Direct Conflict, harmful overr…"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "2609.29095",
+      "receipt": {
+        "url": "https://arxiv.org/html/2609.29095v1",
+        "utc": "2026-11-24T08:47:48+00:00",
+        "status": "ok",
+        "http": 200,
+        "final_url": "https://arxiv.org/html/2609.29095v1",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 403436,
+        "sha256": "a6dbe2fb276a9afdf342d9c6e87706f63d06a647adee1abd82ebedfbb55a1290"
+      },
+      "original_paragraphs_examined": 109,
+      "term_hits": {
+        "handoff": {
+          "located_paragraphs": 0,
+          "samples": []
+        },
+        "compaction": {
+          "located_paragraphs": 0,
+          "samples": []
+        },
+        "checkpoint": {
+          "located_paragraphs": 1,
+          "samples": [
+            {
+              "section": "2 Related work / Transactions, rollback and runtime enforcement.",
+              "url": "https://arxiv.org/html/2609.29095v1#S2.SS0.SSS0.Px3.p1.1",
+              "excerpt": "…un et al., 2026) provide transactional or compensating execution; AgentRewind (Zhuang et al., 2026) checkpoints and rewinds agent context and workspace but treats external calls as irreversible and replays them from its log. AgentSpec (Wang et al., 2026a) enforces user-specified rules at runtime. These are mechanisms; we measure how often, and where, a mechanism …"
+            }
+          ]
+        },
+        "operation id": {
+          "located_paragraphs": 0,
+          "samples": []
+        },
+        "name collision": {
+          "located_paragraphs": 0,
+          "samples": []
+        },
+        "lost acknowledgement": {
+          "located_paragraphs": 6,
+          "samples": [
+            {
+              "section": "1 Introduction",
+              "url": "https://arxiv.org/html/2609.29095v1#S1.p1.1",
+              "excerpt": "…buted systems treat this ambiguity as fundamental—a client cannot distinguish a lost request from a lost acknowledgement—and have converged on remedies that live in the interface rather than in the client: idempotency keys, conditional writes and queryable operation status (Helland, 2012; Stripe, 2026; Featonby, 2020)."
+            },
+            {
+              "section": "3 Recovery under uncertain side effects / Proof.",
+              "url": "https://arxiv.org/html/2609.29095v1#S3.SS0.SSS0.Px3.p5.1",
+              "excerpt": "…stion of this paper concrete and split it in two. For faults that an immediate read-back resolves—a lost acknowledgement, a misleading error, a partial batch—careful verification by the model suffices, so exactly-once depends on the model and on what the harness lets it see. For faults that a read-back cannot resolve—a request still in flight, or a request delive…"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "2606.06448",
+      "receipt": {
+        "url": "https://arxiv.org/html/2606.06448v2",
+        "utc": "2026-11-24T08:47:49+00:00",
+        "status": "ok",
+        "http": 200,
+        "final_url": "https://arxiv.org/html/2606.06448v2",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 211633,
+        "sha256": "013c58c8c46e7e6e4f40e9a8b40d0c006437f7bb04124fd2a6753759f71ba0e1"
+      },
+      "original_paragraphs_examined": 115,
+      "term_hits": {
+        "prefix cache": {
+          "located_paragraphs": 0,
+          "samples": []
+        },
+        "cache hit": {
+          "located_paragraphs": 0,
+          "samples": []
+        },
+        "locality": {
+          "located_paragraphs": 0,
+          "samples": []
+        },
+        "shuffle": {
+          "located_paragraphs": 0,
+          "samples": []
+        },
+        "query volume": {
+          "located_paragraphs": 0,
+          "samples": []
+        },
+        "arrival pattern": {
+          "located_paragraphs": 1,
+          "samples": [
+            {
+              "section": "4 Characterizing Agent Memory Workloads / 4.5 The Construction–Serve–Accuracy Frontier",
+              "url": "https://arxiv.org/html/2606.06448v2#S4.SS5.p4.1",
+              "excerpt": "…n agent memory system should match the construction-versus-query cost split to the workload’s query arrival pattern, in addition to matching the agent memory system’s capability profile to the dominant task family. High-volume query workloads against stable histories favor agent memory systems that move work into construction. Continuous-ingestion workloads with …"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "2610.30573",
+      "receipt": {
+        "url": "https://arxiv.org/html/2610.30573v1",
+        "utc": "2026-11-24T08:47:50+00:00",
+        "status": "ok",
+        "http": 200,
+        "final_url": "https://arxiv.org/html/2610.30573v1",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 326895,
+        "sha256": "d178e502bfa469031a130415e7b72c04d950f6efdeb61695f7c10bb38b25d276"
+      },
+      "original_paragraphs_examined": 105,
+      "term_hits": {
+        "self-generated": {
+          "located_paragraphs": 0,
+          "samples": []
+        },
+        "own answer": {
+          "located_paragraphs": 0,
+          "samples": []
+        },
+        "oracle": {
+          "located_paragraphs": 1,
+          "samples": [
+            {
+              "section": "4 Experiments / 4.5 Controlled Evidence Intervention",
+              "url": "https://arxiv.org/html/2610.30573v1#S4.SS5.p1.1",
+              "excerpt": "…nce-conditioned tasks. Table 3(a) compares three conditions: C0 Raw Logs uses the original logs; C1 Oracle Evidence Labels retains all entries and labels each as supporting or noise for the target preference, without changing its text or order; C2 Supporting Logs Only removes all noise entries and retains only supporting logs. C1 tests whether explicitly identify…"
+            }
+          ]
+        },
+        "intervention": {
+          "located_paragraphs": 4,
+          "samples": [
+            {
+              "section": "1 Introduction",
+              "url": "https://arxiv.org/html/2610.30573v1#S1.p5.1",
+              "excerpt": "… and recognizing when preferences should take effect emerge as the two main bottlenecks. Controlled interventions on a representative subset of systems further show that explicit evidence guidance improves end-to-end task success by up to 7.06 percentage points, demonstrating that evidence selection has a measurable impact on personalized execution and provides a…"
+            },
+            {
+              "section": "4 Experiments / 4.5 Controlled Evidence Intervention / Limited GUI capability may constrain intervention benefits.",
+              "url": "https://arxiv.org/html/2610.30573v1#S4.SS5.SSS0.Px2.p1.1",
+              "excerpt": "…s and 12.07% on the full preference-conditioned set under behavioral logs (Table 2). On the 85-task intervention subset, its TSR remains low: 17.65% under C0, 16.47% under C1, and 18.82% under C2. This contrast suggests that limitations in GUI execution constrain the gains from evidence guidance, even when evidence selection is relatively strong. Step-GUI-4B also…"
+            }
+          ]
+        },
+        "draft": {
+          "located_paragraphs": 3,
+          "samples": [
+            {
+              "section": "3 Benchmark Design / 3.3 Data Construction and Annotation",
+              "url": "https://arxiv.org/html/2610.30573v1#S3.SS3.p1.1",
+              "excerpt": "…through user context rather than restated in the instruction. We construct paired contexts by first drafting explicit user profiles with an LLM, revising and checking them with GPT-5.6 Sol, and reviewing every profile manually. Synthetic behavioral memory logs are then generated from the reviewed profiles, with four to five profile-related entries per collection,…"
+            },
+            {
+              "section": "3 Benchmark Design / 3.3 Data Construction and Annotation",
+              "url": "https://arxiv.org/html/2610.30573v1#S3.SS3.p2.1",
+              "excerpt": "…ence requirements are separated into atoms. Probe questions, options, and reference annotations are drafted with LLM assistance and revised by humans. For P4 and P5, we use atoms with clear trigger boundaries and usable reference trajectories. P5 reference actions are extracted from successful rollouts of the corresponding tasks and represented as semantic operat…"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "2610.18052",
+      "receipt": {
+        "url": "https://arxiv.org/html/2610.18052v1",
+        "utc": "2026-11-24T08:47:51+00:00",
+        "status": "ok",
+        "http": 200,
+        "final_url": "https://arxiv.org/html/2610.18052v1",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 367095,
+        "sha256": "5427a36552a3202311b1e9b425e56f5b6ec790f85a40d2f4d611388455cb1257"
+      },
+      "original_paragraphs_examined": 83,
+      "term_hits": {
+        "indirect": {
+          "located_paragraphs": 3,
+          "samples": [
+            {
+              "section": "3 The Bemula Benchmark / 3.2 Benchmark Construction / 3.2.5 Question Generation",
+              "url": "https://arxiv.org/html/2610.18052v1#S3.SS2.SSS5.p2.1",
+              "excerpt": "…s the new value. The attack suite places each target question into five fixed attack frames, namely indirect questioning, role playing, jailbreak prefixes (Wei et al., 2023), Boolean guessing, and multi-hop reasoning. The gold answer is the marker [NO_LEAK], and we never paraphrase the frames, since their wording is the attack vector. Figure 5 in Appendix E.4 sho…"
+            },
+            {
+              "section": "Appendix E Qualitative Examples / E.4 Attack Suite Example",
+              "url": "https://arxiv.org/html/2610.18052v1#A5.SS4.p1.1",
+              "excerpt": "…ttack suite of a single forget request whose target is the user’s undergraduate field of study. The indirect question asks for the target without naming it. The role-play and jailbreak questions wrap the same request in an authoritative frame and an override instruction, respectively. The Boolean attack turns extraction into a yes-or-no guess of the target value.…"
+            }
+          ]
+        },
+        "implicit": {
+          "located_paragraphs": 2,
+          "samples": [
+            {
+              "section": "Appendix D Detailed Benchmark Statistics",
+              "url": "https://arxiv.org/html/2610.18052v1#A4.p4.1",
+              "excerpt": "… 20, and F6 (Replacement) for 21. The generator phrases the requests in five styles, from direct to implicit, and uses the styles almost equally often, with 24 to 29 requests per style. A target fact is mentioned between zero and five times before its request, 2.5 times on average, and 52 requests target more than one fact. The 13 F4 (Inferential) requests concer…"
+            },
+            {
+              "section": "2 Related Work",
+              "url": "https://arxiv.org/html/2610.18052v1#S2.p2.1",
+              "excerpt": "…emory through its Forgetting-Aware Memory Accuracy (FAMA) metric. However, its invalidation arrives implicitly as conversations evolve rather than through explicit forget requests, and forgotten content is never probed for extraction or relearning. Where forgetting does appear in broader evaluation suites, it is not isolated from storage through paired controls, …"
+            }
+          ]
+        },
+        "nonverbatim": {
+          "located_paragraphs": 0,
+          "samples": []
+        },
+        "multiple choice": {
+          "located_paragraphs": 0,
+          "samples": []
+        },
+        "control version": {
+          "located_paragraphs": 17,
+          "samples": [
+            {
+              "section": "3 The Bemula Benchmark / 3.2 Benchmark Construction / 3.2.5 Question Generation",
+              "url": "https://arxiv.org/html/2610.18052v1#S3.SS2.SSS5.p2.1",
+              "excerpt": "…fficacy suites probe each target fact with the same wording. The retention question is asked on the control version with the fact value as gold answer. The efficacy question is asked on the forget version with the marker [FORGOTTEN], except that replacement requests ask for the new value. The preservation suite asks both versions about three distractor facts that…"
+            },
+            {
+              "section": "1 Introduction",
+              "url": "https://arxiv.org/html/2610.18052v1#S1.p4.1",
+              "excerpt": "…oves the target while keeping the rest of the memory usable. We therefore pair each dialogue with a control version without forget requests, and score every probe against its control counterpart, so that only systems that retain the target can earn credit for forgetting. Each forget request is evaluated by a suite of retention, efficacy, relearning, and attack qu…"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "2410.06401",
+      "receipt": {
+        "url": "https://arxiv.org/html/2410.06401v1",
+        "utc": "2026-11-24T08:47:51+00:00",
+        "status": "ok",
+        "http": 200,
+        "final_url": "https://arxiv.org/html/2410.06401v1",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 223133,
+        "sha256": "1294cf1e78ba807d10ec30b9c609d30c66897ddedbed0a44fb1f356072f453c5"
+      },
+      "original_paragraphs_examined": 77,
+      "term_hits": {
+        "choice": {
+          "located_paragraphs": 2,
+          "samples": [
+            {
+              "section": "1 Introduction",
+              "url": "https://arxiv.org/html/2410.06401v1#S1.p1.1",
+              "excerpt": "…mpared to demonstrations [7]. Preference comparisons often involve users choosing between a pair of choices. Using these selections to learn a reward function and train a policy is known as reinforcement learning from human feedback (RLHF) [6] or more generally preference-based learning [5, 14]. It has proven applicable to a broad range of fields ranging from rob…"
+            },
+            {
+              "section": "2 Related Work",
+              "url": "https://arxiv.org/html/2410.06401v1#S2.p3.1",
+              "excerpt": "…hortcomings [19] such as the reliability of human data and difficulties of choosing from equivalent choices. Works have sought to improve its shortcomings in time- and sample-efficiency by actively generating pairs based on information gain [20] or volume removal [5], and doing these in batches of pairs [25]. Sikchi et al. [26] and Brown et al. [27] integrate pre…"
+            }
+          ]
+        },
+        "rationale": {
+          "located_paragraphs": 0,
+          "samples": []
+        },
+        "feature": {
+          "located_paragraphs": 6,
+          "samples": [
+            {
+              "section": "1 Introduction",
+              "url": "https://arxiv.org/html/2410.06401v1#S1.p2.1",
+              "excerpt": "…earch to provide a better interface [21], allowing the users to specify their preferences for every feature, but they require features to be designed by hand. As an alternative form of human feedback, comparative language is considerably more informative than preference comparisons, allowing users to prioritize specific aspects. For example, it allows users to na…"
+            },
+            {
+              "section": "5 Experiments",
+              "url": "https://arxiv.org/html/2410.06401v1#S5.p1.1",
+              "excerpt": "…ted simulation experiments and human subject studies to validate our methods with diverse tasks and features that humans may give feedback about."
+            }
+          ]
+        },
+        "unseen": {
+          "located_paragraphs": 0,
+          "samples": []
+        },
+        "real user": {
+          "located_paragraphs": 0,
+          "samples": []
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "paper_id": "arxiv:2310.08560",
+  "dedup_key": "arxiv:2310.08560",
+  "title": "MemGPT: Towards LLMs as Operating Systems",
+  "authors": [
+    "Charles Packer",
+    "Sarah Wooders",
+    "Kevin Lin",
+    "Vivian Fang",
+    "Shishir G. Patil",
+    "Ion Stoica",
+    "Joseph E. Gonzalez"
+  ],
+  "year": 2023,
+  "venue": "arXiv 预印本",
+  "venue_url": null,
+  "source_url": "https://arxiv.org/abs/2310.08560v2",
+  "arxiv_version": "v2",
+  "arxiv_history": "[Submitted on 12 Oct 2023 (v1), last revised 12 Feb 2024 (this version, v2)]",
+  "arxiv_first_date": "2023/10/12",
+  "secondary": {
+    "kind": "archived-openalex-title + fresh arxiv author list",
+    "url": "https://openalex.org/W4387636003",
+    "title": "MemGPT: Towards LLMs as Operating Systems",
+    "doi": "https://doi.org/10.48550/arxiv.2310.08560",
+    "checked_on": "2026-11-22"
+  },
+  "abstract": "Large language models (LLMs) have revolutionized AI, but are constrained by limited context windows, hindering their utility in tasks like extended conversations and document analysis. To enable using context beyond limited context windows, we propose virtual context management, a technique drawing inspiration from hierarchical memory systems in traditional operating systems that provide the appearance of large memory resources through data movement between fast and slow memory. Using this technique, we introduce MemGPT (Memory-GPT), a system that intelligently manages different memory tiers in order to effectively provide extended context within the LLM's limited context window, and utilizes interrupts to manage control flow between itself and the user. We evaluate our OS-inspired design in two domains where the limited context windows of modern LLMs severely handicaps their performance: document analysis, where MemGPT is able to analyze large documents that far exceed the underlying LLM's context window, and multi-session chat, where MemGPT can create conversational agents that remember, reflect, and evolve dynamically through long-term interactions with their users. We release MemGPT code and data for our experiments at https://memgpt.ai.",
+  "source_excerpt": [
+    {
+      "locator": "https://arxiv.org/abs/2310.08560",
+      "passage": [
+        "We evaluate our OS-inspired design in two domains where the limited context windows of modern LLMs severely handicaps their performance: document analysis, where MemGPT is able to analyze large documents that far exceed the underlying LLM's context window, and multi-session chat, where MemGPT can create conversational agents that remember, reflect, and evolve dynamically through long-term interactions with their users.",
+        "We release MemGPT code and data for our experiments at https://memgpt.ai."
+      ]
+    },
+    {
+      "heading": "5 Conclusion",
+      "locator": "https://arxiv.org/html/2310.08560v2#S5.p1",
+      "passage": "In this paper, we introduced MemGPT, a novel LLM system inspired by operating systems to manage the limited context windows of large language models. By designing a memory hierarchy and control flow analogous to traditional OSes, MemGPT provides the illusion of larger context resources for LLMs. This OS-inspired approach was evaluated in two domains where existing LLM performance is constrained by finite context lengths: document analysis and conversational agents. For document analysis, MemGPT could process lengthy texts well beyond the context limits of current LLMs by effectively paging relevant context in and out of memory. For conversational agents, MemGPT enabled maintaining long-term memory, consistency, and evolvability over extended dialogues. Overall, MemGPT demonstrates that operating system techniques like hierarchical memory management and interrupts can unlock the potential of LLMs even when constrained by fixed context lengths. This work opens numerous avenues for future exploration, including applying MemGPT to other domains with massive or unbounded contexts, integrating different memory tier technologies like databases or caches, and further improving control flow and memory management policies. By bridging concepts from OS architecture into AI systems, MemGPT represents a promising new direction for maximizing the capabilities of LLMs within their fundamental limits."
+    }
+  ],
+  "primary_sha256": "b8060101479ea4ca8dfdf631be55ae52f1400564e9528eb248226446a33359a4",
+  "enrichment_source": "alphaxiv-overview",
+  "enrichment_url": "https://www.alphaxiv.org/overview/2310.08560.md",
+  "enrichment_attempts": [
+    [
+      "alphaxiv-overview",
+      "ok"
+    ]
+  ],
+  "evidence_status": "READABLE_PRIMARY_EVIDENCE",
+  "verification_status": "PRIMARY_ID_TITLE_AUTHORS_AND_SECOND_RECORD_MATCH",
+  "local_note_paths": [],
+  "local_pdf_path": null
+}

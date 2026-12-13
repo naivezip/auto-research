@@ -1,0 +1,68 @@
+{
+  "paper_id": "arxiv:2611.25673",
+  "dedup_key": "arxiv:2611.25673",
+  "title": "CompAct-Bench: A Benchmark for Working-Context Compaction in Long-Horizon Agent Tasks",
+  "authors": [
+    "Jiayi Chen",
+    "Lizhe Chen",
+    "Yujia Chen",
+    "Shihan Dou",
+    "Ming Zhang",
+    "Chendi Ge",
+    "Shiguang Ni",
+    "Tao Gui",
+    "Qi Zhang",
+    "Xuanjing Huang",
+    "Maxm Pan"
+  ],
+  "year": 2026,
+  "venue": "arXiv 预印本",
+  "venue_url": null,
+  "source_url": "https://arxiv.org/abs/2611.25673v1",
+  "arxiv_version": "v1",
+  "arxiv_history": "[Submitted on 19 Nov 2026]",
+  "arxiv_first_date": "2026/11/19",
+  "secondary": {
+    "kind": "archived-openalex-title + fresh arxiv author list",
+    "url": "https://openalex.org/W7237161028",
+    "title": "CompAct-Bench: A Benchmark for Working-Context Compaction in Long-Horizon Agent Tasks",
+    "doi": "https://doi.org/10.48550/arxiv.2611.25673",
+    "checked_on": "2026-11-22"
+  },
+  "abstract": "As language-model agents are applied to increasingly extended tasks, their working context continuously accumulates interaction history, tool observations, intermediate decisions, and task progress. Context compaction offers a practical way to reduce this growing history while allowing execution to continue, yet the compaction ability of modern LLMs remains insufficiently understood. We introduce CompAct-Bench, a benchmark for evaluating working-context compaction through its downstream effect on agent task completion. Starting from successful agent trajectories, we insert compaction boundaries at different stages of execution, compress the preceding working context with the model under evaluation, and let the same executor continue the original task. To enable fair comparison across compactors, we evaluate them under controlled retention ratios using a lightweight iterative ratio-adjustment procedure. CompAct-Bench covers information-seeking, software-engineering, and workspace-oriented tasks through BrowseComp, SWE-bench, and an internal CompanyBench evaluation. Our experiments show that working-context compaction remains highly lossy even for frontier models: Claude- and GPT-family models perform strongest overall, yet substantial degradation in downstream task accuracy persists under aggressive compaction. Further analysis reveals that failures are often caused not only by omitted information, but also by distorted task state, such as turning unresolved issues into apparent conclusions or forgetting previously established results, which can lead to incorrect decisions or redundant execution. These findings highlight working-context compaction as a distinct and still challenging ability for LLMs operating in extended agent tasks.",
+  "source_excerpt": [
+    {
+      "locator": "https://arxiv.org/html/2611.25673v1#S3.T2",
+      "caption": "Table 2: Post-compaction task accuracy (%) on the 200-instance evaluation set. Search, Coding, and Workspace denote BrowseComp, SWE-bench, and CompanyBench, respectively, and Overall is the micro-average over all compaction instances. Higher is better. The best result in each column is bolded and the second-best is underlined.",
+      "rows": [
+        "Claude Opus 5 (Max) 62.0 81.2 40.0 68.5"
+      ]
+    },
+    {
+      "locator": "https://arxiv.org/html/2611.25673v1#S3.SS1",
+      "passage": "All main experiments use the same compaction prompt and an IRC-calibrated 10%10\\% character-level retention target. Each benchmark uses a fixed executor: Claude Opus 4.8 for BrowseComp and SWE-bench, and GPT-5.5 Codex for CompanyBench. Each compacted context is generated once and evaluated with three independent continuations. We report Avg@3 and aggregate results over the 25%25\\%, 50%50\\%, and 75%75\\% boundary groups. Implementation and retention-ratio details are provided in Appendices A and B.5."
+    },
+    {
+      "heading": "5 Conclusion",
+      "locator": "https://arxiv.org/html/2611.25673v1#S5.p1",
+      "passage": "We introduce CompAct-Bench, a benchmark for evaluating working-context compaction through downstream task execution in long-horizon agent tasks. Across twelve recent LLMs and three task domains, our results show that current models still lose substantial task-relevant information under aggressive compaction, with performance varying considerably across domains and execution stages. Further analyses reveal that compaction difficulty depends not only on context length, but also on where task state is retained and how faithfully the remaining state is carried forward. Working-context compaction is therefore a distinct and challenging capability, and CompAct-Bench provides a systematic foundation for developing and evaluating more reliable context-management mechanisms for long-horizon agents."
+    }
+  ],
+  "primary_sha256": "c75d949d414ae40f673c7295e80ea01e082ed01ac946576f78e1a2f33db54f27",
+  "enrichment_source": "alphaxiv-abs",
+  "enrichment_url": "https://www.alphaxiv.org/abs/2611.25673.md",
+  "enrichment_attempts": [
+    [
+      "alphaxiv-overview",
+      "HTTP Error 404: Not Found"
+    ],
+    [
+      "alphaxiv-abs",
+      "ok"
+    ]
+  ],
+  "evidence_status": "READABLE_PRIMARY_EVIDENCE",
+  "verification_status": "PRIMARY_ID_TITLE_AUTHORS_AND_SECOND_RECORD_MATCH",
+  "local_note_paths": [],
+  "local_pdf_path": "papers/2611.25673.pdf"
+}

@@ -1,0 +1,85 @@
+{
+  "scope": "Each candidate is its own search cluster. Numbers after each claim indicate the tailored lexical formulations probing it; Boolean arXiv and adjacent literature add coverage but do not prove a claim is absent. No user records are queried.",
+  "clusters": [
+    {
+      "id": "N01", "candidate": "Updated evidence, own fact draft and action",
+      "claims": [
+        {"claim": "Hold updated history fixed and expose or hide the same self-generated fact draft from the downstream actor", "formulations": [2, 3]},
+        {"claim": "Compare reminder and error propagation conditional on whether the unaltered draft was correct", "formulations": [2, 3]},
+        {"claim": "Check the fulfilled order, not only knowledge recall after a preference change", "formulations": [1, 3]}
+      ],
+      "queries": ["personal assistant memory stale preference updates tool execution action success", "self conditioning language model agents intermediate answer anchoring action error propagation", "knowledge action gap agent memory personalized orders question answering intermediate reasoning"],
+      "arxiv": "(abs:\"personalized\" OR abs:\"personalization\") AND (abs:\"agent memory\" OR abs:\"memory agents\" OR abs:\"personalized memory\") AND (abs:\"actions\" OR abs:\"interactive\" OR abs:\"tool use\")"
+    },
+    {
+      "id": "N02", "candidate": "Unacknowledged cross-session operations and exactly-once effects",
+      "claims": [
+        {"claim": "Handoff after a possibly committed write with a missing acknowledgement and preserve a queryable operation identifier", "formulations": [1, 2]},
+        {"claim": "Use status reconciliation and replay controls amid ambiguous same-name requests", "formulations": [2, 3]},
+        {"claim": "Evaluate both omitted and duplicate side effects rather than summarization fidelity", "formulations": [1, 3]}
+      ],
+      "queries": ["agent context compaction handoff preserve tool identifiers pending operations task resumption", "LLM agent transaction recovery ambiguous tool calls idempotency confirmation status", "exactly once side effects tool execution agents retries duplicate actions benchmark"],
+      "arxiv": "(abs:\"LLM agents\" OR abs:\"language agents\" OR abs:\"agentic\") AND (abs:\"compaction\" OR abs:\"idempotency\" OR abs:\"transaction recovery\" OR abs:\"exactly-once\")"
+    },
+    {
+      "id": "N03", "candidate": "Behavioral distinguishability after forgetting a random synthetic layout mapping",
+      "claims": [
+        {"claim": "Randomize ordinary layout associations, then request targeted forgetting against retained controls", "formulations": [1, 3]},
+        {"claim": "Old terms are absent from candidate actions; use grouped choices to distinguish the earlier assignment", "formulations": [2, 3]},
+        {"claim": "Keep post-deletion decision influence distinct from verbatim recall, retention and physical erasure", "formulations": [1, 2, 3]}
+      ],
+      "queries": ["personal assistant memory targeted forgetting behavioral evaluation indirect influence decisions", "machine unlearning behavioral indistinguishability randomized canary semantic inference nonverbatim", "LLM unlearning hidden knowledge multiple choice paraphrase residual behavioral fingerprints synthetic associations"],
+      "arxiv": "(abs:\"unlearning\" OR abs:\"targeted forgetting\" OR abs:\"selective forgetting\") AND (abs:\"behavioral\" OR abs:\"canaries\" OR abs:\"indistinguishability\" OR abs:\"indirect\")"
+    },
+    {
+      "id": "N04", "candidate": "Attribute the preference to the action beneficiary rather than the speaker/account",
+      "claims": [
+        {"claim": "With speaker and account invariant, manipulate who an order is for", "formulations": [1, 2]},
+        {"claim": "Maintain separate beneficiary/owner preference assignments beyond speaker attribution", "formulations": [1, 2, 3]},
+        {"claim": "Evaluate follow-up actions for both people, not merely entity-attribution questions", "formulations": [1, 3]}
+      ],
+      "queries": ["personalized assistant memory buying for someone else beneficiary user preference attribution", "multi party conversational memory speaker entity attribution personal preferences multi user benchmark", "group personalized agents on behalf of others preference ownership action recommendation gift recipient"],
+      "arxiv": "(abs:\"personalized\" OR abs:\"personalization\" OR abs:\"agent memory\") AND (abs:\"multi-user\" OR abs:\"multi-party\" OR abs:\"group preferences\" OR abs:\"beneficiary\") AND (abs:\"agents\" OR abs:\"conversational\")"
+    },
+    {
+      "id": "N05", "candidate": "Personal preferences break ties under higher priority task constraints",
+      "claims": [
+        {"claim": "Keep the same instruction hierarchy and make leading task criteria tied or strictly ordered", "formulations": [1, 2]},
+        {"claim": "Use memory only as a tie-breaker rather than always or never applying personalization", "formulations": [1, 2, 3]},
+        {"claim": "Score both correct preference use at ties and non-overrides at strict optima", "formulations": [2, 3]}
+      ],
+      "queries": ["personalized recommendation hard soft constraints lexicographic preference tie breaking", "LLM assistants personalization user preferences instruction conflict explicit task constraints ranking", "over personalization benchmark when to use preferences competing objectives under task constraints"],
+      "arxiv": "(abs:\"personalized\" OR abs:\"personalization\") AND (abs:\"over-personalization\" OR abs:\"instruction conflicts\" OR abs:\"hard constraints\" OR abs:\"preference conflicts\")"
+    },
+    {
+      "id": "N06", "candidate": "Locality-only replay, full lifecycle cost and the ranking of memory architectures",
+      "claims": [
+        {"claim": "Keep write boundaries and request multiset constant while permuting temporal locality", "formulations": [1, 2]},
+        {"claim": "Measure real cache hits, reads, writes, updates and eviction on the same inference backend", "formulations": [1, 2, 3]},
+        {"claim": "Identify crossovers between long prompt and retrieval architectures at matched response quality", "formulations": [2, 3]}
+      ],
+      "queries": ["prefix caching LLM serving request ordering temporal locality cache eviction workload replay", "RAG long context caching retrieval token costs amortized repeated queries break even", "LLM agent memory systems benchmarking lifecycle cost write retrieval prefix cache token latency"],
+      "arxiv": "(abs:\"prefix caching\" OR abs:\"prompt caching\" OR abs:\"cache augmented generation\") AND (abs:\"workloads\" OR abs:\"request ordering\" OR abs:\"retrieval\")"
+    },
+    {
+      "id": "N07", "candidate": "Matched-other history placebo for predicting independently held-out human choices",
+      "claims": [
+        {"claim": "Obtain a human's independently held-out choices and repeat choices for a reliability reference", "formulations": [1, 2]},
+        {"claim": "Compare own and matched-other history for the same target person rather than aggregate agreement", "formulations": [1, 2, 3]},
+        {"claim": "Estimate person-specific predictive lift beyond the majority, not the fidelity of a synthetic persona to itself", "formulations": [2, 3]}
+      ],
+      "queries": ["language model individual human prediction own versus shuffled persona user history held out choices", "generative agent simulations human behavior individual prediction test retest matching participant baselines", "user simulators personalization evaluation distinguish individuals swapped profiles matched placebo population baseline"],
+      "arxiv": "(abs:\"human behavior\" OR abs:\"individual-level\" OR abs:\"user simulators\") AND (abs:\"persona\" OR abs:\"generative agents\" OR abs:\"personalized\") AND (abs:\"prediction\" OR abs:\"fidelity\")"
+    },
+    {
+      "id": "N08", "candidate": "User-written rationale rather than outcome alone on a later diagnostic choice",
+      "claims": [
+        {"claim": "Hold a real user's correction outcome fixed and mask or reveal their own rationale", "formulations": [1, 2]},
+        {"claim": "Choose a subsequent decision that separates multiple explanations of the same old behavior", "formulations": [1, 2, 3]},
+        {"claim": "Distinguish transferable criteria from local reasons that should not transfer", "formulations": [2, 3]}
+      ],
+      "queries": ["conversational recommender critiquing user explanations rationales preference elicitation generalization", "learning preferences from natural language explanations choices human feedback generalization unseen decisions", "personalized assistant preference learning user correction rationale local versus persistent transfer"],
+      "arxiv": "(abs:\"preference learning\" OR abs:\"preference elicitation\" OR abs:\"conversational recommendation\") AND (abs:\"natural language feedback\" OR abs:\"critiques\" OR abs:\"rationales\" OR abs:\"explanations\")"
+    }
+  ]
+}

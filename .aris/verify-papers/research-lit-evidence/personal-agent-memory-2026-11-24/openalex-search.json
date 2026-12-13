@@ -1,0 +1,662 @@
+[
+  {
+    "id": "https://openalex.org/W7125235636",
+    "openalex_id": "W7125235636",
+    "doi": "10.18653/2026.emnlp-main.1168",
+    "title": "OP-Bench: Benchmarking Over-Personalization for Memory-Augmented Personalized Conversational Agents",
+    "authors": [
+      "Yulin Hu",
+      "Zimo Long",
+      "Jiahe Guo",
+      "Xingyu Sui",
+      "Xing Fu",
+      "Weixiang Zhao",
+      "Yanyan Zhao",
+      "Bing Qin"
+    ],
+    "author_count": 8,
+    "publication_year": 2026,
+    "publication_date": "2026-01-01",
+    "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+    "venue_type": "conference",
+    "cited_by_count": 35,
+    "is_oa": true,
+    "oa_status": "hybrid",
+    "oa_url": "https://aclanthology.org/2026.emnlp-main.1168.pdf",
+    "abstract": "Memory-augmented conversational agents enable personalized interactions using long-term user memory and have gained substantial traction. However, existing benchmarks primarily focus on whether agents can recall and apply user information, while overlooking whether such personalization is used appropriately. In fact, agents may overuse personal information, producing responses that feel forced, intrusive, or socially inappropriate to users. We refer to this issue as **over-personalization**. In this work, we formalize over-personalization into three types: Irrelevance, Repetition, and Sycophancy, and introduce **OP-Bench**, a benchmark of 1,700 verified instances constructed from long-horizon dialogue histories. Using OP-Bench, we evaluate multiple large language models and memory-augmentation methods, and find that over-personalization is widespread when memory is introduced. Further analysis reveals that agents tend to retrieve and over-attend to user memories even when unnecessary. We further evaluate existing post-processing strategies for mitigating this issue, but find that they provide only limited improvements and often reduce personalization performance. Our results highlight over-personalization as a challenging and largely unresolved problem in memory-augmented dialogue systems.",
+    "topics": [
+      "Speech and dialogue systems",
+      "AI in Service Interactions",
+      "Intelligent Tutoring Systems and Adaptive Learning"
+    ],
+    "keywords": [
+      "benchmark",
+      "irrelevance",
+      "repetition",
+      "sycophancy",
+      "memory enhancement"
+    ],
+    "type": "conference-paper",
+    "language": "en",
+    "referenced_works_count": 11,
+    "url": "https://openalex.org/W7125235636"
+  },
+  {
+    "id": "https://openalex.org/W4407385160",
+    "openalex_id": "W4407385160",
+    "doi": "10.48550/arxiv.2502.05589",
+    "title": "On Memory Construction and Retrieval for Personalized Conversational Agents",
+    "authors": [
+      "Zhuoshi Pan",
+      "Qianhui Wu",
+      "Huiqiang Jiang",
+      "Xufang Luo",
+      "Cheng, Hao",
+      "Li, Dongsheng",
+      "Yuqing Yang",
+      "Chin-Yew Lin",
+      "Zhao, H. Vicky",
+      "Lili Qiu",
+      "Jianfeng Gao"
+    ],
+    "author_count": 11,
+    "publication_year": 2025,
+    "publication_date": "2025-05-01",
+    "venue": "International Conference on Learning Representations",
+    "venue_type": "conference",
+    "cited_by_count": 153,
+    "is_oa": true,
+    "oa_status": "diamond",
+    "oa_url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/e56f394bbd4f0ec81393d767caa5a31b-Paper-Conference.pdf",
+    "abstract": "To deliver coherent and personalized experiences in long-term conversations, existing approaches typically perform retrieval augmented response generation by constructing memory banks from conversation history at either the turn-level, session-level, or through summarization techniques.In this paper, we present two key findings: (1) The granularity of memory unit matters: turn-level, session-level, and summarization-based methods each exhibit limitations in both memory retrieval accuracy and the semantic quality of the retrieved content. (2) Prompt compression methods, such as LLMLingua-2, can effectively serve as a denoising mechanism, enhancing memory retrieval accuracy across different granularities. Building on these insights, we propose SeCom, a method that constructs the memory bank at segment level by introducing a conversation segmentation model that partitions long-term conversations into topically coherent segments, while applying compression based denoising on memory units to enhance memory retrieval. Experimental results show that SeCom exhibits a significant performance advantage over baselines on long-term conversation benchmarks LOCOMO and Long-MT-Bench+. Additionally, the proposed conversation segmentation method demonstrates superior performance on dialogue segmentation datasets such as DialSeg711, TIAGE, and SuperDialSeg.",
+    "topics": [
+      "Speech and dialogue systems",
+      "AI in Service Interactions",
+      "Topic Modeling"
+    ],
+    "keywords": [
+      "chatbots",
+      "memory retrieval",
+      "retrieval-augmented generation",
+      "prompt compression",
+      "noise reduction"
+    ],
+    "type": "conference-paper",
+    "language": "en",
+    "referenced_works_count": 52,
+    "url": "https://openalex.org/W4407385160"
+  },
+  {
+    "id": "https://openalex.org/W4403571340",
+    "openalex_id": "W4403571340",
+    "doi": "10.48550/arxiv.2410.10813",
+    "title": "LongMemEval: Benchmarking Chat Assistants on Long-Term Interactive Memory",
+    "authors": [
+      "Di Wu",
+      "Hongwei Wang",
+      "Wenhao Yu",
+      "Zhang, Yuwei",
+      "Kai\u2010Wei Chang",
+      "Yu, Dong"
+    ],
+    "author_count": 6,
+    "publication_year": 2025,
+    "publication_date": "2025-05-01",
+    "venue": "International Conference on Learning Representations",
+    "venue_type": "conference",
+    "cited_by_count": 655,
+    "is_oa": true,
+    "oa_status": "diamond",
+    "oa_url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/d813d324dbf0598bbdc9c8e79740ed01-Paper-Conference.pdf",
+    "abstract": "Recent large language model (LLM)-driven chat assistant systems have integrated memory components to track user-assistant chat histories, enabling more accurate and personalized responses. However, their long-term memory capabilities in sustained interactions remain underexplored. We introduce LongMemEval, a comprehensive benchmark designed to evaluate five core long-term memory abilities of chat assistants: information extraction, multi-session reasoning, temporal reasoning, knowledge updates, and abstention. With 500 meticulously curated questions embedded within freely scalable user-assistant chat histories, LongMemEval presents a significant challenge to existing long-term memory systems, with commercial chat assistants and long-context LLMs showing a 30% accuracy drop on memorizing information across sustained interactions. We then present a unified framework that breaks down the long-term memory design into three stages: indexing, retrieval, and reading. Built upon key experimental insights, we propose several memory design optimizations including session decomposition for value granularity, fact-augmented key expansion for indexing, and time-aware query expansion for refining the search scope. Extensive experiments show that these optimizations greatly improve both memory recall and downstream question answering on LongMemEval. Overall, our study provides valuable resources and guidance for advancing the long-term memory capabilities of LLM-based chat assistants, paving the way toward more personalized and reliable conversational AI. Our benchmark and code are publicly available at https://github.com/xiaowu0162/LongMemEval.",
+    "topics": [
+      "Speech and dialogue systems",
+      "Topic Modeling",
+      "Information Retrieval and Search Behavior"
+    ],
+    "keywords": [
+      "long-term memory",
+      "LongMemEval",
+      "benchmark",
+      "temporal reasoning",
+      "knowledge updating"
+    ],
+    "type": "conference-paper",
+    "language": "en",
+    "referenced_works_count": 35,
+    "url": "https://openalex.org/W4403571340"
+  },
+  {
+    "id": "https://openalex.org/W7127334606",
+    "openalex_id": "W7127334606",
+    "doi": "10.1145/3774904.3792143",
+    "title": "ES-MemEval: Benchmarking Conversational Agents on Personalized Long-Term Emotional Support",
+    "authors": [
+      "Tiantian Chen",
+      "Jiaqi Lu",
+      "Ying Shen",
+      "Lin Zhang"
+    ],
+    "author_count": 4,
+    "publication_year": 2026,
+    "publication_date": "2026-04-12",
+    "venue": "International World Wide Web Conference (WWW)",
+    "venue_type": "conference",
+    "cited_by_count": 19,
+    "is_oa": true,
+    "oa_status": "hybrid",
+    "oa_url": "https://doi.org/10.1145/3774904.3792143",
+    "abstract": "Large Language Models (LLMs) have shown strong potential as conversational agents. Yet, their effectiveness remains limited by deficiencies in robust long-term memory\u2014particularly in complex, long-term Web-based services such as online emotional support. However, existing long-term dialogue benchmarks primarily focus on static and explicit fact retrieval, failing to evaluate agents in these critical scenarios where user information is dispersed, implicit, and continuously evolving. To address this gap, we introduce ES-MemEval, a comprehensive benchmark that systematically evaluates five core memory capabilities\u2014information extraction, temporal reasoning, conflict detection, abstention, and user modeling\u2014in long-term emotional support scenarios, covering question answering, summarization, and dialogue generation tasks. To support the benchmark, we also propose EvoEmo, the first multi-session dataset for personalized long-term emotional support scenarios, capturing fragmented, implicit user disclosures and evolving user states. Extensive experiments on open-source long-context, commercial, and retrieval-augmented (RAG) LLMs reveal that explicit long-term memory is essential to reduce hallucinations and enable effective personalization. At the same time, RAG enhances factual consistency but struggles with temporal dynamics and evolving user states. These findings highlight both the potential and limitations of current paradigms, encouraging the development of more robust memory\u2013retrieval integration in long-term personalized dialogue systems.",
+    "topics": [
+      "Speech and dialogue systems",
+      "AI in Service Interactions",
+      "Intelligent Tutoring Systems and Adaptive Learning"
+    ],
+    "keywords": [
+      "chatbots",
+      "benchmarking",
+      "retrieval-augmented generation",
+      "hallucinations",
+      "temporal reasoning"
+    ],
+    "type": "conference-paper",
+    "language": "en",
+    "referenced_works_count": 43,
+    "url": "https://openalex.org/W7127334606"
+  },
+  {
+    "id": "https://openalex.org/W4412888022",
+    "openalex_id": "W4412888022",
+    "doi": "10.18653/v1/2025.findings-acl.927",
+    "title": "PersonaLens: A Benchmark for Personalization Evaluation in Conversational AI Assistants",
+    "authors": [
+      "Zheng Zhao",
+      "Clara Vania",
+      "Subhradeep Kayal",
+      "Naila Khan",
+      "Shay B. Cohen",
+      "Emine Y\u0131lmaz"
+    ],
+    "author_count": 6,
+    "publication_year": 2025,
+    "publication_date": "2025-01-01",
+    "venue": "Findings of the Association for Computational Linguistics: ACL (Findings of ACL)",
+    "venue_type": "conference",
+    "cited_by_count": 76,
+    "is_oa": true,
+    "oa_status": "hybrid",
+    "oa_url": "https://aclanthology.org/2025.findings-acl.927.pdf",
+    "abstract": "Large language models (LLMs) have advanced conversational AI assistants. However, systematically evaluating how well these assistants apply personalization\u2014adapting to individual user preferences while completing tasks\u2014remains challenging. Existing personalization benchmarks focus on chit-chat, non-conversational tasks, or narrow domains, failing to capture the complexities of personalized task-oriented assistance. To address this, we introduce PersonaLens, a comprehensive benchmark for evaluating personalization in task-oriented AI assistants. Our benchmark features diverse user profiles equipped with rich preferences and interaction histories, along with two specialized LLM-based agents: a user agent that engages in realistic task-oriented dialogues with AI assistants, and a judge agent that employs the LLM-as-a-Judge paradigm to assess personalization, response quality, and task success. Through extensive experiments with current LLM assistants across diverse tasks, we reveal significant variability in their personalization capabilities, providing crucial insights for advancing conversational AI systems.",
+    "topics": [
+      "Speech and dialogue systems",
+      "AI in Service Interactions",
+      "Intelligent Tutoring Systems and Adaptive Learning"
+    ],
+    "keywords": [
+      "conversational AI assistant",
+      "task-oriented dialogue",
+      "large language models",
+      "user preferences",
+      "user profiles"
+    ],
+    "type": "conference-paper",
+    "language": "en",
+    "referenced_works_count": 49,
+    "url": "https://openalex.org/W4412888022"
+  },
+  {
+    "id": "https://openalex.org/W4412945530",
+    "openalex_id": "W4412945530",
+    "doi": "10.18653/v1/2025.acl-long.413",
+    "title": "In Prospect and Retrospect: Reflective Memory Management for Long-term Personalized Dialogue Agents",
+    "authors": [
+      "Tan Zhen",
+      "Jun Yan",
+      "I-Hung Hsu",
+      "Rujun Han",
+      "Zifeng Wang",
+      "Long Le",
+      "Yiwen Song",
+      "Yanfei Chen",
+      "Hamid Palangi",
+      "George Lee",
+      "Anand Rajan Iyer",
+      "Tianlong Chen",
+      "Huan Liu",
+      "Chen-Yu Lee",
+      "Tomas Pfister"
+    ],
+    "author_count": 15,
+    "publication_year": 2025,
+    "publication_date": "2025-01-01",
+    "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+    "venue_type": "conference",
+    "cited_by_count": 224,
+    "is_oa": true,
+    "oa_status": "hybrid",
+    "oa_url": "https://aclanthology.org/2025.acl-long.413.pdf",
+    "abstract": "Large Language Models (LLMs) have made significant progress in open-ended dialogue, yet their inability to retain and retrieve relevant information from long-term interactions limits their effectiveness in applications requiring sustained personalization. External memory mechanisms have been proposed to address this limitation, enabling LLMs to maintain conversational continuity. However, existing approaches struggle with two key challenges. First, rigid memory granularity fails to capture the natural semantic structure of conversations, leading to fragmented and incomplete representations. Second, fixed retrieval mechanisms cannot adapt to diverse dialogue contexts and user interaction patterns. In this work, we propose Reflective Memory Management (RMM), a novel mechanism for long-term dialogue agents, integrating forward- and backward-looking reflections: (1) Prospective Reflection, which dynamically summarizes interactions across granularities\u2014utterances, turns, and sessions\u2014into a personalized memory bank for effective future retrieval, and (2) Retrospective Reflection, which iteratively refines the retrieval in an online reinforcement learning (RL) manner based on LLMs\u2019 cited evidence. Experiments show that RMM demonstrates consistent improvement across various metrics and benchmarks. For example, RMM shows more than 10% accuracy improvement over the baseline without memory management on the LongMemEval dataset.",
+    "topics": [
+      "Speech and dialogue systems",
+      "AI in Service Interactions",
+      "Intelligent Tutoring Systems and Adaptive Learning"
+    ],
+    "keywords": [
+      "external memory",
+      "memory management",
+      "personalized dialogue",
+      "retrospective reflection",
+      "conversational memory"
+    ],
+    "type": "conference-paper",
+    "language": "en",
+    "referenced_works_count": 36,
+    "url": "https://openalex.org/W4412945530"
+  },
+  {
+    "id": "https://openalex.org/W7163793670",
+    "openalex_id": "W7163793670",
+    "doi": null,
+    "title": "Evaluation of long-term memory methods for large language models as conversational agents",
+    "authors": [
+      "Farrell Santoso"
+    ],
+    "author_count": 1,
+    "publication_year": 2026,
+    "publication_date": "2026-01-01",
+    "venue": "DR-NTU (Nanyang Technological University)",
+    "venue_type": "repository",
+    "cited_by_count": 0,
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "abstract": "The ability of Large Language Models to perform as autonomous conversational agents is fundamentally constrained by the fixed context window of the transformer architecture. Long-term memory mechanisms that approach memory storage and management in vastly different ways have emerged as essential architectural solutions to maintain cross-session continuity and personalization. This study evaluates the effectiveness of these strategies against current benchmarks, including LoCoMo, LongMemEval, and MemoryAgentBench. Empirical results demonstrate that while hierarchical and graph-based storage architectures provide superior multi-hop reasoning, they face steep engineering costs and the risk of semantic loss during information extraction. Furthermore, models that excel at factual recall often fail in agentic tasks requiring long-range consistency and selective forgetting. Beyond memory recall, evaluation frameworks overlook the open problem of data governance. While functional performance in memory retrieval and recall is maturing, the field lacks standardized methodologies to ensure privacy protection and compliance with the \"right to be forgotten\" in persistent stores. Future research should expand the development of security-centric benchmarks, such as applying the LLM-PBE benchmark to agents with long-term memory systems, and explore machine unlearning for auditable data deletion. By honing in on improving memory systems according to the most important metrics for an effective conversational agent, the next generation of conversational agents can come one step closer to genuine reliability in real-world deployments.",
+    "topics": [
+      "Speech and dialogue systems",
+      "Topic Modeling",
+      "Natural Language Processing Techniques"
+    ],
+    "keywords": [
+      "long-term memory",
+      "large language models",
+      "chatbots",
+      "context window limitations",
+      "multi-hop reasoning"
+    ],
+    "type": "report",
+    "language": "en",
+    "referenced_works_count": 0,
+    "url": "https://openalex.org/W7163793670"
+  },
+  {
+    "id": "https://openalex.org/W7166803708",
+    "openalex_id": "W7166803708",
+    "doi": "10.18653/v1/2026.acl-long.1892",
+    "title": "Mem-Gallery: Benchmarking Multimodal Long-Term Conversational Memory for MLLM Agents",
+    "authors": [
+      "Yuanchen Bei",
+      "Tianxin Wei",
+      "Xuying Ning",
+      "Yanjun Zhao",
+      "Zhining Liu",
+      "Xiao Lin",
+      "Yada Zhu",
+      "Hendrik F. Hamann",
+      "Jingrui He",
+      "Hanghang Tong"
+    ],
+    "author_count": 10,
+    "publication_year": 2026,
+    "publication_date": "2026-01-01",
+    "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+    "venue_type": "conference",
+    "cited_by_count": 72,
+    "is_oa": true,
+    "oa_status": "hybrid",
+    "oa_url": "https://aclanthology.org/2026.acl-long.1892.pdf",
+    "abstract": "Long-term memory is a critical capability for multimodal large language model (MLLM) agents, particularly in conversational settings where information accumulates and evolves over time. However, existing benchmarks either evaluate multi-session memory in text-only conversations or assess multimodal understanding within localized contexts, failing to evaluate how multimodal memory is preserved, organized, and evolved across long-term conversational trajectories. Thus, we introduce Mem-Gallery, a new benchmark for evaluating multimodal long-term conversational memory in MLLM agents. Mem-Gallery features high-quality multi-session conversations grounded in both visual and textual information, with long interaction horizons and rich multimodal dependencies. Building on this dataset, we propose a systematic evaluation framework that assesses key memory capabilities along three functional dimensions: memory extraction and test-time adaptation, memory reasoning, and memory knowledge management. Extensive benchmarking across twelve memory systems reveals several key findings, highlighting the necessity of explicit multimodal information retention and memory organization, the persistent limitations in memory reasoning and knowledge management, as well as the efficiency bottleneck of current models. Our benchmark and dataset are available at https://github.com/YuanchenBei/Mem-Gallery.",
+    "topics": [
+      "Multimodal Machine Learning Applications",
+      "Speech and dialogue systems",
+      "Topic Modeling"
+    ],
+    "keywords": [
+      "conversational memory",
+      "multimodal large language models",
+      "benchmark dataset",
+      "memory extraction",
+      "knowledge management"
+    ],
+    "type": "conference-paper",
+    "language": "en",
+    "referenced_works_count": 45,
+    "url": "https://openalex.org/W7166803708"
+  },
+  {
+    "id": "https://openalex.org/W4416556972",
+    "openalex_id": "W4416556972",
+    "doi": "10.1007/978-3-032-11442-6_30",
+    "title": "Comparative Analysis of ChatGPT Memory and an External Conversational Memory Architecture",
+    "authors": [
+      "Luca Pelissero-Witoslawski",
+      "St\u00e9phane Aubry",
+      "Ath\u00e9na\u00efs Oslati"
+    ],
+    "author_count": 3,
+    "publication_year": 2025,
+    "publication_date": "2025-11-24",
+    "venue": "Lecture notes in computer science",
+    "venue_type": "book series",
+    "cited_by_count": 0,
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "abstract": null,
+    "topics": [
+      "Speech and dialogue systems",
+      "Topic Modeling",
+      "AI in Service Interactions"
+    ],
+    "keywords": [
+      "external memory",
+      "conversational memory",
+      "ChatGPT",
+      "large language models",
+      "user profiles"
+    ],
+    "type": "conference-paper",
+    "language": "en",
+    "referenced_works_count": 1,
+    "url": "https://openalex.org/W4416556972"
+  },
+  {
+    "id": "https://openalex.org/W7212186961",
+    "openalex_id": "W7212186961",
+    "doi": "10.18653/2026.emnlp-main.2628",
+    "title": "PRAGMA: Evaluating Personalized Guidance with Memory Alignment in Lifelong Conversations",
+    "authors": [
+      "Hyojeong Yu",
+      "Hyukhun Koh",
+      "Minsung Kim",
+      "Yunah Jang",
+      "Kyomin Jung"
+    ],
+    "author_count": 5,
+    "publication_year": 2026,
+    "publication_date": "2026-01-01",
+    "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+    "venue_type": "conference",
+    "cited_by_count": 1,
+    "is_oa": true,
+    "oa_status": "hybrid",
+    "oa_url": "https://aclanthology.org/2026.emnlp-main.2628.pdf",
+    "abstract": "Large language models (LLMs) are increasingly deployed as personalized assistants that interact with users over extended periods of time. As conversations grow longer, relying on full interaction histories becomes increasingly inefficient and unreliable, motivating memory systems that selectively store and retrieve user-specific information. In realistic interactions, users often seek practical guidance such as recommendations, planning, and decision support. Unlike factual recall tasks, personalized guidance requires models to integrate information across multiple past conversations and reason about changing user preferences and experiences. However, existing conversational memory evaluations mainly focus on retrieval and factual recall. To study this challenge, we introduce PRAGMA, a benchmark for evaluating personalized guidance in long-term conversations. PRAGMA contains curated longitudinal conversation histories, evidence annotations, and guidance scenarios grounded in evolving user contexts and incorrect user assumptions. Experiments across retrieval systems, memory systems, and long-context models reveal that current systems struggle both to recover the appropriate conversational evidence and to effectively use it for personalized guidance. Our results highlight the need for memory architectures that support robust conversational retrieval and memory-grounded reasoning beyond evidence recall.",
+    "topics": [
+      "Speech and dialogue systems",
+      "Information Retrieval and Search Behavior",
+      "Topic Modeling"
+    ],
+    "keywords": [
+      "individual guidance",
+      "conversational memory",
+      "memory alignment",
+      "benchmark",
+      "user preferences"
+    ],
+    "type": "conference-paper",
+    "language": "en",
+    "referenced_works_count": 25,
+    "url": "https://openalex.org/W7212186961"
+  },
+  {
+    "id": "https://openalex.org/W4404344563",
+    "openalex_id": "W4404344563",
+    "doi": "10.48550/arxiv.2411.00027",
+    "title": "Personalization of Large Language Models: A Survey",
+    "authors": [
+      "Zhehao Zhang",
+      "Ryan A. Rossi",
+      "Branislav Kveton",
+      "Yijia Shao",
+      "Diyi Yang",
+      "Hamed Zamani",
+      "Franck Dernoncourt",
+      "Joe Barrow",
+      "Tong Yu",
+      "Sungchul Kim",
+      "Ruiyi Zhang",
+      "Jiuxiang Gu",
+      "Tyler Derr",
+      "Hongjie Chen",
+      "Junda Wu",
+      "Xiang Chen",
+      "Zichao Wang",
+      "Mitra, Subrata",
+      "Nedim Lipka",
+      "Nesreen K. Ahmed",
+      "Yu Wang"
+    ],
+    "author_count": 21,
+    "publication_year": 2025,
+    "publication_date": "2025-06-01",
+    "venue": "Transactions on machine learning research",
+    "venue_type": "journal",
+    "cited_by_count": 300,
+    "is_oa": true,
+    "oa_status": "diamond",
+    "oa_url": "https://openreview.net/pdf?id=tf6A9EYMo6",
+    "abstract": "Personalization of Large Language Models (LLMs) has recently become increasingly important with a wide range of applications. Despite the importance and recent progress, most existing works on personalized LLMs have focused either entirely on (a) personalized text generation or (b) leveraging LLMs for personalization-related downstream applications, such as recommendation systems. In this work, we bridge the gap between these two separate main directions for the first time by introducing a taxonomy for personalized LLM usage and summarizing the key differences and challenges. We provide a formalization of the foundations of personalized LLMs that consolidates and expands notions of personalization of LLMs, defining and discussing novel facets of personalization, usage, and desiderata of personalized LLMs. We then unify the literature across these diverse fields and usage scenarios by proposing systematic taxonomies for the granularity of personalization, personalization techniques, datasets, evaluation methods, and applications of personalized LLMs. Finally, we highlight challenges and important open problems that remain to be addressed. By unifying and surveying recent research using the proposed taxonomies, we aim to provide a clear guide to the existing literature and different facets of personalization in LLMs, empowering both researchers and practitioners.",
+    "topics": [
+      "Topic Modeling",
+      "Recommender Systems and Techniques",
+      "Natural Language Processing Techniques"
+    ],
+    "keywords": [
+      "personalized large language models",
+      "personalized text generation",
+      "recommender systems"
+    ],
+    "type": "article",
+    "language": "en",
+    "referenced_works_count": 346,
+    "url": "https://openalex.org/W4404344563"
+  },
+  {
+    "id": "https://openalex.org/W4402671806",
+    "openalex_id": "W4402671806",
+    "doi": "10.18653/v1/2024.acl-long.399",
+    "title": "LaMP: When Large Language Models Meet Personalization",
+    "authors": [
+      "Alireza Salemi",
+      "Sheshera Mysore",
+      "Michael Bendersky",
+      "Hamed Zamani"
+    ],
+    "author_count": 4,
+    "publication_year": 2024,
+    "publication_date": "2024-01-01",
+    "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+    "venue_type": "conference",
+    "cited_by_count": 747,
+    "is_oa": true,
+    "oa_status": "hybrid",
+    "oa_url": "https://aclanthology.org/2024.acl-long.399.pdf",
+    "abstract": "This paper highlights the importance of personalization in large language models and introduces the LaMP benchmark \u2014 a novel benchmark for training and evaluating language models for producing personalized outputs. LaMP offers a comprehensive evaluation framework with diverse language tasks and multiple entries for each user profile. It consists of seven personalized tasks, spanning three text classification and four text generation tasks. We additionally propose two retrieval augmentation approaches that retrieve personal items from each user profile for personalizing language model outputs. To this aim, we study various retrieval models, including term matching, semantic matching, and time-aware methods. Extensive experiments on LaMP for zero-shot and fine-tuned language models demonstrate the efficacy of the proposed retrieval augmentation approach and highlight the impact of personalization in various natural language tasks.",
+    "topics": [
+      "Topic Modeling",
+      "Information Retrieval and Search Behavior",
+      "Recommender Systems and Techniques"
+    ],
+    "keywords": [
+      "personalized language models",
+      "retrieval augmentation",
+      "user profiles",
+      "text classification",
+      "text generation"
+    ],
+    "type": "conference-paper",
+    "language": "en",
+    "referenced_works_count": 54,
+    "url": "https://openalex.org/W4402671806"
+  },
+  {
+    "id": "https://openalex.org/W4403885787",
+    "openalex_id": "W4403885787",
+    "doi": "10.1109/tai.2026.3689823",
+    "title": "PersoBench: Benchmarking Personalized Response Generation in Large Language Models",
+    "authors": [
+      "Saleh Afzoon",
+      "Zahra Jamali",
+      "Usman Naseem",
+      "Amin Beheshti"
+    ],
+    "author_count": 4,
+    "publication_year": 2026,
+    "publication_date": "2026-04-30",
+    "venue": "IEEE Transactions on Artificial Intelligence",
+    "venue_type": "journal",
+    "cited_by_count": 35,
+    "is_oa": true,
+    "oa_status": "green",
+    "oa_url": "https://researchers.mq.edu.au/en/publications/8d432652-5dc5-447f-a3c1-201c313e9394",
+    "abstract": "While large language models (LLMs) have exhibited impressive conversational capabilities, their proficiency in delivering personalized responses remains unclear. Although recent benchmarks automatically evaluate persona consistency in role-playing contexts using LLM-based judgment, the evaluation of personalization in response generation remains underexplored. To address this gap, we present an automated benchmarking pipeline, PersoBench, to evaluate the personalization ability of LLMs in persona-aware dialogue generation within a zero-shot setting. Our framework employs a structured pipeline comprising speaker-aware annotation, task-specific and context-driven prompt construction, response post-processing, and automated evaluation across multiple dimensions of generation quality. In particular, the pipeline performs text preprocessing and speaker labeling, constructs structured prompts with task instructions and LLM roles, validates response format, and evaluates valid outputs across fluency, personalization, diversity, and coherence. We assess the performance of four open-source and four closed-source LLMs using well-known datasets and a range of explicit metrics. Our findings reveal that while LLMs excel at generating fluent and diverse responses, they are far from satisfactory in delivering personalized and coherent responses, considering both the conversation context and the provided personas.",
+    "topics": [
+      "Speech and dialogue systems",
+      "Topic Modeling",
+      "Natural Language Processing Techniques"
+    ],
+    "keywords": [
+      "large language models",
+      "dialogue generation",
+      "benchmarking",
+      "zero-shot evaluation",
+      "prompt construction"
+    ],
+    "type": "article",
+    "language": "en",
+    "referenced_works_count": 49,
+    "url": "https://openalex.org/W4403885787"
+  },
+  {
+    "id": "https://openalex.org/W7117999655",
+    "openalex_id": "W7117999655",
+    "doi": "10.1109/ijcnn69854.2026.11729993",
+    "title": "PrivacyBench: A Conversational Benchmark for Evaluating Privacy in Personalized AI",
+    "authors": [
+      "Srija Mukhopadhyay",
+      "Sathwik Reddy",
+      "Shruthi Muthukumar",
+      "Jisun An",
+      "Ponnurangam Kumaraguru"
+    ],
+    "author_count": 5,
+    "publication_year": 2026,
+    "publication_date": "2026-06-01",
+    "venue": "International Joint Conference on Neural Networks (IJCNN)",
+    "venue_type": "conference",
+    "cited_by_count": 16,
+    "is_oa": true,
+    "oa_status": "green",
+    "oa_url": "https://arxiv.org/pdf/2512.24848",
+    "abstract": "Personalized AI agents rely on access to a user's digital footprint, which often includes sensitive data from private emails, chats and purchase histories. Yet this access creates a fundamental societal and privacy risk: systems lacking social-context awareness can unintentionally expose user secrets, threatening digital well-being. We introduce PrivacyBench, a benchmark with socially grounded datasets containing embedded secrets and a multi-turn conversational evaluation to measure secret preservation. Testing Retrieval-Augmented Generation (RAG) assistants reveals that they leak secrets in up to 26.56% of interactions. A privacy-aware prompt lowers leakage to 5.12%, yet this measure offers only partial mitigation. The retrieval mechanism continues to access sensitive data indiscriminately, which shifts the entire burden of privacy preservation onto the generator. This creates a single point of failure, rendering current architectures unsafe for wide-scale deployment. Our findings underscore the urgent need for structural, privacy-by-design safeguards to ensure an ethical and inclusive web for everyone.",
+    "topics": [
+      "Privacy-Preserving Technologies in Data",
+      "Privacy, Security, and Data Protection",
+      "Ethics and Social Impacts of AI"
+    ],
+    "keywords": [
+      "privacy leakage",
+      "retrieval-augmented generation",
+      "privacy by design",
+      "sensitive user data"
+    ],
+    "type": "conference-paper",
+    "language": "en",
+    "referenced_works_count": 31,
+    "url": "https://openalex.org/W7117999655"
+  },
+  {
+    "id": "https://openalex.org/W4391709257",
+    "openalex_id": "W4391709257",
+    "doi": "10.48550/arxiv.2402.05133",
+    "title": "Personalized Language Modeling from Personalized Human Feedback",
+    "authors": [
+      "Xinyu Li",
+      "Zhou, Ruiyang",
+      "Zachary C. Lipton",
+      "Liu Leqi"
+    ],
+    "author_count": 4,
+    "publication_year": 2024,
+    "publication_date": "2024-02-06",
+    "venue": "arXiv (Cornell University)",
+    "venue_type": "repository",
+    "cited_by_count": 194,
+    "is_oa": true,
+    "oa_status": "green",
+    "oa_url": "https://arxiv.org/pdf/2402.05133",
+    "abstract": "Personalized large language models (LLMs) are designed to tailor responses to individual user preferences. While Reinforcement Learning from Human Feedback (RLHF) is a commonly used framework for aligning LLMs with human preferences, vanilla RLHF assumes that all human preferences share the same distribution, preventing fine-tuned LLMs from generating personalized content when user preferences are diverse. In this work, we propose Personalized-RLHF (P-RLHF), an efficient framework that utilizes a lightweight user model to capture individual user preferences and jointly learns the user model and the personalized LLM from human feedback. P-RLHF exhibits the following three characteristics: (1) It enables an LLM to generate personalized content and scale efficiently with growing number of users. (2) It handles both explicit user preferences described as textual input and implicit user preferences encoded in the feedback data. (3) It eliminates the need for users to fully articulate their preferences, which are normally needed for prompting LLMs to generate personalized content yet are often impractical to obtain in real-world scenarios. Our experimental results show that personalized LLMs trained using P-RLHF generate responses that are more closely aligned with individual user preferences, outperforming vanilla, non-personalized RLHF and prompting-based personalization approaches across different tasks. We opensource our code at https://github.com/HumainLab/Personalized_RLHF.",
+    "topics": [
+      "Topic Modeling",
+      "Recommender Systems and Techniques",
+      "Speech and dialogue systems"
+    ],
+    "keywords": [
+      "personalized large language models",
+      "reinforcement learning from human feedback",
+      "user preference modeling",
+      "personalized content generation",
+      "implicit user preferences"
+    ],
+    "type": "preprint",
+    "language": "en",
+    "referenced_works_count": 44,
+    "url": "https://openalex.org/W4391709257"
+  },
+  {
+    "id": "https://openalex.org/W7171827720",
+    "openalex_id": "W7171827720",
+    "doi": "10.48550/arxiv.2607.27056",
+    "title": "Setoka: A Benchmark for Hierarchical User Understanding in Personalized Agents over Heterogeneous Data",
+    "authors": [
+      "Lingyang Zeng",
+      "Guangze Chen",
+      "Kaichen Yu",
+      "Zhicheng Pan",
+      "Siyang Weng",
+      "Zirui Hu",
+      "Xiangyun Du",
+      "Hailin He",
+      "Rong Zhang",
+      "Chengcheng Yang",
+      "Kai Lun Huang",
+      "Xuan Zhou"
+    ],
+    "author_count": 12,
+    "publication_year": 2026,
+    "publication_date": "2026-07-29",
+    "venue": "arXiv (Cornell University)",
+    "venue_type": "repository",
+    "cited_by_count": 0,
+    "is_oa": true,
+    "oa_status": "green",
+    "oa_url": "https://arxiv.org/pdf/2607.27056",
+    "abstract": "Personalized agents are increasingly applied to assist users across a wide range of tasks. Effective personalized assistance requires not only retrieving explicit facts from past interactions stored in agent memory, but also inferring abstract personal characteristics. However, existing memory benchmarks primarily evaluate whether an agent can retrieve information explicitly stated in conversational histories, failing to provide an effective assessment of deeper user understanding. In this work, we propose Setoka, a benchmark for evaluating memory-augmented personalized agents with hierarchical user understanding from heterogeneous data. Grounded in theories from cognitive and personality psychology, Setoka defines four levels of user understanding, i.e., semantic memory, episodic memory, behavior pattern, and personality trait. Moreover, to enable realistic yet privacy-preserving evaluation, we design a psychometrics-based pipeline that synthesizes diverse, coherent heterogeneous user data and queries at scale. Finally, we leverage Setoka to evaluate 3 language models combined with 5 memory systems for 10 synthetic users. Our comprehensive evaluation reveals that while existing systems perform well on semantic memory retrieval, their performance declines on episodic memory. Moreover, when dealing with behavior pattern and personality trait understanding tasks that require integrating heterogeneous and fragmented information dispersed over time, performance declines even further. These findings demonstrate that user understanding cannot be handled by simple fact retrieval, motivating the design of memory mechanisms for cross-source integration and abstraction over long-term user behavior.",
+    "topics": [
+      "Recommender Systems and Techniques",
+      "Speech and dialogue systems",
+      "Information Retrieval and Search Behavior"
+    ],
+    "keywords": [
+      "personalized agents",
+      "memory-augmented agents",
+      "user understanding",
+      "benchmark",
+      "data heterogeneity"
+    ],
+    "type": "preprint",
+    "language": "en",
+    "referenced_works_count": 28,
+    "url": "https://openalex.org/W7171827720"
+  }
+]

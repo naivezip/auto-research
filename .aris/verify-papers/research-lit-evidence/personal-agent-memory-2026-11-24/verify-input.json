@@ -1,0 +1,137 @@
+[
+  {
+    "id": "arxiv:2304.03442",
+    "arxiv_id": "2304.03442",
+    "title": "Generative Agents: Interactive Simulacra of Human Behavior"
+  },
+  {
+    "id": "arxiv:2305.10250",
+    "arxiv_id": "2305.10250",
+    "title": "MemoryBank: Enhancing Large Language Models with Long-Term Memory"
+  },
+  {
+    "id": "arxiv:2305.16291",
+    "arxiv_id": "2305.16291",
+    "title": "Voyager: An Open-Ended Embodied Agent with Large Language Models"
+  },
+  {
+    "id": "arxiv:2310.08560",
+    "arxiv_id": "2310.08560",
+    "title": "MemGPT: Towards LLMs as Operating Systems"
+  },
+  {
+    "id": "arxiv:2402.16288",
+    "arxiv_id": "2402.16288",
+    "title": "PerLTQA: A Personal Long-Term Memory Dataset for Memory Classification, Retrieval, and Synthesis in Question Answering"
+  },
+  {
+    "id": "arxiv:2402.17753",
+    "arxiv_id": "2402.17753",
+    "title": "Evaluating Very Long-Term Conversational Memory of LLM Agents"
+  },
+  {
+    "id": "arxiv:2410.10813",
+    "arxiv_id": "2410.10813",
+    "title": "LongMemEval: Benchmarking Chat Assistants on Long-Term Interactive Memory"
+  },
+  {
+    "id": "arxiv:2502.09597",
+    "arxiv_id": "2502.09597",
+    "title": "Do LLMs Recognize Your Preferences? Evaluating Personalized Preference Following in LLMs"
+  },
+  {
+    "id": "arxiv:2502.12110",
+    "arxiv_id": "2502.12110",
+    "title": "A-MEM: Agentic Memory for LLM Agents"
+  },
+  {
+    "id": "arxiv:2503.08026",
+    "arxiv_id": "2503.08026",
+    "title": "In Prospect and Retrospect: Reflective Memory Management for Long-term Personalized Dialogue Agents"
+  },
+  {
+    "id": "arxiv:2504.14225",
+    "arxiv_id": "2504.14225",
+    "title": "Know Me, Respond to Me: Benchmarking LLMs for Dynamic User Profiling and Personalized Responses at Scale"
+  },
+  {
+    "id": "arxiv:2504.19413",
+    "arxiv_id": "2504.19413",
+    "title": "Mem0: Building Production-Ready AI Agents with Scalable Long-Term Memory"
+  },
+  {
+    "id": "arxiv:2507.05257",
+    "arxiv_id": "2507.05257",
+    "title": "Evaluating Memory in LLM Agents via Incremental Multi-Turn Interactions"
+  },
+  {
+    "id": "arxiv:2508.07664",
+    "arxiv_id": "2508.07664",
+    "title": "Understanding Users' Privacy Perceptions Towards LLM's RAG-based Memory"
+  },
+  {
+    "id": "arxiv:2512.06688",
+    "arxiv_id": "2512.06688",
+    "title": "PersonaMem-v2: Towards Personalized Intelligence via Learning Implicit User Personas and Agentic Memory"
+  },
+  {
+    "id": "arxiv:2601.01885",
+    "arxiv_id": "2601.01885",
+    "title": "Agentic Memory: Learning Unified Long-Term and Short-Term Memory Management for Large Language Model Agents"
+  },
+  {
+    "id": "arxiv:2601.13722",
+    "arxiv_id": "2601.13722",
+    "title": "OP-Bench: Benchmarking Over-Personalization for Memory-Augmented Personalized Conversational Agents"
+  },
+  {
+    "id": "arxiv:2602.16313",
+    "arxiv_id": "2602.16313",
+    "title": "MemoryArena: Benchmarking Agent Memory in Interdependent Multi-Session Agentic Tasks"
+  },
+  {
+    "id": "arxiv:2603.23231",
+    "arxiv_id": "2603.23231",
+    "title": "PERMA: Benchmarking Personalized Memory Agents via Event-Driven Preference and Realistic Task Environments"
+  },
+  {
+    "id": "arxiv:2605.12493",
+    "arxiv_id": "2605.12493",
+    "title": "LongMemEval-V2: Evaluating Long-Term Agent Memory Toward Experienced Colleagues"
+  },
+  {
+    "id": "arxiv:2606.23127",
+    "arxiv_id": "2606.23127",
+    "title": "Managing Procedural Memory in LLM Agents: Control, Adaptation, and Evaluation"
+  },
+  {
+    "id": "arxiv:2608.16551",
+    "arxiv_id": "2608.16551",
+    "title": "What to Remember, What to Reveal: Privacy-Aware Memory for Conversational Agents"
+  },
+  {
+    "id": "arxiv:2608.21381",
+    "arxiv_id": "2608.21381",
+    "title": "PersonaMem-v3: Toward Omni-Platform Personal Intelligence for Holistic User Understanding, Recommendation, and Agentic Tasks"
+  },
+  {
+    "id": "arxiv:2610.18052",
+    "arxiv_id": "2610.18052",
+    "title": "Can Agents Forget When Asked? A Benchmark for Memory Unlearning in LLM Agents"
+  },
+  {
+    "id": "arxiv:2611.25673",
+    "arxiv_id": "2611.25673",
+    "title": "CompAct-Bench: A Benchmark for Working-Context Compaction in Long-Horizon Agent Tasks"
+  },
+  {
+    "id": "arxiv:2611.25855",
+    "arxiv_id": "2611.25855",
+    "title": "HabitusMem: Belief Memory over Evolving User Preferences for LLM Agents"
+  },
+  {
+    "id": "arxiv:2611.26361",
+    "arxiv_id": "2611.26361",
+    "title": "How Much Should an Agent Remember? Deployment Lessons from Self-Distilled Memory for LLM Agents"
+  }
+]

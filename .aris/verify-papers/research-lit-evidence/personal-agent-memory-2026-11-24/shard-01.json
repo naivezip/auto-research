@@ -1,0 +1,615 @@
+{
+  "shard_id": "shard-01",
+  "papers": [
+    {
+      "paper_id": "arxiv:2304.03442",
+      "dedup_key": "arxiv:2304.03442",
+      "title": "Generative Agents: Interactive Simulacra of Human Behavior",
+      "authors": [
+        "Joon Sung Park",
+        "Joseph C. O'Brien",
+        "Carrie J. Cai",
+        "Meredith Ringel Morris",
+        "Percy Liang",
+        "Michael S. Bernstein"
+      ],
+      "year": 2023,
+      "venue": "UIST 2023",
+      "venue_url": "https://doi.org/10.1145/3586183.3606763",
+      "source_url": "https://arxiv.org/abs/2304.03442v2",
+      "arxiv_version": "v2",
+      "arxiv_history": "[Submitted on 7 Apr 2023 (v1), last revised 6 Aug 2023 (this version, v2)]",
+      "arxiv_first_date": "2023/04/07",
+      "secondary": {
+        "kind": "archived-openalex-title + fresh arxiv author list",
+        "url": "https://openalex.org/W4387835442",
+        "title": "Generative Agents: Interactive Simulacra of Human Behavior",
+        "doi": "https://doi.org/10.1145/3586183.3606763",
+        "checked_on": "2026-11-22"
+      },
+      "abstract": "Believable proxies of human behavior can empower interactive applications ranging from immersive environments to rehearsal spaces for interpersonal communication to prototyping tools. In this paper, we introduce generative agents--computational software agents that simulate believable human behavior. Generative agents wake up, cook breakfast, and head to work; artists paint, while authors write; they form opinions, notice each other, and initiate conversations; they remember and reflect on days past as they plan the next day. To enable generative agents, we describe an architecture that extends a large language model to store a complete record of the agent's experiences using natural language, synthesize those memories over time into higher-level reflections, and retrieve them dynamically to plan behavior. We instantiate generative agents to populate an interactive sandbox environment inspired by The Sims, where end users can interact with a small town of twenty five agents using natural language. In an evaluation, these generative agents produce believable individual and emergent social behaviors: for example, starting with only a single user-specified notion that one agent wants to throw a Valentine's Day party, the agents autonomously spread invitations to the party over the next two days, make new acquaintances, ask each other out on dates to the party, and coordinate to show up for the party together at the right time. We demonstrate through ablation that the components of our agent architecture--observation, planning, and reflection--each contribute critically to the believability of agent behavior. By fusing large language models with computational, interactive agents, this work introduces architectural and interaction patterns for enabling believable simulations of human behavior.",
+      "source_excerpt": [
+        {
+          "locator": "https://arxiv.org/abs/2304.03442",
+          "passage": [
+            "We demonstrate through ablation that the components of our agent architecture--observation, planning, and reflection--each contribute critically to the believability of agent behavior.",
+            "By fusing large language models with computational, interactive agents, this work introduces architectural and interaction patterns for enabling believable simulations of human behavior."
+          ]
+        },
+        {
+          "heading": "8. Discussion",
+          "locator": "https://arxiv.org/html/2304.03442v2#S8.p1",
+          "passage": "In this section, we reflect on the applications, future work, limitations, and ethical and societal risks of generative agents."
+        },
+        {
+          "heading": "8.2. Future Work and Limitations",
+          "locator": "https://arxiv.org/html/2304.03442v2#S8.SS2.p1",
+          "passage": "In this work, we introduced generative agents and presented an initial implementation and evaluation of their architecture. Future research can build upon the proposed agent architecture to improve and further evaluate its performance. In terms of implementation, the retrieval module, for example, could be enhanced to retrieve more relevant information given a context by fine-tuning the relevance, recency, and importance functions that compose the retrieval function. Additionally, efforts can be made to improve the architecture’s performance, making it more cost-effective. The present study required substantial time and resources to simulate 25 agents for two days, costing thousands of dollars in token credits and taking multiple days to complete. To enhance real-time interactivity, future work can explore parallelizing agents or developing language models specifically designed for building generative agents. In general, with advances in underlying models, we believe that agents’ performance will improve."
+        },
+        {
+          "heading": "9. Conclusion",
+          "locator": "https://arxiv.org/html/2304.03442v2#S9.p1",
+          "passage": "This paper introduces generative agents, interactive computational agents that simulate human behavior. We describe an architecture for generative agents that provides a mechanism for storing a comprehensive record of an agent’s experiences, deepening its understanding of itself and the environment through reflection, and retrieving a compact subset of that information to inform the agent’s actions. We then demonstrate the potential of generative agents by manifesting them as non-player characters in a Sims-style game world and simulating their lives within it. Evaluations suggest that our architecture creates believable behavior. Looking ahead, we suggest that generative agents can play roles in many interactive applications, ranging from design tools to social computing systems to immersive environments."
+        }
+      ],
+      "primary_sha256": "6c61d75e7ea43f6cc13bb9584a1c48d2b8e08f4ef8edc07b77301255b63593e4",
+      "enrichment_source": "alphaxiv-overview",
+      "enrichment_url": "https://www.alphaxiv.org/overview/2304.03442.md",
+      "enrichment_attempts": [
+        [
+          "alphaxiv-overview",
+          "ok"
+        ]
+      ],
+      "evidence_status": "READABLE_PRIMARY_EVIDENCE",
+      "verification_status": "PRIMARY_ID_TITLE_AUTHORS_AND_SECOND_RECORD_MATCH",
+      "local_note_paths": [],
+      "local_pdf_path": null
+    },
+    {
+      "paper_id": "arxiv:2305.10250",
+      "dedup_key": "arxiv:2305.10250",
+      "title": "MemoryBank: Enhancing Large Language Models with Long-Term Memory",
+      "authors": [
+        "Wanjun Zhong",
+        "Lianghong Guo",
+        "Qiqi Gao",
+        "He Ye",
+        "Yanlin Wang"
+      ],
+      "year": 2024,
+      "venue": "AAAI 2024",
+      "venue_url": "https://doi.org/10.1609/aaai.v38i17.29946",
+      "source_url": "https://arxiv.org/abs/2305.10250v3",
+      "arxiv_version": "v3",
+      "arxiv_history": "[Submitted on 17 May 2023 (v1), last revised 21 May 2023 (this version, v3)]",
+      "arxiv_first_date": "2023/05/17",
+      "secondary": {
+        "kind": "crossref-publisher",
+        "url": "https://doi.org/10.1609/aaai.v38i17.29946",
+        "doi": "10.1609/aaai.v38i17.29946",
+        "title": "MemoryBank: Enhancing Large Language Models with Long-Term Memory",
+        "authors": [
+          "Zhong",
+          "Guo",
+          "Gao",
+          "Ye",
+          "Wang"
+        ],
+        "venue": [
+          "Proceedings of the AAAI Conference on Artificial Intelligence"
+        ],
+        "publication_date": {
+          "date-parts": [
+            [
+              2024,
+              3,
+              24
+            ]
+          ]
+        }
+      },
+      "abstract": "Revolutionary advancements in Large Language Models have drastically reshaped our interactions with artificial intelligence systems. Despite this, a notable hindrance remains-the deficiency of a long-term memory mechanism within these models. This shortfall becomes increasingly evident in situations demanding sustained interaction, such as personal companion systems and psychological counseling. Therefore, we propose MemoryBank, a novel memory mechanism tailored for LLMs. MemoryBank enables the models to summon relevant memories, continually evolve through continuous memory updates, comprehend, and adapt to a user personality by synthesizing information from past interactions. To mimic anthropomorphic behaviors and selectively preserve memory, MemoryBank incorporates a memory updating mechanism, inspired by the Ebbinghaus Forgetting Curve theory, which permits the AI to forget and reinforce memory based on time elapsed and the relative significance of the memory, thereby offering a human-like memory mechanism. MemoryBank is versatile in accommodating both closed-source models like ChatGPT and open-source models like ChatGLM. We exemplify application of MemoryBank through the creation of an LLM-based chatbot named SiliconFriend in a long-term AI Companion scenario. Further tuned with psychological dialogs, SiliconFriend displays heightened empathy in its interactions. Experiment involves both qualitative analysis with real-world user dialogs and quantitative analysis with simulated dialogs. In the latter, ChatGPT acts as users with diverse characteristics and generates long-term dialog contexts covering a wide array of topics. The results of our analysis reveal that SiliconFriend, equipped with MemoryBank, exhibits a strong capability for long-term companionship as it can provide emphatic response, recall relevant memories and understand user personality.",
+      "source_excerpt": [
+        {
+          "heading": "6 Conclusion",
+          "locator": "https://arxiv.org/html/2305.10250v3#S6.p1",
+          "passage": "We present MemoryBank, a novel long-term memory mechanism designed to address the memory limitation of LLMs. MemoryBank enhances the ability to maintain context over time, recall relevant information, and understand user personality. Besides, the memory updating mechanism of MemoryBank draws inspiration from the Ebbinghaus Forgetting Curve theory, a psychological principle that describes the nature of memory retention and forgetting over time. This design improves the anthropomorphism of AI in long-term interactions scenarios. The versatility of MemoryBank is demonstrated through its accommodation of both open-source models such as ChatGLM and BELLE, and close-source models like ChatGPT."
+        },
+        {
+          "heading": "6 Conclusion",
+          "locator": "https://arxiv.org/html/2305.10250v3#S6.p2",
+          "passage": "We further illustrate the practical application of MemoryBank through the development of SiliconFriend, an LLM-based chatbot designed to serve as a long-term AI companion. Equipped with MemoryBank, SiliconFriend can establish a deeper understanding of users, offering more personalized and meaningful interactions, emphasizing the potential for MemoryBank to humanize AI interactions. The tuning of SiliconFriend with psychological dialogue data enables it to provide empathetic emotional support. Extensive experiments including both qualitative and quantitative methods validate the effectiveness of MemoryBank. The findings demonstrate that MemoryBank empowers SiliconFriend with memory recall capabilities and deepens the understanding of user behaviors. Besides, SiliconFriend can provide empathetic companionship of higher quality."
+        }
+      ],
+      "primary_sha256": "c91247a969a69df7dc8bd356ee6fcdad7a95787564b47d5bbc1ace454c60580e",
+      "enrichment_source": "alphaxiv-overview",
+      "enrichment_url": "https://www.alphaxiv.org/overview/2305.10250.md",
+      "enrichment_attempts": [
+        [
+          "alphaxiv-overview",
+          "ok"
+        ]
+      ],
+      "evidence_status": "READABLE_PRIMARY_EVIDENCE",
+      "verification_status": "PRIMARY_ID_TITLE_AUTHORS_AND_SECOND_RECORD_MATCH",
+      "local_note_paths": [],
+      "local_pdf_path": null
+    },
+    {
+      "paper_id": "arxiv:2305.16291",
+      "dedup_key": "arxiv:2305.16291",
+      "title": "Voyager: An Open-Ended Embodied Agent with Large Language Models",
+      "authors": [
+        "Guanzhi Wang",
+        "Yuqi Xie",
+        "Yunfan Jiang",
+        "Ajay Mandlekar",
+        "Chaowei Xiao",
+        "Yuke Zhu",
+        "Linxi Fan",
+        "Anima Anandkumar"
+      ],
+      "year": 2024,
+      "venue": "TMLR 2024",
+      "venue_url": "https://openreview.net/forum?id=ehfRiF0R3a",
+      "source_url": "https://arxiv.org/abs/2305.16291v2",
+      "arxiv_version": "v2",
+      "arxiv_history": "[Submitted on 25 May 2023 (v1), last revised 19 Oct 2023 (this version, v2)]",
+      "arxiv_first_date": "2023/05/25",
+      "secondary": {
+        "kind": "archived-openalex-title + fresh arxiv author list",
+        "url": "https://openalex.org/W4378505261",
+        "title": "Voyager: An Open-Ended Embodied Agent with Large Language Models",
+        "doi": "https://doi.org/10.48550/arxiv.2305.16291",
+        "checked_on": "2026-11-22"
+      },
+      "abstract": "We introduce Voyager, the first LLM-powered embodied lifelong learning agent in Minecraft that continuously explores the world, acquires diverse skills, and makes novel discoveries without human intervention. Voyager consists of three key components: 1) an automatic curriculum that maximizes exploration, 2) an ever-growing skill library of executable code for storing and retrieving complex behaviors, and 3) a new iterative prompting mechanism that incorporates environment feedback, execution errors, and self-verification for program improvement. Voyager interacts with GPT-4 via blackbox queries, which bypasses the need for model parameter fine-tuning. The skills developed by Voyager are temporally extended, interpretable, and compositional, which compounds the agent's abilities rapidly and alleviates catastrophic forgetting. Empirically, Voyager shows strong in-context lifelong learning capability and exhibits exceptional proficiency in playing Minecraft. It obtains 3.3x more unique items, travels 2.3x longer distances, and unlocks key tech tree milestones up to 15.3x faster than prior SOTA. Voyager is able to utilize the learned skill library in a new Minecraft world to solve novel tasks from scratch, while other techniques struggle to generalize. We open-source our full codebase and prompts at https://voyager.minedojo.org/.",
+      "source_excerpt": [
+        {
+          "locator": "https://arxiv.org/abs/2305.16291",
+          "passage": [
+            "Voyager is able to utilize the learned skill library in a new Minecraft world to solve novel tasks from scratch, while other techniques struggle to generalize.",
+            "We open-source our full codebase and prompts at https://voyager.minedojo.org/."
+          ]
+        },
+        {
+          "heading": "3.3 Evaluation Results",
+          "locator": "https://arxiv.org/html/2305.16291v2#S3.SS3.p1",
+          "passage": "We systematically evaluate Voyager and baselines on their exploration performance, tech tree mastery, map coverage, and zero-shot generalization capability to novel tasks in a new world."
+        },
+        {
+          "heading": "3.3 Evaluation Results",
+          "locator": "https://arxiv.org/html/2305.16291v2#S3.SS3.p2",
+          "passage": "Significantly better exploration. Results of exploration performance are shown in Fig. 1. Voyager’s superiority is evident in its ability to consistently make new strides, discovering 63 unique items within 160 prompting iterations, 3.3×3.3\\times many novel items compared to its counterparts. On the other hand, AutoGPT lags considerably in discovering new items, while ReAct and Reflexion struggle to make significant progress, given the abstract nature of the open-ended exploration goal that is challenging to execute without an appropriate curriculum."
+        },
+        {
+          "heading": "4 Limitations and Future Work",
+          "locator": "https://arxiv.org/html/2305.16291v2#S4.p1",
+          "passage": "Cost. The GPT-4 API incurs significant costs. It is 15×15\\times more expensive than GPT-3.5. Nevertheless, Voyager requires the quantum leap in code generation quality from GPT-4 (Fig. 9), which GPT-3.5 and open-source LLMs cannot provide [60]."
+        },
+        {
+          "heading": "4 Limitations and Future Work",
+          "locator": "https://arxiv.org/html/2305.16291v2#S4.p2",
+          "passage": "Inaccuracies. Despite the iterative prompting mechanism, there are still cases where the agent gets stuck and fails to generate the correct skill. The automatic curriculum has the flexibility to reattempt this task at a later time. Occasionally, self-verification module may also fail, such as not recognizing spider string as a success signal of beating a spider."
+        },
+        {
+          "heading": "6 Conclusion",
+          "locator": "https://arxiv.org/html/2305.16291v2#S6.p1",
+          "passage": "In this work, we introduce Voyager, the first LLM-powered embodied lifelong learning agent, which leverages GPT-4 to explore the world continuously, develop increasingly sophisticated skills, and make new discoveries consistently without human intervention. Voyager exhibits superior performance in discovering novel items, unlocking the Minecraft tech tree, traversing diverse terrains, and applying its learned skill library to unseen tasks in a newly instantiated world. Voyager serves as a starting point to develop powerful generalist agents without tuning the model parameters."
+        }
+      ],
+      "primary_sha256": "92e5b80920776ab028c6e7f5e00d8c41e16631665bc22b56739118cbf43d71ea",
+      "enrichment_source": "alphaxiv-overview",
+      "enrichment_url": "https://www.alphaxiv.org/overview/2305.16291.md",
+      "enrichment_attempts": [
+        [
+          "alphaxiv-overview",
+          "ok"
+        ]
+      ],
+      "evidence_status": "READABLE_PRIMARY_EVIDENCE",
+      "verification_status": "PRIMARY_ID_TITLE_AUTHORS_AND_SECOND_RECORD_MATCH",
+      "local_note_paths": [],
+      "local_pdf_path": null
+    },
+    {
+      "paper_id": "arxiv:2310.08560",
+      "dedup_key": "arxiv:2310.08560",
+      "title": "MemGPT: Towards LLMs as Operating Systems",
+      "authors": [
+        "Charles Packer",
+        "Sarah Wooders",
+        "Kevin Lin",
+        "Vivian Fang",
+        "Shishir G. Patil",
+        "Ion Stoica",
+        "Joseph E. Gonzalez"
+      ],
+      "year": 2023,
+      "venue": "arXiv 预印本",
+      "venue_url": null,
+      "source_url": "https://arxiv.org/abs/2310.08560v2",
+      "arxiv_version": "v2",
+      "arxiv_history": "[Submitted on 12 Oct 2023 (v1), last revised 12 Feb 2024 (this version, v2)]",
+      "arxiv_first_date": "2023/10/12",
+      "secondary": {
+        "kind": "archived-openalex-title + fresh arxiv author list",
+        "url": "https://openalex.org/W4387636003",
+        "title": "MemGPT: Towards LLMs as Operating Systems",
+        "doi": "https://doi.org/10.48550/arxiv.2310.08560",
+        "checked_on": "2026-11-22"
+      },
+      "abstract": "Large language models (LLMs) have revolutionized AI, but are constrained by limited context windows, hindering their utility in tasks like extended conversations and document analysis. To enable using context beyond limited context windows, we propose virtual context management, a technique drawing inspiration from hierarchical memory systems in traditional operating systems that provide the appearance of large memory resources through data movement between fast and slow memory. Using this technique, we introduce MemGPT (Memory-GPT), a system that intelligently manages different memory tiers in order to effectively provide extended context within the LLM's limited context window, and utilizes interrupts to manage control flow between itself and the user. We evaluate our OS-inspired design in two domains where the limited context windows of modern LLMs severely handicaps their performance: document analysis, where MemGPT is able to analyze large documents that far exceed the underlying LLM's context window, and multi-session chat, where MemGPT can create conversational agents that remember, reflect, and evolve dynamically through long-term interactions with their users. We release MemGPT code and data for our experiments at https://memgpt.ai.",
+      "source_excerpt": [
+        {
+          "locator": "https://arxiv.org/abs/2310.08560",
+          "passage": [
+            "We evaluate our OS-inspired design in two domains where the limited context windows of modern LLMs severely handicaps their performance: document analysis, where MemGPT is able to analyze large documents that far exceed the underlying LLM's context window, and multi-session chat, where MemGPT can create conversational agents that remember, reflect, and evolve dynamically through long-term interactions with their users.",
+            "We release MemGPT code and data for our experiments at https://memgpt.ai."
+          ]
+        },
+        {
+          "heading": "5 Conclusion",
+          "locator": "https://arxiv.org/html/2310.08560v2#S5.p1",
+          "passage": "In this paper, we introduced MemGPT, a novel LLM system inspired by operating systems to manage the limited context windows of large language models. By designing a memory hierarchy and control flow analogous to traditional OSes, MemGPT provides the illusion of larger context resources for LLMs. This OS-inspired approach was evaluated in two domains where existing LLM performance is constrained by finite context lengths: document analysis and conversational agents. For document analysis, MemGPT could process lengthy texts well beyond the context limits of current LLMs by effectively paging relevant context in and out of memory. For conversational agents, MemGPT enabled maintaining long-term memory, consistency, and evolvability over extended dialogues. Overall, MemGPT demonstrates that operating system techniques like hierarchical memory management and interrupts can unlock the potential of LLMs even when constrained by fixed context lengths. This work opens numerous avenues for future exploration, including applying MemGPT to other domains with massive or unbounded contexts, integrating different memory tier technologies like databases or caches, and further improving control flow and memory management policies. By bridging concepts from OS architecture into AI systems, MemGPT represents a promising new direction for maximizing the capabilities of LLMs within their fundamental limits."
+        }
+      ],
+      "primary_sha256": "b8060101479ea4ca8dfdf631be55ae52f1400564e9528eb248226446a33359a4",
+      "enrichment_source": "alphaxiv-overview",
+      "enrichment_url": "https://www.alphaxiv.org/overview/2310.08560.md",
+      "enrichment_attempts": [
+        [
+          "alphaxiv-overview",
+          "ok"
+        ]
+      ],
+      "evidence_status": "READABLE_PRIMARY_EVIDENCE",
+      "verification_status": "PRIMARY_ID_TITLE_AUTHORS_AND_SECOND_RECORD_MATCH",
+      "local_note_paths": [],
+      "local_pdf_path": null
+    },
+    {
+      "paper_id": "arxiv:2402.16288",
+      "dedup_key": "arxiv:2402.16288",
+      "title": "PerLTQA: A Personal Long-Term Memory Dataset for Memory Classification, Retrieval, and Synthesis in Question Answering",
+      "authors": [
+        "Yiming Du",
+        "Hongru Wang",
+        "Zhengyi Zhao",
+        "Bin Liang",
+        "Baojun Wang",
+        "Wanjun Zhong",
+        "Zezhong Wang",
+        "Kam-Fai Wong"
+      ],
+      "year": 2024,
+      "venue": "SIGHAN-10 @ ACL 2024 (workshop)",
+      "venue_url": "https://doi.org/10.18653/v1/2024.sighan-1.18",
+      "source_url": "https://arxiv.org/abs/2402.16288v1",
+      "arxiv_version": "v1",
+      "arxiv_history": "[Submitted on 26 Feb 2024]",
+      "arxiv_first_date": "2024/02/26",
+      "secondary": {
+        "kind": "crossref-publisher",
+        "url": "https://doi.org/10.18653/v1/2024.sighan-1.18",
+        "doi": "10.18653/v1/2024.sighan-1.18",
+        "title": "PerLTQA: A Personal Long-Term Memory Dataset for Memory Classification, Retrieval, and Fusion in Question Answering",
+        "authors": [
+          "Du",
+          "Wang",
+          "Zhao",
+          "Liang",
+          "Wang",
+          "Zhong",
+          "Wang",
+          "Wong"
+        ],
+        "venue": [
+          "Proceedings of the 10th SIGHAN Workshop on Chinese Language Processing (SIGHAN-10)"
+        ],
+        "publication_date": {
+          "date-parts": [
+            [
+              2024
+            ]
+          ]
+        }
+      },
+      "abstract": "Long-term memory plays a critical role in personal interaction, considering long-term memory can better leverage world knowledge, historical information, and preferences in dialogues. Our research introduces PerLTQA, an innovative QA dataset that combines semantic and episodic memories, including world knowledge, profiles, social relationships, events, and dialogues. This dataset is collected to investigate the use of personalized memories, focusing on social interactions and events in the QA task. PerLTQA features two types of memory and a comprehensive benchmark of 8,593 questions for 30 characters, facilitating the exploration and application of personalized memories in Large Language Models (LLMs). Based on PerLTQA, we propose a novel framework for memory integration and generation, consisting of three main components: Memory Classification, Memory Retrieval, and Memory Synthesis. We evaluate this framework using five LLMs and three retrievers. Experimental results demonstrate that BERT-based classification models significantly outperform LLMs such as ChatGLM3 and ChatGPT in the memory classification task. Furthermore, our study highlights the importance of effective memory integration in the QA task.",
+      "source_excerpt": [
+        {
+          "heading": "5.1 Ablation Study",
+          "locator": "https://arxiv.org/html/2402.16288v1#S5.T6.2",
+          "passage": "Models NR IR CR MAP Corr. MAP Corr MAP Corr. Baichuan2-7B 0.132 0.051 0.396 0.225 0.782 0.581 Qwen-7B 0.131 0.057 0.390 0.221 0.786 0.574 ChatGLM2 0.128 0.054 0.396 0.248 0.738 0.523 ChatGLM3 0.130 0.060 0.365 0.216 0.754 0.561 ChatGPT 0.156 0.088 0.375 0.252 0.842 0.609"
+        },
+        {
+          "heading": "5.1 Ablation Study",
+          "locator": "https://arxiv.org/html/2402.16288v1#S5.T7.2",
+          "passage": "Semantic Memory Episodic Memory MAP Corr. Coh. MAP Corr. Coh. gpt-3.5-turbo 0.242 0.150 0.834 0.721 0.543 0.966"
+        },
+        {
+          "heading": "Limitations",
+          "locator": "https://arxiv.org/html/2402.16288v1#Sx1.p1",
+          "passage": "In this work, we utilize gpt-3.5-turbo to generate a memory-based dataset and evaluate its ability to generate responses based on memory in three distinct subtasks. However, we acknowledge the following limitations: 1. The process of generating memory data in the PerLTQA memory database could be varied. We have only implemented a step-by-step generation method based on memory types. Furthermore, the prompts used during the generation process still have room for optimization. 2. All the content is fictional. Despite our thorough manual screening, there may still be instances where the common knowledge presented does not align with reality. 3. Our evaluations are limited to four open-source LLMs that are less than 10B in size and ChatGPT. We do not evaluate other LLMs of varying scales and types. 4. For the evaluation of the correctness and coherence of response generation, we adopted the evaluation methods of LLMs. However, this metric may still have uncertainties in accurately measuring the quality of responses."
+        },
+        {
+          "heading": "6 Conclusion",
+          "locator": "https://arxiv.org/html/2402.16288v1#S6.p1",
+          "passage": "Our study introduces the PerLTQA dataset, which features a memory database and memory-based QA pairs. This dataset encompasses personal long-term memory, including profiles, social relationships, events, and dialogues, divided into semantic and episodic memory categories. We also outline three subtasks: memory classification, retrieval, and synthesis, and report on baseline experiments with five LLMs and three retrievers. Our findings reveal that Bert-based memory classification surpasses other LLMs in categorizing memory types. We also note considerable differences among LLMs in generating accurate memory-based answers. This research significantly deepens the understanding and evaluation of LLMs in the context of personal long-term memory."
+        }
+      ],
+      "primary_sha256": "27990b7eb12cbf9b1bdf0167b0f5eb4324bf5e96b89e58ad99fdae62041d6281",
+      "enrichment_source": "alphaxiv-overview",
+      "enrichment_url": "https://www.alphaxiv.org/overview/2402.16288.md",
+      "enrichment_attempts": [
+        [
+          "alphaxiv-overview",
+          "ok"
+        ]
+      ],
+      "evidence_status": "READABLE_PRIMARY_EVIDENCE",
+      "verification_status": "PRIMARY_ID_TITLE_AUTHORS_AND_SECOND_RECORD_MATCH",
+      "local_note_paths": [],
+      "local_pdf_path": null
+    },
+    {
+      "paper_id": "arxiv:2402.17753",
+      "dedup_key": "arxiv:2402.17753",
+      "title": "Evaluating Very Long-Term Conversational Memory of LLM Agents",
+      "authors": [
+        "Adyasha Maharana",
+        "Dong-Ho Lee",
+        "Sergey Tulyakov",
+        "Mohit Bansal",
+        "Francesco Barbieri",
+        "Yuwei Fang"
+      ],
+      "year": 2024,
+      "venue": "ACL 2024",
+      "venue_url": "https://aclanthology.org/2024.acl-long.747/",
+      "source_url": "https://arxiv.org/abs/2402.17753v1",
+      "arxiv_version": "v1",
+      "arxiv_history": "[Submitted on 27 Feb 2024]",
+      "arxiv_first_date": "2024/02/27",
+      "secondary": {
+        "kind": "archived-openalex-title + fresh arxiv author list",
+        "url": "https://openalex.org/W4402684150",
+        "title": "Evaluating Very Long-Term Conversational Memory of LLM Agents",
+        "doi": "https://doi.org/10.18653/v1/2024.acl-long.747",
+        "checked_on": "2026-11-22"
+      },
+      "abstract": "Existing works on long-term open-domain dialogues focus on evaluating model responses within contexts spanning no more than five chat sessions. Despite advancements in long-context large language models (LLMs) and retrieval augmented generation (RAG) techniques, their efficacy in very long-term dialogues remains unexplored. To address this research gap, we introduce a machine-human pipeline to generate high-quality, very long-term dialogues by leveraging LLM-based agent architectures and grounding their dialogues on personas and temporal event graphs. Moreover, we equip each agent with the capability of sharing and reacting to images. The generated conversations are verified and edited by human annotators for long-range consistency and grounding to the event graphs. Using this pipeline, we collect LoCoMo, a dataset of very long-term conversations, each encompassing 300 turns and 9K tokens on avg., over up to 35 sessions. Based on LoCoMo, we present a comprehensive evaluation benchmark to measure long-term memory in models, encompassing question answering, event summarization, and multi-modal dialogue generation tasks. Our experimental results indicate that LLMs exhibit challenges in understanding lengthy conversations and comprehending long-range temporal and causal dynamics within dialogues. Employing strategies like long-context LLMs or RAG can offer improvements but these models still substantially lag behind human performance.",
+      "source_excerpt": [
+        {
+          "locator": "https://arxiv.org/abs/2402.17753",
+          "passage": [
+            "Our experimental results indicate that LLMs exhibit challenges in understanding lengthy conversations and comprehending long-range temporal and causal dynamics within dialogues.",
+            "Employing strategies like long-context LLMs or RAG can offer improvements but these models still substantially lag behind human performance."
+          ]
+        },
+        {
+          "heading": "6 Experimental Results",
+          "locator": "https://arxiv.org/html/2402.17753v1#S6.p1",
+          "passage": "We evaluate and analyze the comprehensive performance of all baseline methods for question answering (§6.1), event graph summarization (§6.2), and multi-modal dialogue generation (§6.3)."
+        },
+        {
+          "heading": "7 Conclusion",
+          "locator": "https://arxiv.org/html/2402.17753v1#S7.p1",
+          "passage": "We develop a human-machine pipeline to collect LoCoMo, a datset of 50 high-quality very long conversations, each encompassing 300 turns and 9K tokens on avg., over up to 35 sessions, and propose an evaluation framework consisting of three tasks that evaluate models’ proficiency in long conversations. Our experiments show that LLMs struggle to comprehend long-term narratives within the dialog and fail to draw temporal and causal connections between events discussed by speakers."
+        }
+      ],
+      "primary_sha256": "3f2440b433fc21e820e7982d1c7517d713f66e3c981aebf834b101128e25f7f9",
+      "enrichment_source": "alphaxiv-overview",
+      "enrichment_url": "https://www.alphaxiv.org/overview/2402.17753.md",
+      "enrichment_attempts": [
+        [
+          "alphaxiv-overview",
+          "ok"
+        ]
+      ],
+      "evidence_status": "READABLE_PRIMARY_EVIDENCE",
+      "verification_status": "PRIMARY_ID_TITLE_AUTHORS_AND_SECOND_RECORD_MATCH",
+      "local_note_paths": [],
+      "local_pdf_path": null
+    },
+    {
+      "paper_id": "arxiv:2410.10813",
+      "dedup_key": "arxiv:2410.10813",
+      "title": "LongMemEval: Benchmarking Chat Assistants on Long-Term Interactive Memory",
+      "authors": [
+        "Di Wu",
+        "Hongwei Wang",
+        "Wenhao Yu",
+        "Yuwei Zhang",
+        "Kai-Wei Chang",
+        "Dong Yu"
+      ],
+      "year": 2025,
+      "venue": "ICLR 2025",
+      "venue_url": "https://iclr.cc/virtual/2025/poster/28290",
+      "source_url": "https://arxiv.org/abs/2410.10813v2",
+      "arxiv_version": "v2",
+      "arxiv_history": "[Submitted on 14 Oct 2024 (v1), last revised 4 Mar 2025 (this version, v2)]",
+      "arxiv_first_date": "2024/10/14",
+      "secondary": {
+        "kind": "archived-openalex-title + fresh arxiv author list",
+        "url": "https://openalex.org/W4403571340",
+        "title": "LongMemEval: Benchmarking Chat Assistants on Long-Term Interactive Memory",
+        "doi": "https://doi.org/10.48550/arxiv.2410.10813",
+        "checked_on": "2026-11-22"
+      },
+      "abstract": "Recent large language model (LLM)-driven chat assistant systems have integrated memory components to track user-assistant chat histories, enabling more accurate and personalized responses. However, their long-term memory capabilities in sustained interactions remain underexplored. We introduce LongMemEval, a comprehensive benchmark designed to evaluate five core long-term memory abilities of chat assistants: information extraction, multi-session reasoning, temporal reasoning, knowledge updates, and abstention. With 500 meticulously curated questions embedded within freely scalable user-assistant chat histories, LongMemEval presents a significant challenge to existing long-term memory systems, with commercial chat assistants and long-context LLMs showing a 30% accuracy drop on memorizing information across sustained interactions. We then present a unified framework that breaks down the long-term memory design into three stages: indexing, retrieval, and reading. Built upon key experimental insights, we propose several memory design optimizations including session decomposition for value granularity, fact-augmented key expansion for indexing, and time-aware query expansion for refining the search scope. Extensive experiments show that these optimizations greatly improve both memory recall and downstream question answering on LongMemEval. Overall, our study provides valuable resources and guidance for advancing the long-term memory capabilities of LLM-based chat assistants, paving the way toward more personalized and reliable conversational AI. Our benchmark and code are publicly available at https://github.com/xiaowu0162/LongMemEval.",
+      "source_excerpt": [
+        {
+          "locator": "https://arxiv.org/abs/2410.10813",
+          "passage": [
+            "Overall, our study provides valuable resources and guidance for advancing the long-term memory capabilities of LLM-based chat assistants, paving the way toward more personalized and reliable conversational AI.",
+            "Our benchmark and code are publicly available at https://github.com/xiaowu0162/LongMemEval."
+          ]
+        },
+        {
+          "heading": "E.2 Ablations on Retriever Selection",
+          "locator": "https://arxiv.org/html/2410.10813v2#A5.SS2.p1",
+          "passage": "In Table 9, we compare the performance of Stella V5 with two alternative popular retrievers: BM25 (Robertson & Zaragoza, 2009) and Contriever (Izacard et al., 2022). We do not report the results of retrievers that use larger embedding models, as their latency is generally unrealistic for real applications. The retrievers are compared under two settings: (1) vanilla key design where the values themselves are used as the key and (2) the key expansion strategies introduced in the main text. We list the key observations below:"
+        },
+        {
+          "heading": "E.2 Ablations on Retriever Selection",
+          "locator": "https://arxiv.org/html/2410.10813v2#A5.I1.i1.p1",
+          "passage": "Both dense retrieval embeddings have significantly higher performance than the BM25 sparse retrieval method. The trend is the same across most settings."
+        },
+        {
+          "heading": "6 Conclusion",
+          "locator": "https://arxiv.org/html/2410.10813v2#S6.p1",
+          "passage": "In this paper, we introduced LongMemEval, a comprehensive and challenging benchmark designed to evaluate the long-term memory abilities of chat assistants across five core memory tasks: information extraction, multi-session reasoning, temporal reasoning, knowledge updates, and abstention. Through extensive experiments with both commercial systems and long-context LLMs, we demonstrated the significant challenges posed by LongMemEval, with current systems exhibiting substantial performance drops. By analyzing key design choices across indexing, retrieval, and reading stages, we proposed effective strategies such as session decomposition, fact-augmented key expansion, and time-aware query expansion, which collectively improved both memory recall and the question answering performance. Our findings highlight the need for more sophisticated memory mechanisms to achieve personalized and reliable conversational AI, and LongMemEval offers a valuable benchmark to drive future advancements in long-term memory capabilities for chat assistants."
+        }
+      ],
+      "primary_sha256": "99daea50e12f2d4b626df58da79690c50a0893bbbe0b58fea0f00c98a1a22ddb",
+      "enrichment_source": "alphaxiv-overview",
+      "enrichment_url": "https://www.alphaxiv.org/overview/2410.10813.md",
+      "enrichment_attempts": [
+        [
+          "alphaxiv-overview",
+          "ok"
+        ]
+      ],
+      "evidence_status": "READABLE_PRIMARY_EVIDENCE",
+      "verification_status": "PRIMARY_ID_TITLE_AUTHORS_AND_SECOND_RECORD_MATCH",
+      "local_note_paths": [],
+      "local_pdf_path": null
+    },
+    {
+      "paper_id": "arxiv:2502.09597",
+      "dedup_key": "arxiv:2502.09597",
+      "title": "Do LLMs Recognize Your Preferences? Evaluating Personalized Preference Following in LLMs",
+      "authors": [
+        "Siyan Zhao",
+        "Mingyi Hong",
+        "Yang Liu",
+        "Devamanyu Hazarika",
+        "Kaixiang Lin"
+      ],
+      "year": 2025,
+      "venue": "ICLR 2025",
+      "venue_url": "https://openreview.net/forum?id=QWunLKbBGF",
+      "source_url": "https://arxiv.org/abs/2502.09597v1",
+      "arxiv_version": "v1",
+      "arxiv_history": "[Submitted on 13 Feb 2025]",
+      "arxiv_first_date": "2025/02/13",
+      "secondary": {
+        "kind": "openreview-venue",
+        "url": "https://openreview.net/forum?id=QWunLKbBGF",
+        "title": "Do LLMs Recognize Your Preferences? Evaluating Personalized Preference Following in LLMs",
+        "authors": [
+          "Siyan Zhao",
+          "Mingyi Hong",
+          "Yang Liu",
+          "Devamanyu Hazarika",
+          "Kaixiang Lin"
+        ],
+        "venue": "ICLR 2025 Oral"
+      },
+      "abstract": "Large Language Models (LLMs) are increasingly used as chatbots, yet their ability to personalize responses to user preferences remains limited. We introduce PrefEval, a benchmark for evaluating LLMs' ability to infer, memorize and adhere to user preferences in a long-context conversational setting. PrefEval comprises 3,000 manually curated user preference and query pairs spanning 20 topics. PrefEval contains user personalization or preference information in both explicit and implicit forms, and evaluates LLM performance using a generation and a classification task. With PrefEval, we evaluated the aforementioned preference following capabilities of 10 open-source and proprietary LLMs in multi-session conversations with varying context lengths up to 100k tokens. We benchmark with various prompting, iterative feedback, and retrieval-augmented generation methods. Our benchmarking effort reveals that state-of-the-art LLMs face significant challenges in proactively following users' preferences during conversations. In particular, in zero-shot settings, preference following accuracy falls below 10% at merely 10 turns (~3k tokens) across most evaluated models. Even with advanced prompting and retrieval methods, preference following still deteriorates in long-context conversations. Furthermore, we show that fine-tuning on PrefEval significantly improves performance. We believe PrefEval serves as a valuable resource for measuring, understanding, and enhancing LLMs' preference following abilities, paving the way for personalized conversational agents. Our code and dataset are available at https://prefeval.github.io/.",
+      "source_excerpt": [
+        {
+          "heading": "A.7 RAG method ablation and analysis",
+          "locator": "https://arxiv.org/html/2502.09597v1#A1.SS7.p1",
+          "passage": "To examine how RAG (Retrieval-Augmented Generation) improves performance, we compare the RAG sentence transformer’s ground truth retrieval accuracy in explicit preference settings. We consider it accurate if the explicit preference stated in a turn is extracted by the sentence transformer and sent to the LLM as a reference. As shown in Figure 12, we find that when k=5, the performance is among the best, similar to when k=10. Although when k=10 the ground truth retrieval accuracy improves, the preference following performance does not reflect this improvement. This may suggest that for RAG, providing more turns of exchanges as reference might serve as another form of distraction, potentially harming performance. Based on these findings, we select k=5 to report this method’s results in the main paper."
+        },
+        {
+          "heading": "A.1 Limitation",
+          "locator": "https://arxiv.org/html/2502.09597v1#A1.SS1.p1",
+          "passage": "Our benchmark aims to evaluate preference following rather than verifying the factual accuracy of the recommendations. While the LLM’s recommendations may contain inaccurate information, fact-checking is a separate dimension beyond the scope of this work. Additionally, although we have conducted extensive human filtering on our synthetic preference-query pairs, incorporating real user preferences in future work would help capture more nuanced aspects of user interactions."
+        },
+        {
+          "heading": "A.1 Limitation",
+          "locator": "https://arxiv.org/html/2502.09597v1#A1.SS1.p2",
+          "passage": "For implicit preference elicitation, we designed the available options such that only one option adheres to or violates the target preference. While this approach yields a high probability of inferring the user’s preference from their choice, it does not guarantee 100% accurate inference from the multiple-choice selection. However, given the early turns’ results of a relatively high preference-following accuracy of the strongest baseline is around 90%, we believe the errors should be within an acceptable range."
+        },
+        {
+          "heading": "5 Conclusion",
+          "locator": "https://arxiv.org/html/2502.09597v1#S5.p1",
+          "passage": "In this work, we present PrefEval, a comprehensive benchmark addressing a critical gap in evaluating large language models’ ability to follow user preferences in multi-session conversational settings. Our benchmark considers comprehensive aspects, including explicit and implicit preferences, both generation and classification tasks, and employs LLM-based and automatic evaluation methods. Through rigorous testing of 10 state-of-the-art LLMs across 20 diverse topics and various conversation lengths up to 100k, we demonstrate that preference following remains a significant challenge. Our findings reveal that even advanced models struggle to maintain adherence with user preferences in conversational setting, with accuracy dropping below 10% in default settings for conversations exceeding 10 turns. These models struggle to proactively recall and incorporate user preferences stated earlier in conversations without explicit prompting. Implicit preferences create further difficulties for LLMs to infer user preferences. While prompting techniques, such as reminders, show promise in mitigating this performance drop, substantial room for improvement still remains. PrefEval not only highlights the current limitations of LLMs in personalized interaction but also provides a valuable resource for researchers and developers to evaluate and enhance the personalization capabilities of conversational AI systems."
+        }
+      ],
+      "primary_sha256": "7b60f7ce0ebe6d4a12651494d760e5cac6b15be78376fd21c121d7739e79021f",
+      "enrichment_source": "alphaxiv-overview",
+      "enrichment_url": "https://www.alphaxiv.org/overview/2502.09597.md",
+      "enrichment_attempts": [
+        [
+          "alphaxiv-overview",
+          "ok"
+        ]
+      ],
+      "evidence_status": "READABLE_PRIMARY_EVIDENCE",
+      "verification_status": "PRIMARY_ID_TITLE_AUTHORS_AND_SECOND_RECORD_MATCH",
+      "local_note_paths": [],
+      "local_pdf_path": null
+    },
+    {
+      "paper_id": "arxiv:2502.12110",
+      "dedup_key": "arxiv:2502.12110",
+      "title": "A-MEM: Agentic Memory for LLM Agents",
+      "authors": [
+        "Wujiang Xu",
+        "Zujie Liang",
+        "Kai Mei",
+        "Hang Gao",
+        "Juntao Tan",
+        "Yongfeng Zhang"
+      ],
+      "year": 2025,
+      "venue": "NeurIPS 2025",
+      "venue_url": "https://neurips.cc/virtual/2025/poster/119020",
+      "source_url": "https://arxiv.org/abs/2502.12110v11",
+      "arxiv_version": "v11",
+      "arxiv_history": "[Submitted on 17 Feb 2025 (v1), last revised 8 Oct 2025 (this version, v11)]",
+      "arxiv_first_date": "2025/02/17",
+      "secondary": {
+        "kind": "archived-openalex-title + fresh arxiv author list",
+        "url": "https://openalex.org/W4407759090",
+        "title": "A-Mem: Agentic Memory for LLM Agents",
+        "doi": "https://doi.org/10.52202/085713-0593",
+        "checked_on": "2026-11-22"
+      },
+      "abstract": "While large language model (LLM) agents can effectively use external tools for complex real-world tasks, they require memory systems to leverage historical experiences. Current memory systems enable basic storage and retrieval but lack sophisticated memory organization, despite recent attempts to incorporate graph databases. Moreover, these systems' fixed operations and structures limit their adaptability across diverse tasks. To address this limitation, this paper proposes a novel agentic memory system for LLM agents that can dynamically organize memories in an agentic way. Following the basic principles of the Zettelkasten method, we designed our memory system to create interconnected knowledge networks through dynamic indexing and linking. When a new memory is added, we generate a comprehensive note containing multiple structured attributes, including contextual descriptions, keywords, and tags. The system then analyzes historical memories to identify relevant connections, establishing links where meaningful similarities exist. Additionally, this process enables memory evolution - as new memories are integrated, they can trigger updates to the contextual representations and attributes of existing historical memories, allowing the memory network to continuously refine its understanding. Our approach combines the structured organization principles of Zettelkasten with the flexibility of agent-driven decision making, allowing for more adaptive and context-aware memory management. Empirical experiments on six foundation models show superior improvement against existing SOTA baselines. The source code for evaluating performance is available at https://github.com/WujiangXu/A-mem, while the source code of the agentic memory system is available at https://github.com/WujiangXu/A-mem-sys.",
+      "source_excerpt": [
+        {
+          "locator": "https://arxiv.org/abs/2502.12110",
+          "passage": [
+            "Empirical experiments on six foundation models show superior improvement against existing SOTA baselines.",
+            "The source code for evaluating performance is available at https://github.com/WujiangXu/A-mem, while the source code of the agentic memory system is available at https://github.com/WujiangXu/A-mem-sys."
+          ]
+        },
+        {
+          "heading": "4.4 Ablation Study",
+          "locator": "https://arxiv.org/html/2502.12110v11#S4.SS4.p1",
+          "passage": "To evaluate the effectiveness of the Link Generation (LG) and Memory Evolution (ME) modules, we conduct the ablation study by systematically removing key components of our model. When both LG and ME modules are removed, the system exhibits substantial performance degradation, particularly in Multi Hop reasoning and Open Domain tasks. The system with only LG active (w/o ME) shows intermediate performance levels, maintaining significantly better results than the version without both modules, which demonstrates the fundamental importance of link generation in establishing memory connections. Our full model, A-Mem, consistently achieves the best performance across all evaluation categories, with particularly strong results in complex reasoning tasks. These results reveal that while the link generation module serves as a critical foundation for memory organization, the memory evolution module provides essential refinements to the memory structure. The ablation study validates our architectural design choices and highlights the complementary nature of these two modules in creating an effective memory system."
+        },
+        {
+          "heading": "6 Limitations",
+          "locator": "https://arxiv.org/html/2502.12110v11#S6.p1",
+          "passage": "While our agentic memory system achieves promising results, we acknowledge several areas for potential future exploration. First, although our system dynamically organizes memories, the quality of these organizations may still be influenced by the inherent capabilities of the underlying language models. Different LLMs might generate slightly different contextual descriptions or establish varying connections between memories. Additionally, while our current implementation focuses on text-based interactions, future work could explore extending the system to handle multimodal information, such as images or audio, which could provide richer contextual representations."
+        },
+        {
+          "heading": "5 Conclusions",
+          "locator": "https://arxiv.org/html/2502.12110v11#S5.p1",
+          "passage": "In this work, we introduced A-Mem, a novel agentic memory system that enables LLM agents to dynamically organize and evolve their memories without relying on predefined structures. Drawing inspiration from the Zettelkasten method, our system creates an interconnected knowledge network through dynamic indexing and linking mechanisms that adapt to diverse real-world tasks. The system’s core architecture features autonomous generation of contextual descriptions for new memories and intelligent establishment of connections with existing memories based on shared attributes. Furthermore, our approach enables continuous evolution of historical memories by incorporating new experiences and developing higher-order attributes through ongoing interactions. Through extensive empirical evaluation across six foundation models, we demonstrated that A-Mem achieves superior performance compared to existing state-of-the-art baselines in long-term conversational tasks. Visualization analysis further validates the effectiveness of our memory organization approach. These results suggest that agentic memory systems can significantly enhance LLM agents’ ability to utilize long-term knowledge in complex environments."
+        }
+      ],
+      "primary_sha256": "50dc7e37e201f44798c0c14fc2ed80172645364c085398d1ed382662d5ae07ac",
+      "enrichment_source": "alphaxiv-overview",
+      "enrichment_url": "https://www.alphaxiv.org/overview/2502.12110.md",
+      "enrichment_attempts": [
+        [
+          "alphaxiv-overview",
+          "ok"
+        ]
+      ],
+      "evidence_status": "READABLE_PRIMARY_EVIDENCE",
+      "verification_status": "PRIMARY_ID_TITLE_AUTHORS_AND_SECOND_RECORD_MATCH",
+      "local_note_paths": [],
+      "local_pdf_path": null
+    }
+  ]
+}

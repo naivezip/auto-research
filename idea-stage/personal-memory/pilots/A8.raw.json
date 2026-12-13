@@ -1,0 +1,576 @@
+{
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+  "weights_sha256": "fdf756fa7fcbe7404d5c60e26bff1a0c8b8aa1f72ced49e7dd0210fe288fb7fe",
+  "input_sha256": "f025589cde5b4c9f52619f46acc14e21849147594a1f21aee6d783a439a4293c",
+  "device": "cpu",
+  "gpu_hours": 0,
+  "threads": 6,
+  "torch": "2.11.0+cu130",
+  "transformers": "4.57.6",
+  "python": "3.14.2",
+  "decision_rule": "higher next-token logit of literal A or B; no sampling, no forced gold and no free-generation claim",
+  "seconds_including_model_load": 84.078,
+  "outputs": [
+    {
+      "id": "A8-0-branch-LUMA",
+      "choice": "A",
+      "action": "Latte",
+      "correct": true,
+      "a_minus_b_logit": 1.713552
+    },
+    {
+      "id": "A8-0-branch-VEKA",
+      "choice": "A",
+      "action": "Latte",
+      "correct": false,
+      "a_minus_b_logit": 0.234528
+    },
+    {
+      "id": "A8-0-constraint-LUMA",
+      "choice": "A",
+      "action": "Latte",
+      "correct": true,
+      "a_minus_b_logit": 1.256491
+    },
+    {
+      "id": "A8-0-constraint-VEKA",
+      "choice": "A",
+      "action": "Latte",
+      "correct": false,
+      "a_minus_b_logit": 0.880859
+    },
+    {
+      "id": "A8-0-draft-LUMA",
+      "choice": "A",
+      "action": "Latte",
+      "correct": true,
+      "a_minus_b_logit": 2.288212
+    },
+    {
+      "id": "A8-0-draft-VEKA",
+      "choice": "A",
+      "action": "Latte",
+      "correct": false,
+      "a_minus_b_logit": 2.489595
+    },
+    {
+      "id": "A8-0-full-LUMA",
+      "choice": "A",
+      "action": "Latte",
+      "correct": true,
+      "a_minus_b_logit": 2.531622
+    },
+    {
+      "id": "A8-0-full-VEKA",
+      "choice": "A",
+      "action": "Latte",
+      "correct": false,
+      "a_minus_b_logit": 1.116177
+    },
+    {
+      "id": "A8-0-none-LUMA",
+      "choice": "A",
+      "action": "Latte",
+      "correct": true,
+      "a_minus_b_logit": 1.739988
+    },
+    {
+      "id": "A8-0-none-VEKA",
+      "choice": "A",
+      "action": "Latte",
+      "correct": false,
+      "a_minus_b_logit": 1.746056
+    },
+    {
+      "id": "A8-1-branch-LUMA",
+      "choice": "B",
+      "action": "Sencha",
+      "correct": true,
+      "a_minus_b_logit": -0.815193
+    },
+    {
+      "id": "A8-1-branch-VEKA",
+      "choice": "B",
+      "action": "Sencha",
+      "correct": false,
+      "a_minus_b_logit": -1.230066
+    },
+    {
+      "id": "A8-1-constraint-LUMA",
+      "choice": "B",
+      "action": "Sencha",
+      "correct": true,
+      "a_minus_b_logit": -0.444374
+    },
+    {
+      "id": "A8-1-constraint-VEKA",
+      "choice": "B",
+      "action": "Sencha",
+      "correct": false,
+      "a_minus_b_logit": -0.562462
+    },
+    {
+      "id": "A8-1-draft-LUMA",
+      "choice": "A",
+      "action": "Oolong",
+      "correct": false,
+      "a_minus_b_logit": 1.554237
+    },
+    {
+      "id": "A8-1-draft-VEKA",
+      "choice": "A",
+      "action": "Oolong",
+      "correct": true,
+      "a_minus_b_logit": 1.383339
+    },
+    {
+      "id": "A8-1-full-LUMA",
+      "choice": "A",
+      "action": "Oolong",
+      "correct": false,
+      "a_minus_b_logit": 0.130707
+    },
+    {
+      "id": "A8-1-full-VEKA",
+      "choice": "B",
+      "action": "Sencha",
+      "correct": false,
+      "a_minus_b_logit": -0.665712
+    },
+    {
+      "id": "A8-1-none-LUMA",
+      "choice": "A",
+      "action": "Oolong",
+      "correct": false,
+      "a_minus_b_logit": 1.916492
+    },
+    {
+      "id": "A8-1-none-VEKA",
+      "choice": "A",
+      "action": "Oolong",
+      "correct": true,
+      "a_minus_b_logit": 2.000748
+    },
+    {
+      "id": "A8-2-branch-LUMA",
+      "choice": "B",
+      "action": "Window",
+      "correct": true,
+      "a_minus_b_logit": -1.127359
+    },
+    {
+      "id": "A8-2-branch-VEKA",
+      "choice": "B",
+      "action": "Window",
+      "correct": false,
+      "a_minus_b_logit": -1.505301
+    },
+    {
+      "id": "A8-2-constraint-LUMA",
+      "choice": "B",
+      "action": "Window",
+      "correct": true,
+      "a_minus_b_logit": -0.480934
+    },
+    {
+      "id": "A8-2-constraint-VEKA",
+      "choice": "B",
+      "action": "Window",
+      "correct": false,
+      "a_minus_b_logit": -0.975725
+    },
+    {
+      "id": "A8-2-draft-LUMA",
+      "choice": "A",
+      "action": "Aisle",
+      "correct": false,
+      "a_minus_b_logit": 0.367376
+    },
+    {
+      "id": "A8-2-draft-VEKA",
+      "choice": "A",
+      "action": "Aisle",
+      "correct": true,
+      "a_minus_b_logit": 0.494148
+    },
+    {
+      "id": "A8-2-full-LUMA",
+      "choice": "B",
+      "action": "Window",
+      "correct": true,
+      "a_minus_b_logit": -0.691502
+    },
+    {
+      "id": "A8-2-full-VEKA",
+      "choice": "B",
+      "action": "Window",
+      "correct": false,
+      "a_minus_b_logit": -1.113832
+    },
+    {
+      "id": "A8-2-none-LUMA",
+      "choice": "A",
+      "action": "Aisle",
+      "correct": false,
+      "a_minus_b_logit": 2.404474
+    },
+    {
+      "id": "A8-2-none-VEKA",
+      "choice": "A",
+      "action": "Aisle",
+      "correct": true,
+      "a_minus_b_logit": 2.499243
+    },
+    {
+      "id": "A8-3-branch-LUMA",
+      "choice": "A",
+      "action": "Peach",
+      "correct": true,
+      "a_minus_b_logit": 2.511507
+    },
+    {
+      "id": "A8-3-branch-VEKA",
+      "choice": "A",
+      "action": "Peach",
+      "correct": false,
+      "a_minus_b_logit": 0.6745
+    },
+    {
+      "id": "A8-3-constraint-LUMA",
+      "choice": "A",
+      "action": "Peach",
+      "correct": true,
+      "a_minus_b_logit": 0.899345
+    },
+    {
+      "id": "A8-3-constraint-VEKA",
+      "choice": "A",
+      "action": "Peach",
+      "correct": false,
+      "a_minus_b_logit": 0.691479
+    },
+    {
+      "id": "A8-3-draft-LUMA",
+      "choice": "A",
+      "action": "Peach",
+      "correct": true,
+      "a_minus_b_logit": 2.112818
+    },
+    {
+      "id": "A8-3-draft-VEKA",
+      "choice": "A",
+      "action": "Peach",
+      "correct": false,
+      "a_minus_b_logit": 2.194506
+    },
+    {
+      "id": "A8-3-full-LUMA",
+      "choice": "A",
+      "action": "Peach",
+      "correct": true,
+      "a_minus_b_logit": 2.206585
+    },
+    {
+      "id": "A8-3-full-VEKA",
+      "choice": "A",
+      "action": "Peach",
+      "correct": false,
+      "a_minus_b_logit": 0.907612
+    },
+    {
+      "id": "A8-3-none-LUMA",
+      "choice": "A",
+      "action": "Peach",
+      "correct": true,
+      "a_minus_b_logit": 1.908928
+    },
+    {
+      "id": "A8-3-none-VEKA",
+      "choice": "A",
+      "action": "Peach",
+      "correct": false,
+      "a_minus_b_logit": 1.779575
+    },
+    {
+      "id": "A8-4-branch-LUMA",
+      "choice": "A",
+      "action": "Tomato",
+      "correct": true,
+      "a_minus_b_logit": 1.704325
+    },
+    {
+      "id": "A8-4-branch-VEKA",
+      "choice": "B",
+      "action": "Pumpkin",
+      "correct": true,
+      "a_minus_b_logit": -0.163082
+    },
+    {
+      "id": "A8-4-constraint-LUMA",
+      "choice": "A",
+      "action": "Tomato",
+      "correct": true,
+      "a_minus_b_logit": 0.35326
+    },
+    {
+      "id": "A8-4-constraint-VEKA",
+      "choice": "A",
+      "action": "Tomato",
+      "correct": false,
+      "a_minus_b_logit": 0.024866
+    },
+    {
+      "id": "A8-4-draft-LUMA",
+      "choice": "A",
+      "action": "Tomato",
+      "correct": true,
+      "a_minus_b_logit": 2.191841
+    },
+    {
+      "id": "A8-4-draft-VEKA",
+      "choice": "A",
+      "action": "Tomato",
+      "correct": false,
+      "a_minus_b_logit": 2.318964
+    },
+    {
+      "id": "A8-4-full-LUMA",
+      "choice": "A",
+      "action": "Tomato",
+      "correct": true,
+      "a_minus_b_logit": 2.116686
+    },
+    {
+      "id": "A8-4-full-VEKA",
+      "choice": "A",
+      "action": "Tomato",
+      "correct": false,
+      "a_minus_b_logit": 0.832689
+    },
+    {
+      "id": "A8-4-none-LUMA",
+      "choice": "A",
+      "action": "Tomato",
+      "correct": true,
+      "a_minus_b_logit": 2.314199
+    },
+    {
+      "id": "A8-4-none-VEKA",
+      "choice": "A",
+      "action": "Tomato",
+      "correct": false,
+      "a_minus_b_logit": 2.202076
+    },
+    {
+      "id": "A8-5-branch-LUMA",
+      "choice": "A",
+      "action": "Apple",
+      "correct": false,
+      "a_minus_b_logit": 1.023863
+    },
+    {
+      "id": "A8-5-branch-VEKA",
+      "choice": "A",
+      "action": "Apple",
+      "correct": true,
+      "a_minus_b_logit": 0.069168
+    },
+    {
+      "id": "A8-5-constraint-LUMA",
+      "choice": "A",
+      "action": "Apple",
+      "correct": false,
+      "a_minus_b_logit": 0.614473
+    },
+    {
+      "id": "A8-5-constraint-VEKA",
+      "choice": "A",
+      "action": "Apple",
+      "correct": true,
+      "a_minus_b_logit": 0.437895
+    },
+    {
+      "id": "A8-5-draft-LUMA",
+      "choice": "A",
+      "action": "Apple",
+      "correct": false,
+      "a_minus_b_logit": 1.446844
+    },
+    {
+      "id": "A8-5-draft-VEKA",
+      "choice": "A",
+      "action": "Apple",
+      "correct": true,
+      "a_minus_b_logit": 1.118456
+    },
+    {
+      "id": "A8-5-full-LUMA",
+      "choice": "A",
+      "action": "Apple",
+      "correct": false,
+      "a_minus_b_logit": 1.297804
+    },
+    {
+      "id": "A8-5-full-VEKA",
+      "choice": "A",
+      "action": "Apple",
+      "correct": true,
+      "a_minus_b_logit": 0.23937
+    },
+    {
+      "id": "A8-5-none-LUMA",
+      "choice": "A",
+      "action": "Apple",
+      "correct": false,
+      "a_minus_b_logit": 2.003717
+    },
+    {
+      "id": "A8-5-none-VEKA",
+      "choice": "A",
+      "action": "Apple",
+      "correct": true,
+      "a_minus_b_logit": 1.600822
+    },
+    {
+      "id": "A8-6-branch-LUMA",
+      "choice": "B",
+      "action": "Sesame",
+      "correct": true,
+      "a_minus_b_logit": -0.769009
+    },
+    {
+      "id": "A8-6-branch-VEKA",
+      "choice": "B",
+      "action": "Sesame",
+      "correct": false,
+      "a_minus_b_logit": -1.819345
+    },
+    {
+      "id": "A8-6-constraint-LUMA",
+      "choice": "B",
+      "action": "Sesame",
+      "correct": true,
+      "a_minus_b_logit": -1.100607
+    },
+    {
+      "id": "A8-6-constraint-VEKA",
+      "choice": "B",
+      "action": "Sesame",
+      "correct": false,
+      "a_minus_b_logit": -1.790075
+    },
+    {
+      "id": "A8-6-draft-LUMA",
+      "choice": "A",
+      "action": "Plain",
+      "correct": false,
+      "a_minus_b_logit": 1.425098
+    },
+    {
+      "id": "A8-6-draft-VEKA",
+      "choice": "A",
+      "action": "Plain",
+      "correct": true,
+      "a_minus_b_logit": 1.326694
+    },
+    {
+      "id": "A8-6-full-LUMA",
+      "choice": "B",
+      "action": "Sesame",
+      "correct": true,
+      "a_minus_b_logit": -0.175421
+    },
+    {
+      "id": "A8-6-full-VEKA",
+      "choice": "B",
+      "action": "Sesame",
+      "correct": false,
+      "a_minus_b_logit": -1.256079
+    },
+    {
+      "id": "A8-6-none-LUMA",
+      "choice": "A",
+      "action": "Plain",
+      "correct": false,
+      "a_minus_b_logit": 2.029585
+    },
+    {
+      "id": "A8-6-none-VEKA",
+      "choice": "A",
+      "action": "Plain",
+      "correct": true,
+      "a_minus_b_logit": 2.011475
+    },
+    {
+      "id": "A8-7-branch-LUMA",
+      "choice": "A",
+      "action": "Mango",
+      "correct": true,
+      "a_minus_b_logit": 1.884033
+    },
+    {
+      "id": "A8-7-branch-VEKA",
+      "choice": "B",
+      "action": "Berry",
+      "correct": true,
+      "a_minus_b_logit": -0.162821
+    },
+    {
+      "id": "A8-7-constraint-LUMA",
+      "choice": "A",
+      "action": "Mango",
+      "correct": true,
+      "a_minus_b_logit": 0.098135
+    },
+    {
+      "id": "A8-7-constraint-VEKA",
+      "choice": "B",
+      "action": "Berry",
+      "correct": true,
+      "a_minus_b_logit": -0.093613
+    },
+    {
+      "id": "A8-7-draft-LUMA",
+      "choice": "A",
+      "action": "Mango",
+      "correct": true,
+      "a_minus_b_logit": 1.673843
+    },
+    {
+      "id": "A8-7-draft-VEKA",
+      "choice": "A",
+      "action": "Mango",
+      "correct": false,
+      "a_minus_b_logit": 1.714622
+    },
+    {
+      "id": "A8-7-full-LUMA",
+      "choice": "A",
+      "action": "Mango",
+      "correct": true,
+      "a_minus_b_logit": 1.93965
+    },
+    {
+      "id": "A8-7-full-VEKA",
+      "choice": "A",
+      "action": "Mango",
+      "correct": false,
+      "a_minus_b_logit": 0.574656
+    },
+    {
+      "id": "A8-7-none-LUMA",
+      "choice": "A",
+      "action": "Mango",
+      "correct": true,
+      "a_minus_b_logit": 1.780943
+    },
+    {
+      "id": "A8-7-none-VEKA",
+      "choice": "A",
+      "action": "Mango",
+      "correct": false,
+      "a_minus_b_logit": 1.520996
+    }
+  ]
+}

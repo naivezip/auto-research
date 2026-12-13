@@ -1,0 +1,1009 @@
+{
+  "utc": "2026-11-24T08:51:50+00:00",
+  "scope": "35 screened original papers, not all index hits. Numeric source statements are author-reported. Absence of venue confirmation is not a claim of nonpublication; revised titles use the arXiv version, not the discovery-index alias. Program lists do not certify acceptance of unrelated submissions.",
+  "full_window": [
+    "2024-01-01",
+    "2026-11-24"
+  ],
+  "recent_first_submission_window": [
+    "2026-05-24",
+    "2026-11-24"
+  ],
+  "recent_first_submission_ids": [
+    "2610.30573",
+    "2611.23353",
+    "2609.29095",
+    "2610.41453",
+    "2610.18052",
+    "2610.39550",
+    "2606.06448",
+    "2608.13573",
+    "2608.29455",
+    "2608.14375",
+    "2608.11242",
+    "2610.02886",
+    "2609.33321",
+    "2606.02798",
+    "2606.13174",
+    "2608.01619",
+    "2611.04867",
+    "2606.18829"
+  ],
+  "paper_count": 35,
+  "outside_stage1_count": 33,
+  "recent_count": 18,
+  "supplemental_publisher_receipts": {
+    "2410.06401": {
+      "receipt": {
+        "url": "https://api2.openreview.net/notes/search?term=Trajectory+Improvement+and+Reward+Learning+from+Comparative+Language+Feedback&content=title&limit=4",
+        "utc": "2026-11-24T08:51:43+00:00",
+        "status": "ok",
+        "http": 200,
+        "final_url": "https://api2.openreview.net/notes/search?term=Trajectory+Improvement+and+Reward+Learning+from+Comparative+Language+Feedback&content=title&limit=4",
+        "content_type": "application/json; charset=utf-8",
+        "bytes": 15367,
+        "sha256": "6cf84828f9e57f63e194805ee916d2f003ff640a5422d327db4e126eee605de1"
+      },
+      "title": "Trajectory Improvement and Reward Learning from Comparative Language Feedback",
+      "venue": "CoRL 2024",
+      "venue_id": "robot-learning.org/CoRL/2024/Conference",
+      "forum": "https://openreview.net/forum?id=1tCteNSbFH"
+    },
+    "2603.16557": {
+      "receipt": {
+        "url": "https://aclanthology.org/2026.emnlp-main.1040/",
+        "utc": "2026-11-24T08:51:47+00:00",
+        "status": "ok",
+        "http": 200,
+        "final_url": "https://aclanthology.org/2026.emnlp-main.1040/",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 44736,
+        "sha256": "964f9a63e549b88c5a26eb15e8c3d2df9dcc9edb4626b1117d7bf52cb62ef7b7"
+      },
+      "title": "BenchPreS: A Benchmark for Context-Aware Personalized Preference Selectivity of Persistent-Memory LLMs",
+      "venue": "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing",
+      "publisher_date": [
+        "2026/10"
+      ]
+    }
+  },
+  "papers": [
+    {
+      "arxiv": "2610.30573",
+      "versioned_title": "Diagnosing Personalization Failures in Mobile GUI Agents",
+      "abstract_url": "https://arxiv.org/abs/2610.30573v1",
+      "first_submission": "2026-10-22",
+      "recent_first_submission": true,
+      "stage1_overlap": false,
+      "candidate_mapping": [
+        "N01"
+      ],
+      "publication_status": "arXiv primary verified; this pass did not verify formal proceedings/journal publication",
+      "venue_url": null,
+      "author_note": "24 pages, 8 figures",
+      "html_status_before_fallback": "ABSTRACT_RELATED_AND_METHOD_LOCATED",
+      "passages": {
+        "related": [
+          "https://arxiv.org/html/2610.30573v1#S2.SS1.p1.1",
+          "https://arxiv.org/html/2610.30573v1#S2.SS2.p1.1"
+        ],
+        "method": [
+          "https://arxiv.org/html/2610.30573v1#S3.SS3.p1.1",
+          "https://arxiv.org/html/2610.30573v1#S3.SS1.p1.1"
+        ],
+        "intro_fallback": []
+      },
+      "source_evidence_file": "primary-results.json"
+    },
+    {
+      "arxiv": "2601.19935",
+      "versioned_title": "Mem2ActBench: A Benchmark for Evaluating Long-Term Memory Utilization in Task-Oriented Autonomous Agents",
+      "abstract_url": "https://arxiv.org/abs/2601.19935v1",
+      "first_submission": "2026-01-13",
+      "recent_first_submission": false,
+      "stage1_overlap": false,
+      "candidate_mapping": [
+        "N01"
+      ],
+      "publication_status": "arXiv primary verified; this pass did not verify formal proceedings/journal publication",
+      "venue_url": null,
+      "author_note": null,
+      "html_status_before_fallback": "ABSTRACT_RELATED_AND_METHOD_LOCATED",
+      "passages": {
+        "related": [
+          "https://arxiv.org/html/2601.19935v1#S2.SS2.p2.1",
+          "https://arxiv.org/html/2601.19935v1#S2.SS1.p1.1"
+        ],
+        "method": [
+          "https://arxiv.org/html/2601.19935v1#S3.SS1.p1.1",
+          "https://arxiv.org/html/2601.19935v1#S3.SS2.SSS0.Px1.p1.1"
+        ],
+        "intro_fallback": []
+      },
+      "source_evidence_file": "primary-results.json"
+    },
+    {
+      "arxiv": "2611.23353",
+      "versioned_title": "Idempotency Is Not Recovery: A Fault-Injection Study of Language-Model Agent Tool Actions",
+      "abstract_url": "https://arxiv.org/abs/2611.23353v2",
+      "first_submission": "2026-11-17",
+      "recent_first_submission": true,
+      "stage1_overlap": false,
+      "candidate_mapping": [
+        "N02"
+      ],
+      "publication_status": "arXiv primary verified; this pass did not verify formal proceedings/journal publication",
+      "venue_url": null,
+      "author_note": "12 pages, 1 figure. Added submission notice on first page. Earlier single-author preprint; a later revision with additional authors was submitted to IEEE Transactions on Reliability. Aggregate data: this https URL",
+      "html_status_before_fallback": "ABSTRACT_RELATED_AND_METHOD_LOCATED",
+      "passages": {
+        "related": [
+          "https://arxiv.org/html/2611.23353v2#S2.SS1.p1.1",
+          "https://arxiv.org/html/2611.23353v2#S2.SS2.p1.1"
+        ],
+        "method": [
+          "https://arxiv.org/html/2611.23353v2#S3.SS1.p4.1",
+          "https://arxiv.org/html/2611.23353v2#S6.SS2.p3.1"
+        ],
+        "intro_fallback": []
+      },
+      "source_evidence_file": "primary-results.json"
+    },
+    {
+      "arxiv": "2609.29095",
+      "versioned_title": "Where Does Exactly-Once Live? Model, Harness, and Tool-Contract Effects on Duplicate Side Effects in LLM Agents",
+      "abstract_url": "https://arxiv.org/abs/2609.29095v1",
+      "first_submission": "2026-09-24",
+      "recent_first_submission": true,
+      "stage1_overlap": false,
+      "candidate_mapping": [
+        "N02"
+      ],
+      "publication_status": "arXiv primary verified; this pass did not verify formal proceedings/journal publication",
+      "venue_url": null,
+      "author_note": "23 pages, 6 figures, 13 tables",
+      "html_status_before_fallback": "ABSTRACT_RELATED_AND_METHOD_LOCATED",
+      "passages": {
+        "related": [
+          "https://arxiv.org/html/2609.29095v1#S2.SS0.SSS0.Px1.p1.1",
+          "https://arxiv.org/html/2609.29095v1#S2.SS0.SSS0.Px2.p1.1"
+        ],
+        "method": [
+          "https://arxiv.org/html/2609.29095v1#S4.SS0.SSS0.Px4.p1.1",
+          "https://arxiv.org/html/2609.29095v1#S6.SS5.p1.1"
+        ],
+        "intro_fallback": []
+      },
+      "source_evidence_file": "primary-results.json"
+    },
+    {
+      "arxiv": "2610.41453",
+      "versioned_title": "Evidence-Guided Recovery for AI Agents with Ambiguous Tool Outcomes and Partial Execution",
+      "abstract_url": "https://arxiv.org/abs/2610.41453v1",
+      "first_submission": "2026-10-30",
+      "recent_first_submission": true,
+      "stage1_overlap": false,
+      "candidate_mapping": [
+        "N02"
+      ],
+      "publication_status": "arXiv primary verified; this pass did not verify formal proceedings/journal publication",
+      "venue_url": null,
+      "author_note": "24 pages, 1 figure, and 10 tables. Includes a finite recovery model, model-facing confirmation study with two local-model bundles, independent replay, and an explicit provider-capability scope",
+      "html_status_before_fallback": "ABSTRACT_RELATED_AND_METHOD_LOCATED",
+      "passages": {
+        "related": [
+          "https://arxiv.org/html/2610.41453v1#S2.SS2.p1.1",
+          "https://arxiv.org/html/2610.41453v1#S2.SS3.p3.1"
+        ],
+        "method": [
+          "https://arxiv.org/html/2610.41453v1#S3.SS3.p4.2",
+          "https://arxiv.org/html/2610.41453v1#S3.SS1.p1.1"
+        ],
+        "intro_fallback": []
+      },
+      "source_evidence_file": "primary-results.json"
+    },
+    {
+      "arxiv": "2610.18052",
+      "versioned_title": "Can Agents Forget When Asked? A Benchmark for Memory Unlearning in LLM Agents",
+      "abstract_url": "https://arxiv.org/abs/2610.18052v1",
+      "first_submission": "2026-10-13",
+      "recent_first_submission": true,
+      "stage1_overlap": true,
+      "candidate_mapping": [
+        "N03"
+      ],
+      "publication_status": "arXiv primary verified; this pass did not verify formal proceedings/journal publication",
+      "venue_url": null,
+      "author_note": null,
+      "html_status_before_fallback": "ABSTRACT_RELATED_AND_METHOD_LOCATED",
+      "passages": {
+        "related": [
+          "https://arxiv.org/html/2610.18052v1#S2.p2.1"
+        ],
+        "method": [
+          "https://arxiv.org/html/2610.18052v1#S3.SS4.p1.1",
+          "https://arxiv.org/html/2610.18052v1#S3.SS2.SSS5.p2.1"
+        ],
+        "intro_fallback": []
+      },
+      "source_evidence_file": "primary-results.json"
+    },
+    {
+      "arxiv": "2604.20006",
+      "versioned_title": "From Recall to Forgetting: Benchmarking Long-Term Memory for Personalized Agents",
+      "abstract_url": "https://arxiv.org/abs/2604.20006v1",
+      "first_submission": "2026-04-21",
+      "recent_first_submission": false,
+      "stage1_overlap": false,
+      "candidate_mapping": [
+        "N03"
+      ],
+      "publication_status": "Findings of the Association for Computational Linguistics: ACL 2026",
+      "venue_url": "https://aclanthology.org/2026.findings-acl.1337/",
+      "author_note": "Accepted to ACL 2026 Findings",
+      "html_status_before_fallback": "ABSTRACT_RELATED_AND_METHOD_LOCATED",
+      "passages": {
+        "related": [
+          "https://arxiv.org/html/2604.20006v1#S2.p3.1"
+        ],
+        "method": [
+          "https://arxiv.org/html/2604.20006v1#S3.SS5.p1.1",
+          "https://arxiv.org/html/2604.20006v1#S4.SS2.p3.2"
+        ],
+        "intro_fallback": []
+      },
+      "source_evidence_file": "primary-results.json"
+    },
+    {
+      "arxiv": "2506.14003",
+      "versioned_title": "Unlearning Isn't Invisible: Detecting Unlearning Traces in LLMs from Model Outputs",
+      "abstract_url": "https://arxiv.org/abs/2506.14003v5",
+      "first_submission": "2025-06-16",
+      "recent_first_submission": false,
+      "stage1_overlap": false,
+      "candidate_mapping": [
+        "N03"
+      ],
+      "publication_status": "ICLR 2026 poster (official program)",
+      "venue_url": "https://iclr.cc/virtual/2026/poster/10008567",
+      "author_note": "Accepted to ICLR 2026",
+      "html_status_before_fallback": "ABSTRACT_RELATED_AND_METHOD_LOCATED",
+      "passages": {
+        "related": [
+          "https://arxiv.org/html/2506.14003v5#S2.p1.1"
+        ],
+        "method": [
+          "https://arxiv.org/html/2506.14003v5#A3.SS0.SSS0.Px1.p1.1",
+          "https://arxiv.org/html/2506.14003v5#A11.p1.1"
+        ],
+        "intro_fallback": []
+      },
+      "source_evidence_file": "primary-results.json"
+    },
+    {
+      "arxiv": "2605.14498",
+      "versioned_title": "GroupMemBench: Benchmarking LLM Agent Memory in Multi-Party Conversations",
+      "abstract_url": "https://arxiv.org/abs/2605.14498v2",
+      "first_submission": "2026-05-14",
+      "recent_first_submission": false,
+      "stage1_overlap": false,
+      "candidate_mapping": [
+        "N04"
+      ],
+      "publication_status": "arXiv primary verified; this pass did not verify formal proceedings/journal publication",
+      "venue_url": null,
+      "author_note": null,
+      "html_status_before_fallback": "ABSTRACT_RELATED_AND_METHOD_LOCATED",
+      "passages": {
+        "related": [
+          "https://arxiv.org/html/2605.14498v2#S2.SS0.SSS0.Px1.p1.1",
+          "https://arxiv.org/html/2605.14498v2#S2.SS0.SSS0.Px2.p1.1"
+        ],
+        "method": [
+          "https://arxiv.org/html/2605.14498v2#S4.SS2.p1.1",
+          "https://arxiv.org/html/2605.14498v2#S3.I2.i3.p1.1"
+        ],
+        "intro_fallback": []
+      },
+      "source_evidence_file": "primary-results.json"
+    },
+    {
+      "arxiv": "2602.01313",
+      "versioned_title": "Evaluating Long-Horizon Memory for Multi-Party Collaborative Dialogues",
+      "abstract_url": "https://arxiv.org/abs/2602.01313v3",
+      "first_submission": "2026-02-01",
+      "recent_first_submission": false,
+      "stage1_overlap": false,
+      "candidate_mapping": [
+        "N04"
+      ],
+      "publication_status": "publisher record: Proceedings of the 32nd ACM SIGKDD Conference on Knowledge Discovery and Data Mining V.2",
+      "venue_url": "https://doi.org/10.1145/3770855.3817589",
+      "author_note": "25 pages, 21 figures, 10 tables",
+      "html_status_before_fallback": "ABSTRACT_RELATED_AND_METHOD_LOCATED",
+      "passages": {
+        "related": [
+          "https://arxiv.org/html/2602.01313v3#S2.SS0.SSS0.Px1.p2.1",
+          "https://arxiv.org/html/2602.01313v3#S2.SS0.SSS0.Px2.p2.1"
+        ],
+        "method": [
+          "https://arxiv.org/html/2602.01313v3#A2.SS2.SSS0.Px4.p5.1",
+          "https://arxiv.org/html/2602.01313v3#A2.SS3.SSS0.Px3.p3.1"
+        ],
+        "intro_fallback": []
+      },
+      "source_evidence_file": "primary-results.json"
+    },
+    {
+      "arxiv": "2601.16621",
+      "versioned_title": "How Does Personalized Memory Shape LLM Behavior? Benchmarking Rational Preference Utilization in Personalized Assistants",
+      "abstract_url": "https://arxiv.org/abs/2601.16621v1",
+      "first_submission": "2026-01-23",
+      "recent_first_submission": false,
+      "stage1_overlap": false,
+      "candidate_mapping": [
+        "N04",
+        "N05"
+      ],
+      "publication_status": "arXiv primary verified; this pass did not verify formal proceedings/journal publication",
+      "venue_url": null,
+      "author_note": null,
+      "html_status_before_fallback": "ABSTRACT_RELATED_AND_METHOD_LOCATED",
+      "passages": {
+        "related": [
+          "https://arxiv.org/html/2601.16621v1#S3.SS2.SSS0.Px3.p1.1",
+          "https://arxiv.org/html/2601.16621v1#A1.SS0.SSS0.Px1.p1.1"
+        ],
+        "method": [
+          "https://arxiv.org/html/2601.16621v1#S3.I1.i3.p1.1",
+          "https://arxiv.org/html/2601.16621v1#S3.SS1.SSS0.Px1.p1.1"
+        ],
+        "intro_fallback": []
+      },
+      "source_evidence_file": "primary-results.json"
+    },
+    {
+      "arxiv": "2610.39550",
+      "versioned_title": "Beyond Preference Following: Benchmarking Profile-Query Arbitration in Personalized Text Transformation",
+      "abstract_url": "https://arxiv.org/abs/2610.39550v2",
+      "first_submission": "2026-10-29",
+      "recent_first_submission": true,
+      "stage1_overlap": false,
+      "candidate_mapping": [
+        "N05"
+      ],
+      "publication_status": "arXiv primary verified; this pass did not verify formal proceedings/journal publication",
+      "venue_url": null,
+      "author_note": null,
+      "html_status_before_fallback": "ABSTRACT_RELATED_AND_METHOD_LOCATED",
+      "passages": {
+        "related": [
+          "https://arxiv.org/html/2610.39550v2#S2.SS2.p2.1",
+          "https://arxiv.org/html/2610.39550v2#S2.SS3.p2.1"
+        ],
+        "method": [
+          "https://arxiv.org/html/2610.39550v2#S3.SS5.p3.1",
+          "https://arxiv.org/html/2610.39550v2#S4.SS4.p2.1"
+        ],
+        "intro_fallback": []
+      },
+      "source_evidence_file": "primary-results.json"
+    },
+    {
+      "arxiv": "2510.00177",
+      "versioned_title": "PrefDisco: Benchmarking Proactive Personalized Reasoning",
+      "abstract_url": "https://arxiv.org/abs/2510.00177v2",
+      "first_submission": "2025-09-30",
+      "recent_first_submission": false,
+      "stage1_overlap": false,
+      "candidate_mapping": [
+        "N05"
+      ],
+      "publication_status": "arXiv primary verified; this pass did not verify formal proceedings/journal publication",
+      "venue_url": null,
+      "author_note": "65 pages, 6 figures",
+      "html_status_before_fallback": "ABSTRACT_RELATED_AND_METHOD_LOCATED",
+      "passages": {
+        "related": [
+          "https://arxiv.org/html/2510.00177v2#S6.p3.1"
+        ],
+        "method": [
+          "https://arxiv.org/html/2510.00177v2#S5.SS0.SSS0.Px4.p1.1",
+          "https://arxiv.org/html/2510.00177v2#S3.SS0.SSS0.Px2.p2.1"
+        ],
+        "intro_fallback": []
+      },
+      "source_evidence_file": "primary-results.json"
+    },
+    {
+      "arxiv": "2606.06448",
+      "versioned_title": "Agent Memory: Characterization and System Implications of Stateful Long-Horizon Workloads",
+      "abstract_url": "https://arxiv.org/abs/2606.06448v2",
+      "first_submission": "2026-06-04",
+      "recent_first_submission": true,
+      "stage1_overlap": false,
+      "candidate_mapping": [
+        "N06"
+      ],
+      "publication_status": "arXiv primary verified; this pass did not verify formal proceedings/journal publication",
+      "venue_url": null,
+      "author_note": null,
+      "html_status_before_fallback": "METHOD_LOCATED_RELATED_SECTION_UNLOCATED",
+      "passages": {
+        "related": [],
+        "method": [
+          "https://arxiv.org/html/2606.06448v2#S4.SS5.p4.1",
+          "https://arxiv.org/html/2606.06448v2#S4.SS6.p2.1"
+        ],
+        "intro_fallback": [
+          "https://arxiv.org/html/2606.06448v2#S1.p4.1"
+        ]
+      },
+      "source_evidence_file": "primary-results.json"
+    },
+    {
+      "arxiv": "2608.13573",
+      "versioned_title": "A Year in LLM Serving: Workload Evolution, Caching and Load-Balancing",
+      "abstract_url": "https://arxiv.org/abs/2608.13573v2",
+      "first_submission": "2026-07-03",
+      "recent_first_submission": true,
+      "stage1_overlap": false,
+      "candidate_mapping": [
+        "N06"
+      ],
+      "publication_status": "arXiv primary verified; this pass did not verify formal proceedings/journal publication",
+      "venue_url": null,
+      "author_note": null,
+      "html_status_before_fallback": "ABSTRACT_RELATED_AND_METHOD_LOCATED",
+      "passages": {
+        "related": [
+          "https://arxiv.org/html/2608.13573v2#S8.SS0.SSS0.Px1.p2.1",
+          "https://arxiv.org/html/2608.13573v2#S2.SS2.p2.1"
+        ],
+        "method": [
+          "https://arxiv.org/html/2608.13573v2#S6.SS3.SSS1.p1.1",
+          "https://arxiv.org/html/2608.13573v2#S7.SS1.SSS2.p2.1"
+        ],
+        "intro_fallback": []
+      },
+      "source_evidence_file": "primary-results.json"
+    },
+    {
+      "arxiv": "2412.15605",
+      "versioned_title": "Don't Do RAG: When Cache-Augmented Generation is All You Need for Knowledge Tasks",
+      "abstract_url": "https://arxiv.org/abs/2412.15605v2",
+      "first_submission": "2024-12-20",
+      "recent_first_submission": false,
+      "stage1_overlap": false,
+      "candidate_mapping": [
+        "N06"
+      ],
+      "publication_status": "publisher record: Companion Proceedings of the ACM on Web Conference 2025",
+      "venue_url": "https://doi.org/10.1145/3701716.3715490",
+      "author_note": "5 pages, accepted by the Web Conference 2025 (WWW '25) as a short paper",
+      "html_status_before_fallback": "METHOD_LOCATED_RELATED_SECTION_UNLOCATED",
+      "passages": {
+        "related": [],
+        "method": [
+          "https://arxiv.org/html/2412.15605v2#S3.SS3.p3.1",
+          "https://arxiv.org/html/2412.15605v2#S2.p1.1"
+        ],
+        "intro_fallback": [
+          "https://arxiv.org/html/2412.15605v2#S1.p2.1"
+        ]
+      },
+      "source_evidence_file": "primary-results.json"
+    },
+    {
+      "arxiv": "2608.29455",
+      "versioned_title": "Item-Mean Surrogates: Why Richer Personas Fail to Deliver Individual Fidelity in LLMs as Human Surrogates",
+      "abstract_url": "https://arxiv.org/abs/2608.29455v2",
+      "first_submission": "2026-08-29",
+      "recent_first_submission": true,
+      "stage1_overlap": false,
+      "candidate_mapping": [
+        "N07"
+      ],
+      "publication_status": "arXiv primary verified; this pass did not verify formal proceedings/journal publication",
+      "venue_url": null,
+      "author_note": "43 pages, 7 figures, 20 tables. Includes Supporting Information (main text pages 1-11; SI Appendix pages 1-32)",
+      "html_status_before_fallback": "METHOD_LOCATED_RELATED_SECTION_UNLOCATED",
+      "passages": {
+        "related": [],
+        "method": [
+          "https://arxiv.org/html/2608.29455v2#S2.SS1.p4.1",
+          "https://arxiv.org/html/2608.29455v2#S2.SS2.p1.1"
+        ],
+        "intro_fallback": [
+          "https://arxiv.org/html/2608.29455v2#S1.p2.1"
+        ]
+      },
+      "source_evidence_file": "primary-results.json"
+    },
+    {
+      "arxiv": "2411.10109",
+      "versioned_title": "AI Simulations Grounded in Rich Self-Reports Increase Accuracy and Reduce Distortion",
+      "abstract_url": "https://arxiv.org/abs/2411.10109v4",
+      "first_submission": "2024-11-15",
+      "recent_first_submission": false,
+      "stage1_overlap": false,
+      "candidate_mapping": [
+        "N07"
+      ],
+      "publication_status": "arXiv primary verified; this pass did not verify formal proceedings/journal publication",
+      "venue_url": null,
+      "author_note": null,
+      "html_status_before_fallback": "ABSTRACT_ONLY_OR_TEXT_UNAVAILABLE",
+      "passages": {
+        "related": [],
+        "method": [],
+        "intro_fallback": [],
+        "transcribed_method_and_prior_work": [
+          "https://www.alphaxiv.org/abs/2411.10109v4.md",
+          "https://www.alphaxiv.org/abs/2411.10109v4.md",
+          "https://www.alphaxiv.org/abs/2411.10109v4.md"
+        ]
+      },
+      "source_evidence_file": "primary-results.json"
+    },
+    {
+      "arxiv": "2602.15785",
+      "versioned_title": "This human study did not involve human subjects: Validating LLM simulations as behavioral evidence",
+      "abstract_url": "https://arxiv.org/abs/2602.15785v1",
+      "first_submission": "2026-02-17",
+      "recent_first_submission": false,
+      "stage1_overlap": false,
+      "candidate_mapping": [
+        "N07"
+      ],
+      "publication_status": "arXiv primary verified; this pass did not verify formal proceedings/journal publication",
+      "venue_url": null,
+      "author_note": null,
+      "html_status_before_fallback": "METHOD_LOCATED_RELATED_SECTION_UNLOCATED",
+      "passages": {
+        "related": [],
+        "method": [
+          "https://arxiv.org/html/2602.15785v1#S3.SS2.SSS1.p1.1",
+          "https://arxiv.org/html/2602.15785v1#S6.SS1.p2.1"
+        ],
+        "intro_fallback": [
+          "https://arxiv.org/html/2602.15785v1#S1.p6.1"
+        ]
+      },
+      "source_evidence_file": "primary-results.json"
+    },
+    {
+      "arxiv": "2407.14477",
+      "versioned_title": "Data-Centric Human Preference with Rationales for Direct Preference Alignment",
+      "abstract_url": "https://arxiv.org/abs/2407.14477v4",
+      "first_submission": "2024-07-19",
+      "recent_first_submission": false,
+      "stage1_overlap": false,
+      "candidate_mapping": [
+        "N08"
+      ],
+      "publication_status": "arXiv primary verified; this pass did not verify formal proceedings/journal publication",
+      "venue_url": null,
+      "author_note": "Data-Centric Human Preference with Rationales for Direct Preference Alignment",
+      "html_status_before_fallback": "ABSTRACT_RELATED_AND_METHOD_LOCATED",
+      "passages": {
+        "related": [
+          "https://arxiv.org/html/2407.14477v4#A1.SS0.SSS0.Px1.p1.1",
+          "https://arxiv.org/html/2407.14477v4#S2.p1.1"
+        ],
+        "method": [
+          "https://arxiv.org/html/2407.14477v4#S4.SS1.p1.1",
+          "https://arxiv.org/html/2407.14477v4#S5.p3.1"
+        ],
+        "intro_fallback": []
+      },
+      "source_evidence_file": "primary-results.json"
+    },
+    {
+      "arxiv": "2602.16173",
+      "versioned_title": "Learning Personalized Agents from Human Feedback",
+      "abstract_url": "https://arxiv.org/abs/2602.16173v1",
+      "first_submission": "2026-02-18",
+      "recent_first_submission": false,
+      "stage1_overlap": false,
+      "candidate_mapping": [
+        "N08"
+      ],
+      "publication_status": "arXiv primary verified; this pass did not verify formal proceedings/journal publication",
+      "venue_url": null,
+      "author_note": null,
+      "html_status_before_fallback": "ABSTRACT_RELATED_AND_METHOD_LOCATED",
+      "passages": {
+        "related": [
+          "https://arxiv.org/html/2602.16173v1#S2.p1.1"
+        ],
+        "method": [
+          "https://arxiv.org/html/2602.16173v1#S3.SS2.p5.1",
+          "https://arxiv.org/html/2602.16173v1#S3.SS4.p5.1"
+        ],
+        "intro_fallback": []
+      },
+      "source_evidence_file": "primary-results.json"
+    },
+    {
+      "arxiv": "2608.14375",
+      "versioned_title": "Wrong but Useful: Trajectory Value Beyond Answer Correctness in Multi-Agent Messages",
+      "abstract_url": "https://arxiv.org/abs/2608.14375v2",
+      "first_submission": "2026-08-14",
+      "recent_first_submission": true,
+      "stage1_overlap": false,
+      "candidate_mapping": [
+        "N01"
+      ],
+      "publication_status": "arXiv primary verified; this pass did not verify formal proceedings/journal publication",
+      "venue_url": null,
+      "author_note": "18 pages, 2 figures. Revised manuscript with fresh-call tests, human evaluation, and additional robustness analyses. Project website: this https URL",
+      "html_status_before_fallback": "ABSTRACT_RELATED_AND_METHOD_LOCATED",
+      "passages": {
+        "related": [
+          "https://arxiv.org/html/2608.14375v2#Sx2.SS0.SSS0.Px3.p1.1",
+          "https://arxiv.org/html/2608.14375v2#Sx2.SS0.SSS0.Px2.p1.1"
+        ],
+        "method": [
+          "https://arxiv.org/html/2608.14375v2#Sx4.SSx3.SSS0.Px1.p1.1",
+          "https://arxiv.org/html/2608.14375v2#Sx4.SSx3.SSS0.Px2.p1.1"
+        ],
+        "intro_fallback": []
+      },
+      "source_evidence_file": "primary-extra.json"
+    },
+    {
+      "arxiv": "2608.11242",
+      "versioned_title": "Lost in Context Compaction: When LLM Systems Drop Side Constraints",
+      "abstract_url": "https://arxiv.org/abs/2608.11242v2",
+      "first_submission": "2026-07-31",
+      "recent_first_submission": true,
+      "stage1_overlap": false,
+      "candidate_mapping": [
+        "N02"
+      ],
+      "publication_status": "arXiv primary verified; this pass did not verify formal proceedings/journal publication",
+      "venue_url": null,
+      "author_note": null,
+      "html_status_before_fallback": "ABSTRACT_RELATED_AND_METHOD_LOCATED",
+      "passages": {
+        "related": [
+          "https://arxiv.org/html/2608.11242v2#S6.SS0.SSS0.Px2.p1.1",
+          "https://arxiv.org/html/2608.11242v2#S6.SS0.SSS0.Px1.p1.1"
+        ],
+        "method": [
+          "https://arxiv.org/html/2608.11242v2#A8.SS3.p3.1",
+          "https://arxiv.org/html/2608.11242v2#S5.SS1.SSS0.Px1.p1.1"
+        ],
+        "intro_fallback": []
+      },
+      "source_evidence_file": "primary-extra.json"
+    },
+    {
+      "arxiv": "2610.02886",
+      "versioned_title": "Misinformation Without Triggers: From Factual Answers to Downstream Decisions",
+      "abstract_url": "https://arxiv.org/abs/2610.02886v1",
+      "first_submission": "2026-10-02",
+      "recent_first_submission": true,
+      "stage1_overlap": false,
+      "candidate_mapping": [
+        "N03",
+        "N01"
+      ],
+      "publication_status": "arXiv primary verified; this pass did not verify formal proceedings/journal publication",
+      "venue_url": null,
+      "author_note": "35 pages, 11 figures, 16 tables",
+      "html_status_before_fallback": "ABSTRACT_RELATED_AND_METHOD_LOCATED",
+      "passages": {
+        "related": [
+          "https://arxiv.org/html/2610.02886v1#S6.p2.1",
+          "https://arxiv.org/html/2610.02886v1#A3.SS3.SSS0.Px1.p2.1"
+        ],
+        "method": [
+          "https://arxiv.org/html/2610.02886v1#S3.SS3.p3.1",
+          "https://arxiv.org/html/2610.02886v1#S3.p1.1"
+        ],
+        "intro_fallback": []
+      },
+      "source_evidence_file": "primary-extra.json"
+    },
+    {
+      "arxiv": "2603.23840",
+      "versioned_title": "VehicleMemBench: An Executable Benchmark for Multi-User Long-Term Memory in In-Vehicle Agents",
+      "abstract_url": "https://arxiv.org/abs/2603.23840v1",
+      "first_submission": "2026-03-25",
+      "recent_first_submission": false,
+      "stage1_overlap": false,
+      "candidate_mapping": [
+        "N04",
+        "N01"
+      ],
+      "publication_status": "arXiv primary verified; this pass did not verify formal proceedings/journal publication",
+      "venue_url": null,
+      "author_note": null,
+      "html_status_before_fallback": "ABSTRACT_RELATED_AND_METHOD_LOCATED",
+      "passages": {
+        "related": [
+          "https://arxiv.org/html/2603.23840v1#S5.SS2.p1.1",
+          "https://arxiv.org/html/2603.23840v1#S5.SS1.p1.1"
+        ],
+        "method": [
+          "https://arxiv.org/html/2603.23840v1#S2.SS1.SSS0.Px4.p1.1",
+          "https://arxiv.org/html/2603.23840v1#S2.SS1.SSS0.Px1.p1.1"
+        ],
+        "intro_fallback": []
+      },
+      "source_evidence_file": "primary-extra.json"
+    },
+    {
+      "arxiv": "2609.33321",
+      "versioned_title": "Separating Memory and Workflow Effects in Predicting Individual Answers",
+      "abstract_url": "https://arxiv.org/abs/2609.33321v2",
+      "first_submission": "2026-09-27",
+      "recent_first_submission": true,
+      "stage1_overlap": false,
+      "candidate_mapping": [
+        "N07"
+      ],
+      "publication_status": "arXiv primary verified; this pass did not verify formal proceedings/journal publication",
+      "venue_url": null,
+      "author_note": "46 pages, 11 figures, 35 tables, including appendices; revised version; author list updated",
+      "html_status_before_fallback": "ABSTRACT_RELATED_AND_METHOD_LOCATED",
+      "passages": {
+        "related": [
+          "https://arxiv.org/html/2609.33321v2#S2.SS0.SSS0.Px1.p1.1",
+          "https://arxiv.org/html/2609.33321v2#S2.SS0.SSS0.Px2.p1.1"
+        ],
+        "method": [
+          "https://arxiv.org/html/2609.33321v2#A8.SS0.SSS0.Px4.p1.1",
+          "https://arxiv.org/html/2609.33321v2#A8.SS0.SSS0.Px5.p1.1"
+        ],
+        "intro_fallback": [],
+        "reviewer_appendix": [
+          "https://arxiv.org/html/2609.33321v2#A11.SS0.SSS0.Px1.p3.1"
+        ]
+      },
+      "source_evidence_file": "primary-extra.json"
+    },
+    {
+      "arxiv": "2606.02798",
+      "versioned_title": "BehaviorBench: Modeling Real-World User Decisions from Behavioral Traces",
+      "abstract_url": "https://arxiv.org/abs/2606.02798v1",
+      "first_submission": "2026-06-01",
+      "recent_first_submission": true,
+      "stage1_overlap": false,
+      "candidate_mapping": [
+        "N07"
+      ],
+      "publication_status": "arXiv primary verified; this pass did not verify formal proceedings/journal publication",
+      "venue_url": null,
+      "author_note": null,
+      "html_status_before_fallback": "ABSTRACT_RELATED_AND_METHOD_LOCATED",
+      "passages": {
+        "related": [
+          "https://arxiv.org/html/2606.02798v1#S6.p1.1"
+        ],
+        "method": [
+          "https://arxiv.org/html/2606.02798v1#S4.SS0.SSS0.Px1.p1.1",
+          "https://arxiv.org/html/2606.02798v1#S4.SS0.SSS0.Px3.p2.1"
+        ],
+        "intro_fallback": []
+      },
+      "source_evidence_file": "primary-extra.json"
+    },
+    {
+      "arxiv": "2410.06401",
+      "versioned_title": "Trajectory Improvement and Reward Learning from Comparative Language Feedback",
+      "abstract_url": "https://arxiv.org/abs/2410.06401v1",
+      "first_submission": "2024-10-08",
+      "recent_first_submission": false,
+      "stage1_overlap": false,
+      "candidate_mapping": [
+        "N08"
+      ],
+      "publication_status": "CoRL 2024",
+      "venue_url": "https://openreview.net/forum?id=1tCteNSbFH",
+      "author_note": "8th Annual Conference of Robot Learning (2024)",
+      "html_status_before_fallback": "ABSTRACT_RELATED_AND_METHOD_LOCATED",
+      "passages": {
+        "related": [
+          "https://arxiv.org/html/2410.06401v1#S2.p4.1"
+        ],
+        "method": [
+          "https://arxiv.org/html/2410.06401v1#S5.SS2.p9.1",
+          "https://arxiv.org/html/2410.06401v1#S4.p1.1"
+        ],
+        "intro_fallback": []
+      },
+      "source_evidence_file": "primary-extra.json"
+    },
+    {
+      "arxiv": "2606.13174",
+      "versioned_title": "TellOnce: Correcting Coding Agents Once, Improving Their Future Actions",
+      "abstract_url": "https://arxiv.org/abs/2606.13174v2",
+      "first_submission": "2026-06-11",
+      "recent_first_submission": true,
+      "stage1_overlap": false,
+      "candidate_mapping": [
+        "N08"
+      ],
+      "publication_status": "arXiv primary verified; this pass did not verify formal proceedings/journal publication",
+      "venue_url": null,
+      "author_note": null,
+      "html_status_before_fallback": "ABSTRACT_RELATED_AND_METHOD_LOCATED",
+      "passages": {
+        "related": [
+          "https://arxiv.org/html/2606.13174v2#S2.p1.1"
+        ],
+        "method": [
+          "https://arxiv.org/html/2606.13174v2#S5.SS1.p2.1",
+          "https://arxiv.org/html/2606.13174v2#A3.SS1.SSS0.Px1.p1.1"
+        ],
+        "intro_fallback": []
+      },
+      "source_evidence_file": "primary-extra.json"
+    },
+    {
+      "arxiv": "2605.06527",
+      "versioned_title": "STALE: Can LLM Agents Know When Their Memories Are No Longer Valid?",
+      "abstract_url": "https://arxiv.org/abs/2605.06527v1",
+      "first_submission": "2026-05-07",
+      "recent_first_submission": false,
+      "stage1_overlap": false,
+      "candidate_mapping": [
+        "N01"
+      ],
+      "publication_status": "arXiv primary verified; this pass did not verify formal proceedings/journal publication",
+      "venue_url": null,
+      "author_note": null,
+      "html_status_before_fallback": "ABSTRACT_RELATED_AND_METHOD_LOCATED",
+      "passages": {
+        "related": [
+          "https://arxiv.org/html/2605.06527v1#S2.p1.1"
+        ],
+        "method": [
+          "https://arxiv.org/html/2605.06527v1#S3.I3.i3.p1.1",
+          "https://arxiv.org/html/2605.06527v1#S4.SS2.p1.1"
+        ],
+        "intro_fallback": []
+      },
+      "source_evidence_file": "primary-anchors.json"
+    },
+    {
+      "arxiv": "2603.23231",
+      "versioned_title": "PERMA: Benchmarking Personalized Memory Agents via Event-Driven Preference and Realistic Task Environments",
+      "abstract_url": "https://arxiv.org/abs/2603.23231v2",
+      "first_submission": "2026-03-24",
+      "recent_first_submission": false,
+      "stage1_overlap": true,
+      "candidate_mapping": [
+        "N01"
+      ],
+      "publication_status": "arXiv primary verified; this pass did not verify formal proceedings/journal publication",
+      "venue_url": null,
+      "author_note": null,
+      "html_status_before_fallback": "ABSTRACT_RELATED_AND_METHOD_LOCATED",
+      "passages": {
+        "related": [
+          "https://arxiv.org/html/2603.23231v2#S2.SS2.p3.1",
+          "https://arxiv.org/html/2603.23231v2#S2.SS1.SSS2.p2.1"
+        ],
+        "method": [
+          "https://arxiv.org/html/2603.23231v2#S4.p1.1",
+          "https://arxiv.org/html/2603.23231v2#S4.SS1.p2.1"
+        ],
+        "intro_fallback": []
+      },
+      "source_evidence_file": "primary-anchors.json"
+    },
+    {
+      "arxiv": "2608.01619",
+      "versioned_title": "When Memory Updates but Behavior Does Not: Repairing Implicit Stale Dependencies in Personalized Agent Responses",
+      "abstract_url": "https://arxiv.org/abs/2608.01619v1",
+      "first_submission": "2026-08-03",
+      "recent_first_submission": true,
+      "stage1_overlap": false,
+      "candidate_mapping": [
+        "N01"
+      ],
+      "publication_status": "arXiv primary verified; this pass did not verify formal proceedings/journal publication",
+      "venue_url": null,
+      "author_note": "9 pages, 4 figures; supplementary material in ancillary files",
+      "html_status_before_fallback": "ABSTRACT_RELATED_AND_METHOD_LOCATED",
+      "passages": {
+        "related": [
+          "https://arxiv.org/html/2608.01619v1#S2.SS0.SSS0.Px4.p1.1",
+          "https://arxiv.org/html/2608.01619v1#S2.SS0.SSS0.Px1.p1.1"
+        ],
+        "method": [
+          "https://arxiv.org/html/2608.01619v1#S5.SS0.SSS0.Px1.p1.1",
+          "https://arxiv.org/html/2608.01619v1#S3.SS0.SSS0.Px2.p1.1"
+        ],
+        "intro_fallback": []
+      },
+      "source_evidence_file": "primary-anchors.json"
+    },
+    {
+      "arxiv": "2611.04867",
+      "versioned_title": "One Assistant, Many Memories: Benchmarking Real-World Group Assistance When Recall Is Not Enough",
+      "abstract_url": "https://arxiv.org/abs/2611.04867v2",
+      "first_submission": "2026-11-03",
+      "recent_first_submission": true,
+      "stage1_overlap": false,
+      "candidate_mapping": [
+        "N04"
+      ],
+      "publication_status": "arXiv primary verified; this pass did not verify formal proceedings/journal publication",
+      "venue_url": null,
+      "author_note": "Code address: this https URL. Huggingface Dataset: this https URL. Project address: this https URL",
+      "html_status_before_fallback": "ABSTRACT_RELATED_AND_METHOD_LOCATED",
+      "passages": {
+        "related": [
+          "https://arxiv.org/html/2611.04867v2#S2.SS0.SSS0.Px2.p1.1",
+          "https://arxiv.org/html/2611.04867v2#S2.SS0.SSS0.Px1.p1.1"
+        ],
+        "method": [
+          "https://arxiv.org/html/2611.04867v2#A1.SS1.SSS0.Px2.p1.1",
+          "https://arxiv.org/html/2611.04867v2#S4.SS1.SSS0.Px1.p1.1"
+        ],
+        "intro_fallback": []
+      },
+      "source_evidence_file": "primary-anchors.json"
+    },
+    {
+      "arxiv": "2606.18829",
+      "versioned_title": "GateMem: Benchmarking Memory Governance in Multi-Principal Shared-Memory Agents",
+      "abstract_url": "https://arxiv.org/abs/2606.18829v1",
+      "first_submission": "2026-06-17",
+      "recent_first_submission": true,
+      "stage1_overlap": false,
+      "candidate_mapping": [
+        "N04"
+      ],
+      "publication_status": "arXiv primary verified; this pass did not verify formal proceedings/journal publication",
+      "venue_url": null,
+      "author_note": "24 pages, 8 figures. Code and dataset are available at this https URL and this https URL",
+      "html_status_before_fallback": "ABSTRACT_RELATED_AND_METHOD_LOCATED",
+      "passages": {
+        "related": [
+          "https://arxiv.org/html/2606.18829v1#S2.SS0.SSS0.Px2.p1.1",
+          "https://arxiv.org/html/2606.18829v1#S2.SS0.SSS0.Px1.p1.1"
+        ],
+        "method": [
+          "https://arxiv.org/html/2606.18829v1#S3.p1.1",
+          "https://arxiv.org/html/2606.18829v1#A1.SS2.SSS0.Px2.p1.1"
+        ],
+        "intro_fallback": []
+      },
+      "source_evidence_file": "primary-anchors.json"
+    },
+    {
+      "arxiv": "2603.16557",
+      "versioned_title": "BenchPreS: A Benchmark for Context-Aware Personalized Preference Selectivity of Persistent-Memory LLMs",
+      "abstract_url": "https://arxiv.org/abs/2603.16557v3",
+      "first_submission": "2026-03-17",
+      "recent_first_submission": false,
+      "stage1_overlap": false,
+      "candidate_mapping": [
+        "N05"
+      ],
+      "publication_status": "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing",
+      "venue_url": "https://aclanthology.org/2026.emnlp-main.1040/",
+      "author_note": "Accepted at EMNLP 2026",
+      "html_status_before_fallback": "ABSTRACT_RELATED_AND_METHOD_LOCATED",
+      "passages": {
+        "related": [
+          "https://arxiv.org/html/2603.16557v3#S2.SS0.SSS0.Px2.p1.1",
+          "https://arxiv.org/html/2603.16557v3#S2.SS0.SSS0.Px1.p2.1"
+        ],
+        "method": [
+          "https://arxiv.org/html/2603.16557v3#S4.SS2.p1.1",
+          "https://arxiv.org/html/2603.16557v3#S5.SS1.p1.1"
+        ],
+        "intro_fallback": []
+      },
+      "source_evidence_file": "primary-anchors.json"
+    }
+  ]
+}

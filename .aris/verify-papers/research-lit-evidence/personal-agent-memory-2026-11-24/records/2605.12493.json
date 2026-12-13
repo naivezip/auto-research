@@ -1,0 +1,66 @@
+{
+  "paper_id": "arxiv:2605.12493",
+  "dedup_key": "arxiv:2605.12493",
+  "title": "LongMemEval-V2: Evaluating Long-Term Agent Memory Toward Experienced Colleagues",
+  "authors": [
+    "Di Wu",
+    "Zixiang Ji",
+    "Asmi Kawatkar",
+    "Bryan Kwan",
+    "Jia-Chen Gu",
+    "Nanyun Peng",
+    "Kai-Wei Chang"
+  ],
+  "year": 2026,
+  "venue": "arXiv 版本；SCALE@ICML 2026 工作坊有对应版本",
+  "venue_url": "https://openreview.net/forum?id=WUU5KTwCq5",
+  "source_url": "https://arxiv.org/abs/2605.12493v1",
+  "arxiv_version": "v1",
+  "arxiv_history": "[Submitted on 12 May 2026]",
+  "arxiv_first_date": "2026/05/12",
+  "secondary": {
+    "kind": "archived-openalex-title + fresh arxiv author list",
+    "url": "https://openalex.org/W7161017814",
+    "title": "LongMemEval-V2: Evaluating Long-Term Agent Memory Toward Experienced Colleagues",
+    "doi": "https://doi.org/10.48550/arxiv.2605.12493",
+    "checked_on": "2026-11-22"
+  },
+  "abstract": "Long-term memory is crucial for agents in specialized web environments, where success depends on recalling interface affordances, state dynamics, workflows, and recurring failure modes. However, existing memory benchmarks for agents mostly focus on user histories, short traces, or downstream task success, leaving open how to directly evaluate whether memory systems effectively internalize environment-specific experience. To address this gap, we introduce LongMemEval-V2 (LME-V2), a benchmark for evaluating whether memory systems can help agents acquire the experience needed to become knowledgeable colleagues in customized environments. LME-V2 contains 451 manually curated questions covering five core memory abilities for web agents: static state recall, dynamic state tracking, workflow knowledge, environment gotchas, and premise awareness. Questions are paired with history trajectories containing up to 500 trajectories and 115M tokens. We use a context gathering formulation: memory systems consume history trajectories and return compact evidence for downstream question answering. We propose a suite of two memory methods: AgentRunbook-R, an efficient RAG-based memory with knowledge pools for raw state observations, events, and strategy notes, and AgentRunbook-C, which stores trajectories as files and invokes a coding agent to gather evidence in an augmented sandbox. Experiments show that AgentRunbook-C achieves the best performance with 72.5% average accuracy, outperforming the strongest RAG baseline (48.5%) and the off-the-shelf coding agent baseline (69.3%). Despite the strong performance gains, coding agent based methods have high latency costs. While AgentRunbook-C advances the accuracy-latency Pareto frontier, substantial room for improvement remains. Together, these results establish LME-V2 as a challenging testbed for developing long-term memory systems for environment experience.",
+  "source_excerpt": [
+    {
+      "locator": "https://arxiv.org/abs/2605.12493",
+      "passage": [
+        "While AgentRunbook-C advances the accuracy-latency Pareto frontier, substantial room for improvement remains.",
+        "Together, these results establish LME-V2 as a challenging testbed for developing long-term memory systems for environment experience."
+      ]
+    },
+    {
+      "heading": "5.1 Main Results",
+      "locator": "https://arxiv.org/html/2605.12493v1#S5.SS1.p1",
+      "passage": "As shown in Table 2, the no-retrieval baseline is near zero, confirming that the reader cannot answer without memory context. A simple query-to-slice RAG baseline reaches 42.8% on LME-V2-Small and 38.1% on LME-V2-Medium, while adding trajectory notes improves performance to 51.0% and 45.9%. AgentRunbook-R further improves over the strongest RAG baseline, reaching 58.6% on LME-V2-Small and 57.0% on LME-V2-Medium. The ablations show that the raw slice pool is important for static questions, while removing the event pool harms static, dynamic, and gotchas questions. Workflow questions benefit from consolidating trajectory experience into reusable events and notes rather than only retrieving local observations."
+    },
+    {
+      "heading": "5.1 Main Results",
+      "locator": "https://arxiv.org/html/2605.12493v1#S5.SS1.p2",
+      "passage": "AgentRunbook-C achieves the best overall accuracy, reaching 74.9% on LME-V2-Small and 70.1% on LME-V2-Medium. It also improves over vanilla Codex, which reaches 69.9% and 68.7%, respectively. The ablations show that workflow instructions are consistently important, while manifest artifacts mainly improve efficiency. Helper functions affect the performance in a mixed way: they improve the small-tier result and reduce latency compared with the most expensive ablations, but their effect on medium-tier accuracy is not uniformly positive. Overall, the results show that coding agents can serve as strong memory controllers with a proper file-based environment. In Appendix D, we further analyze the error patterns and the tool calling behavior of AgentRunbook-C."
+    },
+    {
+      "heading": "6 Conclusion",
+      "locator": "https://arxiv.org/html/2605.12493v1#S6.p1",
+      "passage": "We introduce LongMemEval-V2, a long-term memory benchmark that formulates a new standard for agent memory evaluation: memory systems should help agents become experienced operators of specialized environments. LME-V2 holistically covers five memory abilities and advances the context depth of memory benchmarks with beyond 100M-token context from large multimodal web-agent histories. We further propose AgentRunbook-R, which improves standard RAG-based methods with dedicated memory pools, and AgentRunbook-C, which leverages the file manipulation abilities of coding agents and further improves the accuracy and latency through lightweight workflow guidance, manifests, and inspection tools. We hope LME-V2 provides a concrete testbed for memory modules that make long-running agents more intelligent and reliable in real-world environments."
+    }
+  ],
+  "primary_sha256": "ea1d168985670501994b913e39cc7d380ef09c99750cbe7f65da2065b352d7da",
+  "enrichment_source": "alphaxiv-overview",
+  "enrichment_url": "https://www.alphaxiv.org/overview/2605.12493.md",
+  "enrichment_attempts": [
+    [
+      "alphaxiv-overview",
+      "ok"
+    ]
+  ],
+  "evidence_status": "READABLE_PRIMARY_EVIDENCE",
+  "verification_status": "PRIMARY_ID_TITLE_AUTHORS_AND_SECOND_RECORD_MATCH",
+  "local_note_paths": [],
+  "local_pdf_path": null
+}

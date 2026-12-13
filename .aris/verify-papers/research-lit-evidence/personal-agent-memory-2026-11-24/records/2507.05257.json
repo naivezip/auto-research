@@ -1,0 +1,62 @@
+{
+  "paper_id": "arxiv:2507.05257",
+  "dedup_key": "arxiv:2507.05257",
+  "title": "Evaluating Memory in LLM Agents via Incremental Multi-Turn Interactions",
+  "authors": [
+    "Yuanzhe Hu",
+    "Yu Wang",
+    "Julian McAuley"
+  ],
+  "year": 2026,
+  "venue": "ICLR 2026",
+  "venue_url": "https://iclr.cc/virtual/2026/poster/10010781",
+  "source_url": "https://arxiv.org/abs/2507.05257v4",
+  "arxiv_version": "v4",
+  "arxiv_history": "[Submitted on 7 Jul 2025 (v1), last revised 28 Jun 2026 (this version, v4)]",
+  "arxiv_first_date": "2025/07/07",
+  "secondary": {
+    "kind": "archived-openalex-title + fresh arxiv author list",
+    "url": "https://openalex.org/W4415971869",
+    "title": "Evaluating Memory in LLM Agents via Incremental Multi-Turn Interactions",
+    "doi": "https://doi.org/10.48550/arxiv.2507.05257",
+    "checked_on": "2026-11-22"
+  },
+  "abstract": "Recent benchmarks for Large Language Model (LLM) agents primarily focus on evaluating reasoning, planning, and execution capabilities, while another critical component-memory, encompassing how agents memorize, update, and retrieve long-term information-is under-evaluated due to the lack of benchmarks. We term agents with memory mechanisms as memory agents. In this paper, based on classic theories from memory science and cognitive science, we identify four core competencies essential for memory agents: accurate retrieval, test-time learning, long-range understanding, and selective forgetting. Existing benchmarks either rely on limited context lengths or are tailored for static, long-context settings like book-based QA, which do not reflect the interactive, multi-turn nature of memory agents that incrementally accumulate information. Moreover, no existing benchmarks cover all four competencies. We introduce MemoryAgentBench, a new benchmark specifically designed for memory agents. Our benchmark transforms existing long-context datasets and incorporates newly constructed datasets into a multi-turn format, effectively simulating the incremental information processing characteristic of memory agents. By carefully selecting and curating datasets, our benchmark provides comprehensive coverage of the four core memory competencies outlined above, thereby offering a systematic and challenging testbed for assessing memory quality. We evaluate a diverse set of memory agents, ranging from simple context-based and retrieval-augmented generation (RAG) systems to advanced agents with external memory modules and tool integration. Empirical results reveal that current methods fall short of mastering all four competencies, underscoring the need for further research into comprehensive memory mechanisms for LLM agents.",
+  "source_excerpt": [
+    {
+      "locator": "https://arxiv.org/abs/2507.05257",
+      "passage": [
+        "We evaluate a diverse set of memory agents, ranging from simple context-based and retrieval-augmented generation (RAG) systems to advanced agents with external memory modules and tool integration.",
+        "Empirical results reveal that current methods fall short of mastering all four competencies, underscoring the need for further research into comprehensive memory mechanisms for LLM agents."
+      ]
+    },
+    {
+      "heading": "4.2 Overall Performance Comparison",
+      "locator": "https://arxiv.org/html/2507.05257v4#S4.SS2.p1",
+      "passage": "Table 3 presents the overall performance across different benchmarks. We summarize the key findings as follows: (1) Superiority of RAG methods in Accurate Retrieval Tasks. Most RAG Agents are better than the backbone model “GPT-4o-mini” in the tasks within the Accurate Retrieval Category. This matches our intuition where RAG agents typically excel at extracting a small snippet of text that is crucial for answering the question. (2) Superiority of Long-Context Models in Test-Time Learning and Long-Range Understanding. Long-context models achieve the best performance on TTL and LRU. This highlights a fundamental limitation of RAG methods and commercial memory agents, which still follow an agentic RAG paradigm. These systems retrieve only partial information from the past context, lacking the ability to capture a holistic understanding of the input—let alone perform learning across it. (3) Limitation of All Existing Methods on Selective Forgetting. Although being a well-discussed task in model-editing community (Mitchell et al., 2022; Fang et al., 2024), forgetting out-of-date memory poses a significant challenge on memory agents. We observe that all methods fail on the multi-hop situation (with achieving at most 28% accuracy). Only long context agents can achieve fairly reasonable results on single-hop scenarios. In Section 4.3.4, we show that current reasoning models can have much better performance, while it does not change the conclusion that Selective Forgetting still poses a significant challenge to all memory mechanisms."
+    },
+    {
+      "heading": "4.3 Analysis and Ablation Study",
+      "locator": "https://arxiv.org/html/2507.05257v4#S4.SS3.p1",
+      "passage": "In this section, we present experiments and analysis along five dimensions: input chunk size, retrieval top-kk, backbone model, and dataset validation. Additional results are provided in the appendix, including compuational latency (Appendix E.5), context length analysis (Appendix E.4), latency and GPU memory usage comparisons (Appendix E.5, E.6), further details on chunk size and top-kk ablations (Appendix E.2, E.3), as well as the Cost-Performance estimation (Appendix I)."
+    },
+    {
+      "heading": "5 Conclusion",
+      "locator": "https://arxiv.org/html/2507.05257v4#S5.p1",
+      "passage": "In this paper, we introduce MemoryAgentBench, a unified benchmark designed to evaluate memory agents across four essential competencies: accurate retrieval, test-time learning, long-range understanding, and selective forgetting. While prior benchmarks focus largely on skill execution or long-context question answering, MemoryAgentBench fills a critical gap by assessing how agents store, update, and utilize long-term information across multi-turn interactions. To build this benchmark, we restructure existing datasets and propose two new ones—EventQA and FactConsolidation—tailored to stress specific memory behaviors often overlooked in prior work. We evaluate a wide spectrum of agents, including long-context models, RAG-based systems, and commercial memory agents, under a consistent evaluation protocol. Our results reveal that, despite recent advances, current memory agents still exhibit substantial limitations when faced with tasks requiring dynamic memory updates and long-range consistency. One limitation of our work is that due to budget constraints, so we could only conduct experiments on some relatively representative Memory Agents. As future work, we aim to provide more evaluation results for more memory agents."
+    }
+  ],
+  "primary_sha256": "d2b14b766dda3ca9a95c97c87edd56c99040ee55b54fbcc8a0681142b81b0e91",
+  "enrichment_source": "alphaxiv-overview",
+  "enrichment_url": "https://www.alphaxiv.org/overview/2507.05257.md",
+  "enrichment_attempts": [
+    [
+      "alphaxiv-overview",
+      "ok"
+    ]
+  ],
+  "evidence_status": "READABLE_PRIMARY_EVIDENCE",
+  "verification_status": "PRIMARY_ID_TITLE_AUTHORS_AND_SECOND_RECORD_MATCH",
+  "local_note_paths": [],
+  "local_pdf_path": null
+}

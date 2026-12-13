@@ -1,0 +1,79 @@
+{
+  "utc": "2026-11-24T08:49:05+00:00",
+  "reviewer_locator": {
+    "paper_discovery": {
+      "route": "independently observed OpenAlex combined search N07 Q4",
+      "url": "https://api.openalex.org/works?search=predict+held-out+human+choices+own+versus+matched+other+participant+histories+random+swapped+profiles+individual+fidelity+test+retest&filter=from_publication_date%3A2026-05-24%2Cto_publication_date%3A2026-11-24&per_page=5&select=id%2Ctitle%2Cdoi%2Cpublication_date%2Cprimary_location%2Ctype",
+      "utc": "2026-11-24T08:42:58+00:00",
+      "rank": 2
+    },
+    "exact_locator_origin": "independent novelty reviewer supplied exact Appendix K paragraph after the primary paper had been selected; not a new query hit",
+    "receipt": {
+      "url": "https://arxiv.org/html/2609.33321v2",
+      "utc": "2026-11-24T08:49:05+00:00",
+      "status": "ok",
+      "http": 200,
+      "final_url": "https://arxiv.org/html/2609.33321v2",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 831888,
+      "sha256": "d32e6facaa563f71a134be17b2cc0fc3b56dfd5b259d3a2265c54ac0c36bc513"
+    },
+    "url": "https://arxiv.org/html/2609.33321v2#A11.SS0.SSS0.Px1.p3.1",
+    "section": [
+      "Appendix K Historical Representation Results and Source Audit",
+      "Schema-constrained memory."
+    ],
+    "text": "On the 1,753-task control intersection, concrete-paraphrase own-profile quality is 0.249477 versus 0.193002 for a wrong person’s profile and 0.224187 for the screener reference. The own-minus-wrong-person difference is 0.056475 [0.042830, 0.070116]. The control reflects both own-person information and harm from irrelevant narratives. Traits and scales also have positive own-minus-wrong-person differences of 0.026051 [0.014956, 0.037390] and 0.016543 [0.006050, 0.027094]. They cannot be described as having no individual signal.",
+    "matched": true
+  },
+  "versioned_pdf_fallback": {
+    "id": "2411.10109v4",
+    "expected_title": "AI Simulations Grounded in Rich Self-Reports Increase Accuracy and Reduce Distortion",
+    "primary_pdf": {
+      "url": "https://arxiv.org/pdf/2411.10109v4",
+      "utc": "2026-11-24T08:49:07+00:00",
+      "status": "ok",
+      "http": 200,
+      "final_url": "https://arxiv.org/pdf/2411.10109v4",
+      "content_type": "application/pdf",
+      "bytes": 5479461,
+      "sha256": "1216bfa3e899e7593fb15d8c64f93f00d8fa24dd19b9db940fa16e929875e15a"
+    },
+    "primary_pdf_signature": "%PDF-",
+    "transcription": {
+      "url": "https://www.alphaxiv.org/abs/2411.10109v4.md",
+      "utc": "2026-11-24T08:49:12+00:00",
+      "status": "ok",
+      "http": 200,
+      "final_url": "https://www.alphaxiv.org/abs/2411.10109v4.md",
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 348808,
+      "sha256": "79c410050be4f25fd3c30b7586088d5b01347b3ccdc97443f48b256f4dbc2afd"
+    },
+    "transcription_title_matches": true,
+    "excerpts": [
+      {
+        "role": "method",
+        "verbatim_fragment": "Approximately two weeks later, participants completed a follow-up wave re-administering all measures except the interview, which we use to estimate each participant's test-retest consistency, our benchmark for predictive accuracy.",
+        "text_offset_in_whitespace_normalized_transcription": 53511,
+        "url": "https://www.alphaxiv.org/abs/2411.10109v4.md",
+        "primary_url": "https://arxiv.org/pdf/2411.10109v4"
+      },
+      {
+        "role": "discussion of prior work",
+        "verbatim_fragment": "Why do interview-based simulations work? Prior work provides frameworks for understanding the limits of survey data’s predictive accuracy and has found similar performance of LLM-based predictions on hold-out samples of 27 survey questions 6 .",
+        "text_offset_in_whitespace_normalized_transcription": 148084,
+        "url": "https://www.alphaxiv.org/abs/2411.10109v4.md",
+        "primary_url": "https://arxiv.org/pdf/2411.10109v4"
+      },
+      {
+        "role": "prior-work context",
+        "verbatim_fragment": "Prior work suggests that a model given a record of a person’s everyday computer use, collected passively with their consent, can predict their later behavior accurately and with calibrated confidence (62).",
+        "text_offset_in_whitespace_normalized_transcription": 47405,
+        "url": "https://www.alphaxiv.org/abs/2411.10109v4.md",
+        "primary_url": "https://arxiv.org/pdf/2411.10109v4"
+      }
+    ],
+    "policy": "Author paper text as transcribed by AlphaXiv, not AlphaXiv overview; arXiv PDF identity fetched. Only aggregate methods/rationale for comparison, no participant or individual answer content. Direct PDF page anchors depend on the PDF viewer."
+  }
+}

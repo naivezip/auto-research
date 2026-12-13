@@ -1,0 +1,61 @@
+{
+  "paper_id": "arxiv:2608.16551",
+  "dedup_key": "arxiv:2608.16551",
+  "title": "What to Remember, What to Reveal: Privacy-Aware Memory for Conversational Agents",
+  "authors": [
+    "Wenjie Wang",
+    "Wenhe Si",
+    "Xinyue Xu",
+    "Yue Xu"
+  ],
+  "year": 2026,
+  "venue": "arXiv preprint",
+  "venue_url": null,
+  "source_url": "https://arxiv.org/abs/2608.16551v1",
+  "arxiv_version": "v1",
+  "arxiv_history": "[Submitted on 17 Aug 2026]",
+  "arxiv_first_date": "2026/08/17",
+  "secondary": {
+    "kind": "openalex-preprint",
+    "url": "https://openalex.org/W7203669991",
+    "title": "What to Remember, What to Reveal: Privacy-Aware Memory for Conversational Agents",
+    "doi": "https://doi.org/10.48550/arxiv.2608.16551",
+    "publication_date": "2026-08-17"
+  },
+  "abstract": "Long-term memory enables personalized conversational agents to retain user information across sessions. However, existing memory architectures primarily optimize for utility while neglecting the risks of unnecessarily storing and reusing private attributes such as personally identifiable information (PII). Addressing privacy risks in personalized memory is challenging because simply removing sensitive values can undermine system utility. Therefore, privacy protection for memory agents should govern the full life cycle of sensitive values rather than only sanitizing individual records. To address this gap, we introduce Sanitized Privacy-Mapped Memory (SP-Mem), a privacy-aware memory architecture that decouples memory utility from exact private-value exposure. SP-Mem provides a full life-cycle privacy design that identifies and separates sensitive information from raw user inputs, stores sanitized content and exact private values in isolated structures, and selectively retrieves private values based on task requirements and user consent. We further introduce a privacy-aware memory benchmark that jointly evaluates response quality, privacy behavior, and inference cost. Extensive experiments across multiple LLM-based agents show that SP-Mem achieves stronger personalization while reducing unnecessary privacy exposure. Code and data are available at https://github.com/Jensassss/SP-Mem.",
+  "source_excerpt": [
+    {
+      "heading": "4.6 Ablation Study",
+      "locator": "https://arxiv.org/html/2608.16551v1#S4.SS6.p1",
+      "passage": "To isolate the contribution of each memory branch, we compare the full vector+graph memory with two ablated variants: vector-only, which only have the vectory branch, and graph-only, which only have the graph branch. As shown in Table 7, vector+graph achieves win-tie rates above 80% against both single-branch variants across all backbones and metrics, indicating that the hybrid memory is consistently preferred over either ablation. The comparison against both single-branch variants suggests that the two branches are complementary. The gains over vector-only are especially strong on P-PQ, indicating that graph memory helps capture structured user-entity relations for preference personalization. The gains over graph-only remain consistently high on P-TC, suggesting that vector memory contributes broader semantic context beyond explicit relational triplets."
+    },
+    {
+      "heading": "Appendix A Limitations",
+      "locator": "https://arxiv.org/html/2608.16551v1#A1.p1",
+      "passage": "SP-Mem is evaluated in a controlled setting with synthetic user profiles, dialogues, and task queries. This design enables systematic evaluation across privacy entities, user preferences, task modes, and authorization conditions. However, real user interactions can be more ambiguous, incomplete, and temporally evolving than our benchmark setting. Future work should evaluate privacy-aware memory systems in more naturalistic or user-validated scenarios, while minimizing the collection and exposure of sensitive information during evaluation."
+    },
+    {
+      "heading": "Appendix A Limitations",
+      "locator": "https://arxiv.org/html/2608.16551v1#A1.p2",
+      "passage": "Our privacy analysis focuses on exact private-value exposure and authorization-aware memory use. Specifically, UPU measures whether an agent response contains exact private values when such information is unnecessary or not authorized. This metric captures a central failure mode of memory-augmented personalized agents, but it does not cover all privacy risks. For example, generalized attributes may still support re-identification, multi-turn interactions may enable inference attacks, and adversaries may attempt to recover sanitized values. These limitations suggest that privacy-aware memory systems can improve user control and reduce unnecessary exposure, but such systems should be evaluated under stronger threat models and more realistic settings in future work."
+    },
+    {
+      "heading": "6 Conclusion",
+      "locator": "https://arxiv.org/html/2608.16551v1#S6.p1",
+      "passage": "We introduced Sanitized Privacy-Mapped Memory (SP-Mem), a privacy-aware memory architecture for long-term conversational agents. SP-Mem separates searchable sanitized memory from protected exact private values, and restores private information only when it is both task-required and user-authorized. We also built a privacy-aware personalization benchmark across four domains to jointly evaluate response utility, personalization quality, privacy behavior, and inference cost. Experiments across multiple LLM backbones show that SP-Mem maintains strong personalized assistance while reducing unnecessary exposure of exact private values. While our benchmark provides a controlled testbed for privacy-aware personalization, future work should examine SP-Mem in real-world interactions and support finer-grained user-specific privacy preferences."
+    }
+  ],
+  "primary_sha256": "fec9baa1f41c22c03f71f55b9fc14a02b0c134992817a6074d9c4f280353d986",
+  "enrichment_source": "alphaxiv-overview",
+  "enrichment_url": "https://www.alphaxiv.org/overview/2608.16551.md",
+  "enrichment_attempts": [
+    [
+      "alphaxiv-overview",
+      "ok"
+    ]
+  ],
+  "evidence_status": "READABLE_PRIMARY_EVIDENCE",
+  "verification_status": "PRIMARY_ID_TITLE_AUTHORS_AND_SECOND_RECORD_MATCH",
+  "local_note_paths": [],
+  "local_pdf_path": null
+}

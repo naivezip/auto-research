@@ -1,0 +1,5 @@
+{
+  "timeout_seconds": 85,
+  "has_verdict": false,
+  "status": "INTERRUPTED_TIMEOUT_NO_VERDICT"
+}

@@ -1,0 +1,78 @@
+{
+  "verdict": "PASS",
+  "hallucination_rate": 0.0,
+  "pending_rate": 0.0,
+  "warnings": [],
+  "papers": [
+    {
+      "id": "arxiv:2304.03442",
+      "status": "verified",
+      "method": "crossref",
+      "confidence": "high",
+      "reason": null,
+      "identifiers": {
+        "doi": "10.1145/3586183.3606763"
+      }
+    },
+    {
+      "id": "arxiv:2305.10250",
+      "status": "verified",
+      "method": "crossref",
+      "confidence": "high",
+      "reason": null,
+      "identifiers": {
+        "doi": "10.1609/aaai.v38i17.29946"
+      }
+    },
+    {
+      "id": "arxiv:2402.16288",
+      "status": "verified",
+      "method": "crossref",
+      "confidence": "high",
+      "reason": null,
+      "identifiers": {
+        "doi": "10.18653/v1/2024.sighan-1.18"
+      }
+    },
+    {
+      "id": "arxiv:2503.08026",
+      "status": "verified",
+      "method": "crossref",
+      "confidence": "high",
+      "reason": null,
+      "identifiers": {
+        "doi": "10.18653/v1/2025.acl-long.413"
+      }
+    },
+    {
+      "id": "arxiv:2504.19413",
+      "status": "verified",
+      "method": "crossref",
+      "confidence": "high",
+      "reason": null,
+      "identifiers": {
+        "doi": "10.3233/faia251160"
+      }
+    },
+    {
+      "id": "arxiv:2508.07664",
+      "status": "verified",
+      "method": "crossref",
+      "confidence": "high",
+      "reason": null,
+      "identifiers": {
+        "doi": "10.1145/3733816.3760750"
+      }
+    },
+    {
+      "id": "arxiv:2601.13722",
+      "status": "verified",
+      "method": "crossref",
+      "confidence": "high",
+      "reason": null,
+      "identifiers": {
+        "doi": "10.18653/2026.emnlp-main.1168"
+      }
+    }
+  ]
+}

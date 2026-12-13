@@ -1,0 +1,38 @@
+{
+  "scope": "Stage-1 snapshot, 2026-11-24; identity and structural checks, not empirical replication",
+  "verified_primary_records": 27,
+  "individual_cli_verified_unique": 13,
+  "all_fillable_sections": 270,
+  "newly_filled_sections": 255,
+  "paper_pages": 27,
+  "new_paper_pages": 12,
+  "topic_pages_maintained": 2,
+  "historical_idea_pages": 4,
+  "new_ideas": 0,
+  "experiments": 0,
+  "claims": 0,
+  "edges": 53,
+  "new_edges": 44,
+  "edge_types": {
+    "inspired_by": 6,
+    "addresses_gap": 44,
+    "extends": 3
+  },
+  "gaps": [
+    "G1",
+    "G2",
+    "G3",
+    "G4",
+    "G5",
+    "G6",
+    "G7"
+  ],
+  "dangling_endpoints": 0,
+  "duplicate_edges": 0,
+  "orphan_nodes": 0,
+  "remaining_paper_todo_markers": 0,
+  "query_pack_chars": 4729,
+  "original_landscape_sha256": "17ae7ce4524d6480a11b2c502eb9131d21424bf751aacfe07e47b44eb77ab7e6",
+  "screened_local_pdfs": 5,
+  "validation": "PASS"
+}

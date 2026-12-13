@@ -1,0 +1,57 @@
+{
+  "locomo": {
+    "url": "https://aclanthology.org/2024.acl-long.747/",
+    "sha256": "01d187e8a3dcb7b098a68c352c7b6b5a5c6948eef6104261cb5852af6da56323",
+    "excerpt": "Existing works on long-term open-domain dialogues focus on evaluating model responses within contexts spanning no more than five chat sessions. Despite advancements in long-context large language models (LLMs) and retrieval augmented generation (RAG) techniques, their efficacy in very long-term dialogues remains unexplored. To address this research gap, we introduce a machine-human pipeline to generate high-quality, very long-term dialogues by leveraging LLM-based agent architectures and grounding their dialogues on personas and temporal event graphs. Moreover, we equip each agent with the capability of sharing and reacting to images. The generated conversations are verified and edited by human annotators for long-range consistency and grounding to the event graphs. Using this pipeline, we collect LoCoMo, a dataset of very long-term conversations, each encompassing 600 turns and 16K tokens on avg., over up to 32 sessions. Based on LoCoMo, we present a comprehensive evaluation benchmark to measure long-term memory in models, encompassing question answering, event summarization, and multi-modal dialogue generation tasks. Our experimental results indicate that LLMs exhibit challenges in understanding lengthy conversations and comprehending long-range temporal and causal dynamics within dialogues. Employing strategies like long-context LLMs or RAG can offer improvements but these models still substantially lag behind human performance.",
+    "title": "Evaluating Very Long-Term Conversational Memory of LLM Agents",
+    "authors": [
+      "Adyasha Maharana",
+      "Dong-Ho Lee",
+      "Sergey Tulyakov",
+      "Mohit Bansal",
+      "Francesco Barbieri",
+      "Yuwei Fang"
+    ]
+  },
+  "perltqa": {
+    "url": "https://aclanthology.org/2024.sighan-1.18/",
+    "sha256": "511f098c75b17fc1936ca27919828d4d281c0b1e1e629e0b33cd8473d054a2b9",
+    "excerpt": "In conversational AI, effectively employing long-term memory improves personalized and consistent response generation. Existing work only concentrated on a single type of long-term memory, such as preferences, dialogue history, or social relationships, overlooking their interaction in real-world contexts. To this end, inspired by the concept of semantic memory and episodic memory from cognitive psychology, we create a new and more comprehensive Chinese dataset, coined as PerLTQA, in which world knowledge, profiles, social relationships, events, and dialogues are considered to leverage the interaction between different types of long-term memory for question answering (QA) in conversation. Further, based on PerLTQA, we propose a novel framework for memory integration in QA, consisting of three subtasks: Memory Classification, Memory Retrieval, and Memory Fusion, which provides a comprehensive paradigm for memory modeling, enabling consistent and personalized memory utilization. This essentially allows the exploitation of more accurate memory information for better responses in QA. We evaluate this framework using five LLMs and three retrievers. Experimental results demonstrate the importance of personal long-term memory in the QA task",
+    "title": "PerLTQA: A Personal Long-Term Memory Dataset for Memory Classification, Retrieval, and Fusion in Question Answering",
+    "authors": [
+      "Yiming Du",
+      "Hongru Wang",
+      "Zhengyi Zhao",
+      "Bin Liang",
+      "Baojun Wang",
+      "Wanjun Zhong",
+      "Zezhong Wang",
+      "Kam-Fai Wong"
+    ]
+  },
+  "op-locomo": {
+    "url": "https://arxiv.org/html/2601.13722v2#S3.SS1.p1",
+    "sha256": "bffdb3c1862bd721e570012aa43694a179b3d221f6b6b764118581929110ea66",
+    "excerpt": "In Stage 1, we preprocess dialogues from the LoCoMo dataset Maharana et al. (2024), a multi-session corpus involving 20 speakers engaged in long-term interpersonal conversations. Compared to other datasets that are limited to single-session or short-context interactions, LoCoMo provides long-horizon, multi-session conversations with detailed event annotations, making it particularly well-suited for constructing OP-Bench."
+  },
+  "pmv3": {
+    "url": "https://arxiv.org/html/2608.21381v2#S5.p1",
+    "sha256": "fdc6fe155e853e664f49e8c5e82cd7241917b19efcc0dc6e590f6f0c5f24565c",
+    "excerpt": "PersonaMem-v3 is the third generation of the PersonaMem series, a progression toward building realistic and evaluable user histories for personal intelligence. Table 9 summarizes how the series moves from fully synthetic chatbot histories in PersonaMem-v1 and PersonaMem-v2 to real-world-grounded, omni-platform user histories and agents in PersonaMem-v3."
+  },
+  "pmv3-taxonomy": {
+    "url": "https://arxiv.org/html/2608.21381v2#S2.SS4.p3",
+    "sha256": "fdc6fe155e853e664f49e8c5e82cd7241917b19efcc0dc6e590f6f0c5f24565c",
+    "excerpt": "The Chatbot models how most users use general-purpose assistants: as tools for getting tasks done, rather than explicitly stating their personal preferences. A user may reveal who they are through what they ask the assistant to write, translate, explain, revise, or reason through. PersonaMem-v3 therefore represents chatbot data as multi-turn task sessions, following taxonomy in PersonaMem-v2 (Jiang et al., 2025b) and Artificial Hivemind (Jiang et al., 2025c), including emails writing and improvement, chat messages, social media posts, translation, personal reflection, medical questions, information seeking, creative content generation, open-eneded questions, and alternative perspectives. These sessions expose persona and preference signals implicitly through the user’s goals, constraints, wording, and revisions. Some sessions also include user requests that ask the assistant not to remember a certain preference or personal information."
+  },
+  "bemula-update": {
+    "url": "https://arxiv.org/html/2610.18052v1#S2.p2",
+    "sha256": "5427a36552a3202311b1e9b425e56f5b6ec790f85a40d2f4d611388455cb1257",
+    "excerpt": "However, these benchmarks evaluate only whether agents retain information, not whether they can forget it. The few studies that do touch on forgetting test only whether old information is replaced or ignored, not whether it is gone. For example, the knowledge-update split of LongMemEval and the conflict-resolution split of MemoryAgentBench check whether an agent answers with the latest fact, not whether the superseded fact has been removed. Memora (Uddin et al., 2026) penalizes reliance on invalidated memory through its Forgetting-Aware Memory Accuracy (FAMA) metric. However, its invalidation arrives implicitly as conversations evolve rather than through explicit forget requests, and forgotten content is never probed for extraction or relearning. Where forgetting does appear in broader evaluation suites, it is not isolated from storage through paired controls, so a system that never stored the target can appear to forget perfectly. Bemula closes this gap. It evaluates whether agents honor explicit forget requests in dialogue, with each forget version scored against a paired control version."
+  },
+  "pref-following": {
+    "url": "https://arxiv.org/html/2502.09597v1#A1.SS7.p1",
+    "sha256": "2fa6e4298539eaa363e600147abb20e76f1bd1627c8056d9c9604f0b2a2ba0eb",
+    "excerpt": "To examine how RAG (Retrieval-Augmented Generation) improves performance, we compare the RAG sentence transformer’s ground truth retrieval accuracy in explicit preference settings. We consider it accurate if the explicit preference stated in a turn is extracted by the sentence transformer and sent to the LLM as a reference. As shown in Figure 12, we find that when k=5, the performance is among the best, similar to when k=10. Although when k=10 the ground truth retrieval accuracy improves, the preference following performance does not reflect this improvement. This may suggest that for RAG, providing more turns of exchanges as reference might serve as another form of distraction, potentially harming performance. Based on these findings, we select k=5 to report this method’s results in the main paper."
+  }
+}

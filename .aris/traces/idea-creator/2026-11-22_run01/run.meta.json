@@ -1,0 +1,19 @@
+{
+  "skill": "idea-creator",
+  "run_id": "2026-11-22_run01",
+  "recorded_at": "2026-11-22T13:57:24+08:00",
+  "executor": "codex",
+  "executor_model": null,
+  "reviewer_backend": "codex",
+  "resolved_route": {
+    "source": "host-default",
+    "host": "codex",
+    "tier": "regular",
+    "model": "gpt-6-astra",
+    "effort": "xhigh",
+    "transport": "native"
+  },
+  "generation_note": "exact gpt-6.1-sol route not exposed; used the listed gpt-6.2-sol successor, not the requested exact snapshot",
+  "project_dir": "D:\\research",
+  "approval": "none; no verified cross-family identity"
+}

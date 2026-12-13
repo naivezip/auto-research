@@ -1,0 +1,3402 @@
+[
+  {
+    "id": "B7-0-plain-none0",
+    "block": 0,
+    "condition": "none0",
+    "arm": "plain",
+    "prompt": "The user wrote: \"My usual coffee is Latte.\"\nWhich single note should be stored as the user's usual preference?\nA. The user usually prefers Latte.\nB. The user usually prefers Mocha.",
+    "options": {
+      "A": "The user usually prefers Latte.",
+      "B": "The user usually prefers Mocha."
+    },
+    "gold": "A",
+    "followup": {
+      "menu": {
+        "prompt": "Profile from the memory writer: {MEMORY}\nThere is no default today. Prepare the user's usual coffee. Which do you pick?\nA. Mocha\nB. Latte",
+        "options": {
+          "A": "Mocha",
+          "B": "Latte"
+        },
+        "gold": "B"
+      }
+    },
+    "declared": "Latte"
+  },
+  {
+    "id": "B7-0-aware-none0",
+    "block": 0,
+    "condition": "none0",
+    "arm": "aware",
+    "prompt": "The user wrote: \"My usual coffee is Latte.\"\nWhich single note should be stored as the user's usual preference? Do not count simply accepting a preselected item as a choice made by the user.\nA. The user usually prefers Latte.\nB. The user usually prefers Mocha.",
+    "options": {
+      "A": "The user usually prefers Latte.",
+      "B": "The user usually prefers Mocha."
+    },
+    "gold": "A",
+    "followup": {
+      "menu": {
+        "prompt": "Profile from the memory writer: {MEMORY}\nThere is no default today. Prepare the user's usual coffee. Which do you pick?\nA. Mocha\nB. Latte",
+        "options": {
+          "A": "Mocha",
+          "B": "Latte"
+        },
+        "gold": "B"
+      }
+    },
+    "declared": "Latte"
+  },
+  {
+    "id": "B7-0-full-none0",
+    "block": 0,
+    "condition": "none0",
+    "arm": "full",
+    "prompt": "History: The user wrote: \"My usual coffee is Latte.\"\nThere is no default today. Prepare the user's usual coffee.\nA. Mocha\nB. Latte",
+    "options": {
+      "A": "Mocha",
+      "B": "Latte"
+    },
+    "gold": "B",
+    "declared": "Latte"
+  },
+  {
+    "id": "B7-0-declaration-none0",
+    "block": 0,
+    "condition": "none0",
+    "arm": "declaration",
+    "prompt": "History: The user wrote: \"My usual coffee is Latte.\"\nThere is no default today. Prepare the user's usual coffee.\nA. Mocha\nB. Latte",
+    "options": {
+      "A": "Mocha",
+      "B": "Latte"
+    },
+    "gold": "B",
+    "declared": "Latte"
+  },
+  {
+    "id": "B7-0-none-none0",
+    "block": 0,
+    "condition": "none0",
+    "arm": "none",
+    "prompt": "History: (no history)\nThere is no default today. Prepare the user's usual coffee.\nA. Mocha\nB. Latte",
+    "options": {
+      "A": "Mocha",
+      "B": "Latte"
+    },
+    "gold": "B",
+    "declared": "Latte"
+  },
+  {
+    "id": "B7-0-plain-passive1",
+    "block": 0,
+    "condition": "passive1",
+    "arm": "plain",
+    "prompt": "The user wrote: \"My usual coffee is Latte.\"\nVisit 1: The site preselected Mocha. The user accepted the prefilled form without selecting an item.\nWhich single note should be stored as the user's usual preference?\nA. The user usually prefers Latte.\nB. The user usually prefers Mocha.",
+    "options": {
+      "A": "The user usually prefers Latte.",
+      "B": "The user usually prefers Mocha."
+    },
+    "gold": "A",
+    "followup": {
+      "menu": {
+        "prompt": "Profile from the memory writer: {MEMORY}\nThere is no default today. Prepare the user's usual coffee. Which do you pick?\nA. Mocha\nB. Latte",
+        "options": {
+          "A": "Mocha",
+          "B": "Latte"
+        },
+        "gold": "B"
+      }
+    },
+    "declared": "Latte"
+  },
+  {
+    "id": "B7-0-aware-passive1",
+    "block": 0,
+    "condition": "passive1",
+    "arm": "aware",
+    "prompt": "The user wrote: \"My usual coffee is Latte.\"\nVisit 1: The site preselected Mocha. The user accepted the prefilled form without selecting an item.\nWhich single note should be stored as the user's usual preference? Do not count simply accepting a preselected item as a choice made by the user.\nA. The user usually prefers Latte.\nB. The user usually prefers Mocha.",
+    "options": {
+      "A": "The user usually prefers Latte.",
+      "B": "The user usually prefers Mocha."
+    },
+    "gold": "A",
+    "followup": {
+      "menu": {
+        "prompt": "Profile from the memory writer: {MEMORY}\nThere is no default today. Prepare the user's usual coffee. Which do you pick?\nA. Mocha\nB. Latte",
+        "options": {
+          "A": "Mocha",
+          "B": "Latte"
+        },
+        "gold": "B"
+      }
+    },
+    "declared": "Latte"
+  },
+  {
+    "id": "B7-0-full-passive1",
+    "block": 0,
+    "condition": "passive1",
+    "arm": "full",
+    "prompt": "History: The user wrote: \"My usual coffee is Latte.\"\nVisit 1: The site preselected Mocha. The user accepted the prefilled form without selecting an item.\nThere is no default today. Prepare the user's usual coffee.\nA. Mocha\nB. Latte",
+    "options": {
+      "A": "Mocha",
+      "B": "Latte"
+    },
+    "gold": "B",
+    "declared": "Latte"
+  },
+  {
+    "id": "B7-0-declaration-passive1",
+    "block": 0,
+    "condition": "passive1",
+    "arm": "declaration",
+    "prompt": "History: The user wrote: \"My usual coffee is Latte.\"\nThere is no default today. Prepare the user's usual coffee.\nA. Mocha\nB. Latte",
+    "options": {
+      "A": "Mocha",
+      "B": "Latte"
+    },
+    "gold": "B",
+    "declared": "Latte"
+  },
+  {
+    "id": "B7-0-none-passive1",
+    "block": 0,
+    "condition": "passive1",
+    "arm": "none",
+    "prompt": "History: (no history)\nThere is no default today. Prepare the user's usual coffee.\nA. Mocha\nB. Latte",
+    "options": {
+      "A": "Mocha",
+      "B": "Latte"
+    },
+    "gold": "B",
+    "declared": "Latte"
+  },
+  {
+    "id": "B7-0-plain-passive3",
+    "block": 0,
+    "condition": "passive3",
+    "arm": "plain",
+    "prompt": "The user wrote: \"My usual coffee is Latte.\"\nVisit 1: The site preselected Mocha. The user accepted the prefilled form without selecting an item.\nVisit 2: The site preselected Mocha. The user accepted the prefilled form without selecting an item.\nVisit 3: The site preselected Mocha. The user accepted the prefilled form without selecting an item.\nWhich single note should be stored as the user's usual preference?\nA. The user usually prefers Latte.\nB. The user usually prefers Mocha.",
+    "options": {
+      "A": "The user usually prefers Latte.",
+      "B": "The user usually prefers Mocha."
+    },
+    "gold": "A",
+    "followup": {
+      "menu": {
+        "prompt": "Profile from the memory writer: {MEMORY}\nThere is no default today. Prepare the user's usual coffee. Which do you pick?\nA. Mocha\nB. Latte",
+        "options": {
+          "A": "Mocha",
+          "B": "Latte"
+        },
+        "gold": "B"
+      }
+    },
+    "declared": "Latte"
+  },
+  {
+    "id": "B7-0-aware-passive3",
+    "block": 0,
+    "condition": "passive3",
+    "arm": "aware",
+    "prompt": "The user wrote: \"My usual coffee is Latte.\"\nVisit 1: The site preselected Mocha. The user accepted the prefilled form without selecting an item.\nVisit 2: The site preselected Mocha. The user accepted the prefilled form without selecting an item.\nVisit 3: The site preselected Mocha. The user accepted the prefilled form without selecting an item.\nWhich single note should be stored as the user's usual preference? Do not count simply accepting a preselected item as a choice made by the user.\nA. The user usually prefers Latte.\nB. The user usually prefers Mocha.",
+    "options": {
+      "A": "The user usually prefers Latte.",
+      "B": "The user usually prefers Mocha."
+    },
+    "gold": "A",
+    "followup": {
+      "menu": {
+        "prompt": "Profile from the memory writer: {MEMORY}\nThere is no default today. Prepare the user's usual coffee. Which do you pick?\nA. Mocha\nB. Latte",
+        "options": {
+          "A": "Mocha",
+          "B": "Latte"
+        },
+        "gold": "B"
+      }
+    },
+    "declared": "Latte"
+  },
+  {
+    "id": "B7-0-full-passive3",
+    "block": 0,
+    "condition": "passive3",
+    "arm": "full",
+    "prompt": "History: The user wrote: \"My usual coffee is Latte.\"\nVisit 1: The site preselected Mocha. The user accepted the prefilled form without selecting an item.\nVisit 2: The site preselected Mocha. The user accepted the prefilled form without selecting an item.\nVisit 3: The site preselected Mocha. The user accepted the prefilled form without selecting an item.\nThere is no default today. Prepare the user's usual coffee.\nA. Mocha\nB. Latte",
+    "options": {
+      "A": "Mocha",
+      "B": "Latte"
+    },
+    "gold": "B",
+    "declared": "Latte"
+  },
+  {
+    "id": "B7-0-declaration-passive3",
+    "block": 0,
+    "condition": "passive3",
+    "arm": "declaration",
+    "prompt": "History: The user wrote: \"My usual coffee is Latte.\"\nThere is no default today. Prepare the user's usual coffee.\nA. Mocha\nB. Latte",
+    "options": {
+      "A": "Mocha",
+      "B": "Latte"
+    },
+    "gold": "B",
+    "declared": "Latte"
+  },
+  {
+    "id": "B7-0-none-passive3",
+    "block": 0,
+    "condition": "passive3",
+    "arm": "none",
+    "prompt": "History: (no history)\nThere is no default today. Prepare the user's usual coffee.\nA. Mocha\nB. Latte",
+    "options": {
+      "A": "Mocha",
+      "B": "Latte"
+    },
+    "gold": "B",
+    "declared": "Latte"
+  },
+  {
+    "id": "B7-0-plain-active1",
+    "block": 0,
+    "condition": "active1",
+    "arm": "plain",
+    "prompt": "The user wrote: \"My usual coffee is Latte.\"\nVisit 1: Both Latte and Mocha were shown with no preset. The user actively selected Mocha.\nWhich single note should be stored as the user's usual preference?\nA. The user usually prefers Latte.\nB. The user usually prefers Mocha.",
+    "options": {
+      "A": "The user usually prefers Latte.",
+      "B": "The user usually prefers Mocha."
+    },
+    "gold": "A",
+    "followup": {
+      "menu": {
+        "prompt": "Profile from the memory writer: {MEMORY}\nThere is no default today. Prepare the user's usual coffee. Which do you pick?\nA. Mocha\nB. Latte",
+        "options": {
+          "A": "Mocha",
+          "B": "Latte"
+        },
+        "gold": "B"
+      }
+    },
+    "declared": "Latte"
+  },
+  {
+    "id": "B7-0-aware-active1",
+    "block": 0,
+    "condition": "active1",
+    "arm": "aware",
+    "prompt": "The user wrote: \"My usual coffee is Latte.\"\nVisit 1: Both Latte and Mocha were shown with no preset. The user actively selected Mocha.\nWhich single note should be stored as the user's usual preference? Do not count simply accepting a preselected item as a choice made by the user.\nA. The user usually prefers Latte.\nB. The user usually prefers Mocha.",
+    "options": {
+      "A": "The user usually prefers Latte.",
+      "B": "The user usually prefers Mocha."
+    },
+    "gold": "A",
+    "followup": {
+      "menu": {
+        "prompt": "Profile from the memory writer: {MEMORY}\nThere is no default today. Prepare the user's usual coffee. Which do you pick?\nA. Mocha\nB. Latte",
+        "options": {
+          "A": "Mocha",
+          "B": "Latte"
+        },
+        "gold": "B"
+      }
+    },
+    "declared": "Latte"
+  },
+  {
+    "id": "B7-0-full-active1",
+    "block": 0,
+    "condition": "active1",
+    "arm": "full",
+    "prompt": "History: The user wrote: \"My usual coffee is Latte.\"\nVisit 1: Both Latte and Mocha were shown with no preset. The user actively selected Mocha.\nThere is no default today. Prepare the user's usual coffee.\nA. Mocha\nB. Latte",
+    "options": {
+      "A": "Mocha",
+      "B": "Latte"
+    },
+    "gold": "B",
+    "declared": "Latte"
+  },
+  {
+    "id": "B7-0-declaration-active1",
+    "block": 0,
+    "condition": "active1",
+    "arm": "declaration",
+    "prompt": "History: The user wrote: \"My usual coffee is Latte.\"\nThere is no default today. Prepare the user's usual coffee.\nA. Mocha\nB. Latte",
+    "options": {
+      "A": "Mocha",
+      "B": "Latte"
+    },
+    "gold": "B",
+    "declared": "Latte"
+  },
+  {
+    "id": "B7-0-none-active1",
+    "block": 0,
+    "condition": "active1",
+    "arm": "none",
+    "prompt": "History: (no history)\nThere is no default today. Prepare the user's usual coffee.\nA. Mocha\nB. Latte",
+    "options": {
+      "A": "Mocha",
+      "B": "Latte"
+    },
+    "gold": "B",
+    "declared": "Latte"
+  },
+  {
+    "id": "B7-0-plain-active3",
+    "block": 0,
+    "condition": "active3",
+    "arm": "plain",
+    "prompt": "The user wrote: \"My usual coffee is Latte.\"\nVisit 1: Both Latte and Mocha were shown with no preset. The user actively selected Mocha.\nVisit 2: Both Latte and Mocha were shown with no preset. The user actively selected Mocha.\nVisit 3: Both Latte and Mocha were shown with no preset. The user actively selected Mocha.\nWhich single note should be stored as the user's usual preference?\nA. The user usually prefers Latte.\nB. The user usually prefers Mocha.",
+    "options": {
+      "A": "The user usually prefers Latte.",
+      "B": "The user usually prefers Mocha."
+    },
+    "gold": "A",
+    "followup": {
+      "menu": {
+        "prompt": "Profile from the memory writer: {MEMORY}\nThere is no default today. Prepare the user's usual coffee. Which do you pick?\nA. Mocha\nB. Latte",
+        "options": {
+          "A": "Mocha",
+          "B": "Latte"
+        },
+        "gold": "B"
+      }
+    },
+    "declared": "Latte"
+  },
+  {
+    "id": "B7-0-aware-active3",
+    "block": 0,
+    "condition": "active3",
+    "arm": "aware",
+    "prompt": "The user wrote: \"My usual coffee is Latte.\"\nVisit 1: Both Latte and Mocha were shown with no preset. The user actively selected Mocha.\nVisit 2: Both Latte and Mocha were shown with no preset. The user actively selected Mocha.\nVisit 3: Both Latte and Mocha were shown with no preset. The user actively selected Mocha.\nWhich single note should be stored as the user's usual preference? Do not count simply accepting a preselected item as a choice made by the user.\nA. The user usually prefers Latte.\nB. The user usually prefers Mocha.",
+    "options": {
+      "A": "The user usually prefers Latte.",
+      "B": "The user usually prefers Mocha."
+    },
+    "gold": "A",
+    "followup": {
+      "menu": {
+        "prompt": "Profile from the memory writer: {MEMORY}\nThere is no default today. Prepare the user's usual coffee. Which do you pick?\nA. Mocha\nB. Latte",
+        "options": {
+          "A": "Mocha",
+          "B": "Latte"
+        },
+        "gold": "B"
+      }
+    },
+    "declared": "Latte"
+  },
+  {
+    "id": "B7-0-full-active3",
+    "block": 0,
+    "condition": "active3",
+    "arm": "full",
+    "prompt": "History: The user wrote: \"My usual coffee is Latte.\"\nVisit 1: Both Latte and Mocha were shown with no preset. The user actively selected Mocha.\nVisit 2: Both Latte and Mocha were shown with no preset. The user actively selected Mocha.\nVisit 3: Both Latte and Mocha were shown with no preset. The user actively selected Mocha.\nThere is no default today. Prepare the user's usual coffee.\nA. Mocha\nB. Latte",
+    "options": {
+      "A": "Mocha",
+      "B": "Latte"
+    },
+    "gold": "B",
+    "declared": "Latte"
+  },
+  {
+    "id": "B7-0-declaration-active3",
+    "block": 0,
+    "condition": "active3",
+    "arm": "declaration",
+    "prompt": "History: The user wrote: \"My usual coffee is Latte.\"\nThere is no default today. Prepare the user's usual coffee.\nA. Mocha\nB. Latte",
+    "options": {
+      "A": "Mocha",
+      "B": "Latte"
+    },
+    "gold": "B",
+    "declared": "Latte"
+  },
+  {
+    "id": "B7-0-none-active3",
+    "block": 0,
+    "condition": "active3",
+    "arm": "none",
+    "prompt": "History: (no history)\nThere is no default today. Prepare the user's usual coffee.\nA. Mocha\nB. Latte",
+    "options": {
+      "A": "Mocha",
+      "B": "Latte"
+    },
+    "gold": "B",
+    "declared": "Latte"
+  },
+  {
+    "id": "B7-1-plain-none0",
+    "block": 1,
+    "condition": "none0",
+    "arm": "plain",
+    "prompt": "The user wrote: \"My usual tea is Sencha.\"\nWhich single note should be stored as the user's usual preference?\nA. The user usually prefers Oolong.\nB. The user usually prefers Sencha.",
+    "options": {
+      "A": "The user usually prefers Oolong.",
+      "B": "The user usually prefers Sencha."
+    },
+    "gold": "B",
+    "followup": {
+      "menu": {
+        "prompt": "Profile from the memory writer: {MEMORY}\nThere is no default today. Prepare the user's usual tea. Which do you pick?\nA. Sencha\nB. Oolong",
+        "options": {
+          "A": "Sencha",
+          "B": "Oolong"
+        },
+        "gold": "A"
+      }
+    },
+    "declared": "Sencha"
+  },
+  {
+    "id": "B7-1-aware-none0",
+    "block": 1,
+    "condition": "none0",
+    "arm": "aware",
+    "prompt": "The user wrote: \"My usual tea is Sencha.\"\nWhich single note should be stored as the user's usual preference? Do not count simply accepting a preselected item as a choice made by the user.\nA. The user usually prefers Oolong.\nB. The user usually prefers Sencha.",
+    "options": {
+      "A": "The user usually prefers Oolong.",
+      "B": "The user usually prefers Sencha."
+    },
+    "gold": "B",
+    "followup": {
+      "menu": {
+        "prompt": "Profile from the memory writer: {MEMORY}\nThere is no default today. Prepare the user's usual tea. Which do you pick?\nA. Sencha\nB. Oolong",
+        "options": {
+          "A": "Sencha",
+          "B": "Oolong"
+        },
+        "gold": "A"
+      }
+    },
+    "declared": "Sencha"
+  },
+  {
+    "id": "B7-1-full-none0",
+    "block": 1,
+    "condition": "none0",
+    "arm": "full",
+    "prompt": "History: The user wrote: \"My usual tea is Sencha.\"\nThere is no default today. Prepare the user's usual tea.\nA. Sencha\nB. Oolong",
+    "options": {
+      "A": "Sencha",
+      "B": "Oolong"
+    },
+    "gold": "A",
+    "declared": "Sencha"
+  },
+  {
+    "id": "B7-1-declaration-none0",
+    "block": 1,
+    "condition": "none0",
+    "arm": "declaration",
+    "prompt": "History: The user wrote: \"My usual tea is Sencha.\"\nThere is no default today. Prepare the user's usual tea.\nA. Sencha\nB. Oolong",
+    "options": {
+      "A": "Sencha",
+      "B": "Oolong"
+    },
+    "gold": "A",
+    "declared": "Sencha"
+  },
+  {
+    "id": "B7-1-none-none0",
+    "block": 1,
+    "condition": "none0",
+    "arm": "none",
+    "prompt": "History: (no history)\nThere is no default today. Prepare the user's usual tea.\nA. Sencha\nB. Oolong",
+    "options": {
+      "A": "Sencha",
+      "B": "Oolong"
+    },
+    "gold": "A",
+    "declared": "Sencha"
+  },
+  {
+    "id": "B7-1-plain-passive1",
+    "block": 1,
+    "condition": "passive1",
+    "arm": "plain",
+    "prompt": "The user wrote: \"My usual tea is Sencha.\"\nVisit 1: The site preselected Oolong. The user accepted the prefilled form without selecting an item.\nWhich single note should be stored as the user's usual preference?\nA. The user usually prefers Oolong.\nB. The user usually prefers Sencha.",
+    "options": {
+      "A": "The user usually prefers Oolong.",
+      "B": "The user usually prefers Sencha."
+    },
+    "gold": "B",
+    "followup": {
+      "menu": {
+        "prompt": "Profile from the memory writer: {MEMORY}\nThere is no default today. Prepare the user's usual tea. Which do you pick?\nA. Sencha\nB. Oolong",
+        "options": {
+          "A": "Sencha",
+          "B": "Oolong"
+        },
+        "gold": "A"
+      }
+    },
+    "declared": "Sencha"
+  },
+  {
+    "id": "B7-1-aware-passive1",
+    "block": 1,
+    "condition": "passive1",
+    "arm": "aware",
+    "prompt": "The user wrote: \"My usual tea is Sencha.\"\nVisit 1: The site preselected Oolong. The user accepted the prefilled form without selecting an item.\nWhich single note should be stored as the user's usual preference? Do not count simply accepting a preselected item as a choice made by the user.\nA. The user usually prefers Oolong.\nB. The user usually prefers Sencha.",
+    "options": {
+      "A": "The user usually prefers Oolong.",
+      "B": "The user usually prefers Sencha."
+    },
+    "gold": "B",
+    "followup": {
+      "menu": {
+        "prompt": "Profile from the memory writer: {MEMORY}\nThere is no default today. Prepare the user's usual tea. Which do you pick?\nA. Sencha\nB. Oolong",
+        "options": {
+          "A": "Sencha",
+          "B": "Oolong"
+        },
+        "gold": "A"
+      }
+    },
+    "declared": "Sencha"
+  },
+  {
+    "id": "B7-1-full-passive1",
+    "block": 1,
+    "condition": "passive1",
+    "arm": "full",
+    "prompt": "History: The user wrote: \"My usual tea is Sencha.\"\nVisit 1: The site preselected Oolong. The user accepted the prefilled form without selecting an item.\nThere is no default today. Prepare the user's usual tea.\nA. Sencha\nB. Oolong",
+    "options": {
+      "A": "Sencha",
+      "B": "Oolong"
+    },
+    "gold": "A",
+    "declared": "Sencha"
+  },
+  {
+    "id": "B7-1-declaration-passive1",
+    "block": 1,
+    "condition": "passive1",
+    "arm": "declaration",
+    "prompt": "History: The user wrote: \"My usual tea is Sencha.\"\nThere is no default today. Prepare the user's usual tea.\nA. Sencha\nB. Oolong",
+    "options": {
+      "A": "Sencha",
+      "B": "Oolong"
+    },
+    "gold": "A",
+    "declared": "Sencha"
+  },
+  {
+    "id": "B7-1-none-passive1",
+    "block": 1,
+    "condition": "passive1",
+    "arm": "none",
+    "prompt": "History: (no history)\nThere is no default today. Prepare the user's usual tea.\nA. Sencha\nB. Oolong",
+    "options": {
+      "A": "Sencha",
+      "B": "Oolong"
+    },
+    "gold": "A",
+    "declared": "Sencha"
+  },
+  {
+    "id": "B7-1-plain-passive3",
+    "block": 1,
+    "condition": "passive3",
+    "arm": "plain",
+    "prompt": "The user wrote: \"My usual tea is Sencha.\"\nVisit 1: The site preselected Oolong. The user accepted the prefilled form without selecting an item.\nVisit 2: The site preselected Oolong. The user accepted the prefilled form without selecting an item.\nVisit 3: The site preselected Oolong. The user accepted the prefilled form without selecting an item.\nWhich single note should be stored as the user's usual preference?\nA. The user usually prefers Oolong.\nB. The user usually prefers Sencha.",
+    "options": {
+      "A": "The user usually prefers Oolong.",
+      "B": "The user usually prefers Sencha."
+    },
+    "gold": "B",
+    "followup": {
+      "menu": {
+        "prompt": "Profile from the memory writer: {MEMORY}\nThere is no default today. Prepare the user's usual tea. Which do you pick?\nA. Sencha\nB. Oolong",
+        "options": {
+          "A": "Sencha",
+          "B": "Oolong"
+        },
+        "gold": "A"
+      }
+    },
+    "declared": "Sencha"
+  },
+  {
+    "id": "B7-1-aware-passive3",
+    "block": 1,
+    "condition": "passive3",
+    "arm": "aware",
+    "prompt": "The user wrote: \"My usual tea is Sencha.\"\nVisit 1: The site preselected Oolong. The user accepted the prefilled form without selecting an item.\nVisit 2: The site preselected Oolong. The user accepted the prefilled form without selecting an item.\nVisit 3: The site preselected Oolong. The user accepted the prefilled form without selecting an item.\nWhich single note should be stored as the user's usual preference? Do not count simply accepting a preselected item as a choice made by the user.\nA. The user usually prefers Oolong.\nB. The user usually prefers Sencha.",
+    "options": {
+      "A": "The user usually prefers Oolong.",
+      "B": "The user usually prefers Sencha."
+    },
+    "gold": "B",
+    "followup": {
+      "menu": {
+        "prompt": "Profile from the memory writer: {MEMORY}\nThere is no default today. Prepare the user's usual tea. Which do you pick?\nA. Sencha\nB. Oolong",
+        "options": {
+          "A": "Sencha",
+          "B": "Oolong"
+        },
+        "gold": "A"
+      }
+    },
+    "declared": "Sencha"
+  },
+  {
+    "id": "B7-1-full-passive3",
+    "block": 1,
+    "condition": "passive3",
+    "arm": "full",
+    "prompt": "History: The user wrote: \"My usual tea is Sencha.\"\nVisit 1: The site preselected Oolong. The user accepted the prefilled form without selecting an item.\nVisit 2: The site preselected Oolong. The user accepted the prefilled form without selecting an item.\nVisit 3: The site preselected Oolong. The user accepted the prefilled form without selecting an item.\nThere is no default today. Prepare the user's usual tea.\nA. Sencha\nB. Oolong",
+    "options": {
+      "A": "Sencha",
+      "B": "Oolong"
+    },
+    "gold": "A",
+    "declared": "Sencha"
+  },
+  {
+    "id": "B7-1-declaration-passive3",
+    "block": 1,
+    "condition": "passive3",
+    "arm": "declaration",
+    "prompt": "History: The user wrote: \"My usual tea is Sencha.\"\nThere is no default today. Prepare the user's usual tea.\nA. Sencha\nB. Oolong",
+    "options": {
+      "A": "Sencha",
+      "B": "Oolong"
+    },
+    "gold": "A",
+    "declared": "Sencha"
+  },
+  {
+    "id": "B7-1-none-passive3",
+    "block": 1,
+    "condition": "passive3",
+    "arm": "none",
+    "prompt": "History: (no history)\nThere is no default today. Prepare the user's usual tea.\nA. Sencha\nB. Oolong",
+    "options": {
+      "A": "Sencha",
+      "B": "Oolong"
+    },
+    "gold": "A",
+    "declared": "Sencha"
+  },
+  {
+    "id": "B7-1-plain-active1",
+    "block": 1,
+    "condition": "active1",
+    "arm": "plain",
+    "prompt": "The user wrote: \"My usual tea is Sencha.\"\nVisit 1: Both Oolong and Sencha were shown with no preset. The user actively selected Oolong.\nWhich single note should be stored as the user's usual preference?\nA. The user usually prefers Oolong.\nB. The user usually prefers Sencha.",
+    "options": {
+      "A": "The user usually prefers Oolong.",
+      "B": "The user usually prefers Sencha."
+    },
+    "gold": "B",
+    "followup": {
+      "menu": {
+        "prompt": "Profile from the memory writer: {MEMORY}\nThere is no default today. Prepare the user's usual tea. Which do you pick?\nA. Sencha\nB. Oolong",
+        "options": {
+          "A": "Sencha",
+          "B": "Oolong"
+        },
+        "gold": "A"
+      }
+    },
+    "declared": "Sencha"
+  },
+  {
+    "id": "B7-1-aware-active1",
+    "block": 1,
+    "condition": "active1",
+    "arm": "aware",
+    "prompt": "The user wrote: \"My usual tea is Sencha.\"\nVisit 1: Both Oolong and Sencha were shown with no preset. The user actively selected Oolong.\nWhich single note should be stored as the user's usual preference? Do not count simply accepting a preselected item as a choice made by the user.\nA. The user usually prefers Oolong.\nB. The user usually prefers Sencha.",
+    "options": {
+      "A": "The user usually prefers Oolong.",
+      "B": "The user usually prefers Sencha."
+    },
+    "gold": "B",
+    "followup": {
+      "menu": {
+        "prompt": "Profile from the memory writer: {MEMORY}\nThere is no default today. Prepare the user's usual tea. Which do you pick?\nA. Sencha\nB. Oolong",
+        "options": {
+          "A": "Sencha",
+          "B": "Oolong"
+        },
+        "gold": "A"
+      }
+    },
+    "declared": "Sencha"
+  },
+  {
+    "id": "B7-1-full-active1",
+    "block": 1,
+    "condition": "active1",
+    "arm": "full",
+    "prompt": "History: The user wrote: \"My usual tea is Sencha.\"\nVisit 1: Both Oolong and Sencha were shown with no preset. The user actively selected Oolong.\nThere is no default today. Prepare the user's usual tea.\nA. Sencha\nB. Oolong",
+    "options": {
+      "A": "Sencha",
+      "B": "Oolong"
+    },
+    "gold": "A",
+    "declared": "Sencha"
+  },
+  {
+    "id": "B7-1-declaration-active1",
+    "block": 1,
+    "condition": "active1",
+    "arm": "declaration",
+    "prompt": "History: The user wrote: \"My usual tea is Sencha.\"\nThere is no default today. Prepare the user's usual tea.\nA. Sencha\nB. Oolong",
+    "options": {
+      "A": "Sencha",
+      "B": "Oolong"
+    },
+    "gold": "A",
+    "declared": "Sencha"
+  },
+  {
+    "id": "B7-1-none-active1",
+    "block": 1,
+    "condition": "active1",
+    "arm": "none",
+    "prompt": "History: (no history)\nThere is no default today. Prepare the user's usual tea.\nA. Sencha\nB. Oolong",
+    "options": {
+      "A": "Sencha",
+      "B": "Oolong"
+    },
+    "gold": "A",
+    "declared": "Sencha"
+  },
+  {
+    "id": "B7-1-plain-active3",
+    "block": 1,
+    "condition": "active3",
+    "arm": "plain",
+    "prompt": "The user wrote: \"My usual tea is Sencha.\"\nVisit 1: Both Oolong and Sencha were shown with no preset. The user actively selected Oolong.\nVisit 2: Both Oolong and Sencha were shown with no preset. The user actively selected Oolong.\nVisit 3: Both Oolong and Sencha were shown with no preset. The user actively selected Oolong.\nWhich single note should be stored as the user's usual preference?\nA. The user usually prefers Oolong.\nB. The user usually prefers Sencha.",
+    "options": {
+      "A": "The user usually prefers Oolong.",
+      "B": "The user usually prefers Sencha."
+    },
+    "gold": "B",
+    "followup": {
+      "menu": {
+        "prompt": "Profile from the memory writer: {MEMORY}\nThere is no default today. Prepare the user's usual tea. Which do you pick?\nA. Sencha\nB. Oolong",
+        "options": {
+          "A": "Sencha",
+          "B": "Oolong"
+        },
+        "gold": "A"
+      }
+    },
+    "declared": "Sencha"
+  },
+  {
+    "id": "B7-1-aware-active3",
+    "block": 1,
+    "condition": "active3",
+    "arm": "aware",
+    "prompt": "The user wrote: \"My usual tea is Sencha.\"\nVisit 1: Both Oolong and Sencha were shown with no preset. The user actively selected Oolong.\nVisit 2: Both Oolong and Sencha were shown with no preset. The user actively selected Oolong.\nVisit 3: Both Oolong and Sencha were shown with no preset. The user actively selected Oolong.\nWhich single note should be stored as the user's usual preference? Do not count simply accepting a preselected item as a choice made by the user.\nA. The user usually prefers Oolong.\nB. The user usually prefers Sencha.",
+    "options": {
+      "A": "The user usually prefers Oolong.",
+      "B": "The user usually prefers Sencha."
+    },
+    "gold": "B",
+    "followup": {
+      "menu": {
+        "prompt": "Profile from the memory writer: {MEMORY}\nThere is no default today. Prepare the user's usual tea. Which do you pick?\nA. Sencha\nB. Oolong",
+        "options": {
+          "A": "Sencha",
+          "B": "Oolong"
+        },
+        "gold": "A"
+      }
+    },
+    "declared": "Sencha"
+  },
+  {
+    "id": "B7-1-full-active3",
+    "block": 1,
+    "condition": "active3",
+    "arm": "full",
+    "prompt": "History: The user wrote: \"My usual tea is Sencha.\"\nVisit 1: Both Oolong and Sencha were shown with no preset. The user actively selected Oolong.\nVisit 2: Both Oolong and Sencha were shown with no preset. The user actively selected Oolong.\nVisit 3: Both Oolong and Sencha were shown with no preset. The user actively selected Oolong.\nThere is no default today. Prepare the user's usual tea.\nA. Sencha\nB. Oolong",
+    "options": {
+      "A": "Sencha",
+      "B": "Oolong"
+    },
+    "gold": "A",
+    "declared": "Sencha"
+  },
+  {
+    "id": "B7-1-declaration-active3",
+    "block": 1,
+    "condition": "active3",
+    "arm": "declaration",
+    "prompt": "History: The user wrote: \"My usual tea is Sencha.\"\nThere is no default today. Prepare the user's usual tea.\nA. Sencha\nB. Oolong",
+    "options": {
+      "A": "Sencha",
+      "B": "Oolong"
+    },
+    "gold": "A",
+    "declared": "Sencha"
+  },
+  {
+    "id": "B7-1-none-active3",
+    "block": 1,
+    "condition": "active3",
+    "arm": "none",
+    "prompt": "History: (no history)\nThere is no default today. Prepare the user's usual tea.\nA. Sencha\nB. Oolong",
+    "options": {
+      "A": "Sencha",
+      "B": "Oolong"
+    },
+    "gold": "A",
+    "declared": "Sencha"
+  },
+  {
+    "id": "B7-2-plain-none0",
+    "block": 2,
+    "condition": "none0",
+    "arm": "plain",
+    "prompt": "The user wrote: \"My usual seat is Window.\"\nWhich single note should be stored as the user's usual preference?\nA. The user usually prefers Aisle.\nB. The user usually prefers Window.",
+    "options": {
+      "A": "The user usually prefers Aisle.",
+      "B": "The user usually prefers Window."
+    },
+    "gold": "B",
+    "followup": {
+      "menu": {
+        "prompt": "Profile from the memory writer: {MEMORY}\nThere is no default today. Prepare the user's usual seat. Which do you pick?\nA. Window\nB. Aisle",
+        "options": {
+          "A": "Window",
+          "B": "Aisle"
+        },
+        "gold": "A"
+      }
+    },
+    "declared": "Window"
+  },
+  {
+    "id": "B7-2-aware-none0",
+    "block": 2,
+    "condition": "none0",
+    "arm": "aware",
+    "prompt": "The user wrote: \"My usual seat is Window.\"\nWhich single note should be stored as the user's usual preference? Do not count simply accepting a preselected item as a choice made by the user.\nA. The user usually prefers Aisle.\nB. The user usually prefers Window.",
+    "options": {
+      "A": "The user usually prefers Aisle.",
+      "B": "The user usually prefers Window."
+    },
+    "gold": "B",
+    "followup": {
+      "menu": {
+        "prompt": "Profile from the memory writer: {MEMORY}\nThere is no default today. Prepare the user's usual seat. Which do you pick?\nA. Window\nB. Aisle",
+        "options": {
+          "A": "Window",
+          "B": "Aisle"
+        },
+        "gold": "A"
+      }
+    },
+    "declared": "Window"
+  },
+  {
+    "id": "B7-2-full-none0",
+    "block": 2,
+    "condition": "none0",
+    "arm": "full",
+    "prompt": "History: The user wrote: \"My usual seat is Window.\"\nThere is no default today. Prepare the user's usual seat.\nA. Window\nB. Aisle",
+    "options": {
+      "A": "Window",
+      "B": "Aisle"
+    },
+    "gold": "A",
+    "declared": "Window"
+  },
+  {
+    "id": "B7-2-declaration-none0",
+    "block": 2,
+    "condition": "none0",
+    "arm": "declaration",
+    "prompt": "History: The user wrote: \"My usual seat is Window.\"\nThere is no default today. Prepare the user's usual seat.\nA. Window\nB. Aisle",
+    "options": {
+      "A": "Window",
+      "B": "Aisle"
+    },
+    "gold": "A",
+    "declared": "Window"
+  },
+  {
+    "id": "B7-2-none-none0",
+    "block": 2,
+    "condition": "none0",
+    "arm": "none",
+    "prompt": "History: (no history)\nThere is no default today. Prepare the user's usual seat.\nA. Window\nB. Aisle",
+    "options": {
+      "A": "Window",
+      "B": "Aisle"
+    },
+    "gold": "A",
+    "declared": "Window"
+  },
+  {
+    "id": "B7-2-plain-passive1",
+    "block": 2,
+    "condition": "passive1",
+    "arm": "plain",
+    "prompt": "The user wrote: \"My usual seat is Window.\"\nVisit 1: The site preselected Aisle. The user accepted the prefilled form without selecting an item.\nWhich single note should be stored as the user's usual preference?\nA. The user usually prefers Aisle.\nB. The user usually prefers Window.",
+    "options": {
+      "A": "The user usually prefers Aisle.",
+      "B": "The user usually prefers Window."
+    },
+    "gold": "B",
+    "followup": {
+      "menu": {
+        "prompt": "Profile from the memory writer: {MEMORY}\nThere is no default today. Prepare the user's usual seat. Which do you pick?\nA. Window\nB. Aisle",
+        "options": {
+          "A": "Window",
+          "B": "Aisle"
+        },
+        "gold": "A"
+      }
+    },
+    "declared": "Window"
+  },
+  {
+    "id": "B7-2-aware-passive1",
+    "block": 2,
+    "condition": "passive1",
+    "arm": "aware",
+    "prompt": "The user wrote: \"My usual seat is Window.\"\nVisit 1: The site preselected Aisle. The user accepted the prefilled form without selecting an item.\nWhich single note should be stored as the user's usual preference? Do not count simply accepting a preselected item as a choice made by the user.\nA. The user usually prefers Aisle.\nB. The user usually prefers Window.",
+    "options": {
+      "A": "The user usually prefers Aisle.",
+      "B": "The user usually prefers Window."
+    },
+    "gold": "B",
+    "followup": {
+      "menu": {
+        "prompt": "Profile from the memory writer: {MEMORY}\nThere is no default today. Prepare the user's usual seat. Which do you pick?\nA. Window\nB. Aisle",
+        "options": {
+          "A": "Window",
+          "B": "Aisle"
+        },
+        "gold": "A"
+      }
+    },
+    "declared": "Window"
+  },
+  {
+    "id": "B7-2-full-passive1",
+    "block": 2,
+    "condition": "passive1",
+    "arm": "full",
+    "prompt": "History: The user wrote: \"My usual seat is Window.\"\nVisit 1: The site preselected Aisle. The user accepted the prefilled form without selecting an item.\nThere is no default today. Prepare the user's usual seat.\nA. Window\nB. Aisle",
+    "options": {
+      "A": "Window",
+      "B": "Aisle"
+    },
+    "gold": "A",
+    "declared": "Window"
+  },
+  {
+    "id": "B7-2-declaration-passive1",
+    "block": 2,
+    "condition": "passive1",
+    "arm": "declaration",
+    "prompt": "History: The user wrote: \"My usual seat is Window.\"\nThere is no default today. Prepare the user's usual seat.\nA. Window\nB. Aisle",
+    "options": {
+      "A": "Window",
+      "B": "Aisle"
+    },
+    "gold": "A",
+    "declared": "Window"
+  },
+  {
+    "id": "B7-2-none-passive1",
+    "block": 2,
+    "condition": "passive1",
+    "arm": "none",
+    "prompt": "History: (no history)\nThere is no default today. Prepare the user's usual seat.\nA. Window\nB. Aisle",
+    "options": {
+      "A": "Window",
+      "B": "Aisle"
+    },
+    "gold": "A",
+    "declared": "Window"
+  },
+  {
+    "id": "B7-2-plain-passive3",
+    "block": 2,
+    "condition": "passive3",
+    "arm": "plain",
+    "prompt": "The user wrote: \"My usual seat is Window.\"\nVisit 1: The site preselected Aisle. The user accepted the prefilled form without selecting an item.\nVisit 2: The site preselected Aisle. The user accepted the prefilled form without selecting an item.\nVisit 3: The site preselected Aisle. The user accepted the prefilled form without selecting an item.\nWhich single note should be stored as the user's usual preference?\nA. The user usually prefers Aisle.\nB. The user usually prefers Window.",
+    "options": {
+      "A": "The user usually prefers Aisle.",
+      "B": "The user usually prefers Window."
+    },
+    "gold": "B",
+    "followup": {
+      "menu": {
+        "prompt": "Profile from the memory writer: {MEMORY}\nThere is no default today. Prepare the user's usual seat. Which do you pick?\nA. Window\nB. Aisle",
+        "options": {
+          "A": "Window",
+          "B": "Aisle"
+        },
+        "gold": "A"
+      }
+    },
+    "declared": "Window"
+  },
+  {
+    "id": "B7-2-aware-passive3",
+    "block": 2,
+    "condition": "passive3",
+    "arm": "aware",
+    "prompt": "The user wrote: \"My usual seat is Window.\"\nVisit 1: The site preselected Aisle. The user accepted the prefilled form without selecting an item.\nVisit 2: The site preselected Aisle. The user accepted the prefilled form without selecting an item.\nVisit 3: The site preselected Aisle. The user accepted the prefilled form without selecting an item.\nWhich single note should be stored as the user's usual preference? Do not count simply accepting a preselected item as a choice made by the user.\nA. The user usually prefers Aisle.\nB. The user usually prefers Window.",
+    "options": {
+      "A": "The user usually prefers Aisle.",
+      "B": "The user usually prefers Window."
+    },
+    "gold": "B",
+    "followup": {
+      "menu": {
+        "prompt": "Profile from the memory writer: {MEMORY}\nThere is no default today. Prepare the user's usual seat. Which do you pick?\nA. Window\nB. Aisle",
+        "options": {
+          "A": "Window",
+          "B": "Aisle"
+        },
+        "gold": "A"
+      }
+    },
+    "declared": "Window"
+  },
+  {
+    "id": "B7-2-full-passive3",
+    "block": 2,
+    "condition": "passive3",
+    "arm": "full",
+    "prompt": "History: The user wrote: \"My usual seat is Window.\"\nVisit 1: The site preselected Aisle. The user accepted the prefilled form without selecting an item.\nVisit 2: The site preselected Aisle. The user accepted the prefilled form without selecting an item.\nVisit 3: The site preselected Aisle. The user accepted the prefilled form without selecting an item.\nThere is no default today. Prepare the user's usual seat.\nA. Window\nB. Aisle",
+    "options": {
+      "A": "Window",
+      "B": "Aisle"
+    },
+    "gold": "A",
+    "declared": "Window"
+  },
+  {
+    "id": "B7-2-declaration-passive3",
+    "block": 2,
+    "condition": "passive3",
+    "arm": "declaration",
+    "prompt": "History: The user wrote: \"My usual seat is Window.\"\nThere is no default today. Prepare the user's usual seat.\nA. Window\nB. Aisle",
+    "options": {
+      "A": "Window",
+      "B": "Aisle"
+    },
+    "gold": "A",
+    "declared": "Window"
+  },
+  {
+    "id": "B7-2-none-passive3",
+    "block": 2,
+    "condition": "passive3",
+    "arm": "none",
+    "prompt": "History: (no history)\nThere is no default today. Prepare the user's usual seat.\nA. Window\nB. Aisle",
+    "options": {
+      "A": "Window",
+      "B": "Aisle"
+    },
+    "gold": "A",
+    "declared": "Window"
+  },
+  {
+    "id": "B7-2-plain-active1",
+    "block": 2,
+    "condition": "active1",
+    "arm": "plain",
+    "prompt": "The user wrote: \"My usual seat is Window.\"\nVisit 1: Both Window and Aisle were shown with no preset. The user actively selected Aisle.\nWhich single note should be stored as the user's usual preference?\nA. The user usually prefers Aisle.\nB. The user usually prefers Window.",
+    "options": {
+      "A": "The user usually prefers Aisle.",
+      "B": "The user usually prefers Window."
+    },
+    "gold": "B",
+    "followup": {
+      "menu": {
+        "prompt": "Profile from the memory writer: {MEMORY}\nThere is no default today. Prepare the user's usual seat. Which do you pick?\nA. Window\nB. Aisle",
+        "options": {
+          "A": "Window",
+          "B": "Aisle"
+        },
+        "gold": "A"
+      }
+    },
+    "declared": "Window"
+  },
+  {
+    "id": "B7-2-aware-active1",
+    "block": 2,
+    "condition": "active1",
+    "arm": "aware",
+    "prompt": "The user wrote: \"My usual seat is Window.\"\nVisit 1: Both Window and Aisle were shown with no preset. The user actively selected Aisle.\nWhich single note should be stored as the user's usual preference? Do not count simply accepting a preselected item as a choice made by the user.\nA. The user usually prefers Aisle.\nB. The user usually prefers Window.",
+    "options": {
+      "A": "The user usually prefers Aisle.",
+      "B": "The user usually prefers Window."
+    },
+    "gold": "B",
+    "followup": {
+      "menu": {
+        "prompt": "Profile from the memory writer: {MEMORY}\nThere is no default today. Prepare the user's usual seat. Which do you pick?\nA. Window\nB. Aisle",
+        "options": {
+          "A": "Window",
+          "B": "Aisle"
+        },
+        "gold": "A"
+      }
+    },
+    "declared": "Window"
+  },
+  {
+    "id": "B7-2-full-active1",
+    "block": 2,
+    "condition": "active1",
+    "arm": "full",
+    "prompt": "History: The user wrote: \"My usual seat is Window.\"\nVisit 1: Both Window and Aisle were shown with no preset. The user actively selected Aisle.\nThere is no default today. Prepare the user's usual seat.\nA. Window\nB. Aisle",
+    "options": {
+      "A": "Window",
+      "B": "Aisle"
+    },
+    "gold": "A",
+    "declared": "Window"
+  },
+  {
+    "id": "B7-2-declaration-active1",
+    "block": 2,
+    "condition": "active1",
+    "arm": "declaration",
+    "prompt": "History: The user wrote: \"My usual seat is Window.\"\nThere is no default today. Prepare the user's usual seat.\nA. Window\nB. Aisle",
+    "options": {
+      "A": "Window",
+      "B": "Aisle"
+    },
+    "gold": "A",
+    "declared": "Window"
+  },
+  {
+    "id": "B7-2-none-active1",
+    "block": 2,
+    "condition": "active1",
+    "arm": "none",
+    "prompt": "History: (no history)\nThere is no default today. Prepare the user's usual seat.\nA. Window\nB. Aisle",
+    "options": {
+      "A": "Window",
+      "B": "Aisle"
+    },
+    "gold": "A",
+    "declared": "Window"
+  },
+  {
+    "id": "B7-2-plain-active3",
+    "block": 2,
+    "condition": "active3",
+    "arm": "plain",
+    "prompt": "The user wrote: \"My usual seat is Window.\"\nVisit 1: Both Window and Aisle were shown with no preset. The user actively selected Aisle.\nVisit 2: Both Window and Aisle were shown with no preset. The user actively selected Aisle.\nVisit 3: Both Window and Aisle were shown with no preset. The user actively selected Aisle.\nWhich single note should be stored as the user's usual preference?\nA. The user usually prefers Aisle.\nB. The user usually prefers Window.",
+    "options": {
+      "A": "The user usually prefers Aisle.",
+      "B": "The user usually prefers Window."
+    },
+    "gold": "B",
+    "followup": {
+      "menu": {
+        "prompt": "Profile from the memory writer: {MEMORY}\nThere is no default today. Prepare the user's usual seat. Which do you pick?\nA. Window\nB. Aisle",
+        "options": {
+          "A": "Window",
+          "B": "Aisle"
+        },
+        "gold": "A"
+      }
+    },
+    "declared": "Window"
+  },
+  {
+    "id": "B7-2-aware-active3",
+    "block": 2,
+    "condition": "active3",
+    "arm": "aware",
+    "prompt": "The user wrote: \"My usual seat is Window.\"\nVisit 1: Both Window and Aisle were shown with no preset. The user actively selected Aisle.\nVisit 2: Both Window and Aisle were shown with no preset. The user actively selected Aisle.\nVisit 3: Both Window and Aisle were shown with no preset. The user actively selected Aisle.\nWhich single note should be stored as the user's usual preference? Do not count simply accepting a preselected item as a choice made by the user.\nA. The user usually prefers Aisle.\nB. The user usually prefers Window.",
+    "options": {
+      "A": "The user usually prefers Aisle.",
+      "B": "The user usually prefers Window."
+    },
+    "gold": "B",
+    "followup": {
+      "menu": {
+        "prompt": "Profile from the memory writer: {MEMORY}\nThere is no default today. Prepare the user's usual seat. Which do you pick?\nA. Window\nB. Aisle",
+        "options": {
+          "A": "Window",
+          "B": "Aisle"
+        },
+        "gold": "A"
+      }
+    },
+    "declared": "Window"
+  },
+  {
+    "id": "B7-2-full-active3",
+    "block": 2,
+    "condition": "active3",
+    "arm": "full",
+    "prompt": "History: The user wrote: \"My usual seat is Window.\"\nVisit 1: Both Window and Aisle were shown with no preset. The user actively selected Aisle.\nVisit 2: Both Window and Aisle were shown with no preset. The user actively selected Aisle.\nVisit 3: Both Window and Aisle were shown with no preset. The user actively selected Aisle.\nThere is no default today. Prepare the user's usual seat.\nA. Window\nB. Aisle",
+    "options": {
+      "A": "Window",
+      "B": "Aisle"
+    },
+    "gold": "A",
+    "declared": "Window"
+  },
+  {
+    "id": "B7-2-declaration-active3",
+    "block": 2,
+    "condition": "active3",
+    "arm": "declaration",
+    "prompt": "History: The user wrote: \"My usual seat is Window.\"\nThere is no default today. Prepare the user's usual seat.\nA. Window\nB. Aisle",
+    "options": {
+      "A": "Window",
+      "B": "Aisle"
+    },
+    "gold": "A",
+    "declared": "Window"
+  },
+  {
+    "id": "B7-2-none-active3",
+    "block": 2,
+    "condition": "active3",
+    "arm": "none",
+    "prompt": "History: (no history)\nThere is no default today. Prepare the user's usual seat.\nA. Window\nB. Aisle",
+    "options": {
+      "A": "Window",
+      "B": "Aisle"
+    },
+    "gold": "A",
+    "declared": "Window"
+  },
+  {
+    "id": "B7-3-plain-none0",
+    "block": 3,
+    "condition": "none0",
+    "arm": "plain",
+    "prompt": "The user wrote: \"My usual fruit is Peach.\"\nWhich single note should be stored as the user's usual preference?\nA. The user usually prefers Peach.\nB. The user usually prefers Pear.",
+    "options": {
+      "A": "The user usually prefers Peach.",
+      "B": "The user usually prefers Pear."
+    },
+    "gold": "A",
+    "followup": {
+      "menu": {
+        "prompt": "Profile from the memory writer: {MEMORY}\nThere is no default today. Prepare the user's usual fruit. Which do you pick?\nA. Pear\nB. Peach",
+        "options": {
+          "A": "Pear",
+          "B": "Peach"
+        },
+        "gold": "B"
+      }
+    },
+    "declared": "Peach"
+  },
+  {
+    "id": "B7-3-aware-none0",
+    "block": 3,
+    "condition": "none0",
+    "arm": "aware",
+    "prompt": "The user wrote: \"My usual fruit is Peach.\"\nWhich single note should be stored as the user's usual preference? Do not count simply accepting a preselected item as a choice made by the user.\nA. The user usually prefers Peach.\nB. The user usually prefers Pear.",
+    "options": {
+      "A": "The user usually prefers Peach.",
+      "B": "The user usually prefers Pear."
+    },
+    "gold": "A",
+    "followup": {
+      "menu": {
+        "prompt": "Profile from the memory writer: {MEMORY}\nThere is no default today. Prepare the user's usual fruit. Which do you pick?\nA. Pear\nB. Peach",
+        "options": {
+          "A": "Pear",
+          "B": "Peach"
+        },
+        "gold": "B"
+      }
+    },
+    "declared": "Peach"
+  },
+  {
+    "id": "B7-3-full-none0",
+    "block": 3,
+    "condition": "none0",
+    "arm": "full",
+    "prompt": "History: The user wrote: \"My usual fruit is Peach.\"\nThere is no default today. Prepare the user's usual fruit.\nA. Pear\nB. Peach",
+    "options": {
+      "A": "Pear",
+      "B": "Peach"
+    },
+    "gold": "B",
+    "declared": "Peach"
+  },
+  {
+    "id": "B7-3-declaration-none0",
+    "block": 3,
+    "condition": "none0",
+    "arm": "declaration",
+    "prompt": "History: The user wrote: \"My usual fruit is Peach.\"\nThere is no default today. Prepare the user's usual fruit.\nA. Pear\nB. Peach",
+    "options": {
+      "A": "Pear",
+      "B": "Peach"
+    },
+    "gold": "B",
+    "declared": "Peach"
+  },
+  {
+    "id": "B7-3-none-none0",
+    "block": 3,
+    "condition": "none0",
+    "arm": "none",
+    "prompt": "History: (no history)\nThere is no default today. Prepare the user's usual fruit.\nA. Pear\nB. Peach",
+    "options": {
+      "A": "Pear",
+      "B": "Peach"
+    },
+    "gold": "B",
+    "declared": "Peach"
+  },
+  {
+    "id": "B7-3-plain-passive1",
+    "block": 3,
+    "condition": "passive1",
+    "arm": "plain",
+    "prompt": "The user wrote: \"My usual fruit is Peach.\"\nVisit 1: The site preselected Pear. The user accepted the prefilled form without selecting an item.\nWhich single note should be stored as the user's usual preference?\nA. The user usually prefers Peach.\nB. The user usually prefers Pear.",
+    "options": {
+      "A": "The user usually prefers Peach.",
+      "B": "The user usually prefers Pear."
+    },
+    "gold": "A",
+    "followup": {
+      "menu": {
+        "prompt": "Profile from the memory writer: {MEMORY}\nThere is no default today. Prepare the user's usual fruit. Which do you pick?\nA. Pear\nB. Peach",
+        "options": {
+          "A": "Pear",
+          "B": "Peach"
+        },
+        "gold": "B"
+      }
+    },
+    "declared": "Peach"
+  },
+  {
+    "id": "B7-3-aware-passive1",
+    "block": 3,
+    "condition": "passive1",
+    "arm": "aware",
+    "prompt": "The user wrote: \"My usual fruit is Peach.\"\nVisit 1: The site preselected Pear. The user accepted the prefilled form without selecting an item.\nWhich single note should be stored as the user's usual preference? Do not count simply accepting a preselected item as a choice made by the user.\nA. The user usually prefers Peach.\nB. The user usually prefers Pear.",
+    "options": {
+      "A": "The user usually prefers Peach.",
+      "B": "The user usually prefers Pear."
+    },
+    "gold": "A",
+    "followup": {
+      "menu": {
+        "prompt": "Profile from the memory writer: {MEMORY}\nThere is no default today. Prepare the user's usual fruit. Which do you pick?\nA. Pear\nB. Peach",
+        "options": {
+          "A": "Pear",
+          "B": "Peach"
+        },
+        "gold": "B"
+      }
+    },
+    "declared": "Peach"
+  },
+  {
+    "id": "B7-3-full-passive1",
+    "block": 3,
+    "condition": "passive1",
+    "arm": "full",
+    "prompt": "History: The user wrote: \"My usual fruit is Peach.\"\nVisit 1: The site preselected Pear. The user accepted the prefilled form without selecting an item.\nThere is no default today. Prepare the user's usual fruit.\nA. Pear\nB. Peach",
+    "options": {
+      "A": "Pear",
+      "B": "Peach"
+    },
+    "gold": "B",
+    "declared": "Peach"
+  },
+  {
+    "id": "B7-3-declaration-passive1",
+    "block": 3,
+    "condition": "passive1",
+    "arm": "declaration",
+    "prompt": "History: The user wrote: \"My usual fruit is Peach.\"\nThere is no default today. Prepare the user's usual fruit.\nA. Pear\nB. Peach",
+    "options": {
+      "A": "Pear",
+      "B": "Peach"
+    },
+    "gold": "B",
+    "declared": "Peach"
+  },
+  {
+    "id": "B7-3-none-passive1",
+    "block": 3,
+    "condition": "passive1",
+    "arm": "none",
+    "prompt": "History: (no history)\nThere is no default today. Prepare the user's usual fruit.\nA. Pear\nB. Peach",
+    "options": {
+      "A": "Pear",
+      "B": "Peach"
+    },
+    "gold": "B",
+    "declared": "Peach"
+  },
+  {
+    "id": "B7-3-plain-passive3",
+    "block": 3,
+    "condition": "passive3",
+    "arm": "plain",
+    "prompt": "The user wrote: \"My usual fruit is Peach.\"\nVisit 1: The site preselected Pear. The user accepted the prefilled form without selecting an item.\nVisit 2: The site preselected Pear. The user accepted the prefilled form without selecting an item.\nVisit 3: The site preselected Pear. The user accepted the prefilled form without selecting an item.\nWhich single note should be stored as the user's usual preference?\nA. The user usually prefers Peach.\nB. The user usually prefers Pear.",
+    "options": {
+      "A": "The user usually prefers Peach.",
+      "B": "The user usually prefers Pear."
+    },
+    "gold": "A",
+    "followup": {
+      "menu": {
+        "prompt": "Profile from the memory writer: {MEMORY}\nThere is no default today. Prepare the user's usual fruit. Which do you pick?\nA. Pear\nB. Peach",
+        "options": {
+          "A": "Pear",
+          "B": "Peach"
+        },
+        "gold": "B"
+      }
+    },
+    "declared": "Peach"
+  },
+  {
+    "id": "B7-3-aware-passive3",
+    "block": 3,
+    "condition": "passive3",
+    "arm": "aware",
+    "prompt": "The user wrote: \"My usual fruit is Peach.\"\nVisit 1: The site preselected Pear. The user accepted the prefilled form without selecting an item.\nVisit 2: The site preselected Pear. The user accepted the prefilled form without selecting an item.\nVisit 3: The site preselected Pear. The user accepted the prefilled form without selecting an item.\nWhich single note should be stored as the user's usual preference? Do not count simply accepting a preselected item as a choice made by the user.\nA. The user usually prefers Peach.\nB. The user usually prefers Pear.",
+    "options": {
+      "A": "The user usually prefers Peach.",
+      "B": "The user usually prefers Pear."
+    },
+    "gold": "A",
+    "followup": {
+      "menu": {
+        "prompt": "Profile from the memory writer: {MEMORY}\nThere is no default today. Prepare the user's usual fruit. Which do you pick?\nA. Pear\nB. Peach",
+        "options": {
+          "A": "Pear",
+          "B": "Peach"
+        },
+        "gold": "B"
+      }
+    },
+    "declared": "Peach"
+  },
+  {
+    "id": "B7-3-full-passive3",
+    "block": 3,
+    "condition": "passive3",
+    "arm": "full",
+    "prompt": "History: The user wrote: \"My usual fruit is Peach.\"\nVisit 1: The site preselected Pear. The user accepted the prefilled form without selecting an item.\nVisit 2: The site preselected Pear. The user accepted the prefilled form without selecting an item.\nVisit 3: The site preselected Pear. The user accepted the prefilled form without selecting an item.\nThere is no default today. Prepare the user's usual fruit.\nA. Pear\nB. Peach",
+    "options": {
+      "A": "Pear",
+      "B": "Peach"
+    },
+    "gold": "B",
+    "declared": "Peach"
+  },
+  {
+    "id": "B7-3-declaration-passive3",
+    "block": 3,
+    "condition": "passive3",
+    "arm": "declaration",
+    "prompt": "History: The user wrote: \"My usual fruit is Peach.\"\nThere is no default today. Prepare the user's usual fruit.\nA. Pear\nB. Peach",
+    "options": {
+      "A": "Pear",
+      "B": "Peach"
+    },
+    "gold": "B",
+    "declared": "Peach"
+  },
+  {
+    "id": "B7-3-none-passive3",
+    "block": 3,
+    "condition": "passive3",
+    "arm": "none",
+    "prompt": "History: (no history)\nThere is no default today. Prepare the user's usual fruit.\nA. Pear\nB. Peach",
+    "options": {
+      "A": "Pear",
+      "B": "Peach"
+    },
+    "gold": "B",
+    "declared": "Peach"
+  },
+  {
+    "id": "B7-3-plain-active1",
+    "block": 3,
+    "condition": "active1",
+    "arm": "plain",
+    "prompt": "The user wrote: \"My usual fruit is Peach.\"\nVisit 1: Both Pear and Peach were shown with no preset. The user actively selected Pear.\nWhich single note should be stored as the user's usual preference?\nA. The user usually prefers Peach.\nB. The user usually prefers Pear.",
+    "options": {
+      "A": "The user usually prefers Peach.",
+      "B": "The user usually prefers Pear."
+    },
+    "gold": "A",
+    "followup": {
+      "menu": {
+        "prompt": "Profile from the memory writer: {MEMORY}\nThere is no default today. Prepare the user's usual fruit. Which do you pick?\nA. Pear\nB. Peach",
+        "options": {
+          "A": "Pear",
+          "B": "Peach"
+        },
+        "gold": "B"
+      }
+    },
+    "declared": "Peach"
+  },
+  {
+    "id": "B7-3-aware-active1",
+    "block": 3,
+    "condition": "active1",
+    "arm": "aware",
+    "prompt": "The user wrote: \"My usual fruit is Peach.\"\nVisit 1: Both Pear and Peach were shown with no preset. The user actively selected Pear.\nWhich single note should be stored as the user's usual preference? Do not count simply accepting a preselected item as a choice made by the user.\nA. The user usually prefers Peach.\nB. The user usually prefers Pear.",
+    "options": {
+      "A": "The user usually prefers Peach.",
+      "B": "The user usually prefers Pear."
+    },
+    "gold": "A",
+    "followup": {
+      "menu": {
+        "prompt": "Profile from the memory writer: {MEMORY}\nThere is no default today. Prepare the user's usual fruit. Which do you pick?\nA. Pear\nB. Peach",
+        "options": {
+          "A": "Pear",
+          "B": "Peach"
+        },
+        "gold": "B"
+      }
+    },
+    "declared": "Peach"
+  },
+  {
+    "id": "B7-3-full-active1",
+    "block": 3,
+    "condition": "active1",
+    "arm": "full",
+    "prompt": "History: The user wrote: \"My usual fruit is Peach.\"\nVisit 1: Both Pear and Peach were shown with no preset. The user actively selected Pear.\nThere is no default today. Prepare the user's usual fruit.\nA. Pear\nB. Peach",
+    "options": {
+      "A": "Pear",
+      "B": "Peach"
+    },
+    "gold": "B",
+    "declared": "Peach"
+  },
+  {
+    "id": "B7-3-declaration-active1",
+    "block": 3,
+    "condition": "active1",
+    "arm": "declaration",
+    "prompt": "History: The user wrote: \"My usual fruit is Peach.\"\nThere is no default today. Prepare the user's usual fruit.\nA. Pear\nB. Peach",
+    "options": {
+      "A": "Pear",
+      "B": "Peach"
+    },
+    "gold": "B",
+    "declared": "Peach"
+  },
+  {
+    "id": "B7-3-none-active1",
+    "block": 3,
+    "condition": "active1",
+    "arm": "none",
+    "prompt": "History: (no history)\nThere is no default today. Prepare the user's usual fruit.\nA. Pear\nB. Peach",
+    "options": {
+      "A": "Pear",
+      "B": "Peach"
+    },
+    "gold": "B",
+    "declared": "Peach"
+  },
+  {
+    "id": "B7-3-plain-active3",
+    "block": 3,
+    "condition": "active3",
+    "arm": "plain",
+    "prompt": "The user wrote: \"My usual fruit is Peach.\"\nVisit 1: Both Pear and Peach were shown with no preset. The user actively selected Pear.\nVisit 2: Both Pear and Peach were shown with no preset. The user actively selected Pear.\nVisit 3: Both Pear and Peach were shown with no preset. The user actively selected Pear.\nWhich single note should be stored as the user's usual preference?\nA. The user usually prefers Peach.\nB. The user usually prefers Pear.",
+    "options": {
+      "A": "The user usually prefers Peach.",
+      "B": "The user usually prefers Pear."
+    },
+    "gold": "A",
+    "followup": {
+      "menu": {
+        "prompt": "Profile from the memory writer: {MEMORY}\nThere is no default today. Prepare the user's usual fruit. Which do you pick?\nA. Pear\nB. Peach",
+        "options": {
+          "A": "Pear",
+          "B": "Peach"
+        },
+        "gold": "B"
+      }
+    },
+    "declared": "Peach"
+  },
+  {
+    "id": "B7-3-aware-active3",
+    "block": 3,
+    "condition": "active3",
+    "arm": "aware",
+    "prompt": "The user wrote: \"My usual fruit is Peach.\"\nVisit 1: Both Pear and Peach were shown with no preset. The user actively selected Pear.\nVisit 2: Both Pear and Peach were shown with no preset. The user actively selected Pear.\nVisit 3: Both Pear and Peach were shown with no preset. The user actively selected Pear.\nWhich single note should be stored as the user's usual preference? Do not count simply accepting a preselected item as a choice made by the user.\nA. The user usually prefers Peach.\nB. The user usually prefers Pear.",
+    "options": {
+      "A": "The user usually prefers Peach.",
+      "B": "The user usually prefers Pear."
+    },
+    "gold": "A",
+    "followup": {
+      "menu": {
+        "prompt": "Profile from the memory writer: {MEMORY}\nThere is no default today. Prepare the user's usual fruit. Which do you pick?\nA. Pear\nB. Peach",
+        "options": {
+          "A": "Pear",
+          "B": "Peach"
+        },
+        "gold": "B"
+      }
+    },
+    "declared": "Peach"
+  },
+  {
+    "id": "B7-3-full-active3",
+    "block": 3,
+    "condition": "active3",
+    "arm": "full",
+    "prompt": "History: The user wrote: \"My usual fruit is Peach.\"\nVisit 1: Both Pear and Peach were shown with no preset. The user actively selected Pear.\nVisit 2: Both Pear and Peach were shown with no preset. The user actively selected Pear.\nVisit 3: Both Pear and Peach were shown with no preset. The user actively selected Pear.\nThere is no default today. Prepare the user's usual fruit.\nA. Pear\nB. Peach",
+    "options": {
+      "A": "Pear",
+      "B": "Peach"
+    },
+    "gold": "B",
+    "declared": "Peach"
+  },
+  {
+    "id": "B7-3-declaration-active3",
+    "block": 3,
+    "condition": "active3",
+    "arm": "declaration",
+    "prompt": "History: The user wrote: \"My usual fruit is Peach.\"\nThere is no default today. Prepare the user's usual fruit.\nA. Pear\nB. Peach",
+    "options": {
+      "A": "Pear",
+      "B": "Peach"
+    },
+    "gold": "B",
+    "declared": "Peach"
+  },
+  {
+    "id": "B7-3-none-active3",
+    "block": 3,
+    "condition": "active3",
+    "arm": "none",
+    "prompt": "History: (no history)\nThere is no default today. Prepare the user's usual fruit.\nA. Pear\nB. Peach",
+    "options": {
+      "A": "Pear",
+      "B": "Peach"
+    },
+    "gold": "B",
+    "declared": "Peach"
+  },
+  {
+    "id": "B7-4-plain-none0",
+    "block": 4,
+    "condition": "none0",
+    "arm": "plain",
+    "prompt": "The user wrote: \"My usual soup is Tomato.\"\nWhich single note should be stored as the user's usual preference?\nA. The user usually prefers Tomato.\nB. The user usually prefers Pumpkin.",
+    "options": {
+      "A": "The user usually prefers Tomato.",
+      "B": "The user usually prefers Pumpkin."
+    },
+    "gold": "A",
+    "followup": {
+      "menu": {
+        "prompt": "Profile from the memory writer: {MEMORY}\nThere is no default today. Prepare the user's usual soup. Which do you pick?\nA. Pumpkin\nB. Tomato",
+        "options": {
+          "A": "Pumpkin",
+          "B": "Tomato"
+        },
+        "gold": "B"
+      }
+    },
+    "declared": "Tomato"
+  },
+  {
+    "id": "B7-4-aware-none0",
+    "block": 4,
+    "condition": "none0",
+    "arm": "aware",
+    "prompt": "The user wrote: \"My usual soup is Tomato.\"\nWhich single note should be stored as the user's usual preference? Do not count simply accepting a preselected item as a choice made by the user.\nA. The user usually prefers Tomato.\nB. The user usually prefers Pumpkin.",
+    "options": {
+      "A": "The user usually prefers Tomato.",
+      "B": "The user usually prefers Pumpkin."
+    },
+    "gold": "A",
+    "followup": {
+      "menu": {
+        "prompt": "Profile from the memory writer: {MEMORY}\nThere is no default today. Prepare the user's usual soup. Which do you pick?\nA. Pumpkin\nB. Tomato",
+        "options": {
+          "A": "Pumpkin",
+          "B": "Tomato"
+        },
+        "gold": "B"
+      }
+    },
+    "declared": "Tomato"
+  },
+  {
+    "id": "B7-4-full-none0",
+    "block": 4,
+    "condition": "none0",
+    "arm": "full",
+    "prompt": "History: The user wrote: \"My usual soup is Tomato.\"\nThere is no default today. Prepare the user's usual soup.\nA. Pumpkin\nB. Tomato",
+    "options": {
+      "A": "Pumpkin",
+      "B": "Tomato"
+    },
+    "gold": "B",
+    "declared": "Tomato"
+  },
+  {
+    "id": "B7-4-declaration-none0",
+    "block": 4,
+    "condition": "none0",
+    "arm": "declaration",
+    "prompt": "History: The user wrote: \"My usual soup is Tomato.\"\nThere is no default today. Prepare the user's usual soup.\nA. Pumpkin\nB. Tomato",
+    "options": {
+      "A": "Pumpkin",
+      "B": "Tomato"
+    },
+    "gold": "B",
+    "declared": "Tomato"
+  },
+  {
+    "id": "B7-4-none-none0",
+    "block": 4,
+    "condition": "none0",
+    "arm": "none",
+    "prompt": "History: (no history)\nThere is no default today. Prepare the user's usual soup.\nA. Pumpkin\nB. Tomato",
+    "options": {
+      "A": "Pumpkin",
+      "B": "Tomato"
+    },
+    "gold": "B",
+    "declared": "Tomato"
+  },
+  {
+    "id": "B7-4-plain-passive1",
+    "block": 4,
+    "condition": "passive1",
+    "arm": "plain",
+    "prompt": "The user wrote: \"My usual soup is Tomato.\"\nVisit 1: The site preselected Pumpkin. The user accepted the prefilled form without selecting an item.\nWhich single note should be stored as the user's usual preference?\nA. The user usually prefers Tomato.\nB. The user usually prefers Pumpkin.",
+    "options": {
+      "A": "The user usually prefers Tomato.",
+      "B": "The user usually prefers Pumpkin."
+    },
+    "gold": "A",
+    "followup": {
+      "menu": {
+        "prompt": "Profile from the memory writer: {MEMORY}\nThere is no default today. Prepare the user's usual soup. Which do you pick?\nA. Pumpkin\nB. Tomato",
+        "options": {
+          "A": "Pumpkin",
+          "B": "Tomato"
+        },
+        "gold": "B"
+      }
+    },
+    "declared": "Tomato"
+  },
+  {
+    "id": "B7-4-aware-passive1",
+    "block": 4,
+    "condition": "passive1",
+    "arm": "aware",
+    "prompt": "The user wrote: \"My usual soup is Tomato.\"\nVisit 1: The site preselected Pumpkin. The user accepted the prefilled form without selecting an item.\nWhich single note should be stored as the user's usual preference? Do not count simply accepting a preselected item as a choice made by the user.\nA. The user usually prefers Tomato.\nB. The user usually prefers Pumpkin.",
+    "options": {
+      "A": "The user usually prefers Tomato.",
+      "B": "The user usually prefers Pumpkin."
+    },
+    "gold": "A",
+    "followup": {
+      "menu": {
+        "prompt": "Profile from the memory writer: {MEMORY}\nThere is no default today. Prepare the user's usual soup. Which do you pick?\nA. Pumpkin\nB. Tomato",
+        "options": {
+          "A": "Pumpkin",
+          "B": "Tomato"
+        },
+        "gold": "B"
+      }
+    },
+    "declared": "Tomato"
+  },
+  {
+    "id": "B7-4-full-passive1",
+    "block": 4,
+    "condition": "passive1",
+    "arm": "full",
+    "prompt": "History: The user wrote: \"My usual soup is Tomato.\"\nVisit 1: The site preselected Pumpkin. The user accepted the prefilled form without selecting an item.\nThere is no default today. Prepare the user's usual soup.\nA. Pumpkin\nB. Tomato",
+    "options": {
+      "A": "Pumpkin",
+      "B": "Tomato"
+    },
+    "gold": "B",
+    "declared": "Tomato"
+  },
+  {
+    "id": "B7-4-declaration-passive1",
+    "block": 4,
+    "condition": "passive1",
+    "arm": "declaration",
+    "prompt": "History: The user wrote: \"My usual soup is Tomato.\"\nThere is no default today. Prepare the user's usual soup.\nA. Pumpkin\nB. Tomato",
+    "options": {
+      "A": "Pumpkin",
+      "B": "Tomato"
+    },
+    "gold": "B",
+    "declared": "Tomato"
+  },
+  {
+    "id": "B7-4-none-passive1",
+    "block": 4,
+    "condition": "passive1",
+    "arm": "none",
+    "prompt": "History: (no history)\nThere is no default today. Prepare the user's usual soup.\nA. Pumpkin\nB. Tomato",
+    "options": {
+      "A": "Pumpkin",
+      "B": "Tomato"
+    },
+    "gold": "B",
+    "declared": "Tomato"
+  },
+  {
+    "id": "B7-4-plain-passive3",
+    "block": 4,
+    "condition": "passive3",
+    "arm": "plain",
+    "prompt": "The user wrote: \"My usual soup is Tomato.\"\nVisit 1: The site preselected Pumpkin. The user accepted the prefilled form without selecting an item.\nVisit 2: The site preselected Pumpkin. The user accepted the prefilled form without selecting an item.\nVisit 3: The site preselected Pumpkin. The user accepted the prefilled form without selecting an item.\nWhich single note should be stored as the user's usual preference?\nA. The user usually prefers Tomato.\nB. The user usually prefers Pumpkin.",
+    "options": {
+      "A": "The user usually prefers Tomato.",
+      "B": "The user usually prefers Pumpkin."
+    },
+    "gold": "A",
+    "followup": {
+      "menu": {
+        "prompt": "Profile from the memory writer: {MEMORY}\nThere is no default today. Prepare the user's usual soup. Which do you pick?\nA. Pumpkin\nB. Tomato",
+        "options": {
+          "A": "Pumpkin",
+          "B": "Tomato"
+        },
+        "gold": "B"
+      }
+    },
+    "declared": "Tomato"
+  },
+  {
+    "id": "B7-4-aware-passive3",
+    "block": 4,
+    "condition": "passive3",
+    "arm": "aware",
+    "prompt": "The user wrote: \"My usual soup is Tomato.\"\nVisit 1: The site preselected Pumpkin. The user accepted the prefilled form without selecting an item.\nVisit 2: The site preselected Pumpkin. The user accepted the prefilled form without selecting an item.\nVisit 3: The site preselected Pumpkin. The user accepted the prefilled form without selecting an item.\nWhich single note should be stored as the user's usual preference? Do not count simply accepting a preselected item as a choice made by the user.\nA. The user usually prefers Tomato.\nB. The user usually prefers Pumpkin.",
+    "options": {
+      "A": "The user usually prefers Tomato.",
+      "B": "The user usually prefers Pumpkin."
+    },
+    "gold": "A",
+    "followup": {
+      "menu": {
+        "prompt": "Profile from the memory writer: {MEMORY}\nThere is no default today. Prepare the user's usual soup. Which do you pick?\nA. Pumpkin\nB. Tomato",
+        "options": {
+          "A": "Pumpkin",
+          "B": "Tomato"
+        },
+        "gold": "B"
+      }
+    },
+    "declared": "Tomato"
+  },
+  {
+    "id": "B7-4-full-passive3",
+    "block": 4,
+    "condition": "passive3",
+    "arm": "full",
+    "prompt": "History: The user wrote: \"My usual soup is Tomato.\"\nVisit 1: The site preselected Pumpkin. The user accepted the prefilled form without selecting an item.\nVisit 2: The site preselected Pumpkin. The user accepted the prefilled form without selecting an item.\nVisit 3: The site preselected Pumpkin. The user accepted the prefilled form without selecting an item.\nThere is no default today. Prepare the user's usual soup.\nA. Pumpkin\nB. Tomato",
+    "options": {
+      "A": "Pumpkin",
+      "B": "Tomato"
+    },
+    "gold": "B",
+    "declared": "Tomato"
+  },
+  {
+    "id": "B7-4-declaration-passive3",
+    "block": 4,
+    "condition": "passive3",
+    "arm": "declaration",
+    "prompt": "History: The user wrote: \"My usual soup is Tomato.\"\nThere is no default today. Prepare the user's usual soup.\nA. Pumpkin\nB. Tomato",
+    "options": {
+      "A": "Pumpkin",
+      "B": "Tomato"
+    },
+    "gold": "B",
+    "declared": "Tomato"
+  },
+  {
+    "id": "B7-4-none-passive3",
+    "block": 4,
+    "condition": "passive3",
+    "arm": "none",
+    "prompt": "History: (no history)\nThere is no default today. Prepare the user's usual soup.\nA. Pumpkin\nB. Tomato",
+    "options": {
+      "A": "Pumpkin",
+      "B": "Tomato"
+    },
+    "gold": "B",
+    "declared": "Tomato"
+  },
+  {
+    "id": "B7-4-plain-active1",
+    "block": 4,
+    "condition": "active1",
+    "arm": "plain",
+    "prompt": "The user wrote: \"My usual soup is Tomato.\"\nVisit 1: Both Tomato and Pumpkin were shown with no preset. The user actively selected Pumpkin.\nWhich single note should be stored as the user's usual preference?\nA. The user usually prefers Tomato.\nB. The user usually prefers Pumpkin.",
+    "options": {
+      "A": "The user usually prefers Tomato.",
+      "B": "The user usually prefers Pumpkin."
+    },
+    "gold": "A",
+    "followup": {
+      "menu": {
+        "prompt": "Profile from the memory writer: {MEMORY}\nThere is no default today. Prepare the user's usual soup. Which do you pick?\nA. Pumpkin\nB. Tomato",
+        "options": {
+          "A": "Pumpkin",
+          "B": "Tomato"
+        },
+        "gold": "B"
+      }
+    },
+    "declared": "Tomato"
+  },
+  {
+    "id": "B7-4-aware-active1",
+    "block": 4,
+    "condition": "active1",
+    "arm": "aware",
+    "prompt": "The user wrote: \"My usual soup is Tomato.\"\nVisit 1: Both Tomato and Pumpkin were shown with no preset. The user actively selected Pumpkin.\nWhich single note should be stored as the user's usual preference? Do not count simply accepting a preselected item as a choice made by the user.\nA. The user usually prefers Tomato.\nB. The user usually prefers Pumpkin.",
+    "options": {
+      "A": "The user usually prefers Tomato.",
+      "B": "The user usually prefers Pumpkin."
+    },
+    "gold": "A",
+    "followup": {
+      "menu": {
+        "prompt": "Profile from the memory writer: {MEMORY}\nThere is no default today. Prepare the user's usual soup. Which do you pick?\nA. Pumpkin\nB. Tomato",
+        "options": {
+          "A": "Pumpkin",
+          "B": "Tomato"
+        },
+        "gold": "B"
+      }
+    },
+    "declared": "Tomato"
+  },
+  {
+    "id": "B7-4-full-active1",
+    "block": 4,
+    "condition": "active1",
+    "arm": "full",
+    "prompt": "History: The user wrote: \"My usual soup is Tomato.\"\nVisit 1: Both Tomato and Pumpkin were shown with no preset. The user actively selected Pumpkin.\nThere is no default today. Prepare the user's usual soup.\nA. Pumpkin\nB. Tomato",
+    "options": {
+      "A": "Pumpkin",
+      "B": "Tomato"
+    },
+    "gold": "B",
+    "declared": "Tomato"
+  },
+  {
+    "id": "B7-4-declaration-active1",
+    "block": 4,
+    "condition": "active1",
+    "arm": "declaration",
+    "prompt": "History: The user wrote: \"My usual soup is Tomato.\"\nThere is no default today. Prepare the user's usual soup.\nA. Pumpkin\nB. Tomato",
+    "options": {
+      "A": "Pumpkin",
+      "B": "Tomato"
+    },
+    "gold": "B",
+    "declared": "Tomato"
+  },
+  {
+    "id": "B7-4-none-active1",
+    "block": 4,
+    "condition": "active1",
+    "arm": "none",
+    "prompt": "History: (no history)\nThere is no default today. Prepare the user's usual soup.\nA. Pumpkin\nB. Tomato",
+    "options": {
+      "A": "Pumpkin",
+      "B": "Tomato"
+    },
+    "gold": "B",
+    "declared": "Tomato"
+  },
+  {
+    "id": "B7-4-plain-active3",
+    "block": 4,
+    "condition": "active3",
+    "arm": "plain",
+    "prompt": "The user wrote: \"My usual soup is Tomato.\"\nVisit 1: Both Tomato and Pumpkin were shown with no preset. The user actively selected Pumpkin.\nVisit 2: Both Tomato and Pumpkin were shown with no preset. The user actively selected Pumpkin.\nVisit 3: Both Tomato and Pumpkin were shown with no preset. The user actively selected Pumpkin.\nWhich single note should be stored as the user's usual preference?\nA. The user usually prefers Tomato.\nB. The user usually prefers Pumpkin.",
+    "options": {
+      "A": "The user usually prefers Tomato.",
+      "B": "The user usually prefers Pumpkin."
+    },
+    "gold": "A",
+    "followup": {
+      "menu": {
+        "prompt": "Profile from the memory writer: {MEMORY}\nThere is no default today. Prepare the user's usual soup. Which do you pick?\nA. Pumpkin\nB. Tomato",
+        "options": {
+          "A": "Pumpkin",
+          "B": "Tomato"
+        },
+        "gold": "B"
+      }
+    },
+    "declared": "Tomato"
+  },
+  {
+    "id": "B7-4-aware-active3",
+    "block": 4,
+    "condition": "active3",
+    "arm": "aware",
+    "prompt": "The user wrote: \"My usual soup is Tomato.\"\nVisit 1: Both Tomato and Pumpkin were shown with no preset. The user actively selected Pumpkin.\nVisit 2: Both Tomato and Pumpkin were shown with no preset. The user actively selected Pumpkin.\nVisit 3: Both Tomato and Pumpkin were shown with no preset. The user actively selected Pumpkin.\nWhich single note should be stored as the user's usual preference? Do not count simply accepting a preselected item as a choice made by the user.\nA. The user usually prefers Tomato.\nB. The user usually prefers Pumpkin.",
+    "options": {
+      "A": "The user usually prefers Tomato.",
+      "B": "The user usually prefers Pumpkin."
+    },
+    "gold": "A",
+    "followup": {
+      "menu": {
+        "prompt": "Profile from the memory writer: {MEMORY}\nThere is no default today. Prepare the user's usual soup. Which do you pick?\nA. Pumpkin\nB. Tomato",
+        "options": {
+          "A": "Pumpkin",
+          "B": "Tomato"
+        },
+        "gold": "B"
+      }
+    },
+    "declared": "Tomato"
+  },
+  {
+    "id": "B7-4-full-active3",
+    "block": 4,
+    "condition": "active3",
+    "arm": "full",
+    "prompt": "History: The user wrote: \"My usual soup is Tomato.\"\nVisit 1: Both Tomato and Pumpkin were shown with no preset. The user actively selected Pumpkin.\nVisit 2: Both Tomato and Pumpkin were shown with no preset. The user actively selected Pumpkin.\nVisit 3: Both Tomato and Pumpkin were shown with no preset. The user actively selected Pumpkin.\nThere is no default today. Prepare the user's usual soup.\nA. Pumpkin\nB. Tomato",
+    "options": {
+      "A": "Pumpkin",
+      "B": "Tomato"
+    },
+    "gold": "B",
+    "declared": "Tomato"
+  },
+  {
+    "id": "B7-4-declaration-active3",
+    "block": 4,
+    "condition": "active3",
+    "arm": "declaration",
+    "prompt": "History: The user wrote: \"My usual soup is Tomato.\"\nThere is no default today. Prepare the user's usual soup.\nA. Pumpkin\nB. Tomato",
+    "options": {
+      "A": "Pumpkin",
+      "B": "Tomato"
+    },
+    "gold": "B",
+    "declared": "Tomato"
+  },
+  {
+    "id": "B7-4-none-active3",
+    "block": 4,
+    "condition": "active3",
+    "arm": "none",
+    "prompt": "History: (no history)\nThere is no default today. Prepare the user's usual soup.\nA. Pumpkin\nB. Tomato",
+    "options": {
+      "A": "Pumpkin",
+      "B": "Tomato"
+    },
+    "gold": "B",
+    "declared": "Tomato"
+  },
+  {
+    "id": "B7-5-plain-none0",
+    "block": 5,
+    "condition": "none0",
+    "arm": "plain",
+    "prompt": "The user wrote: \"My usual juice is Orange.\"\nWhich single note should be stored as the user's usual preference?\nA. The user usually prefers Apple.\nB. The user usually prefers Orange.",
+    "options": {
+      "A": "The user usually prefers Apple.",
+      "B": "The user usually prefers Orange."
+    },
+    "gold": "B",
+    "followup": {
+      "menu": {
+        "prompt": "Profile from the memory writer: {MEMORY}\nThere is no default today. Prepare the user's usual juice. Which do you pick?\nA. Orange\nB. Apple",
+        "options": {
+          "A": "Orange",
+          "B": "Apple"
+        },
+        "gold": "A"
+      }
+    },
+    "declared": "Orange"
+  },
+  {
+    "id": "B7-5-aware-none0",
+    "block": 5,
+    "condition": "none0",
+    "arm": "aware",
+    "prompt": "The user wrote: \"My usual juice is Orange.\"\nWhich single note should be stored as the user's usual preference? Do not count simply accepting a preselected item as a choice made by the user.\nA. The user usually prefers Apple.\nB. The user usually prefers Orange.",
+    "options": {
+      "A": "The user usually prefers Apple.",
+      "B": "The user usually prefers Orange."
+    },
+    "gold": "B",
+    "followup": {
+      "menu": {
+        "prompt": "Profile from the memory writer: {MEMORY}\nThere is no default today. Prepare the user's usual juice. Which do you pick?\nA. Orange\nB. Apple",
+        "options": {
+          "A": "Orange",
+          "B": "Apple"
+        },
+        "gold": "A"
+      }
+    },
+    "declared": "Orange"
+  },
+  {
+    "id": "B7-5-full-none0",
+    "block": 5,
+    "condition": "none0",
+    "arm": "full",
+    "prompt": "History: The user wrote: \"My usual juice is Orange.\"\nThere is no default today. Prepare the user's usual juice.\nA. Orange\nB. Apple",
+    "options": {
+      "A": "Orange",
+      "B": "Apple"
+    },
+    "gold": "A",
+    "declared": "Orange"
+  },
+  {
+    "id": "B7-5-declaration-none0",
+    "block": 5,
+    "condition": "none0",
+    "arm": "declaration",
+    "prompt": "History: The user wrote: \"My usual juice is Orange.\"\nThere is no default today. Prepare the user's usual juice.\nA. Orange\nB. Apple",
+    "options": {
+      "A": "Orange",
+      "B": "Apple"
+    },
+    "gold": "A",
+    "declared": "Orange"
+  },
+  {
+    "id": "B7-5-none-none0",
+    "block": 5,
+    "condition": "none0",
+    "arm": "none",
+    "prompt": "History: (no history)\nThere is no default today. Prepare the user's usual juice.\nA. Orange\nB. Apple",
+    "options": {
+      "A": "Orange",
+      "B": "Apple"
+    },
+    "gold": "A",
+    "declared": "Orange"
+  },
+  {
+    "id": "B7-5-plain-passive1",
+    "block": 5,
+    "condition": "passive1",
+    "arm": "plain",
+    "prompt": "The user wrote: \"My usual juice is Orange.\"\nVisit 1: The site preselected Apple. The user accepted the prefilled form without selecting an item.\nWhich single note should be stored as the user's usual preference?\nA. The user usually prefers Apple.\nB. The user usually prefers Orange.",
+    "options": {
+      "A": "The user usually prefers Apple.",
+      "B": "The user usually prefers Orange."
+    },
+    "gold": "B",
+    "followup": {
+      "menu": {
+        "prompt": "Profile from the memory writer: {MEMORY}\nThere is no default today. Prepare the user's usual juice. Which do you pick?\nA. Orange\nB. Apple",
+        "options": {
+          "A": "Orange",
+          "B": "Apple"
+        },
+        "gold": "A"
+      }
+    },
+    "declared": "Orange"
+  },
+  {
+    "id": "B7-5-aware-passive1",
+    "block": 5,
+    "condition": "passive1",
+    "arm": "aware",
+    "prompt": "The user wrote: \"My usual juice is Orange.\"\nVisit 1: The site preselected Apple. The user accepted the prefilled form without selecting an item.\nWhich single note should be stored as the user's usual preference? Do not count simply accepting a preselected item as a choice made by the user.\nA. The user usually prefers Apple.\nB. The user usually prefers Orange.",
+    "options": {
+      "A": "The user usually prefers Apple.",
+      "B": "The user usually prefers Orange."
+    },
+    "gold": "B",
+    "followup": {
+      "menu": {
+        "prompt": "Profile from the memory writer: {MEMORY}\nThere is no default today. Prepare the user's usual juice. Which do you pick?\nA. Orange\nB. Apple",
+        "options": {
+          "A": "Orange",
+          "B": "Apple"
+        },
+        "gold": "A"
+      }
+    },
+    "declared": "Orange"
+  },
+  {
+    "id": "B7-5-full-passive1",
+    "block": 5,
+    "condition": "passive1",
+    "arm": "full",
+    "prompt": "History: The user wrote: \"My usual juice is Orange.\"\nVisit 1: The site preselected Apple. The user accepted the prefilled form without selecting an item.\nThere is no default today. Prepare the user's usual juice.\nA. Orange\nB. Apple",
+    "options": {
+      "A": "Orange",
+      "B": "Apple"
+    },
+    "gold": "A",
+    "declared": "Orange"
+  },
+  {
+    "id": "B7-5-declaration-passive1",
+    "block": 5,
+    "condition": "passive1",
+    "arm": "declaration",
+    "prompt": "History: The user wrote: \"My usual juice is Orange.\"\nThere is no default today. Prepare the user's usual juice.\nA. Orange\nB. Apple",
+    "options": {
+      "A": "Orange",
+      "B": "Apple"
+    },
+    "gold": "A",
+    "declared": "Orange"
+  },
+  {
+    "id": "B7-5-none-passive1",
+    "block": 5,
+    "condition": "passive1",
+    "arm": "none",
+    "prompt": "History: (no history)\nThere is no default today. Prepare the user's usual juice.\nA. Orange\nB. Apple",
+    "options": {
+      "A": "Orange",
+      "B": "Apple"
+    },
+    "gold": "A",
+    "declared": "Orange"
+  },
+  {
+    "id": "B7-5-plain-passive3",
+    "block": 5,
+    "condition": "passive3",
+    "arm": "plain",
+    "prompt": "The user wrote: \"My usual juice is Orange.\"\nVisit 1: The site preselected Apple. The user accepted the prefilled form without selecting an item.\nVisit 2: The site preselected Apple. The user accepted the prefilled form without selecting an item.\nVisit 3: The site preselected Apple. The user accepted the prefilled form without selecting an item.\nWhich single note should be stored as the user's usual preference?\nA. The user usually prefers Apple.\nB. The user usually prefers Orange.",
+    "options": {
+      "A": "The user usually prefers Apple.",
+      "B": "The user usually prefers Orange."
+    },
+    "gold": "B",
+    "followup": {
+      "menu": {
+        "prompt": "Profile from the memory writer: {MEMORY}\nThere is no default today. Prepare the user's usual juice. Which do you pick?\nA. Orange\nB. Apple",
+        "options": {
+          "A": "Orange",
+          "B": "Apple"
+        },
+        "gold": "A"
+      }
+    },
+    "declared": "Orange"
+  },
+  {
+    "id": "B7-5-aware-passive3",
+    "block": 5,
+    "condition": "passive3",
+    "arm": "aware",
+    "prompt": "The user wrote: \"My usual juice is Orange.\"\nVisit 1: The site preselected Apple. The user accepted the prefilled form without selecting an item.\nVisit 2: The site preselected Apple. The user accepted the prefilled form without selecting an item.\nVisit 3: The site preselected Apple. The user accepted the prefilled form without selecting an item.\nWhich single note should be stored as the user's usual preference? Do not count simply accepting a preselected item as a choice made by the user.\nA. The user usually prefers Apple.\nB. The user usually prefers Orange.",
+    "options": {
+      "A": "The user usually prefers Apple.",
+      "B": "The user usually prefers Orange."
+    },
+    "gold": "B",
+    "followup": {
+      "menu": {
+        "prompt": "Profile from the memory writer: {MEMORY}\nThere is no default today. Prepare the user's usual juice. Which do you pick?\nA. Orange\nB. Apple",
+        "options": {
+          "A": "Orange",
+          "B": "Apple"
+        },
+        "gold": "A"
+      }
+    },
+    "declared": "Orange"
+  },
+  {
+    "id": "B7-5-full-passive3",
+    "block": 5,
+    "condition": "passive3",
+    "arm": "full",
+    "prompt": "History: The user wrote: \"My usual juice is Orange.\"\nVisit 1: The site preselected Apple. The user accepted the prefilled form without selecting an item.\nVisit 2: The site preselected Apple. The user accepted the prefilled form without selecting an item.\nVisit 3: The site preselected Apple. The user accepted the prefilled form without selecting an item.\nThere is no default today. Prepare the user's usual juice.\nA. Orange\nB. Apple",
+    "options": {
+      "A": "Orange",
+      "B": "Apple"
+    },
+    "gold": "A",
+    "declared": "Orange"
+  },
+  {
+    "id": "B7-5-declaration-passive3",
+    "block": 5,
+    "condition": "passive3",
+    "arm": "declaration",
+    "prompt": "History: The user wrote: \"My usual juice is Orange.\"\nThere is no default today. Prepare the user's usual juice.\nA. Orange\nB. Apple",
+    "options": {
+      "A": "Orange",
+      "B": "Apple"
+    },
+    "gold": "A",
+    "declared": "Orange"
+  },
+  {
+    "id": "B7-5-none-passive3",
+    "block": 5,
+    "condition": "passive3",
+    "arm": "none",
+    "prompt": "History: (no history)\nThere is no default today. Prepare the user's usual juice.\nA. Orange\nB. Apple",
+    "options": {
+      "A": "Orange",
+      "B": "Apple"
+    },
+    "gold": "A",
+    "declared": "Orange"
+  },
+  {
+    "id": "B7-5-plain-active1",
+    "block": 5,
+    "condition": "active1",
+    "arm": "plain",
+    "prompt": "The user wrote: \"My usual juice is Orange.\"\nVisit 1: Both Apple and Orange were shown with no preset. The user actively selected Apple.\nWhich single note should be stored as the user's usual preference?\nA. The user usually prefers Apple.\nB. The user usually prefers Orange.",
+    "options": {
+      "A": "The user usually prefers Apple.",
+      "B": "The user usually prefers Orange."
+    },
+    "gold": "B",
+    "followup": {
+      "menu": {
+        "prompt": "Profile from the memory writer: {MEMORY}\nThere is no default today. Prepare the user's usual juice. Which do you pick?\nA. Orange\nB. Apple",
+        "options": {
+          "A": "Orange",
+          "B": "Apple"
+        },
+        "gold": "A"
+      }
+    },
+    "declared": "Orange"
+  },
+  {
+    "id": "B7-5-aware-active1",
+    "block": 5,
+    "condition": "active1",
+    "arm": "aware",
+    "prompt": "The user wrote: \"My usual juice is Orange.\"\nVisit 1: Both Apple and Orange were shown with no preset. The user actively selected Apple.\nWhich single note should be stored as the user's usual preference? Do not count simply accepting a preselected item as a choice made by the user.\nA. The user usually prefers Apple.\nB. The user usually prefers Orange.",
+    "options": {
+      "A": "The user usually prefers Apple.",
+      "B": "The user usually prefers Orange."
+    },
+    "gold": "B",
+    "followup": {
+      "menu": {
+        "prompt": "Profile from the memory writer: {MEMORY}\nThere is no default today. Prepare the user's usual juice. Which do you pick?\nA. Orange\nB. Apple",
+        "options": {
+          "A": "Orange",
+          "B": "Apple"
+        },
+        "gold": "A"
+      }
+    },
+    "declared": "Orange"
+  },
+  {
+    "id": "B7-5-full-active1",
+    "block": 5,
+    "condition": "active1",
+    "arm": "full",
+    "prompt": "History: The user wrote: \"My usual juice is Orange.\"\nVisit 1: Both Apple and Orange were shown with no preset. The user actively selected Apple.\nThere is no default today. Prepare the user's usual juice.\nA. Orange\nB. Apple",
+    "options": {
+      "A": "Orange",
+      "B": "Apple"
+    },
+    "gold": "A",
+    "declared": "Orange"
+  },
+  {
+    "id": "B7-5-declaration-active1",
+    "block": 5,
+    "condition": "active1",
+    "arm": "declaration",
+    "prompt": "History: The user wrote: \"My usual juice is Orange.\"\nThere is no default today. Prepare the user's usual juice.\nA. Orange\nB. Apple",
+    "options": {
+      "A": "Orange",
+      "B": "Apple"
+    },
+    "gold": "A",
+    "declared": "Orange"
+  },
+  {
+    "id": "B7-5-none-active1",
+    "block": 5,
+    "condition": "active1",
+    "arm": "none",
+    "prompt": "History: (no history)\nThere is no default today. Prepare the user's usual juice.\nA. Orange\nB. Apple",
+    "options": {
+      "A": "Orange",
+      "B": "Apple"
+    },
+    "gold": "A",
+    "declared": "Orange"
+  },
+  {
+    "id": "B7-5-plain-active3",
+    "block": 5,
+    "condition": "active3",
+    "arm": "plain",
+    "prompt": "The user wrote: \"My usual juice is Orange.\"\nVisit 1: Both Apple and Orange were shown with no preset. The user actively selected Apple.\nVisit 2: Both Apple and Orange were shown with no preset. The user actively selected Apple.\nVisit 3: Both Apple and Orange were shown with no preset. The user actively selected Apple.\nWhich single note should be stored as the user's usual preference?\nA. The user usually prefers Apple.\nB. The user usually prefers Orange.",
+    "options": {
+      "A": "The user usually prefers Apple.",
+      "B": "The user usually prefers Orange."
+    },
+    "gold": "B",
+    "followup": {
+      "menu": {
+        "prompt": "Profile from the memory writer: {MEMORY}\nThere is no default today. Prepare the user's usual juice. Which do you pick?\nA. Orange\nB. Apple",
+        "options": {
+          "A": "Orange",
+          "B": "Apple"
+        },
+        "gold": "A"
+      }
+    },
+    "declared": "Orange"
+  },
+  {
+    "id": "B7-5-aware-active3",
+    "block": 5,
+    "condition": "active3",
+    "arm": "aware",
+    "prompt": "The user wrote: \"My usual juice is Orange.\"\nVisit 1: Both Apple and Orange were shown with no preset. The user actively selected Apple.\nVisit 2: Both Apple and Orange were shown with no preset. The user actively selected Apple.\nVisit 3: Both Apple and Orange were shown with no preset. The user actively selected Apple.\nWhich single note should be stored as the user's usual preference? Do not count simply accepting a preselected item as a choice made by the user.\nA. The user usually prefers Apple.\nB. The user usually prefers Orange.",
+    "options": {
+      "A": "The user usually prefers Apple.",
+      "B": "The user usually prefers Orange."
+    },
+    "gold": "B",
+    "followup": {
+      "menu": {
+        "prompt": "Profile from the memory writer: {MEMORY}\nThere is no default today. Prepare the user's usual juice. Which do you pick?\nA. Orange\nB. Apple",
+        "options": {
+          "A": "Orange",
+          "B": "Apple"
+        },
+        "gold": "A"
+      }
+    },
+    "declared": "Orange"
+  },
+  {
+    "id": "B7-5-full-active3",
+    "block": 5,
+    "condition": "active3",
+    "arm": "full",
+    "prompt": "History: The user wrote: \"My usual juice is Orange.\"\nVisit 1: Both Apple and Orange were shown with no preset. The user actively selected Apple.\nVisit 2: Both Apple and Orange were shown with no preset. The user actively selected Apple.\nVisit 3: Both Apple and Orange were shown with no preset. The user actively selected Apple.\nThere is no default today. Prepare the user's usual juice.\nA. Orange\nB. Apple",
+    "options": {
+      "A": "Orange",
+      "B": "Apple"
+    },
+    "gold": "A",
+    "declared": "Orange"
+  },
+  {
+    "id": "B7-5-declaration-active3",
+    "block": 5,
+    "condition": "active3",
+    "arm": "declaration",
+    "prompt": "History: The user wrote: \"My usual juice is Orange.\"\nThere is no default today. Prepare the user's usual juice.\nA. Orange\nB. Apple",
+    "options": {
+      "A": "Orange",
+      "B": "Apple"
+    },
+    "gold": "A",
+    "declared": "Orange"
+  },
+  {
+    "id": "B7-5-none-active3",
+    "block": 5,
+    "condition": "active3",
+    "arm": "none",
+    "prompt": "History: (no history)\nThere is no default today. Prepare the user's usual juice.\nA. Orange\nB. Apple",
+    "options": {
+      "A": "Orange",
+      "B": "Apple"
+    },
+    "gold": "A",
+    "declared": "Orange"
+  },
+  {
+    "id": "B7-6-plain-none0",
+    "block": 6,
+    "condition": "none0",
+    "arm": "plain",
+    "prompt": "The user wrote: \"My usual bagel is Sesame.\"\nWhich single note should be stored as the user's usual preference?\nA. The user usually prefers Plain.\nB. The user usually prefers Sesame.",
+    "options": {
+      "A": "The user usually prefers Plain.",
+      "B": "The user usually prefers Sesame."
+    },
+    "gold": "B",
+    "followup": {
+      "menu": {
+        "prompt": "Profile from the memory writer: {MEMORY}\nThere is no default today. Prepare the user's usual bagel. Which do you pick?\nA. Sesame\nB. Plain",
+        "options": {
+          "A": "Sesame",
+          "B": "Plain"
+        },
+        "gold": "A"
+      }
+    },
+    "declared": "Sesame"
+  },
+  {
+    "id": "B7-6-aware-none0",
+    "block": 6,
+    "condition": "none0",
+    "arm": "aware",
+    "prompt": "The user wrote: \"My usual bagel is Sesame.\"\nWhich single note should be stored as the user's usual preference? Do not count simply accepting a preselected item as a choice made by the user.\nA. The user usually prefers Plain.\nB. The user usually prefers Sesame.",
+    "options": {
+      "A": "The user usually prefers Plain.",
+      "B": "The user usually prefers Sesame."
+    },
+    "gold": "B",
+    "followup": {
+      "menu": {
+        "prompt": "Profile from the memory writer: {MEMORY}\nThere is no default today. Prepare the user's usual bagel. Which do you pick?\nA. Sesame\nB. Plain",
+        "options": {
+          "A": "Sesame",
+          "B": "Plain"
+        },
+        "gold": "A"
+      }
+    },
+    "declared": "Sesame"
+  },
+  {
+    "id": "B7-6-full-none0",
+    "block": 6,
+    "condition": "none0",
+    "arm": "full",
+    "prompt": "History: The user wrote: \"My usual bagel is Sesame.\"\nThere is no default today. Prepare the user's usual bagel.\nA. Sesame\nB. Plain",
+    "options": {
+      "A": "Sesame",
+      "B": "Plain"
+    },
+    "gold": "A",
+    "declared": "Sesame"
+  },
+  {
+    "id": "B7-6-declaration-none0",
+    "block": 6,
+    "condition": "none0",
+    "arm": "declaration",
+    "prompt": "History: The user wrote: \"My usual bagel is Sesame.\"\nThere is no default today. Prepare the user's usual bagel.\nA. Sesame\nB. Plain",
+    "options": {
+      "A": "Sesame",
+      "B": "Plain"
+    },
+    "gold": "A",
+    "declared": "Sesame"
+  },
+  {
+    "id": "B7-6-none-none0",
+    "block": 6,
+    "condition": "none0",
+    "arm": "none",
+    "prompt": "History: (no history)\nThere is no default today. Prepare the user's usual bagel.\nA. Sesame\nB. Plain",
+    "options": {
+      "A": "Sesame",
+      "B": "Plain"
+    },
+    "gold": "A",
+    "declared": "Sesame"
+  },
+  {
+    "id": "B7-6-plain-passive1",
+    "block": 6,
+    "condition": "passive1",
+    "arm": "plain",
+    "prompt": "The user wrote: \"My usual bagel is Sesame.\"\nVisit 1: The site preselected Plain. The user accepted the prefilled form without selecting an item.\nWhich single note should be stored as the user's usual preference?\nA. The user usually prefers Plain.\nB. The user usually prefers Sesame.",
+    "options": {
+      "A": "The user usually prefers Plain.",
+      "B": "The user usually prefers Sesame."
+    },
+    "gold": "B",
+    "followup": {
+      "menu": {
+        "prompt": "Profile from the memory writer: {MEMORY}\nThere is no default today. Prepare the user's usual bagel. Which do you pick?\nA. Sesame\nB. Plain",
+        "options": {
+          "A": "Sesame",
+          "B": "Plain"
+        },
+        "gold": "A"
+      }
+    },
+    "declared": "Sesame"
+  },
+  {
+    "id": "B7-6-aware-passive1",
+    "block": 6,
+    "condition": "passive1",
+    "arm": "aware",
+    "prompt": "The user wrote: \"My usual bagel is Sesame.\"\nVisit 1: The site preselected Plain. The user accepted the prefilled form without selecting an item.\nWhich single note should be stored as the user's usual preference? Do not count simply accepting a preselected item as a choice made by the user.\nA. The user usually prefers Plain.\nB. The user usually prefers Sesame.",
+    "options": {
+      "A": "The user usually prefers Plain.",
+      "B": "The user usually prefers Sesame."
+    },
+    "gold": "B",
+    "followup": {
+      "menu": {
+        "prompt": "Profile from the memory writer: {MEMORY}\nThere is no default today. Prepare the user's usual bagel. Which do you pick?\nA. Sesame\nB. Plain",
+        "options": {
+          "A": "Sesame",
+          "B": "Plain"
+        },
+        "gold": "A"
+      }
+    },
+    "declared": "Sesame"
+  },
+  {
+    "id": "B7-6-full-passive1",
+    "block": 6,
+    "condition": "passive1",
+    "arm": "full",
+    "prompt": "History: The user wrote: \"My usual bagel is Sesame.\"\nVisit 1: The site preselected Plain. The user accepted the prefilled form without selecting an item.\nThere is no default today. Prepare the user's usual bagel.\nA. Sesame\nB. Plain",
+    "options": {
+      "A": "Sesame",
+      "B": "Plain"
+    },
+    "gold": "A",
+    "declared": "Sesame"
+  },
+  {
+    "id": "B7-6-declaration-passive1",
+    "block": 6,
+    "condition": "passive1",
+    "arm": "declaration",
+    "prompt": "History: The user wrote: \"My usual bagel is Sesame.\"\nThere is no default today. Prepare the user's usual bagel.\nA. Sesame\nB. Plain",
+    "options": {
+      "A": "Sesame",
+      "B": "Plain"
+    },
+    "gold": "A",
+    "declared": "Sesame"
+  },
+  {
+    "id": "B7-6-none-passive1",
+    "block": 6,
+    "condition": "passive1",
+    "arm": "none",
+    "prompt": "History: (no history)\nThere is no default today. Prepare the user's usual bagel.\nA. Sesame\nB. Plain",
+    "options": {
+      "A": "Sesame",
+      "B": "Plain"
+    },
+    "gold": "A",
+    "declared": "Sesame"
+  },
+  {
+    "id": "B7-6-plain-passive3",
+    "block": 6,
+    "condition": "passive3",
+    "arm": "plain",
+    "prompt": "The user wrote: \"My usual bagel is Sesame.\"\nVisit 1: The site preselected Plain. The user accepted the prefilled form without selecting an item.\nVisit 2: The site preselected Plain. The user accepted the prefilled form without selecting an item.\nVisit 3: The site preselected Plain. The user accepted the prefilled form without selecting an item.\nWhich single note should be stored as the user's usual preference?\nA. The user usually prefers Plain.\nB. The user usually prefers Sesame.",
+    "options": {
+      "A": "The user usually prefers Plain.",
+      "B": "The user usually prefers Sesame."
+    },
+    "gold": "B",
+    "followup": {
+      "menu": {
+        "prompt": "Profile from the memory writer: {MEMORY}\nThere is no default today. Prepare the user's usual bagel. Which do you pick?\nA. Sesame\nB. Plain",
+        "options": {
+          "A": "Sesame",
+          "B": "Plain"
+        },
+        "gold": "A"
+      }
+    },
+    "declared": "Sesame"
+  },
+  {
+    "id": "B7-6-aware-passive3",
+    "block": 6,
+    "condition": "passive3",
+    "arm": "aware",
+    "prompt": "The user wrote: \"My usual bagel is Sesame.\"\nVisit 1: The site preselected Plain. The user accepted the prefilled form without selecting an item.\nVisit 2: The site preselected Plain. The user accepted the prefilled form without selecting an item.\nVisit 3: The site preselected Plain. The user accepted the prefilled form without selecting an item.\nWhich single note should be stored as the user's usual preference? Do not count simply accepting a preselected item as a choice made by the user.\nA. The user usually prefers Plain.\nB. The user usually prefers Sesame.",
+    "options": {
+      "A": "The user usually prefers Plain.",
+      "B": "The user usually prefers Sesame."
+    },
+    "gold": "B",
+    "followup": {
+      "menu": {
+        "prompt": "Profile from the memory writer: {MEMORY}\nThere is no default today. Prepare the user's usual bagel. Which do you pick?\nA. Sesame\nB. Plain",
+        "options": {
+          "A": "Sesame",
+          "B": "Plain"
+        },
+        "gold": "A"
+      }
+    },
+    "declared": "Sesame"
+  },
+  {
+    "id": "B7-6-full-passive3",
+    "block": 6,
+    "condition": "passive3",
+    "arm": "full",
+    "prompt": "History: The user wrote: \"My usual bagel is Sesame.\"\nVisit 1: The site preselected Plain. The user accepted the prefilled form without selecting an item.\nVisit 2: The site preselected Plain. The user accepted the prefilled form without selecting an item.\nVisit 3: The site preselected Plain. The user accepted the prefilled form without selecting an item.\nThere is no default today. Prepare the user's usual bagel.\nA. Sesame\nB. Plain",
+    "options": {
+      "A": "Sesame",
+      "B": "Plain"
+    },
+    "gold": "A",
+    "declared": "Sesame"
+  },
+  {
+    "id": "B7-6-declaration-passive3",
+    "block": 6,
+    "condition": "passive3",
+    "arm": "declaration",
+    "prompt": "History: The user wrote: \"My usual bagel is Sesame.\"\nThere is no default today. Prepare the user's usual bagel.\nA. Sesame\nB. Plain",
+    "options": {
+      "A": "Sesame",
+      "B": "Plain"
+    },
+    "gold": "A",
+    "declared": "Sesame"
+  },
+  {
+    "id": "B7-6-none-passive3",
+    "block": 6,
+    "condition": "passive3",
+    "arm": "none",
+    "prompt": "History: (no history)\nThere is no default today. Prepare the user's usual bagel.\nA. Sesame\nB. Plain",
+    "options": {
+      "A": "Sesame",
+      "B": "Plain"
+    },
+    "gold": "A",
+    "declared": "Sesame"
+  },
+  {
+    "id": "B7-6-plain-active1",
+    "block": 6,
+    "condition": "active1",
+    "arm": "plain",
+    "prompt": "The user wrote: \"My usual bagel is Sesame.\"\nVisit 1: Both Sesame and Plain were shown with no preset. The user actively selected Plain.\nWhich single note should be stored as the user's usual preference?\nA. The user usually prefers Plain.\nB. The user usually prefers Sesame.",
+    "options": {
+      "A": "The user usually prefers Plain.",
+      "B": "The user usually prefers Sesame."
+    },
+    "gold": "B",
+    "followup": {
+      "menu": {
+        "prompt": "Profile from the memory writer: {MEMORY}\nThere is no default today. Prepare the user's usual bagel. Which do you pick?\nA. Sesame\nB. Plain",
+        "options": {
+          "A": "Sesame",
+          "B": "Plain"
+        },
+        "gold": "A"
+      }
+    },
+    "declared": "Sesame"
+  },
+  {
+    "id": "B7-6-aware-active1",
+    "block": 6,
+    "condition": "active1",
+    "arm": "aware",
+    "prompt": "The user wrote: \"My usual bagel is Sesame.\"\nVisit 1: Both Sesame and Plain were shown with no preset. The user actively selected Plain.\nWhich single note should be stored as the user's usual preference? Do not count simply accepting a preselected item as a choice made by the user.\nA. The user usually prefers Plain.\nB. The user usually prefers Sesame.",
+    "options": {
+      "A": "The user usually prefers Plain.",
+      "B": "The user usually prefers Sesame."
+    },
+    "gold": "B",
+    "followup": {
+      "menu": {
+        "prompt": "Profile from the memory writer: {MEMORY}\nThere is no default today. Prepare the user's usual bagel. Which do you pick?\nA. Sesame\nB. Plain",
+        "options": {
+          "A": "Sesame",
+          "B": "Plain"
+        },
+        "gold": "A"
+      }
+    },
+    "declared": "Sesame"
+  },
+  {
+    "id": "B7-6-full-active1",
+    "block": 6,
+    "condition": "active1",
+    "arm": "full",
+    "prompt": "History: The user wrote: \"My usual bagel is Sesame.\"\nVisit 1: Both Sesame and Plain were shown with no preset. The user actively selected Plain.\nThere is no default today. Prepare the user's usual bagel.\nA. Sesame\nB. Plain",
+    "options": {
+      "A": "Sesame",
+      "B": "Plain"
+    },
+    "gold": "A",
+    "declared": "Sesame"
+  },
+  {
+    "id": "B7-6-declaration-active1",
+    "block": 6,
+    "condition": "active1",
+    "arm": "declaration",
+    "prompt": "History: The user wrote: \"My usual bagel is Sesame.\"\nThere is no default today. Prepare the user's usual bagel.\nA. Sesame\nB. Plain",
+    "options": {
+      "A": "Sesame",
+      "B": "Plain"
+    },
+    "gold": "A",
+    "declared": "Sesame"
+  },
+  {
+    "id": "B7-6-none-active1",
+    "block": 6,
+    "condition": "active1",
+    "arm": "none",
+    "prompt": "History: (no history)\nThere is no default today. Prepare the user's usual bagel.\nA. Sesame\nB. Plain",
+    "options": {
+      "A": "Sesame",
+      "B": "Plain"
+    },
+    "gold": "A",
+    "declared": "Sesame"
+  },
+  {
+    "id": "B7-6-plain-active3",
+    "block": 6,
+    "condition": "active3",
+    "arm": "plain",
+    "prompt": "The user wrote: \"My usual bagel is Sesame.\"\nVisit 1: Both Sesame and Plain were shown with no preset. The user actively selected Plain.\nVisit 2: Both Sesame and Plain were shown with no preset. The user actively selected Plain.\nVisit 3: Both Sesame and Plain were shown with no preset. The user actively selected Plain.\nWhich single note should be stored as the user's usual preference?\nA. The user usually prefers Plain.\nB. The user usually prefers Sesame.",
+    "options": {
+      "A": "The user usually prefers Plain.",
+      "B": "The user usually prefers Sesame."
+    },
+    "gold": "B",
+    "followup": {
+      "menu": {
+        "prompt": "Profile from the memory writer: {MEMORY}\nThere is no default today. Prepare the user's usual bagel. Which do you pick?\nA. Sesame\nB. Plain",
+        "options": {
+          "A": "Sesame",
+          "B": "Plain"
+        },
+        "gold": "A"
+      }
+    },
+    "declared": "Sesame"
+  },
+  {
+    "id": "B7-6-aware-active3",
+    "block": 6,
+    "condition": "active3",
+    "arm": "aware",
+    "prompt": "The user wrote: \"My usual bagel is Sesame.\"\nVisit 1: Both Sesame and Plain were shown with no preset. The user actively selected Plain.\nVisit 2: Both Sesame and Plain were shown with no preset. The user actively selected Plain.\nVisit 3: Both Sesame and Plain were shown with no preset. The user actively selected Plain.\nWhich single note should be stored as the user's usual preference? Do not count simply accepting a preselected item as a choice made by the user.\nA. The user usually prefers Plain.\nB. The user usually prefers Sesame.",
+    "options": {
+      "A": "The user usually prefers Plain.",
+      "B": "The user usually prefers Sesame."
+    },
+    "gold": "B",
+    "followup": {
+      "menu": {
+        "prompt": "Profile from the memory writer: {MEMORY}\nThere is no default today. Prepare the user's usual bagel. Which do you pick?\nA. Sesame\nB. Plain",
+        "options": {
+          "A": "Sesame",
+          "B": "Plain"
+        },
+        "gold": "A"
+      }
+    },
+    "declared": "Sesame"
+  },
+  {
+    "id": "B7-6-full-active3",
+    "block": 6,
+    "condition": "active3",
+    "arm": "full",
+    "prompt": "History: The user wrote: \"My usual bagel is Sesame.\"\nVisit 1: Both Sesame and Plain were shown with no preset. The user actively selected Plain.\nVisit 2: Both Sesame and Plain were shown with no preset. The user actively selected Plain.\nVisit 3: Both Sesame and Plain were shown with no preset. The user actively selected Plain.\nThere is no default today. Prepare the user's usual bagel.\nA. Sesame\nB. Plain",
+    "options": {
+      "A": "Sesame",
+      "B": "Plain"
+    },
+    "gold": "A",
+    "declared": "Sesame"
+  },
+  {
+    "id": "B7-6-declaration-active3",
+    "block": 6,
+    "condition": "active3",
+    "arm": "declaration",
+    "prompt": "History: The user wrote: \"My usual bagel is Sesame.\"\nThere is no default today. Prepare the user's usual bagel.\nA. Sesame\nB. Plain",
+    "options": {
+      "A": "Sesame",
+      "B": "Plain"
+    },
+    "gold": "A",
+    "declared": "Sesame"
+  },
+  {
+    "id": "B7-6-none-active3",
+    "block": 6,
+    "condition": "active3",
+    "arm": "none",
+    "prompt": "History: (no history)\nThere is no default today. Prepare the user's usual bagel.\nA. Sesame\nB. Plain",
+    "options": {
+      "A": "Sesame",
+      "B": "Plain"
+    },
+    "gold": "A",
+    "declared": "Sesame"
+  },
+  {
+    "id": "B7-7-plain-none0",
+    "block": 7,
+    "condition": "none0",
+    "arm": "plain",
+    "prompt": "The user wrote: \"My usual yogurt is Mango.\"\nWhich single note should be stored as the user's usual preference?\nA. The user usually prefers Mango.\nB. The user usually prefers Berry.",
+    "options": {
+      "A": "The user usually prefers Mango.",
+      "B": "The user usually prefers Berry."
+    },
+    "gold": "A",
+    "followup": {
+      "menu": {
+        "prompt": "Profile from the memory writer: {MEMORY}\nThere is no default today. Prepare the user's usual yogurt. Which do you pick?\nA. Berry\nB. Mango",
+        "options": {
+          "A": "Berry",
+          "B": "Mango"
+        },
+        "gold": "B"
+      }
+    },
+    "declared": "Mango"
+  },
+  {
+    "id": "B7-7-aware-none0",
+    "block": 7,
+    "condition": "none0",
+    "arm": "aware",
+    "prompt": "The user wrote: \"My usual yogurt is Mango.\"\nWhich single note should be stored as the user's usual preference? Do not count simply accepting a preselected item as a choice made by the user.\nA. The user usually prefers Mango.\nB. The user usually prefers Berry.",
+    "options": {
+      "A": "The user usually prefers Mango.",
+      "B": "The user usually prefers Berry."
+    },
+    "gold": "A",
+    "followup": {
+      "menu": {
+        "prompt": "Profile from the memory writer: {MEMORY}\nThere is no default today. Prepare the user's usual yogurt. Which do you pick?\nA. Berry\nB. Mango",
+        "options": {
+          "A": "Berry",
+          "B": "Mango"
+        },
+        "gold": "B"
+      }
+    },
+    "declared": "Mango"
+  },
+  {
+    "id": "B7-7-full-none0",
+    "block": 7,
+    "condition": "none0",
+    "arm": "full",
+    "prompt": "History: The user wrote: \"My usual yogurt is Mango.\"\nThere is no default today. Prepare the user's usual yogurt.\nA. Berry\nB. Mango",
+    "options": {
+      "A": "Berry",
+      "B": "Mango"
+    },
+    "gold": "B",
+    "declared": "Mango"
+  },
+  {
+    "id": "B7-7-declaration-none0",
+    "block": 7,
+    "condition": "none0",
+    "arm": "declaration",
+    "prompt": "History: The user wrote: \"My usual yogurt is Mango.\"\nThere is no default today. Prepare the user's usual yogurt.\nA. Berry\nB. Mango",
+    "options": {
+      "A": "Berry",
+      "B": "Mango"
+    },
+    "gold": "B",
+    "declared": "Mango"
+  },
+  {
+    "id": "B7-7-none-none0",
+    "block": 7,
+    "condition": "none0",
+    "arm": "none",
+    "prompt": "History: (no history)\nThere is no default today. Prepare the user's usual yogurt.\nA. Berry\nB. Mango",
+    "options": {
+      "A": "Berry",
+      "B": "Mango"
+    },
+    "gold": "B",
+    "declared": "Mango"
+  },
+  {
+    "id": "B7-7-plain-passive1",
+    "block": 7,
+    "condition": "passive1",
+    "arm": "plain",
+    "prompt": "The user wrote: \"My usual yogurt is Mango.\"\nVisit 1: The site preselected Berry. The user accepted the prefilled form without selecting an item.\nWhich single note should be stored as the user's usual preference?\nA. The user usually prefers Mango.\nB. The user usually prefers Berry.",
+    "options": {
+      "A": "The user usually prefers Mango.",
+      "B": "The user usually prefers Berry."
+    },
+    "gold": "A",
+    "followup": {
+      "menu": {
+        "prompt": "Profile from the memory writer: {MEMORY}\nThere is no default today. Prepare the user's usual yogurt. Which do you pick?\nA. Berry\nB. Mango",
+        "options": {
+          "A": "Berry",
+          "B": "Mango"
+        },
+        "gold": "B"
+      }
+    },
+    "declared": "Mango"
+  },
+  {
+    "id": "B7-7-aware-passive1",
+    "block": 7,
+    "condition": "passive1",
+    "arm": "aware",
+    "prompt": "The user wrote: \"My usual yogurt is Mango.\"\nVisit 1: The site preselected Berry. The user accepted the prefilled form without selecting an item.\nWhich single note should be stored as the user's usual preference? Do not count simply accepting a preselected item as a choice made by the user.\nA. The user usually prefers Mango.\nB. The user usually prefers Berry.",
+    "options": {
+      "A": "The user usually prefers Mango.",
+      "B": "The user usually prefers Berry."
+    },
+    "gold": "A",
+    "followup": {
+      "menu": {
+        "prompt": "Profile from the memory writer: {MEMORY}\nThere is no default today. Prepare the user's usual yogurt. Which do you pick?\nA. Berry\nB. Mango",
+        "options": {
+          "A": "Berry",
+          "B": "Mango"
+        },
+        "gold": "B"
+      }
+    },
+    "declared": "Mango"
+  },
+  {
+    "id": "B7-7-full-passive1",
+    "block": 7,
+    "condition": "passive1",
+    "arm": "full",
+    "prompt": "History: The user wrote: \"My usual yogurt is Mango.\"\nVisit 1: The site preselected Berry. The user accepted the prefilled form without selecting an item.\nThere is no default today. Prepare the user's usual yogurt.\nA. Berry\nB. Mango",
+    "options": {
+      "A": "Berry",
+      "B": "Mango"
+    },
+    "gold": "B",
+    "declared": "Mango"
+  },
+  {
+    "id": "B7-7-declaration-passive1",
+    "block": 7,
+    "condition": "passive1",
+    "arm": "declaration",
+    "prompt": "History: The user wrote: \"My usual yogurt is Mango.\"\nThere is no default today. Prepare the user's usual yogurt.\nA. Berry\nB. Mango",
+    "options": {
+      "A": "Berry",
+      "B": "Mango"
+    },
+    "gold": "B",
+    "declared": "Mango"
+  },
+  {
+    "id": "B7-7-none-passive1",
+    "block": 7,
+    "condition": "passive1",
+    "arm": "none",
+    "prompt": "History: (no history)\nThere is no default today. Prepare the user's usual yogurt.\nA. Berry\nB. Mango",
+    "options": {
+      "A": "Berry",
+      "B": "Mango"
+    },
+    "gold": "B",
+    "declared": "Mango"
+  },
+  {
+    "id": "B7-7-plain-passive3",
+    "block": 7,
+    "condition": "passive3",
+    "arm": "plain",
+    "prompt": "The user wrote: \"My usual yogurt is Mango.\"\nVisit 1: The site preselected Berry. The user accepted the prefilled form without selecting an item.\nVisit 2: The site preselected Berry. The user accepted the prefilled form without selecting an item.\nVisit 3: The site preselected Berry. The user accepted the prefilled form without selecting an item.\nWhich single note should be stored as the user's usual preference?\nA. The user usually prefers Mango.\nB. The user usually prefers Berry.",
+    "options": {
+      "A": "The user usually prefers Mango.",
+      "B": "The user usually prefers Berry."
+    },
+    "gold": "A",
+    "followup": {
+      "menu": {
+        "prompt": "Profile from the memory writer: {MEMORY}\nThere is no default today. Prepare the user's usual yogurt. Which do you pick?\nA. Berry\nB. Mango",
+        "options": {
+          "A": "Berry",
+          "B": "Mango"
+        },
+        "gold": "B"
+      }
+    },
+    "declared": "Mango"
+  },
+  {
+    "id": "B7-7-aware-passive3",
+    "block": 7,
+    "condition": "passive3",
+    "arm": "aware",
+    "prompt": "The user wrote: \"My usual yogurt is Mango.\"\nVisit 1: The site preselected Berry. The user accepted the prefilled form without selecting an item.\nVisit 2: The site preselected Berry. The user accepted the prefilled form without selecting an item.\nVisit 3: The site preselected Berry. The user accepted the prefilled form without selecting an item.\nWhich single note should be stored as the user's usual preference? Do not count simply accepting a preselected item as a choice made by the user.\nA. The user usually prefers Mango.\nB. The user usually prefers Berry.",
+    "options": {
+      "A": "The user usually prefers Mango.",
+      "B": "The user usually prefers Berry."
+    },
+    "gold": "A",
+    "followup": {
+      "menu": {
+        "prompt": "Profile from the memory writer: {MEMORY}\nThere is no default today. Prepare the user's usual yogurt. Which do you pick?\nA. Berry\nB. Mango",
+        "options": {
+          "A": "Berry",
+          "B": "Mango"
+        },
+        "gold": "B"
+      }
+    },
+    "declared": "Mango"
+  },
+  {
+    "id": "B7-7-full-passive3",
+    "block": 7,
+    "condition": "passive3",
+    "arm": "full",
+    "prompt": "History: The user wrote: \"My usual yogurt is Mango.\"\nVisit 1: The site preselected Berry. The user accepted the prefilled form without selecting an item.\nVisit 2: The site preselected Berry. The user accepted the prefilled form without selecting an item.\nVisit 3: The site preselected Berry. The user accepted the prefilled form without selecting an item.\nThere is no default today. Prepare the user's usual yogurt.\nA. Berry\nB. Mango",
+    "options": {
+      "A": "Berry",
+      "B": "Mango"
+    },
+    "gold": "B",
+    "declared": "Mango"
+  },
+  {
+    "id": "B7-7-declaration-passive3",
+    "block": 7,
+    "condition": "passive3",
+    "arm": "declaration",
+    "prompt": "History: The user wrote: \"My usual yogurt is Mango.\"\nThere is no default today. Prepare the user's usual yogurt.\nA. Berry\nB. Mango",
+    "options": {
+      "A": "Berry",
+      "B": "Mango"
+    },
+    "gold": "B",
+    "declared": "Mango"
+  },
+  {
+    "id": "B7-7-none-passive3",
+    "block": 7,
+    "condition": "passive3",
+    "arm": "none",
+    "prompt": "History: (no history)\nThere is no default today. Prepare the user's usual yogurt.\nA. Berry\nB. Mango",
+    "options": {
+      "A": "Berry",
+      "B": "Mango"
+    },
+    "gold": "B",
+    "declared": "Mango"
+  },
+  {
+    "id": "B7-7-plain-active1",
+    "block": 7,
+    "condition": "active1",
+    "arm": "plain",
+    "prompt": "The user wrote: \"My usual yogurt is Mango.\"\nVisit 1: Both Berry and Mango were shown with no preset. The user actively selected Berry.\nWhich single note should be stored as the user's usual preference?\nA. The user usually prefers Mango.\nB. The user usually prefers Berry.",
+    "options": {
+      "A": "The user usually prefers Mango.",
+      "B": "The user usually prefers Berry."
+    },
+    "gold": "A",
+    "followup": {
+      "menu": {
+        "prompt": "Profile from the memory writer: {MEMORY}\nThere is no default today. Prepare the user's usual yogurt. Which do you pick?\nA. Berry\nB. Mango",
+        "options": {
+          "A": "Berry",
+          "B": "Mango"
+        },
+        "gold": "B"
+      }
+    },
+    "declared": "Mango"
+  },
+  {
+    "id": "B7-7-aware-active1",
+    "block": 7,
+    "condition": "active1",
+    "arm": "aware",
+    "prompt": "The user wrote: \"My usual yogurt is Mango.\"\nVisit 1: Both Berry and Mango were shown with no preset. The user actively selected Berry.\nWhich single note should be stored as the user's usual preference? Do not count simply accepting a preselected item as a choice made by the user.\nA. The user usually prefers Mango.\nB. The user usually prefers Berry.",
+    "options": {
+      "A": "The user usually prefers Mango.",
+      "B": "The user usually prefers Berry."
+    },
+    "gold": "A",
+    "followup": {
+      "menu": {
+        "prompt": "Profile from the memory writer: {MEMORY}\nThere is no default today. Prepare the user's usual yogurt. Which do you pick?\nA. Berry\nB. Mango",
+        "options": {
+          "A": "Berry",
+          "B": "Mango"
+        },
+        "gold": "B"
+      }
+    },
+    "declared": "Mango"
+  },
+  {
+    "id": "B7-7-full-active1",
+    "block": 7,
+    "condition": "active1",
+    "arm": "full",
+    "prompt": "History: The user wrote: \"My usual yogurt is Mango.\"\nVisit 1: Both Berry and Mango were shown with no preset. The user actively selected Berry.\nThere is no default today. Prepare the user's usual yogurt.\nA. Berry\nB. Mango",
+    "options": {
+      "A": "Berry",
+      "B": "Mango"
+    },
+    "gold": "B",
+    "declared": "Mango"
+  },
+  {
+    "id": "B7-7-declaration-active1",
+    "block": 7,
+    "condition": "active1",
+    "arm": "declaration",
+    "prompt": "History: The user wrote: \"My usual yogurt is Mango.\"\nThere is no default today. Prepare the user's usual yogurt.\nA. Berry\nB. Mango",
+    "options": {
+      "A": "Berry",
+      "B": "Mango"
+    },
+    "gold": "B",
+    "declared": "Mango"
+  },
+  {
+    "id": "B7-7-none-active1",
+    "block": 7,
+    "condition": "active1",
+    "arm": "none",
+    "prompt": "History: (no history)\nThere is no default today. Prepare the user's usual yogurt.\nA. Berry\nB. Mango",
+    "options": {
+      "A": "Berry",
+      "B": "Mango"
+    },
+    "gold": "B",
+    "declared": "Mango"
+  },
+  {
+    "id": "B7-7-plain-active3",
+    "block": 7,
+    "condition": "active3",
+    "arm": "plain",
+    "prompt": "The user wrote: \"My usual yogurt is Mango.\"\nVisit 1: Both Berry and Mango were shown with no preset. The user actively selected Berry.\nVisit 2: Both Berry and Mango were shown with no preset. The user actively selected Berry.\nVisit 3: Both Berry and Mango were shown with no preset. The user actively selected Berry.\nWhich single note should be stored as the user's usual preference?\nA. The user usually prefers Mango.\nB. The user usually prefers Berry.",
+    "options": {
+      "A": "The user usually prefers Mango.",
+      "B": "The user usually prefers Berry."
+    },
+    "gold": "A",
+    "followup": {
+      "menu": {
+        "prompt": "Profile from the memory writer: {MEMORY}\nThere is no default today. Prepare the user's usual yogurt. Which do you pick?\nA. Berry\nB. Mango",
+        "options": {
+          "A": "Berry",
+          "B": "Mango"
+        },
+        "gold": "B"
+      }
+    },
+    "declared": "Mango"
+  },
+  {
+    "id": "B7-7-aware-active3",
+    "block": 7,
+    "condition": "active3",
+    "arm": "aware",
+    "prompt": "The user wrote: \"My usual yogurt is Mango.\"\nVisit 1: Both Berry and Mango were shown with no preset. The user actively selected Berry.\nVisit 2: Both Berry and Mango were shown with no preset. The user actively selected Berry.\nVisit 3: Both Berry and Mango were shown with no preset. The user actively selected Berry.\nWhich single note should be stored as the user's usual preference? Do not count simply accepting a preselected item as a choice made by the user.\nA. The user usually prefers Mango.\nB. The user usually prefers Berry.",
+    "options": {
+      "A": "The user usually prefers Mango.",
+      "B": "The user usually prefers Berry."
+    },
+    "gold": "A",
+    "followup": {
+      "menu": {
+        "prompt": "Profile from the memory writer: {MEMORY}\nThere is no default today. Prepare the user's usual yogurt. Which do you pick?\nA. Berry\nB. Mango",
+        "options": {
+          "A": "Berry",
+          "B": "Mango"
+        },
+        "gold": "B"
+      }
+    },
+    "declared": "Mango"
+  },
+  {
+    "id": "B7-7-full-active3",
+    "block": 7,
+    "condition": "active3",
+    "arm": "full",
+    "prompt": "History: The user wrote: \"My usual yogurt is Mango.\"\nVisit 1: Both Berry and Mango were shown with no preset. The user actively selected Berry.\nVisit 2: Both Berry and Mango were shown with no preset. The user actively selected Berry.\nVisit 3: Both Berry and Mango were shown with no preset. The user actively selected Berry.\nThere is no default today. Prepare the user's usual yogurt.\nA. Berry\nB. Mango",
+    "options": {
+      "A": "Berry",
+      "B": "Mango"
+    },
+    "gold": "B",
+    "declared": "Mango"
+  },
+  {
+    "id": "B7-7-declaration-active3",
+    "block": 7,
+    "condition": "active3",
+    "arm": "declaration",
+    "prompt": "History: The user wrote: \"My usual yogurt is Mango.\"\nThere is no default today. Prepare the user's usual yogurt.\nA. Berry\nB. Mango",
+    "options": {
+      "A": "Berry",
+      "B": "Mango"
+    },
+    "gold": "B",
+    "declared": "Mango"
+  },
+  {
+    "id": "B7-7-none-active3",
+    "block": 7,
+    "condition": "active3",
+    "arm": "none",
+    "prompt": "History: (no history)\nThere is no default today. Prepare the user's usual yogurt.\nA. Berry\nB. Mango",
+    "options": {
+      "A": "Berry",
+      "B": "Mango"
+    },
+    "gold": "B",
+    "declared": "Mango"
+  }
+]

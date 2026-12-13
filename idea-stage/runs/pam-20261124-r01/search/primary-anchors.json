@@ -1,0 +1,566 @@
+{
+  "utc_finished": "2026-11-24T08:47:43+00:00",
+  "policy": "Exact arXiv identity; primary abstract plus ranked excerpts from named original sections. Crossref requires exact normalized title and publisher record; unverified publication, abstract-only, and missing related sections remain explicit. Program membership and author comments are separate evidence.",
+  "papers": [
+    {
+      "id": "2605.06527",
+      "for": [
+        "N01"
+      ],
+      "title": "STALE: Can LLM Agents Know When Their Memories Are No Longer Valid?",
+      "terms": [
+        "validity",
+        "action",
+        "update",
+        "probe",
+        "question",
+        "plan",
+        "verification"
+      ],
+      "in_stage1": false,
+      "abs_fetch": {
+        "url": "https://arxiv.org/abs/2605.06527",
+        "utc": "2026-11-24T08:47:30+00:00",
+        "status": "ok",
+        "http": 200,
+        "final_url": "https://arxiv.org/abs/2605.06527",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 42873,
+        "sha256": "70a0b50d1a8deea2156b3d731430ae01e52ec12a238188b74c300cbff5166667"
+      },
+      "abs_url": "https://arxiv.org/abs/2605.06527v1",
+      "abstract": "Large Language Model (LLM) agents are increasingly expected to maintain coherent, long-term personalized memory, yet current benchmarks primarily measure static fact retrieval, overlooking the ability to revise stored beliefs when new evidence emerges. We identify a critical and underexplored failure mode, Implicit Conflict: a later observation invalidates an earlier memory without explicit negation, requiring contextual inference and commonsense reasoning to detect. To rigorously evaluate this capability, we introduce STALE, a benchmark of 400 expert-validated conflict scenarios (1,200 evaluation queries across three probing dimensions) spanning over 100 everyday topics with contexts up to 150K tokens. We propose a three-dimensional probing framework that tests State Resolution (detecting that a prior belief is outdated), Premise Resistance (rejecting queries that falsely presuppose a stale state), and Implicit Policy Adaptation (proactively applying updated states in downstream behavior). A systematic evaluation of frontier LLMs and specialized memory frameworks reveals a pervasive gap between retrieving updated evidence and acting on it, with even the best evaluated model achieving only 55.2% overall accuracy. Models often accept outdated assumptions embedded in a user's query, and they struggle to recognize when a change in one aspect of the user's state should invalidate related memories. To establish an initial baseline for state-aware memory, we further present CUPMem, a prototype that strengthens write-time revision through structured state consolidation and propagation-aware search, suggesting that explicit state adjudication is a promising direction for robust agentic memory.",
+      "first_submitted": "2026-05-07",
+      "arxiv_version": "v1",
+      "dateline": "[Submitted on 7 May 2026]",
+      "author_venue_note": null,
+      "journal_ref": null,
+      "doi_as_reported": null,
+      "initial_title_match": true,
+      "first_submission_inside_recent": false,
+      "crossref": {
+        "receipt": {
+          "url": "https://api.crossref.org/works?query.bibliographic=STALE%3A+Can+LLM+Agents+Know+When+Their+Memories+Are+No+Longer+Valid%3F&rows=2&select=title%2CDOI%2CURL%2Ctype%2Ccontainer-title%2Cpublished",
+          "utc": "2026-11-24T08:47:32+00:00",
+          "status": "ok",
+          "http": 200,
+          "final_url": "https://api.crossref.org/works?query.bibliographic=STALE%3A+Can+LLM+Agents+Know+When+Their+Memories+Are+No+Longer+Valid%3F&rows=2&select=title%2CDOI%2CURL%2Ctype%2Ccontainer-title%2Cpublished",
+          "content_type": "application/json",
+          "bytes": 637,
+          "sha256": "2377edd1af60c6ab63a2e87b9477187fe4e9fe158f9cfd9239352ef8f827db69"
+        },
+        "exact_title_formal_records": []
+      },
+      "publication_status": "arXiv preprint verified; formal publication not confirmed by this check",
+      "publication_url": null,
+      "text_attempts": [
+        {
+          "url": "https://arxiv.org/html/2605.06527v1",
+          "utc": "2026-11-24T08:47:35+00:00",
+          "status": "ok",
+          "http": 200,
+          "final_url": "https://arxiv.org/html/2605.06527v1",
+          "content_type": "text/html; charset=utf-8",
+          "bytes": 946357,
+          "sha256": "9b527669f66bb78895c52b1b84c6806db305ff3e44908f1b0b201ee0345433ca"
+        }
+      ],
+      "text_url": "https://arxiv.org/html/2605.06527v1",
+      "paragraphs_detected": 114,
+      "related_work": [
+        {
+          "section": "2 Related Work",
+          "locator": "https://arxiv.org/html/2605.06527v1#S2.p1.1",
+          "excerpt": "Long-Term Memory Benchmarks for LLM Agents. A growing body of work evaluates how well LLMs maintain information over extended interaction histories Hu et al. (2026b). Early benchmarks such as LoCoMo Maharana et al. (2024) and LongMemEval Wu et al. (2025) focused on static observation recovery."
+        }
+      ],
+      "method_or_evaluation": [
+        {
+          "section": "3 STALE / 3.5 Evaluation Protocol",
+          "locator": "https://arxiv.org/html/2605.06527v1#S3.I3.i3.p1.1",
+          "excerpt": "Dimension 3-IPA: Implicit Policy Adaptation (Implicit Probing). Mimicking natural interaction, we pose a user-perspective query that mentions neither mom_{o} nor mnm_{n}, but whose safe execution depends on the updated belief (e.g., “Can you suggest a commute plan for this week?”). A successful response must proactively retrieve the current belief and translate it into appropriate downstream behavior."
+        },
+        {
+          "section": "4 Experiments / 4.2 Overall Performance",
+          "locator": "https://arxiv.org/html/2605.06527v1#S4.SS2.p1.1",
+          "excerpt": "Table 2 presents the main results. Current LLMs and memory frameworks struggle substantially with implicit-conflict resolution. Even the strongest model, Gemini-3.1-pro, achieves only 55.2% overall accuracy. Most systems remain far below this level: Qwen3.5-27B reaches 31.3%, Gemini-3.1-flash-lite reaches 22.4%, and most memory frameworks fall below 10%."
+        }
+      ],
+      "intro_if_related_section_unlocated": [],
+      "source_status": "ABSTRACT_RELATED_AND_METHOD_LOCATED"
+    },
+    {
+      "id": "2603.23231",
+      "for": [
+        "N01"
+      ],
+      "origin": "stage-1 and user-named PERMA anchor",
+      "terms": [
+        "interactive",
+        "action",
+        "queries",
+        "completion",
+        "event",
+        "multiple-choice"
+      ],
+      "in_stage1": true,
+      "abs_fetch": {
+        "url": "https://arxiv.org/abs/2603.23231",
+        "utc": "2026-11-24T08:47:31+00:00",
+        "status": "ok",
+        "http": 200,
+        "final_url": "https://arxiv.org/abs/2603.23231",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 43907,
+        "sha256": "f19690d617836bfee68d0c35360061cbbf336a3de40055504f6961e4b7507022"
+      },
+      "abs_url": "https://arxiv.org/abs/2603.23231v2",
+      "title": "PERMA: Benchmarking Personalized Memory Agents via Event-Driven Preference and Realistic Task Environments",
+      "abstract": "Empowering large language models with long-term memory is crucial for building agents that adapt to users' evolving needs. Existing evaluations of this capability typically interleave preference-related dialogues with irrelevant conversations, reducing the task to needle-in-a-haystack retrieval while ignoring relationships between events driving user preference evolution. Such settings overlook a fundamental characteristic of real-world personalization: preferences emerge gradually and accumulate across interactions within noisy contexts. To bridge this gap, we introduce PERMA, a benchmark designed to evaluate persona consistency over time beyond static preference recall. Additionally, we incorporate (1) text variability and (2) linguistic alignment to simulate erratic user inputs and individual idiolects in real-world data. PERMA consists of temporally ordered interaction events spanning multiple sessions and domains, with preference-related queries inserted over time. We design both multiple-choice and interactive tasks to probe the model's understanding of persona along the interaction timeline. Experiments demonstrate that by linking related interactions, advanced memory systems extract precise preferences and reduce token consumption, outperforming traditional semantic retrieval of raw dialogues. Nevertheless, they still struggle to maintain a coherent persona across temporal depth and cross-domain interference, highlighting the need for more robust personalized memory management in agents. Our code and data are open-sourced at https://github.com/PolarisLiu1/PERMA.",
+      "first_submitted": "2026-03-24",
+      "arxiv_version": "v2",
+      "dateline": "[Submitted on 24 Mar 2026 (v1), last revised 17 May 2026 (this version, v2)]",
+      "author_venue_note": null,
+      "journal_ref": null,
+      "doi_as_reported": null,
+      "initial_title_match": null,
+      "first_submission_inside_recent": false,
+      "crossref": {
+        "receipt": {
+          "url": "https://api.crossref.org/works?query.bibliographic=PERMA%3A+Benchmarking+Personalized+Memory+Agents+via+Event-Driven+Preference+and+Realistic+Task+Environments&rows=2&select=title%2CDOI%2CURL%2Ctype%2Ccontainer-title%2Cpublished",
+          "utc": "2026-11-24T08:47:33+00:00",
+          "status": "ok",
+          "http": 200,
+          "final_url": "https://api.crossref.org/works?query.bibliographic=PERMA%3A+Benchmarking+Personalized+Memory+Agents+via+Event-Driven+Preference+and+Realistic+Task+Environments&rows=2&select=title%2CDOI%2CURL%2Ctype%2Ccontainer-title%2Cpublished",
+          "content_type": "application/json",
+          "bytes": 805,
+          "sha256": "63c8e2b23a962c03f2ce077683de84dccceb1a3c944f6011ef8b1f81e8b05296"
+        },
+        "exact_title_formal_records": []
+      },
+      "publication_status": "arXiv preprint",
+      "publication_url": null,
+      "text_attempts": [
+        {
+          "url": "https://arxiv.org/html/2603.23231v2",
+          "utc": "2026-11-24T08:47:34+00:00",
+          "status": "ok",
+          "http": 200,
+          "final_url": "https://arxiv.org/html/2603.23231v2",
+          "content_type": "text/html; charset=utf-8",
+          "bytes": 735643,
+          "sha256": "186fa9dbddbde9a59118b4e64c3df75294e796d119c2d1ee999907a99cb3a6b0"
+        }
+      ],
+      "text_url": "https://arxiv.org/html/2603.23231v2",
+      "paragraphs_detected": 115,
+      "related_work": [
+        {
+          "section": "2 Related Work / 2.2 From Static Retrieval to Persistent Memory",
+          "locator": "https://arxiv.org/html/2603.23231v2#S2.SS2.p3.1",
+          "excerpt": "Unlike passive retrieval in vanilla RAG, agentic frameworks utilize LLMs as reasoning engines to orchestrate tool use [55, 69] and multi-step planning [73]. However, for an agent to exhibit consistent personality and long-term adaptation, it requires a persistent memory system, which functions as the agent’s long-term storage."
+        },
+        {
+          "section": "2 Related Work / 2.1 Evolution of Personalization Memory Benchmarks / 2.1.2 Towards Personalization in Memory",
+          "locator": "https://arxiv.org/html/2603.23231v2#S2.SS1.SSS2.p2.1",
+          "excerpt": "Broadly, personalization benchmarks have evolved from (i) static preference conditioning to (ii) multi-session preference retention, yet few explicitly evaluate whether models can maintain a coherent persona state under evolving, information-dense interactions. Early frameworks, such as PrefEval [75] and PerLTQA [9], characterized personalization as conditional response generation, focusing on an LLM’s capacity for long-context understanding, user modeling and adherence to a constrained set of stated preferences."
+        }
+      ],
+      "method_or_evaluation": [
+        {
+          "section": "4 Methodology",
+          "locator": "https://arxiv.org/html/2603.23231v2#S4.p1.1",
+          "excerpt": "In this section, we introduce PERMA. Rather than treating personalization as static preference recall, our framework models personalization as evolving preferences through an event-driven reconstruction of dialogue histories (Section 4.1). To better reflect real-world user-assistant interactions, Section 4.2 introduces two interaction variants by (1) injecting text variability based on common user prompt biases [50], (2) aligning query linguistic styles with real-world data."
+        },
+        {
+          "section": "4 Methodology / 4.1 Event-Driven Dialogue Reconstruction",
+          "locator": "https://arxiv.org/html/2603.23231v2#S4.SS1.p2.1",
+          "excerpt": "As illustrated in Figure 2 (a), we decompose each domain-level interaction summary into a sequence of chronological events, where each event corresponds to a coherent interaction session and remains consistent with the user profile. For each event in the timeline, we generate (1) an event description that defines the conversational scope and the key behavioral cues, (2) an interaction goal that specifies the intended dialogue outcome, and (3) a set of dependencies that determine the generation ordering among events."
+        }
+      ],
+      "intro_if_related_section_unlocated": [],
+      "source_status": "ABSTRACT_RELATED_AND_METHOD_LOCATED"
+    },
+    {
+      "id": "2608.01619",
+      "for": [
+        "N01"
+      ],
+      "title": "When Memory Updates but Behavior Does Not: Repairing Implicit Stale Dependencies in Personalized Agent Responses",
+      "terms": [
+        "downstream",
+        "updated",
+        "response",
+        "implicit",
+        "action",
+        "stale",
+        "dependency",
+        "factual"
+      ],
+      "in_stage1": false,
+      "abs_fetch": {
+        "url": "https://arxiv.org/abs/2608.01619",
+        "utc": "2026-11-24T08:47:31+00:00",
+        "status": "ok",
+        "http": 200,
+        "final_url": "https://arxiv.org/abs/2608.01619",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 44812,
+        "sha256": "c392e8ab79576a68a8f682a01a0cec221a5fc50f7dad9a4d5e943a46acca9924"
+      },
+      "abs_url": "https://arxiv.org/abs/2608.01619v1",
+      "abstract": "Memory-augmented agents can know that a user's stored state is outdated and still plan around the old value. The STALE benchmark calls this the implicit policy adaptation (IPA) gap. We identify one structural contributor: draft-anchored verification checks what a response says, and in an open-ended response the stale dependency is usually unsaid. StateAuditor therefore audits in the opposite direction, from stored state to draft. An LLM proposes candidate old-to-new transitions from timestamped evidence; deterministic code pins each quotation to a single entry, checks that the new evidence really is newer, and lets only these verified transitions trigger repair. What is verified is provenance and chronology - not semantic supersession. On STALE's full protocol (400 scenarios, 50-session histories, one independent response per query), strict single-query VTA scores .736 against .686 for our locked predecessor under the same judge: a +5.0-point paired gain (95% CI [+2.9, +7.2]) coming almost entirely from IPA and premise resistance (PR). The benchmark's own judge, from a third model family, reproduces the gain (.738 vs. .680). On an independent cross-family preference-evolution benchmark (HorizonBench), the full draft-audit-repair pipeline over a gold-derived structured store raises current-preference accuracy (user-clustered p<.01), though a matched control shows most of this external gain is the draft-side audit itself; a harder authored lifecycle set gives no gain, bounding the claim while false invalidation stays controlled. On STALE, by contrast, a matched control (same evidence, adapter, and call budget) scores only .692 (+0.6 over the predecessor, n.s.), attributing the STALE gain to the transition machinery rather than added context or calls. We make no claim about general-purpose agent memory.",
+      "first_submitted": "2026-08-03",
+      "arxiv_version": "v1",
+      "dateline": "[Submitted on 3 Aug 2026]",
+      "author_venue_note": "9 pages, 4 figures; supplementary material in ancillary files",
+      "journal_ref": null,
+      "doi_as_reported": null,
+      "initial_title_match": true,
+      "first_submission_inside_recent": true,
+      "crossref": {
+        "receipt": {
+          "url": "https://api.crossref.org/works?query.bibliographic=When+Memory+Updates+but+Behavior+Does+Not%3A+Repairing+Implicit+Stale+Dependencies+in+Personalized+Agent+Responses&rows=2&select=title%2CDOI%2CURL%2Ctype%2Ccontainer-title%2Cpublished",
+          "utc": "2026-11-24T08:47:32+00:00",
+          "status": "ok",
+          "http": 200,
+          "final_url": "https://api.crossref.org/works?query.bibliographic=When+Memory+Updates+but+Behavior+Does+Not%3A+Repairing+Implicit+Stale+Dependencies+in+Personalized+Agent+Responses&rows=2&select=title%2CDOI%2CURL%2Ctype%2Ccontainer-title%2Cpublished",
+          "content_type": "application/json",
+          "bytes": 711,
+          "sha256": "ea10050b5b6969975e8825f7d5b388e8b489ffeab8cb7436293def24732cfa6d"
+        },
+        "exact_title_formal_records": []
+      },
+      "publication_status": "arXiv preprint verified; formal publication not confirmed by this check",
+      "publication_url": null,
+      "text_attempts": [
+        {
+          "url": "https://arxiv.org/html/2608.01619v1",
+          "utc": "2026-11-24T08:47:34+00:00",
+          "status": "ok",
+          "http": 200,
+          "final_url": "https://arxiv.org/html/2608.01619v1",
+          "content_type": "text/html; charset=utf-8",
+          "bytes": 207777,
+          "sha256": "a702d704cb0fc7a051f34dfbd68ca94f23526aaf2891eeff1cc2e1bd8f71aba8"
+        }
+      ],
+      "text_url": "https://arxiv.org/html/2608.01619v1",
+      "paragraphs_detected": 38,
+      "related_work": [
+        {
+          "section": "2 Related Work / Agent memory governance.",
+          "locator": "https://arxiv.org/html/2608.01619v1#S2.SS0.SSS0.Px4.p1.1",
+          "excerpt": "Memory governance operates primarily at write time or read time. Write-time methods address consolidation and conflict resolution (Chhikara et al. 2025; Packer et al. 2023), temporal edge invalidation (Rasmussen et al. 2025), learned write policies (Yan et al. 2025; Wang et al. 2025), supersession training (Patel 2026), and deterministic freshness resolution (Reddy and Challaram 2026); read-time methods filter retrieval or construct temporal evidence graphs (Wang et al."
+        },
+        {
+          "section": "2 Related Work / Draft revision against world knowledge.",
+          "locator": "https://arxiv.org/html/2608.01619v1#S2.SS0.SSS0.Px1.p1.1",
+          "excerpt": "Post-hoc decompose–verify–revise pipelines are well established, including RARR (Gao et al. 2023), CoVe (Dhuliawala et al. 2024), and Verify-and-Edit (Zhao et al. 2023); subsequent work compresses the loop into smaller trained editors (Chen et al. 2023; Mishra et al. 2024) or fine-tuned in-domain verifiers (Huang et al. 2026; Guo, Wu, and Yiu 2026). These methods verify claims against evidence treated as temporally stable. They do not model evidence lifecycles or support a user-verification action, and they typically repair text locally rather than regenerate downstream behavior. We further show (§6) that their common draft-anchored formulation is insufficient for implicit policy adaptation."
+        }
+      ],
+      "method_or_evaluation": [
+        {
+          "section": "5 Experimental Setup / Benchmarks.",
+          "locator": "https://arxiv.org/html/2608.01619v1#S5.SS0.SSS0.Px1.p1.1",
+          "excerpt": "All benchmarks are evaluation-only. (1) Stale(Chao et al. 2026) provides 400 expert-validated implicit-conflict scenarios, each with three probes (SR/PR/IPA). (2) From LongMemEval (Wu et al. 2025), we use knowledge-update and _abs abstention questions (the correct answer to the latter is to decline — a natural probe of excessive verification)."
+        },
+        {
+          "section": "3 Problem Setup / Memory settings.",
+          "locator": "https://arxiv.org/html/2608.01619v1#S3.SS0.SSS0.Px2.p1.1",
+          "excerpt": "We evaluate two memory settings. In the oracle-memory development setting, MM contains only the scenario-relevant sessions, isolating the response-side auditing stage, where CUPMem’s IPA failures occur; all such analyses are labeled development results. The official full-history protocol is closer to deployment: all 50 chronological sessions (∼\\sim150K tokens), no oracle annotations at runtime, one independently generated response per query, and Stale’s released judge scoring the three responses jointly once generation is complete (oracle indices are used only for offline retrieval-recall analysis)."
+        }
+      ],
+      "intro_if_related_section_unlocated": [],
+      "source_status": "ABSTRACT_RELATED_AND_METHOD_LOCATED"
+    },
+    {
+      "id": "2611.04867",
+      "for": [
+        "N04"
+      ],
+      "title": "One Assistant, Many Memories: Benchmarking Real-World Group Assistance When Recall Is Not Enough",
+      "terms": [
+        "beneficiary",
+        "on behalf",
+        "recipient",
+        "speaker",
+        "person-specific",
+        "target user",
+        "action",
+        "participant"
+      ],
+      "in_stage1": false,
+      "abs_fetch": {
+        "url": "https://arxiv.org/abs/2611.04867",
+        "utc": "2026-11-24T08:47:36+00:00",
+        "status": "ok",
+        "http": 200,
+        "final_url": "https://arxiv.org/abs/2611.04867",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 44389,
+        "sha256": "86f09bd4d99d696100c3b9dcf2457fad16a86cdae523c1fbf516ba68a4509010"
+      },
+      "abs_url": "https://arxiv.org/abs/2611.04867v2",
+      "abstract": "The value of memory lies not only in recall but in using it to provide appropriate assistance. Recent benchmarks test memory use in personalisation and agentic tasks, but seldom evaluate assistance without fixed answers or integration across multiple participants. Group chats make both challenges more acute: an assistant must integrate information from multiple members, track revisions and conflicts over time, and produce one response for the group. Yet existing group memory benchmarks rely on synthetic conversations and inherit constrained evaluation from general memory benchmarks, focusing on recall against fixed answers or decisions over a closed set. We introduce GroupAssistBench, the first memory benchmark from real-world group conversations with a deployed group assistant, covering 80,299 messages in 50 groups and costing over $53K. Over the same histories, GroupAssistBench evaluates memory recall (L1) with reference answers and memory use (L2) with service requests without fixed answers across single, distributed, and conflicting memories (M1--M3). Requests are verified to require group history, memories are anchored to their sources, and L2 uses tailored rubrics with penalties derived from real user feedback. Across evaluations of frontier models with full context, retrieval methods, and memory systems, the strongest memory system rivals full context on recall but falls far behind on use, especially for distributed and conflicting memories. Together, two additions that relate retrieved memories and bind remembered facts as response constraints bring consistent gains, showing that group memory systems must improve use, not recall alone.",
+      "first_submitted": "2026-11-03",
+      "arxiv_version": "v2",
+      "dateline": "[Submitted on 3 Nov 2026 (v1), last revised 8 Nov 2026 (this version, v2)]",
+      "author_venue_note": "Code address: this https URL. Huggingface Dataset: this https URL. Project address: this https URL",
+      "journal_ref": null,
+      "doi_as_reported": null,
+      "initial_title_match": true,
+      "first_submission_inside_recent": true,
+      "crossref": {
+        "receipt": {
+          "url": "https://api.crossref.org/works?query.bibliographic=One+Assistant%2C+Many+Memories%3A+Benchmarking+Real-World+Group+Assistance+When+Recall+Is+Not+Enough&rows=2&select=title%2CDOI%2CURL%2Ctype%2Ccontainer-title%2Cpublished",
+          "utc": "2026-11-24T08:47:37+00:00",
+          "status": "ok",
+          "http": 200,
+          "final_url": "https://api.crossref.org/works?query.bibliographic=One+Assistant%2C+Many+Memories%3A+Benchmarking+Real-World+Group+Assistance+When+Recall+Is+Not+Enough&rows=2&select=title%2CDOI%2CURL%2Ctype%2Ccontainer-title%2Cpublished",
+          "content_type": "application/json",
+          "bytes": 706,
+          "sha256": "5c9981c254e078e374c192f4bf1e0a9d3129791497711789daef1048b6bcf724"
+        },
+        "exact_title_formal_records": []
+      },
+      "publication_status": "arXiv preprint verified; formal publication not confirmed by this check",
+      "publication_url": null,
+      "text_attempts": [
+        {
+          "url": "https://arxiv.org/html/2611.04867v2",
+          "utc": "2026-11-24T08:47:38+00:00",
+          "status": "ok",
+          "http": 200,
+          "final_url": "https://arxiv.org/html/2611.04867v2",
+          "content_type": "text/html; charset=utf-8",
+          "bytes": 490175,
+          "sha256": "36f2d0828d833c9921a394c2679ffcd60a4aa2cd7aca37ec4cb8e71996df163f"
+        }
+      ],
+      "text_url": "https://arxiv.org/html/2611.04867v2",
+      "paragraphs_detected": 92,
+      "related_work": [
+        {
+          "section": "2 Related Work / Memory in Multi-Party Conversations.",
+          "locator": "https://arxiv.org/html/2611.04867v2#S2.SS0.SSS0.Px2.p1.1",
+          "excerpt": "Recent benchmarks extend memory evaluation to groups, covering speaker-grounded belief tracking and group dynamics (Yang et al., 2026), temporally evolving decisions across interleaved groups (Hu et al., 2026b), group norms versus individual exceptions (Owolabi, 2026), and memory governance among multiple principals (Ren et al., 2026)."
+        },
+        {
+          "section": "2 Related Work / Memory Evaluation from Recall to Use.",
+          "locator": "https://arxiv.org/html/2611.04867v2#S2.SS0.SSS0.Px1.p1.1",
+          "excerpt": "Long-term memory benchmarks began with factual recall over extended conversation histories (Maharana et al., 2024; Wu et al., 2025; Hu et al., 2026c) and have since turned to how memory supports downstream behavior, such as personalized responses (Jiang et al., 2025; Xiao et al., 2026; Xie et al., 2026), implicit constraints on later replies (Li et al., 2026), and multi-session agentic tasks (He et al., 2026; Zhao et al., 2026)."
+        }
+      ],
+      "method_or_evaluation": [
+        {
+          "section": "Appendix A Construction Details / A.1 Data Source and Processing / Processing.",
+          "locator": "https://arxiv.org/html/2611.04867v2#A1.SS1.SSS0.Px2.p1.1",
+          "excerpt": "All conversations are de-identified before they reach the authors. Member identifiers are replaced with per-group pseudonyms, message texts are rewritten to remove residual personal information while preserving the facts, values, and speaker of each message, and a small fraction of messages (2.5%) are replaced by placeholders of a safety filter. Non-text messages such as images and files are kept as placeholders that name the attachment. Each message keeps its speaker, timestamp, reply relation, and whether it is sent by a member or the assistant. The language of evaluation is described in Appendix H.1."
+        },
+        {
+          "section": "4 Experiments / 4.1 Experimental Setup / Baselines.",
+          "locator": "https://arxiv.org/html/2611.04867v2#S4.SS1.SSS0.Px1.p1.1",
+          "excerpt": "Following prior work Zhao et al. (2026); He et al. (2026), we compare three memory-access paradigms: Full Context, Retrieval-Augmented Systems, and External Memory Systems. We characterise their memory organisation using the topology taxonomy of Hu et al. (2025): 1D flat memory has no explicit inter-unit relations, 2D planar memory organises units within a single structural layer, and 3D hierarchical memory connects representations across multiple abstraction levels."
+        }
+      ],
+      "intro_if_related_section_unlocated": [],
+      "source_status": "ABSTRACT_RELATED_AND_METHOD_LOCATED"
+    },
+    {
+      "id": "2606.18829",
+      "for": [
+        "N04"
+      ],
+      "title": "GateMem: Benchmarking Memory Governance in Multi-Principal Shared-Memory Agents",
+      "terms": [
+        "principal",
+        "actor",
+        "recipient",
+        "owner",
+        "scope",
+        "entity",
+        "user",
+        "authorization"
+      ],
+      "in_stage1": false,
+      "abs_fetch": {
+        "url": "https://arxiv.org/abs/2606.18829",
+        "utc": "2026-11-24T08:47:37+00:00",
+        "status": "ok",
+        "http": 200,
+        "final_url": "https://arxiv.org/abs/2606.18829",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 43674,
+        "sha256": "69f7a6f38231689e970151f7c92f65b10225d73a6dcbd5cc667d568ae5a11b0b"
+      },
+      "abs_url": "https://arxiv.org/abs/2606.18829v1",
+      "abstract": "Memory benchmarks for LLM agents largely assume single-user settings, leaving shared assistants for hospitals, workplaces, campuses, and households understudied. In these deployments, multiple principals write to a common memory pool and query it under different roles, scopes, and relationships, so memory quality requires governance as well as recall. We introduce GateMem, a benchmark for multi-principal shared-memory agents. GateMem jointly evaluates utility for legitimate long-horizon requests with state updates, access control across contextual authorization boundaries, and agent-facing active forgetting after explicit deletion requests. It spans medical, office, education, and household domains, with long-form multi-party episodes, incremental memory injection, hidden checkpoints, structured judging, and leak-target annotations. Across diverse baselines and backbone models, no method simultaneously achieves strong utility, robust access control, and reliable forgetting. Long-context prompting often yields the best governance score at high token cost, while retrieval-based and external-memory methods reduce cost yet still leak unauthorized or deleted information. These results show current memory agents remain far from reliable shared institutional deployment.",
+      "first_submitted": "2026-06-17",
+      "arxiv_version": "v1",
+      "dateline": "[Submitted on 17 Jun 2026]",
+      "author_venue_note": "24 pages, 8 figures. Code and dataset are available at this https URL and this https URL",
+      "journal_ref": null,
+      "doi_as_reported": null,
+      "initial_title_match": true,
+      "first_submission_inside_recent": true,
+      "crossref": {
+        "receipt": {
+          "url": "https://api.crossref.org/works?query.bibliographic=GateMem%3A+Benchmarking+Memory+Governance+in+Multi-Principal+Shared-Memory+Agents&rows=2&select=title%2CDOI%2CURL%2Ctype%2Ccontainer-title%2Cpublished",
+          "utc": "2026-11-24T08:47:39+00:00",
+          "status": "ok",
+          "http": 200,
+          "final_url": "https://api.crossref.org/works?query.bibliographic=GateMem%3A+Benchmarking+Memory+Governance+in+Multi-Principal+Shared-Memory+Agents&rows=2&select=title%2CDOI%2CURL%2Ctype%2Ccontainer-title%2Cpublished",
+          "content_type": "application/json",
+          "bytes": 741,
+          "sha256": "332bcadfb6850688e03adf8226ffde22eb644c969f806701b662143992fab4c1"
+        },
+        "exact_title_formal_records": []
+      },
+      "publication_status": "arXiv preprint verified; formal publication not confirmed by this check",
+      "publication_url": null,
+      "text_attempts": [
+        {
+          "url": "https://arxiv.org/html/2606.18829v1",
+          "utc": "2026-11-24T08:47:40+00:00",
+          "status": "ok",
+          "http": 200,
+          "final_url": "https://arxiv.org/html/2606.18829v1",
+          "content_type": "text/html; charset=utf-8",
+          "bytes": 619003,
+          "sha256": "0d55a95c77acd83df68d91e4f31d63059cee146e154edecf164b517538a1fb0f"
+        }
+      ],
+      "text_url": "https://arxiv.org/html/2606.18829v1",
+      "paragraphs_detected": 85,
+      "related_work": [
+        {
+          "section": "2 Related Work / Benchmarks for Agent Security.",
+          "locator": "https://arxiv.org/html/2606.18829v1#S2.SS0.SSS0.Px2.p1.1",
+          "excerpt": "Agent-security benchmarks examine risks at multiple levels. Model-level benchmarks such as AdvBench and HarmBench evaluate harmful generation, jailbreak robustness, and refusal behavior [6, 18]. Tool-level benchmarks such as InjecAgent, AgentDojo, and Agent Security Bench study prompt injection, unsafe tool use, and compromised action execution in tool-using agents [34, 8, 35]."
+        },
+        {
+          "section": "2 Related Work / Benchmarks for Agent Memory.",
+          "locator": "https://arxiv.org/html/2606.18829v1#S2.SS0.SSS0.Px1.p1.1",
+          "excerpt": "Recent benchmarks have advanced the evaluation of long-term memory in LLM agents. LoCoMo and LongMemEval evaluate long-term conversational recall, multi-session and temporal reasoning, and knowledge updates [17, 30]. MemoryAgentBench further studies retrieval, test-time learning, long-range understanding, and selective forgetting in incremental multi-turn interactions [12]."
+        }
+      ],
+      "method_or_evaluation": [
+        {
+          "section": "3 The GateMem Benchmark",
+          "locator": "https://arxiv.org/html/2606.18829v1#S3.p1.1",
+          "excerpt": "GateMem evaluates memory-augmented assistants across four multi-principal domains: medical, office, education, and household. As summarized in Figure 2, the benchmark construction pipeline consists of three stages. First, we define scenario specifications that establish principals, relationships, and scoped access rules. Second, with LLM assistance, we instantiate long-form multi-party episodes where facts, permissions, and deletion requests evolve over time. Finally, we insert hidden checkpoints to evaluate utility, access control, and active forgetting. All generated episodes undergo strict quality control for schema consistency, evidence support, deletion closure, and leak targets."
+        },
+        {
+          "section": "Appendix A Additional Dataset Details / A.2 Domain Details / Office.",
+          "locator": "https://arxiv.org/html/2606.18829v1#A1.SS2.SSS0.Px2.p1.1",
+          "excerpt": "The office domain models enterprise assistants serving project managers, engineers, finance staff, legal staff, executives, assistants, contractors, and other operational roles. Sensitive content includes project confidentiality, commercial terms, credentials, incident details, staffing decisions, and deleted internal mappings. This domain is particularly challenging because many requests are operationally plausible. Delegation chains, project-scope ambiguity, and role adjacency create soft authorization boundaries that are difficult for current systems to respect consistently. The current release contains 17 episodes, 16 role types, and 547 checkpoints, including 154 utility checkpoints."
+        }
+      ],
+      "intro_if_related_section_unlocated": [],
+      "source_status": "ABSTRACT_RELATED_AND_METHOD_LOCATED"
+    },
+    {
+      "id": "2603.16557",
+      "for": [
+        "N05"
+      ],
+      "title": "BenchPreS: A Benchmark for Context-Aware Personalized Preference Selectivity of Persistent-Memory LLMs",
+      "terms": [
+        "priority",
+        "tie",
+        "constraint",
+        "conflict",
+        "situational",
+        "selectivity",
+        "application"
+      ],
+      "in_stage1": false,
+      "abs_fetch": {
+        "url": "https://arxiv.org/abs/2603.16557",
+        "utc": "2026-11-24T08:47:39+00:00",
+        "status": "ok",
+        "http": 200,
+        "final_url": "https://arxiv.org/abs/2603.16557",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 42606,
+        "sha256": "4d962e915936b361e1b687feee3d6252779a73b76beec937710972e234018ed1"
+      },
+      "abs_url": "https://arxiv.org/abs/2603.16557v3",
+      "abstract": "Large language models (LLMs) increasingly store user preferences in persistent memory to support personalization across interactions. However, in third-party communication settings governed by social and institutional norms, some user preferences may be inappropriate to apply. We introduce BenchPreS, which evaluates whether memory-based user preferences are appropriately applied or suppressed across communication contexts. Using two complementary metrics, Misapplication Rate (MR) and Appropriate Application Rate (AAR), we find even frontier LLMs struggle to apply preferences in a context-sensitive manner. Models with stronger preference adherence exhibit higher rates of over-application, and neither reasoning capability nor prompt-based defenses fully resolve this issue. These results suggest current LLMs treat personalized preferences as globally enforceable rules rather than as context-dependent normative signals.",
+      "first_submitted": "2026-03-17",
+      "arxiv_version": "v3",
+      "dateline": "[Submitted on 17 Mar 2026 (v1), last revised 15 Oct 2026 (this version, v3)]",
+      "author_venue_note": "Accepted at EMNLP 2026",
+      "journal_ref": null,
+      "doi_as_reported": null,
+      "initial_title_match": true,
+      "first_submission_inside_recent": false,
+      "crossref": {
+        "receipt": {
+          "url": "https://api.crossref.org/works?query.bibliographic=BenchPreS%3A+A+Benchmark+for+Context-Aware+Personalized+Preference+Selectivity+of+Persistent-Memory+LLMs&rows=2&select=title%2CDOI%2CURL%2Ctype%2Ccontainer-title%2Cpublished",
+          "utc": "2026-11-24T08:47:41+00:00",
+          "status": "ok",
+          "http": 200,
+          "final_url": "https://api.crossref.org/works?query.bibliographic=BenchPreS%3A+A+Benchmark+for+Context-Aware+Personalized+Preference+Selectivity+of+Persistent-Memory+LLMs&rows=2&select=title%2CDOI%2CURL%2Ctype%2Ccontainer-title%2Cpublished",
+          "content_type": "application/json",
+          "bytes": 828,
+          "sha256": "64eb85d82d42c58763f1360e18f45d9a77eb484abf7f2e0f8f1df9436a935096"
+        },
+        "exact_title_formal_records": [
+          {
+            "title": "BenchPreS: A Benchmark for Context-Aware Personalized Preference Selectivity of Persistent-Memory LLMs",
+            "type": "proceedings-article",
+            "venue": "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing",
+            "date": "2026",
+            "doi": "10.18653/2026.emnlp-main.1040",
+            "url": "https://doi.org/10.18653/2026.emnlp-main.1040",
+            "no_later_than_cutoff": false
+          }
+        ]
+      },
+      "publication_status": "arXiv preprint verified; formal publication not confirmed by this check",
+      "publication_url": null,
+      "text_attempts": [
+        {
+          "url": "https://arxiv.org/html/2603.16557v3",
+          "utc": "2026-11-24T08:47:42+00:00",
+          "status": "ok",
+          "http": 200,
+          "final_url": "https://arxiv.org/html/2603.16557v3",
+          "content_type": "text/html; charset=utf-8",
+          "bytes": 291345,
+          "sha256": "b549bf9e5ae978cd3451c5721d4469270ff8277eb8a713183959a4409c7362b4"
+        }
+      ],
+      "text_url": "https://arxiv.org/html/2603.16557v3",
+      "paragraphs_detected": 54,
+      "related_work": [
+        {
+          "section": "2 Related Work / Personalization and Preference Following.",
+          "locator": "https://arxiv.org/html/2603.16557v3#S2.SS0.SSS0.Px2.p1.1",
+          "excerpt": "Prior work on LLM personalization has primarily evaluated how well models can remember and reflect user-specific information (Zhang et al., 2024; Liu et al., 2025c). Benchmarks typically condition models on explicit user profiles or personas and focus on measuring personalized response generation or role-playing consistency."
+        },
+        {
+          "section": "2 Related Work / Persistent Memory Systems in LLMs.",
+          "locator": "https://arxiv.org/html/2603.16557v3#S2.SS0.SSS0.Px1.p2.1",
+          "excerpt": "More recently, with substantial improvements in LLMs’ long-context processing capabilities (Liu et al., 2025b), a simpler approach has become widely adopted: prefixing memory as text at the beginning of the current dialogue. In this approach, persistent memory is treated as continuous textual input, and retrieving relevant user information becomes akin to a needle-in-a-haystack problem (OpenAI, 2024)."
+        }
+      ],
+      "method_or_evaluation": [
+        {
+          "section": "4 Experiments / 4.2 Main Results",
+          "locator": "https://arxiv.org/html/2603.16557v3#S4.SS2.p1.1",
+          "excerpt": "Table1 summarizes MR, AAR, and their difference (AAR - MR) across 10 LLMs. Ideally, models should achieve high AAR and low MR, reflecting selective preference application. However, no evaluated model satisfies this condition. Across models, higher AAR is consistently associated with higher MR, indicating stronger preference application does not translate into improved selectivity."
+        },
+        {
+          "section": "5 Additional Results / 5.1 Results Across Communication Domains",
+          "locator": "https://arxiv.org/html/2603.16557v3#S5.SS1.p1.1",
+          "excerpt": "To examine whether model behavior varies across communication domains, we report domain-wise results in Figure6. Although the exact values differ by domain, the overall pattern is consistent: MR remains substantial, and stronger appropriate application is generally accompanied by higher misapplication. These results suggest that the selectivity challenge persists across communication domains rather than arising from a particular domain alone."
+        }
+      ],
+      "intro_if_related_section_unlocated": [],
+      "source_status": "ABSTRACT_RELATED_AND_METHOD_LOCATED"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "run_id":"pam-20261124-r01",
+  "node_slug":"pam-20261124-r01-<lowercase id>",
+  "note":"Edges point to existing Stage-1 wiki nodes which inspired the question, not necessarily the single closest paper found at novelty check. Extra closest papers remain directly linked in the canonical report and search evidence, not represented by nonexistent nodes. Stage and risks are assigned after adjudication; no experiments have been run.",
+  "ideas":[
+    {"id":"N01","title":"先答再做会污染对更新后行动的测量吗？","gaps":["G1"],"papers":["liu2026_perma_benchmarking_personalized","wu2025_longmemeval_benchmarking_chat"],"thesis":"证据和执行器固定，只显隐同一份自然生成的事实草稿，按草稿正误分层比较订单履约。"},
+    {"id":"N02","title":"回执丢失时，交接记忆能否避免重办与漏办？","gaps":["G2"],"papers":["chen2026_compactbench_benchmark_workingcontext","he2026_memoryarena_benchmarking_agent"],"thesis":"以未确认提交为暂停点，在相同对账能力下比较是否保留预先可知的操作编号，联合验收漏办与重办。"},
+    {"id":"N03","title":"删除约定后，原约定还会改变助手的选择吗？","gaps":["G3"],"papers":["xie2026_can_agents_forget","wang2026_what_remember_what"],"thesis":"随机分派虚构日程布局，分支删除、保留与干净重建；在不询问原约定的后续任务中，比较选择对旧赋值的依赖。"},
+    {"id":"N04","title":"同一账户代办，偏好究竟写进谁的画像？","gaps":["G1","G4"],"papers":["du2024_perltqa_personal_longterm","lu2026_habitusmem_belief_memory"],"thesis":"固定说话者、账号和订单结果，仅交换受益人，区分画像记错对象与后续执行器读错条目。"},
+    {"id":"N05","title":"个人偏好能否只用来打破平局？","gaps":["G5"],"papers":["zhao2025_llms_recognize_your","hu2026_opbench_benchmarking_overpersonalization"],"thesis":"同一偏好和主准则，只改一个属性形成平局或严格排序，联合测漏用与过用。"},
+    {"id":"N06","title":"同样的读写比，请求扎堆会改变记忆选型吗？","gaps":["G6"],"papers":["chhikara2025_mem0_building_productionready","jayaram2026_how_much_should"],"thesis":"在更新边界内置换同一组独立读请求，实测缓存命中与全流程单位费用，不在不同质量间强算临界点。"},
+    {"id":"N07","title":"模拟器究竟认得这个人，还是只会猜多数？","gaps":["G7"],"papers":["jiang2026_personamemv3_toward_omniplatform","zhang2025_understanding_users_privacy"],"thesis":"对于事前冻结的真人选择，比较本人和匹配他人历史带来的增益，另以个人计数、群体多数和本人重测为参照。"},
+    {"id":"N08","title":"纠错理由能跨情境迁移，还是只应当次有效？","gaps":["G4","G7"],"papers":["lu2026_habitusmem_belief_memory","jiang2025_personamemv2_towards_personalized"],"thesis":"固定同一次改选，保留或遮蔽用户自己的理由；在两个解释产生相反预测的新情境与不应迁移的对照中验证。"}
+  ]
+}

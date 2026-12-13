@@ -1,0 +1,11 @@
+{
+  "reason":"Last bounded pass: two explicitly named anchors, plus close candidates surfaced from a title-constrained STALE lookup and its related keyword search. Selection is by identity and neighboring method, not extra idea generation.",
+  "papers":[
+    {"id":"2605.06527","for":["N01"],"title":"STALE: Can LLM Agents Know When Their Memories Are No Longer Valid?","terms":["validity","action","update","probe","question","plan","verification"]},
+    {"id":"2603.23231","for":["N01"],"origin":"stage-1 and user-named PERMA anchor","terms":["interactive","action","queries","completion","event","multiple-choice"]},
+    {"id":"2608.01619","for":["N01"],"title":"When Memory Updates but Behavior Does Not: Repairing Implicit Stale Dependencies in Personalized Agent Responses","terms":["downstream","updated","response","implicit","action","stale","dependency","factual"]},
+    {"id":"2611.04867","for":["N04"],"title":"One Assistant, Many Memories: Benchmarking Real-World Group Assistance When Recall Is Not Enough","terms":["beneficiary","on behalf","recipient","speaker","person-specific","target user","action","participant"]},
+    {"id":"2606.18829","for":["N04"],"title":"GateMem: Benchmarking Memory Governance in Multi-Principal Shared-Memory Agents","terms":["principal","actor","recipient","owner","scope","entity","user","authorization"]},
+    {"id":"2603.16557","for":["N05"],"title":"BenchPreS: A Benchmark for Context-Aware Personalized Preference Selectivity of Persistent-Memory LLMs","terms":["priority","tie","constraint","conflict","situational","selectivity","application"]}
+  ]
+}

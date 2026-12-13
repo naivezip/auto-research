@@ -1,0 +1,26 @@
+{
+  "selection_rule": "Title/abstract/topic screen, finite shortlist of strongest direct and informative orthogonal comparators, not a systematic census. Seed-stage anchors are explicitly marked by primary records. Current index discovery is distinguished from parent-suggested seed papers and deliberate adjacent-domain lookups.",
+  "papers": [
+    {"id":"2610.30573","for":["N01"],"title":"Diagnosing Personalization Failures in Mobile GUI Agents","terms":["goal","execute","preference","decision","success","oracle"]},
+    {"id":"2601.19935","for":["N01"],"title":"Mem2ActBench: A Benchmark for Evaluating Long-Term Memory Utilization in Task-Oriented Autonomous Agents","terms":["tool call","memory","action","success","oracle","execution"]},
+    {"id":"2611.23353","for":["N02"],"title":"Idempotency Is Not Recovery: A Fault-Injection Study of Language-Model Agent Tool Actions","terms":["ambiguous","status","acknowledg","recovery","idempotency","duplicate","operation"]},
+    {"id":"2609.29095","for":["N02"],"title":"Where Does Exactly-Once Live? Model, Harness, and Tool-Contract Effects on Duplicate Side Effects in LLM Agents","terms":["exactly-once","ambiguous","receipt","reconcil","retry","duplicate","status"]},
+    {"id":"2610.41453","for":["N02"],"title":"Evidence-Guided Recovery for AI Agents with Ambiguous Tool Outcomes and Partial Execution","terms":["timeout","reconcil","receipt","operation","status","side effect","lookup"]},
+    {"id":"2610.18052","for":["N03"],"origin":"stage-1/user-named anchor","terms":["canary","indirect","counterfactual","retention","test","probe","forget"]},
+    {"id":"2604.20006","for":["N03"],"title":"From Recall to Forgetting: Benchmarking Long-Term Memory for Personalized Agents","terms":["indirect","forgetting","behavior","question","update","probe"]},
+    {"id":"2506.14003","for":["N03"],"title":"Unlearning Isn't Invisible: Detecting Unlearning Traces in LLMs from Model Outputs","terms":["distinguish","choices","forgotten","output","trace","black-box"]},
+    {"id":"2605.14498","for":["N04"],"title":"GroupMemBench: Benchmarking LLM Agent Memory in Multi-Party Conversations","terms":["speaker","attribution","preference","entity","participant","action"]},
+    {"id":"2602.01313","for":["N04"],"title":"Evaluating Long-Horizon Memory for Multi-Party Collaborative Dialogues","terms":["speaker","attribution","reference","role","participant","attributed"]},
+    {"id":"2601.16621","for":["N04","N05"],"title":"How Does Personalized Memory Shape LLM Behavior? Benchmarking Rational Preference Utilization in Personalized Assistants","terms":["conflict","constraint","necessity","relevance","tie","non-personalized","third-party","rational"]},
+    {"id":"2610.39550","for":["N05"],"title":"Beyond Preference Following: Benchmarking Profile-Query Arbitration in Personalized Text Transformation","terms":["conflict","constraint","override","preference","tie","criterion","priority","irrelevant"]},
+    {"id":"2510.00177","for":["N05"],"title":"Personalized Reasoning: Just-In-Time Personalization and Why LLMs Fail At It","terms":["irrelevan","constraint","preference","priorit","reasoning","conflict"]},
+    {"id":"2606.06448","for":["N06"],"title":"Agent Memory: Characterization and System Implications of Stateful Long-Horizon Workloads","terms":["workload","write","cache","storage","locality","replay","cost"]},
+    {"id":"2608.13573","for":["N06"],"title":"A Year in LLM Serving: Workload Evolution, Caching and Load-Balancing","terms":["workload","trace","prefix","locality","replay","cache hit","order"]},
+    {"id":"2412.15605","for":["N06"],"title":"Don't Do RAG: When Cache-Augmented Generation is All You Need for Knowledge Tasks","terms":["cost","cache","quality","retrieval","latency","length"]},
+    {"id":"2608.29455","for":["N07"],"title":"Item-Mean Surrogates: Why Richer Personas Fail to Deliver Individual Fidelity in LLMs as Human Surrogates","terms":["permutation","shuffle","matched","retest","baseline","individual","item mean","another"]},
+    {"id":"2411.10109","for":["N07"],"title":"Generative Agent Simulations of 1,000 People","terms":["retest","random","individual","demographic","survey","prediction","baseline"]},
+    {"id":"2602.15785","for":["N07"],"title":"This human study did not involve human subjects: Validating LLM simulations as behavioral evidence","terms":["validation","between","individual","population","out-of-sample","baseline"]},
+    {"id":"2407.14477","for":["N08"],"title":"Data-Centric Human Preference Optimization with Rationales","terms":["human","rationale","generaliz","preference","personal","ablation"]},
+    {"id":"2602.16173","for":["N08"],"title":"Learning Personalized Agents from Human Feedback","terms":["feedback","explanations","user","personalized","generaliz","new task","rationale"]}
+  ]
+}

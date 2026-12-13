@@ -1,0 +1,168 @@
+{
+  "2402.17753": {
+    "url": "https://aclanthology.org/2024.acl-long.747/",
+    "title": "Evaluating Very Long-Term Conversational Memory of LLM Agents",
+    "authors": [
+      "Adyasha Maharana",
+      "Dong-Ho Lee",
+      "Sergey Tulyakov",
+      "Mohit Bansal",
+      "Francesco Barbieri",
+      "Yuwei Fang"
+    ],
+    "arxiv_authors": [
+      "Adyasha Maharana",
+      "Dong-Ho Lee",
+      "Sergey Tulyakov",
+      "Mohit Bansal",
+      "Francesco Barbieri",
+      "Yuwei Fang"
+    ],
+    "same_author_order": true,
+    "abstract": "Existing works on long-term open-domain dialogues focus on evaluating model responses within contexts spanning no more than five chat sessions. Despite advancements in long-context large language models (LLMs) and retrieval augmented generation (RAG) techniques, their efficacy in very long-term dialogues remains unexplored. To address this research gap, we introduce a machine-human pipeline to generate high-quality, very long-term dialogues by leveraging LLM-based agent architectures and grounding their dialogues on personas and temporal event graphs. Moreover, we equip each agent with the capability of sharing and reacting to images. The generated conversations are verified and edited by human annotators for long-range consistency and grounding to the event graphs. Using this pipeline, we collect LoCoMo, a dataset of very long-term conversations, each encompassing 600 turns and 16K tokens on avg., over up to 32 sessions. Based on LoCoMo, we present a comprehensive evaluation benchmark to measure long-term memory in models, encompassing question answering, event summarization, and multi-modal dialogue generation tasks. Our experimental results indicate that LLMs exhibit challenges in understanding lengthy conversations and comprehending long-range temporal and causal dynamics within dialogues. Employing strategies like long-context LLMs or RAG can offer improvements but these models still substantially lag behind human performance.",
+    "doi": [
+      "10.18653/v1/2024.acl-long.747"
+    ],
+    "venue_date": [
+      "2024/8"
+    ]
+  },
+  "2402.16288": {
+    "url": "https://aclanthology.org/2024.sighan-1.18/",
+    "title": "PerLTQA: A Personal Long-Term Memory Dataset for Memory Classification, Retrieval, and Fusion in Question Answering",
+    "authors": [
+      "Yiming Du",
+      "Hongru Wang",
+      "Zhengyi Zhao",
+      "Bin Liang",
+      "Baojun Wang",
+      "Wanjun Zhong",
+      "Zezhong Wang",
+      "Kam-Fai Wong"
+    ],
+    "arxiv_authors": [
+      "Yiming Du",
+      "Hongru Wang",
+      "Zhengyi Zhao",
+      "Bin Liang",
+      "Baojun Wang",
+      "Wanjun Zhong",
+      "Zezhong Wang",
+      "Kam-Fai Wong"
+    ],
+    "same_author_order": true,
+    "abstract": "In conversational AI, effectively employing long-term memory improves personalized and consistent response generation. Existing work only concentrated on a single type of long-term memory, such as preferences, dialogue history, or social relationships, overlooking their interaction in real-world contexts. To this end, inspired by the concept of semantic memory and episodic memory from cognitive psychology, we create a new and more comprehensive Chinese dataset, coined as PerLTQA, in which world knowledge, profiles, social relationships, events, and dialogues are considered to leverage the interaction between different types of long-term memory for question answering (QA) in conversation. Further, based on PerLTQA, we propose a novel framework for memory integration in QA, consisting of three subtasks: Memory Classification, Memory Retrieval, and Memory Fusion, which provides a comprehensive paradigm for memory modeling, enabling consistent and personalized memory utilization. This essentially allows the exploitation of more accurate memory information for better responses in QA. We evaluate this framework using five LLMs and three retrievers. Experimental results demonstrate the importance of personal long-term memory in the QA task",
+    "doi": [],
+    "venue_date": [
+      "2024/8"
+    ]
+  },
+  "2601.01885": {
+    "url": "https://aclanthology.org/2026.acl-long.981/",
+    "title": "Agentic Memory: Learning Unified Long-Term and Short-Term Memory Management for Large Language Model Agents",
+    "authors": [
+      "Yi Yu",
+      "Liuyi Yao",
+      "Yuexiang Xie",
+      "Qingquan Tan",
+      "Jiaqi Feng",
+      "Yaliang Li",
+      "Libing Wu"
+    ],
+    "arxiv_authors": [
+      "Yi Yu",
+      "Liuyi Yao",
+      "Yuexiang Xie",
+      "Qingquan Tan",
+      "Jiaqi Feng",
+      "Yaliang Li",
+      "Libing Wu"
+    ],
+    "same_author_order": true,
+    "abstract": "Large language model (LLM) agents face fundamental limitations in long-horizon reasoning due to finite context windows, making effective memory management critical. Existing methods typically handle long-term memory (LTM) and short-term memory (STM) as separate components, relying on heuristics or auxiliary controllers, which limits adaptability and end-to-end optimization. In this paper, we propose Agentic Memory (AgeMem), a unified framework that integrates LTM and STM management directly into the agent’s policy. AgeMem exposes memory operations as tool-based actions, enabling the LLM agent to autonomously decide what and when to store, retrieve, update, summarize, or discard information. To train such unified behaviors, we propose a three-stage progressive reinforcement learning strategy and design a step-wise GRPO to address sparse and discontinuous rewards induced by memory operations. Experiments on five long-horizon benchmarks demonstrate that AgeMem consistently outperforms strong memory-augmented baselines across multiple LLM backbones, achieving improved task performance, higher-quality long-term memory, and more efficient context usage.",
+    "doi": [
+      "10.18653/v1/2026.acl-long.981"
+    ],
+    "venue_date": [
+      "2026/7"
+    ]
+  },
+  "2601.13722": {
+    "url": "https://aclanthology.org/2026.emnlp-main.1168/",
+    "title": "OP-Bench: Benchmarking Over-Personalization for Memory-Augmented Personalized Conversational Agents",
+    "authors": [
+      "Yulin Hu",
+      "Zimo Long",
+      "Jiahe Guo",
+      "Xingyu Sui",
+      "Xing Fu",
+      "Weixiang Zhao",
+      "Yanyan Zhao",
+      "Bing Qin (秦兵)"
+    ],
+    "arxiv_authors": [
+      "Yulin Hu",
+      "Zimo Long",
+      "Jiahe Guo",
+      "Xingyu Sui",
+      "Xing Fu",
+      "Weixiang Zhao",
+      "Yanyan Zhao",
+      "Bing Qin"
+    ],
+    "same_author_order": false,
+    "abstract": "Memory-augmented conversational agents enable personalized interactions using long-term user memory and have gained substantial traction. However, existing benchmarks primarily focus on whether agents can recall and apply user information, while overlooking whether such personalization is used appropriately. In fact, agents may overuse personal information, producing responses that feel forced, intrusive, or socially inappropriate to users. We refer to this issue as **over-personalization**. In this work, we formalize over-personalization into three types: Irrelevance, Repetition, and Sycophancy, and introduce **OP-Bench**, a benchmark of 1,700 verified instances constructed from long-horizon dialogue histories. Using OP-Bench, we evaluate multiple large language models and memory-augmentation methods, and find that over-personalization is widespread when memory is introduced. Further analysis reveals that agents tend to retrieve and over-attend to user memories even when unnecessary. We further evaluate existing post-processing strategies for mitigating this issue, but find that they provide only limited improvements and often reduce personalization performance. Our results highlight over-personalization as a challenging and largely unresolved problem in memory-augmented dialogue systems.",
+    "doi": [
+      "10.18653/2026.emnlp-main.1168"
+    ],
+    "venue_date": [
+      "2026/10"
+    ]
+  },
+  "2503.08026": {
+    "url": "https://aclanthology.org/2025.acl-long.413/",
+    "title": "In Prospect and Retrospect: Reflective Memory Management for Long-term Personalized Dialogue Agents",
+    "authors": [
+      "Zhen Tan",
+      "Jun Yan",
+      "I-Hung Hsu",
+      "Rujun Han",
+      "Zifeng Wang",
+      "Long Le",
+      "Yiwen Song",
+      "Yanfei Chen",
+      "Hamid Palangi",
+      "George Lee",
+      "Anand Rajan Iyer",
+      "Tianlong Chen",
+      "Huan Liu",
+      "Chen-Yu Lee",
+      "Tomas Pfister"
+    ],
+    "arxiv_authors": [
+      "Zhen Tan",
+      "Jun Yan",
+      "I-Hung Hsu",
+      "Rujun Han",
+      "Zifeng Wang",
+      "Long T. Le",
+      "Yiwen Song",
+      "Yanfei Chen",
+      "Hamid Palangi",
+      "George Lee",
+      "Anand Iyer",
+      "Tianlong Chen",
+      "Huan Liu",
+      "Chen-Yu Lee",
+      "Tomas Pfister"
+    ],
+    "same_author_order": false,
+    "abstract": "Large Language Models (LLMs) have made significant progress in open-ended dialogue, yet their inability to retain and retrieve relevant information from long-term interactions limits their effectiveness in applications requiring sustained personalization. External memory mechanisms have been proposed to address this limitation, enabling LLMs to maintain conversational continuity. However, existing approaches struggle with two key challenges. First, rigid memory granularity fails to capture the natural semantic structure of conversations, leading to fragmented and incomplete representations. Second, fixed retrieval mechanisms cannot adapt to diverse dialogue contexts and user interaction patterns. In this work, we propose Reflective Memory Management (RMM), a novel mechanism for long-term dialogue agents, integrating forward- and backward-looking reflections: (1) Prospective Reflection, which dynamically summarizes interactions across granularities—utterances, turns, and sessions—into a personalized memory bank for effective future retrieval, and (2) Retrospective Reflection, which iteratively refines the retrieval in an online reinforcement learning (RL) manner based on LLMs’ cited evidence. Experiments show that RMM demonstrates consistent improvement across various metrics and benchmarks. For example, RMM shows more than 10% accuracy improvement over the baseline without memory management on the LongMemEval dataset.",
+    "doi": [
+      "10.18653/v1/2025.acl-long.413"
+    ],
+    "venue_date": [
+      "2025/7"
+    ]
+  }
+}

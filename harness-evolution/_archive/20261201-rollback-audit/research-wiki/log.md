@@ -1,0 +1,42 @@
+# Research Wiki Log
+
+_Append-only timeline._
+- `2026-12-01T12:44:05Z` Wiki initialized
+- `2026-12-01T12:50:33Z` ingest_paper: ingested paper:yang2024_sweagent_agentcomputer_interfaces (arxiv:2405.15793)
+- `2026-12-01T12:50:33Z` ingest_paper: ingested paper:xia2024_agentless_demystifying_llmbased (arxiv:2407.01489)
+- `2026-12-01T12:50:33Z` ingest_paper: ingested paper:kapoor2024_agents_that_matter (arxiv:2407.01502)
+- `2026-12-01T12:50:33Z` ingest_paper: ingested paper:hu2024_automated_design_agentic (arxiv:2408.08435)
+- `2026-12-01T12:50:33Z` ingest_paper: ingested paper:zhang2024_aflow_automating_agentic (arxiv:2410.10762)
+- `2026-12-01T12:50:33Z` ingest_paper: ingested paper:zhang2025_darwin_godel_machine (arxiv:2505.22954)
+- `2026-12-01T12:50:33Z` ingest_paper: ingested paper:zhang2025_agentic_context_engineering (arxiv:2510.04618)
+- `2026-12-01T12:50:33Z` ingest_paper: ingested paper:lee2026_metaharness_endtoend_optimization (arxiv:2603.28052)
+- `2026-12-01T12:50:33Z` ingest_paper: ingested paper:lin2026_agentic_harness_engineering (arxiv:2604.25850)
+- `2026-12-01T12:50:33Z` ingest_paper: ingested paper:yao2026_harnessbench_evaluating_agent (arxiv:2605.27922)
+- `2026-12-01T12:50:33Z` ingest_paper: ingested paper:lin2026_harness_updating_not (arxiv:2605.30621)
+- `2026-12-01T12:50:33Z` ingest_paper: ingested paper:wang2026_act_real_researcher (arxiv:2606.07462)
+- `2026-12-01T12:50:33Z` ingest_paper: ingested paper:wang2026_rethinking_evaluation_harness (arxiv:2607.12227)
+- `2026-12-01T12:50:33Z` ingest_paper: ingested paper:wang2026_phantom_guardrails_when (arxiv:2607.13083)
+- `2026-12-01T12:50:33Z` ingest_paper: ingested paper:chen2026_coharness_coevolving_harnesses (arxiv:2607.22688)
+- `2026-12-01T12:50:33Z` ingest_paper: ingested paper:zhang2026_harnesscompass_guiding_automatic (arxiv:2608.01918)
+- `2026-12-01T12:50:33Z` ingest_paper: ingested paper:xu2026_verify_smarter_evolve (arxiv:2608.27311)
+- `2026-12-01T12:50:33Z` ingest_paper: ingested paper:sah2026_evoundo_recoverabilityconstrained_selfevolution (arxiv:2608.28363)
+- `2026-12-01T12:50:33Z` ingest_paper: ingested paper:li2026_finding_right_fit (arxiv:2610.00917)
+- `2026-12-01T12:50:33Z` ingest_paper: ingested paper:ding2026_harnessdelta_attribution_dissecting (arxiv:2610.22466)
+- `2026-12-01T12:50:33Z` ingest_paper: ingested paper:zhang2026_rethinking_verification_agent (arxiv:2610.34577)
+- `2026-12-01T12:50:33Z` ingest_paper: ingested paper:hapuarachchi2026_exercised_rarely_recovered (arxiv:2611.27090)
+- `2026-12-01T12:50:33Z` ingest_paper: ingested paper:tam2026_demystifying_autoresearch_harness (arxiv:2611.28244)
+- `2026-12-01T12:50:33Z` ingest_paper: ingested paper:xia2026_transharness_from_benchmark (arxiv:2611.33757)
+- `2026-12-01T12:59:44Z` upsert_idea: added idea:a1 [stage=active outcome=pending]
+- `2026-12-01T12:59:44Z` upsert_idea: added idea:a2 [stage=proposed outcome=pending]
+- `2026-12-01T12:59:44Z` upsert_idea: added idea:a3 [stage=proposed outcome=pending]
+- `2026-12-01T12:59:44Z` upsert_idea: added idea:a4 [stage=proposed outcome=pending]
+- `2026-12-01T12:59:44Z` upsert_idea: added idea:a5 [stage=proposed outcome=pending]
+- `2026-12-01T12:59:44Z` upsert_idea: added idea:a6 [stage=proposed outcome=pending]
+- `2026-12-01T12:59:44Z` upsert_idea: added idea:a7 [stage=proposed outcome=pending]
+- `2026-12-01T12:59:44Z` upsert_idea: added idea:a8 [stage=proposed outcome=pending]
+- `2026-12-01T13:02:23Z` ingest_paper: ingested paper:yongye2026_chronomem_version_control (arxiv:2607.27773)
+- `2026-12-01T13:02:23Z` ingest_paper: ingested paper:miao2026_memscope_evolving_agent (arxiv:2610.21170)
+- `2026-12-01T13:02:23Z` ingest_paper: ingested paper:chen2026_what_eviction_destroys (arxiv:2609.08279)
+- `2026-12-01T13:02:23Z` ingest_paper: ingested paper:han2026_reliable_agent_memory (arxiv:2608.03699)
+- `2026-12-01T13:02:23Z` ingest_paper: ingested paper:chengfeng2026_memtools_unified_research (arxiv:2607.21404)
+- `2026-12-01T13:02:23Z` ingest_paper: ingested paper:mahmoud2026_trajectoryaware_benchmark_subset (arxiv:2609.24928)

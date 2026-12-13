@@ -1,0 +1,6 @@
+{
+  "scope":"Interface and model-card inspection for planning only. Nothing installed or executed as an experiment; no claim about measured behavior or historical paper-version equivalence.",
+  "checked_date":"2026-11-24",
+  "memory":{"name":"mem0ai","version":"2.2.1","source":"https://pypi.org/pypi/mem0ai/2.2.1/json","wheel":"mem0ai-2.2.1-py3-none-any.whl","release_utc":"2026-09-25T17:36:07.480270Z","inspection":"Read public wheel in memory with zipfile and ast; mem0/memory/main.py Memory.add(messages, *, user_id, ..., infer, ...), get_all(filters, top_k, ...), search(query, top_k, filters, ...), delete(memory_id); local Ollama / Qdrant adapters present. delete accepts an ID, not evidence that an entire derived user fact or any logs were erased."},
+  "planned_readers":[{"source":"https://huggingface.co/Qwen/Qwen2.5-7B-Instruct","model_card_revision":"a09a35458c702b33eeacc393d103063234e8bc28"},{"source":"https://huggingface.co/Qwen/Qwen2.5-3B-Instruct","model_card_revision":"aa8e72537993ba99e69dfaafa59ed015b17504d1"}]
+}

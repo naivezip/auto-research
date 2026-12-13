@@ -1,0 +1,9 @@
+{
+  "shards_planned": ["A","B"], "shards_completed": ["A","B"], "shards_failed": [],
+  "planned_unit_ids": ["A:L1","A:L2","A:L3","A:L4","B:L1","B:L2","B:L3","B:L4"],
+  "covered_by_shard": {"A":["A:L1","A:L2","A:L3","A:L4"],"B":["B:L1","B:L2","B:L3","B:L4"]},
+  "uncovered_unit_ids": [], "coverage_complete": true, "generations": 16,
+  "shard_sessions": {"A":"/root/pm_astra_gen","B":"/root/pm_sol_gen"},
+  "generator_requests": {"A":"newapi/gpt-6.2-astra","B":"newapi/gpt-6.2-sol"},
+  "reported_model_ids": {"A":null,"B":null}, "sequential_fallbacks": 0
+}

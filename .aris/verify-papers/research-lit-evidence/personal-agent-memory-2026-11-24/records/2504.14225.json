@@ -1,0 +1,61 @@
+{
+  "paper_id": "arxiv:2504.14225",
+  "dedup_key": "arxiv:2504.14225",
+  "title": "Know Me, Respond to Me: Benchmarking LLMs for Dynamic User Profiling and Personalized Responses at Scale",
+  "authors": [
+    "Bowen Jiang",
+    "Zhuoqun Hao",
+    "Young-Min Cho",
+    "Bryan Li",
+    "Yuan Yuan",
+    "Sihao Chen",
+    "Lyle Ungar",
+    "Camillo J. Taylor",
+    "Dan Roth"
+  ],
+  "year": 2025,
+  "venue": "COLM 2025",
+  "venue_url": "https://openreview.net/forum?id=6ox8XZGOqP",
+  "source_url": "https://arxiv.org/abs/2504.14225v2",
+  "arxiv_version": "v2",
+  "arxiv_history": "[Submitted on 19 Apr 2025 (v1), last revised 27 Oct 2025 (this version, v2)]",
+  "arxiv_first_date": "2025/04/19",
+  "secondary": {
+    "kind": "openreview-venue",
+    "url": "https://openreview.net/forum?id=6ox8XZGOqP",
+    "title": "Know Me, Respond to Me: Benchmarking LLMs for Dynamic User Profiling and Personalized Responses at Scale",
+    "authors": [
+      "Bowen Jiang",
+      "Zhuoqun Hao",
+      "Young Min Cho",
+      "Bryan Li",
+      "Yuan Yuan",
+      "Sihao Chen",
+      "Lyle Ungar",
+      "Camillo Jose Taylor",
+      "Dan Roth"
+    ],
+    "venue": "COLM 2025"
+  },
+  "abstract": "Large Language Models (LLMs) have emerged as personalized assistants for users across a wide range of tasks -- from offering writing support to delivering tailored recommendations or consultations. Over time, the interaction history between a user and an LLM can provide extensive information about an individual's traits and preferences. However, open questions remain on how well LLMs today can effectively leverage such history to (1) internalize the user's inherent traits and preferences, (2) track how the user profiling and preferences evolve over time, and (3) generate personalized responses accordingly in new scenarios. In this work, we introduce the PERSONAMEM benchmark. PERSONAMEM features curated user profiles with over 180 simulated user-LLM interaction histories, each containing up to 60 sessions of multi-turn conversations across 15 real-world tasks that require personalization. Given an in-situ user query, i.e. query issued by the user from the first-person perspective, we evaluate LLM chatbots' ability to identify the most suitable response according to the current state of the user's profile. We observe that current LLMs still struggle to recognize the dynamic evolution in users' profiles over time through direct prompting approaches. As a consequence, LLMs often fail to deliver responses that align with users' current situations and preferences, with frontier models such as GPT-4.1, o4-mini, GPT-4.5, o1, or Gemini-2.0 achieving only around 50% overall accuracy, suggesting room for improvement. We hope that PERSONAMEM, along with the user profile and conversation simulation pipeline, can facilitate future research in the development of truly user-aware chatbots. Code and data are available at github.com/bowen-upenn/PersonaMem.",
+  "source_excerpt": [
+    {
+      "heading": "6 Conclusion",
+      "locator": "https://arxiv.org/html/2504.14225v2#S6.p1",
+      "passage": "In this paper, we introduce the PersonaMem benchmark, featuring scalable and persona-oriented multi-session user-LLM interaction histories, as well as fine-grained in-situ user query types designed to evaluate LLM capabilities in memorizing, tracking, and incorporating users’ dynamic profiles into personalized responses. Through comprehensive assessments of 15 state-of-the-art LLM models and retrieval-based methods, we highlight current challenges in enabling LLMs to deliver truly personalized conversations with users, especially in novel scenarios and long contexts. We hope that our benchmark opens new avenues for future exploration and advancement in personalized LLM chatbot development."
+    }
+  ],
+  "primary_sha256": "cea2c6d23d5366af9c77340e16266a3ca173daa30ce179eb3144f20974793b89",
+  "enrichment_source": "alphaxiv-overview",
+  "enrichment_url": "https://www.alphaxiv.org/overview/2504.14225.md",
+  "enrichment_attempts": [
+    [
+      "alphaxiv-overview",
+      "ok"
+    ]
+  ],
+  "evidence_status": "READABLE_PRIMARY_EVIDENCE",
+  "verification_status": "PRIMARY_ID_TITLE_AUTHORS_AND_SECOND_RECORD_MATCH",
+  "local_note_paths": [],
+  "local_pdf_path": null
+}

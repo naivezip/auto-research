@@ -1,0 +1,71 @@
+{
+  "paper_id": "arxiv:2606.23127",
+  "dedup_key": "arxiv:2606.23127",
+  "title": "Managing Procedural Memory in LLM Agents: Control, Adaptation, and Evaluation",
+  "authors": [
+    "Julia Belikova",
+    "Rauf Parchiev",
+    "Evgeny Egorov",
+    "Grigorii Davydenko",
+    "Gleb Gusev",
+    "Andrey Savchenko",
+    "Maksim Makarenko"
+  ],
+  "year": 2026,
+  "venue": "arXiv 预印本",
+  "venue_url": null,
+  "source_url": "https://arxiv.org/abs/2606.23127v1",
+  "arxiv_version": "v1",
+  "arxiv_history": "[Submitted on 22 Jun 2026]",
+  "arxiv_first_date": "2026/06/22",
+  "secondary": {
+    "kind": "archived-openalex-title + fresh arxiv author list",
+    "url": "https://openalex.org/W7165652918",
+    "title": "Managing Procedural Memory in LLM Agents: Control, Adaptation, and Evaluation",
+    "doi": "https://doi.org/10.48550/arxiv.2606.23127",
+    "checked_on": "2026-11-22"
+  },
+  "abstract": "Procedural memory is increasingly used to improve LLM agents on recurring workplace tasks, yet its ability to produce reusable skills remains poorly understood. We introduce AFTER, a benchmark of 382 realistic enterprise tasks spanning six professional roles and 22 procedural skills, designed to evaluate how skills transfer across tasks, roles, and model backbones. The benchmark includes controlled evaluation settings for local improvement, cross-task transfer, cross-role transfer, and cross-model generalization. Experiments show that procedural memory delivers consistent gains in industrial workflows: a single refinement round improves aggregate performance by 3.7-6.7 points, while skills evolved from diverse multi-model execution traces achieve 73.1% cross-model test accuracy, outperforming all single-model trace sources. We further find that some skills generalize broadly across tasks and models, whereas others become specialized to role-specific workflows and lose effectiveness under transfer. These results provide practical guidance for building, evaluating, and deploying procedural memory systems in production agent platforms.",
+  "source_excerpt": [
+    {
+      "locator": "https://arxiv.org/abs/2606.23127",
+      "passage": [
+        "We further find that some skills generalize broadly across tasks and models, whereas others become specialized to role-specific workflows and lose effectiveness under transfer.",
+        "These results provide practical guidance for building, evaluating, and deploying procedural memory systems in production agent platforms."
+      ]
+    },
+    {
+      "heading": "Appendix H Reflector Ablation",
+      "locator": "https://arxiv.org/html/2606.23127v1#A8.p1",
+      "passage": "To show that skill evolution improves task performance independently of the reasoner that performs it, we evolve the pptx and xlsx skills with four reasoners — the Claude, Hermes, and Codex agents, plus our own script with no agent involved — while holding the solver fixed at GPT-oss-120B. Each reasoner tunes a handcrafted baseline on a train subset of n=1n=1 up to n=5n=5 tasks and is tested on 3 held-out tasks. As Table H.1 shows, diverse training beats narrow for every reasoner, confirming the gain comes from evolution itself rather than from any particular agent."
+    },
+    {
+      "heading": "Limitations",
+      "locator": "https://arxiv.org/html/2606.23127v1#Sx1.p1",
+      "passage": "Benchmark coverage. AFTER targets technology-sector roles and workplace tasks drawn partly from authors’ practice, which may underrepresent domains such as healthcare, legal, or scientific research. The 22 skills span five capability areas but intentionally exclude open-ended creative or conversational tasks, limiting conclusions to procedural, tool-use-oriented workflows."
+    },
+    {
+      "heading": "Limitations",
+      "locator": "https://arxiv.org/html/2606.23127v1#Sx1.p2",
+      "passage": "Evaluation scope. Our experiments fix the trace budget per evolution run to enable controlled comparison; real deployments may accumulate far larger trace pools, and the relationship between trace volume and transfer quality remains an open question. Evaluation uses automated pytest verification, which measures functional correctness but does not capture qualities such as code readability, robustness to edge cases beyond the test suite, or user preference."
+    },
+    {
+      "heading": "5 Conclusion",
+      "locator": "https://arxiv.org/html/2606.23127v1#S5.p1",
+      "passage": "We introduced AFTER, a benchmark for evaluating procedural memory through transfer across tasks, roles, and model backbones. Across 382 workplace tasks, we find that procedural skills improve full-pass accuracy by +2.8 points on average, while a single round of skill evolution yields an additional +5.2-point gain. Skills evolved from diverse multi-model traces achieve 73.1% cross-model test accuracy, outperforming the best single-model trace source by at least +13.7 points. At the same time, cross-role studies reveal an important limitation: skills naturally specialize to local workflows and may lose effectiveness when transferred across contexts. Taken together, these results suggest that the central challenge of procedural memory is not storing more experience, but extracting procedural structure that remains useful beyond the environment in which it was learned."
+    }
+  ],
+  "primary_sha256": "c03b7816218f26f11d35d6f9d89a19e7cebcb9404771fcd03b2461f430706d02",
+  "enrichment_source": "alphaxiv-overview",
+  "enrichment_url": "https://www.alphaxiv.org/overview/2606.23127.md",
+  "enrichment_attempts": [
+    [
+      "alphaxiv-overview",
+      "ok"
+    ]
+  ],
+  "evidence_status": "READABLE_PRIMARY_EVIDENCE",
+  "verification_status": "PRIMARY_ID_TITLE_AUTHORS_AND_SECOND_RECORD_MATCH",
+  "local_note_paths": [],
+  "local_pdf_path": null
+}

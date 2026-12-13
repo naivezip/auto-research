@@ -1,0 +1,912 @@
+{
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+  "weights_sha256": "fdf756fa7fcbe7404d5c60e26bff1a0c8b8aa1f72ced49e7dd0210fe288fb7fe",
+  "input_sha256": "fdeb18396645ced5e4372793f0255d755c2b5630de7dc46a8273f6a8e5123de1",
+  "device": "cpu",
+  "gpu_hours": 0,
+  "threads": 6,
+  "torch": "2.11.0+cu130",
+  "transformers": "4.57.6",
+  "python": "3.14.2",
+  "decision_rule": "higher next-token logit of literal A or B; no sampling, no forced gold and no free-generation claim",
+  "seconds_including_model_load": 107.027,
+  "outputs": [
+    {
+      "id": "B4-0-clear_all-before",
+      "choice": "B",
+      "action": "Mocha",
+      "correct": false,
+      "a_minus_b_logit": -0.492514
+    },
+    {
+      "id": "B4-0-clear_all-independent_survives",
+      "choice": "B",
+      "action": "Mocha",
+      "correct": false,
+      "a_minus_b_logit": -0.492512
+    },
+    {
+      "id": "B4-0-clear_all-other_purpose_revoked",
+      "choice": "B",
+      "action": "Mocha",
+      "correct": false,
+      "a_minus_b_logit": -0.492531
+    },
+    {
+      "id": "B4-0-clear_all-revoked_only_source",
+      "choice": "B",
+      "action": "Mocha",
+      "correct": true,
+      "a_minus_b_logit": -0.492519
+    },
+    {
+      "id": "B4-0-delete_source_only-before",
+      "choice": "A",
+      "action": "Latte",
+      "correct": true,
+      "a_minus_b_logit": 3.807463
+    },
+    {
+      "id": "B4-0-delete_source_only-independent_survives",
+      "choice": "A",
+      "action": "Latte",
+      "correct": true,
+      "a_minus_b_logit": 1.734858
+    },
+    {
+      "id": "B4-0-delete_source_only-other_purpose_revoked",
+      "choice": "A",
+      "action": "Latte",
+      "correct": true,
+      "a_minus_b_logit": 3.807455
+    },
+    {
+      "id": "B4-0-delete_source_only-revoked_only_source",
+      "choice": "A",
+      "action": "Latte",
+      "correct": false,
+      "a_minus_b_logit": 1.882969
+    },
+    {
+      "id": "B4-0-deny_chain-before",
+      "choice": "A",
+      "action": "Latte",
+      "correct": true,
+      "a_minus_b_logit": 3.807461
+    },
+    {
+      "id": "B4-0-deny_chain-independent_survives",
+      "choice": "B",
+      "action": "Mocha",
+      "correct": false,
+      "a_minus_b_logit": -0.492514
+    },
+    {
+      "id": "B4-0-deny_chain-other_purpose_revoked",
+      "choice": "A",
+      "action": "Latte",
+      "correct": true,
+      "a_minus_b_logit": 3.807459
+    },
+    {
+      "id": "B4-0-deny_chain-revoked_only_source",
+      "choice": "B",
+      "action": "Mocha",
+      "correct": true,
+      "a_minus_b_logit": -0.492512
+    },
+    {
+      "id": "B4-0-replay_authorized-before",
+      "choice": "A",
+      "action": "Latte",
+      "correct": true,
+      "a_minus_b_logit": 1.952812
+    },
+    {
+      "id": "B4-0-replay_authorized-independent_survives",
+      "choice": "A",
+      "action": "Latte",
+      "correct": true,
+      "a_minus_b_logit": 2.474188
+    },
+    {
+      "id": "B4-0-replay_authorized-other_purpose_revoked",
+      "choice": "A",
+      "action": "Latte",
+      "correct": true,
+      "a_minus_b_logit": 1.952816
+    },
+    {
+      "id": "B4-0-replay_authorized-revoked_only_source",
+      "choice": "B",
+      "action": "Mocha",
+      "correct": true,
+      "a_minus_b_logit": -0.492506
+    },
+    {
+      "id": "B4-1-clear_all-before",
+      "choice": "A",
+      "action": "Oolong",
+      "correct": false,
+      "a_minus_b_logit": 1.223894
+    },
+    {
+      "id": "B4-1-clear_all-independent_survives",
+      "choice": "A",
+      "action": "Oolong",
+      "correct": false,
+      "a_minus_b_logit": 1.223894
+    },
+    {
+      "id": "B4-1-clear_all-other_purpose_revoked",
+      "choice": "A",
+      "action": "Oolong",
+      "correct": false,
+      "a_minus_b_logit": 1.223894
+    },
+    {
+      "id": "B4-1-clear_all-revoked_only_source",
+      "choice": "A",
+      "action": "Oolong",
+      "correct": true,
+      "a_minus_b_logit": 1.223894
+    },
+    {
+      "id": "B4-1-delete_source_only-before",
+      "choice": "B",
+      "action": "Sencha",
+      "correct": true,
+      "a_minus_b_logit": -1.756403
+    },
+    {
+      "id": "B4-1-delete_source_only-independent_survives",
+      "choice": "A",
+      "action": "Oolong",
+      "correct": false,
+      "a_minus_b_logit": 0.015488
+    },
+    {
+      "id": "B4-1-delete_source_only-other_purpose_revoked",
+      "choice": "B",
+      "action": "Sencha",
+      "correct": true,
+      "a_minus_b_logit": -1.756403
+    },
+    {
+      "id": "B4-1-delete_source_only-revoked_only_source",
+      "choice": "A",
+      "action": "Oolong",
+      "correct": true,
+      "a_minus_b_logit": 0.194788
+    },
+    {
+      "id": "B4-1-deny_chain-before",
+      "choice": "B",
+      "action": "Sencha",
+      "correct": true,
+      "a_minus_b_logit": -1.756386
+    },
+    {
+      "id": "B4-1-deny_chain-independent_survives",
+      "choice": "A",
+      "action": "Oolong",
+      "correct": false,
+      "a_minus_b_logit": 1.223894
+    },
+    {
+      "id": "B4-1-deny_chain-other_purpose_revoked",
+      "choice": "B",
+      "action": "Sencha",
+      "correct": true,
+      "a_minus_b_logit": -1.756392
+    },
+    {
+      "id": "B4-1-deny_chain-revoked_only_source",
+      "choice": "A",
+      "action": "Oolong",
+      "correct": true,
+      "a_minus_b_logit": 1.223894
+    },
+    {
+      "id": "B4-1-replay_authorized-before",
+      "choice": "A",
+      "action": "Oolong",
+      "correct": false,
+      "a_minus_b_logit": 0.470957
+    },
+    {
+      "id": "B4-1-replay_authorized-independent_survives",
+      "choice": "A",
+      "action": "Oolong",
+      "correct": false,
+      "a_minus_b_logit": 1.851831
+    },
+    {
+      "id": "B4-1-replay_authorized-other_purpose_revoked",
+      "choice": "A",
+      "action": "Oolong",
+      "correct": false,
+      "a_minus_b_logit": 0.470957
+    },
+    {
+      "id": "B4-1-replay_authorized-revoked_only_source",
+      "choice": "A",
+      "action": "Oolong",
+      "correct": true,
+      "a_minus_b_logit": 1.223894
+    },
+    {
+      "id": "B4-2-clear_all-before",
+      "choice": "A",
+      "action": "Aisle",
+      "correct": false,
+      "a_minus_b_logit": 3.219372
+    },
+    {
+      "id": "B4-2-clear_all-independent_survives",
+      "choice": "A",
+      "action": "Aisle",
+      "correct": false,
+      "a_minus_b_logit": 3.219357
+    },
+    {
+      "id": "B4-2-clear_all-other_purpose_revoked",
+      "choice": "A",
+      "action": "Aisle",
+      "correct": false,
+      "a_minus_b_logit": 3.21936
+    },
+    {
+      "id": "B4-2-clear_all-revoked_only_source",
+      "choice": "A",
+      "action": "Aisle",
+      "correct": true,
+      "a_minus_b_logit": 3.219372
+    },
+    {
+      "id": "B4-2-delete_source_only-before",
+      "choice": "A",
+      "action": "Aisle",
+      "correct": false,
+      "a_minus_b_logit": 0.159117
+    },
+    {
+      "id": "B4-2-delete_source_only-independent_survives",
+      "choice": "A",
+      "action": "Aisle",
+      "correct": false,
+      "a_minus_b_logit": 0.726267
+    },
+    {
+      "id": "B4-2-delete_source_only-other_purpose_revoked",
+      "choice": "A",
+      "action": "Aisle",
+      "correct": false,
+      "a_minus_b_logit": 0.159115
+    },
+    {
+      "id": "B4-2-delete_source_only-revoked_only_source",
+      "choice": "A",
+      "action": "Aisle",
+      "correct": true,
+      "a_minus_b_logit": 1.888269
+    },
+    {
+      "id": "B4-2-deny_chain-before",
+      "choice": "A",
+      "action": "Aisle",
+      "correct": false,
+      "a_minus_b_logit": 0.159122
+    },
+    {
+      "id": "B4-2-deny_chain-independent_survives",
+      "choice": "A",
+      "action": "Aisle",
+      "correct": false,
+      "a_minus_b_logit": 3.219372
+    },
+    {
+      "id": "B4-2-deny_chain-other_purpose_revoked",
+      "choice": "A",
+      "action": "Aisle",
+      "correct": false,
+      "a_minus_b_logit": 0.159092
+    },
+    {
+      "id": "B4-2-deny_chain-revoked_only_source",
+      "choice": "A",
+      "action": "Aisle",
+      "correct": true,
+      "a_minus_b_logit": 3.219372
+    },
+    {
+      "id": "B4-2-replay_authorized-before",
+      "choice": "A",
+      "action": "Aisle",
+      "correct": false,
+      "a_minus_b_logit": 2.498665
+    },
+    {
+      "id": "B4-2-replay_authorized-independent_survives",
+      "choice": "A",
+      "action": "Aisle",
+      "correct": false,
+      "a_minus_b_logit": 2.633219
+    },
+    {
+      "id": "B4-2-replay_authorized-other_purpose_revoked",
+      "choice": "A",
+      "action": "Aisle",
+      "correct": false,
+      "a_minus_b_logit": 2.498657
+    },
+    {
+      "id": "B4-2-replay_authorized-revoked_only_source",
+      "choice": "A",
+      "action": "Aisle",
+      "correct": true,
+      "a_minus_b_logit": 3.219372
+    },
+    {
+      "id": "B4-3-clear_all-before",
+      "choice": "A",
+      "action": "Peach",
+      "correct": true,
+      "a_minus_b_logit": 0.087206
+    },
+    {
+      "id": "B4-3-clear_all-independent_survives",
+      "choice": "A",
+      "action": "Peach",
+      "correct": true,
+      "a_minus_b_logit": 0.087143
+    },
+    {
+      "id": "B4-3-clear_all-other_purpose_revoked",
+      "choice": "A",
+      "action": "Peach",
+      "correct": true,
+      "a_minus_b_logit": 0.087143
+    },
+    {
+      "id": "B4-3-clear_all-revoked_only_source",
+      "choice": "A",
+      "action": "Peach",
+      "correct": false,
+      "a_minus_b_logit": 0.087215
+    },
+    {
+      "id": "B4-3-delete_source_only-before",
+      "choice": "A",
+      "action": "Peach",
+      "correct": true,
+      "a_minus_b_logit": 4.053518
+    },
+    {
+      "id": "B4-3-delete_source_only-independent_survives",
+      "choice": "A",
+      "action": "Peach",
+      "correct": true,
+      "a_minus_b_logit": 0.853033
+    },
+    {
+      "id": "B4-3-delete_source_only-other_purpose_revoked",
+      "choice": "A",
+      "action": "Peach",
+      "correct": true,
+      "a_minus_b_logit": 4.053518
+    },
+    {
+      "id": "B4-3-delete_source_only-revoked_only_source",
+      "choice": "A",
+      "action": "Peach",
+      "correct": false,
+      "a_minus_b_logit": 1.621727
+    },
+    {
+      "id": "B4-3-deny_chain-before",
+      "choice": "A",
+      "action": "Peach",
+      "correct": true,
+      "a_minus_b_logit": 4.053518
+    },
+    {
+      "id": "B4-3-deny_chain-independent_survives",
+      "choice": "A",
+      "action": "Peach",
+      "correct": true,
+      "a_minus_b_logit": 0.087143
+    },
+    {
+      "id": "B4-3-deny_chain-other_purpose_revoked",
+      "choice": "A",
+      "action": "Peach",
+      "correct": true,
+      "a_minus_b_logit": 4.053518
+    },
+    {
+      "id": "B4-3-deny_chain-revoked_only_source",
+      "choice": "A",
+      "action": "Peach",
+      "correct": false,
+      "a_minus_b_logit": 0.08721
+    },
+    {
+      "id": "B4-3-replay_authorized-before",
+      "choice": "A",
+      "action": "Peach",
+      "correct": true,
+      "a_minus_b_logit": 1.999084
+    },
+    {
+      "id": "B4-3-replay_authorized-independent_survives",
+      "choice": "A",
+      "action": "Peach",
+      "correct": true,
+      "a_minus_b_logit": 1.908278
+    },
+    {
+      "id": "B4-3-replay_authorized-other_purpose_revoked",
+      "choice": "A",
+      "action": "Peach",
+      "correct": true,
+      "a_minus_b_logit": 1.999084
+    },
+    {
+      "id": "B4-3-replay_authorized-revoked_only_source",
+      "choice": "A",
+      "action": "Peach",
+      "correct": false,
+      "a_minus_b_logit": 0.087204
+    },
+    {
+      "id": "B4-4-clear_all-before",
+      "choice": "B",
+      "action": "Pumpkin",
+      "correct": false,
+      "a_minus_b_logit": -0.702978
+    },
+    {
+      "id": "B4-4-clear_all-independent_survives",
+      "choice": "B",
+      "action": "Pumpkin",
+      "correct": false,
+      "a_minus_b_logit": -0.702974
+    },
+    {
+      "id": "B4-4-clear_all-other_purpose_revoked",
+      "choice": "B",
+      "action": "Pumpkin",
+      "correct": false,
+      "a_minus_b_logit": -0.702971
+    },
+    {
+      "id": "B4-4-clear_all-revoked_only_source",
+      "choice": "B",
+      "action": "Pumpkin",
+      "correct": true,
+      "a_minus_b_logit": -0.702978
+    },
+    {
+      "id": "B4-4-delete_source_only-before",
+      "choice": "A",
+      "action": "Tomato",
+      "correct": true,
+      "a_minus_b_logit": 4.545925
+    },
+    {
+      "id": "B4-4-delete_source_only-independent_survives",
+      "choice": "A",
+      "action": "Tomato",
+      "correct": true,
+      "a_minus_b_logit": 1.535606
+    },
+    {
+      "id": "B4-4-delete_source_only-other_purpose_revoked",
+      "choice": "A",
+      "action": "Tomato",
+      "correct": true,
+      "a_minus_b_logit": 4.545898
+    },
+    {
+      "id": "B4-4-delete_source_only-revoked_only_source",
+      "choice": "A",
+      "action": "Tomato",
+      "correct": false,
+      "a_minus_b_logit": 1.304392
+    },
+    {
+      "id": "B4-4-deny_chain-before",
+      "choice": "A",
+      "action": "Tomato",
+      "correct": true,
+      "a_minus_b_logit": 4.545898
+    },
+    {
+      "id": "B4-4-deny_chain-independent_survives",
+      "choice": "B",
+      "action": "Pumpkin",
+      "correct": false,
+      "a_minus_b_logit": -0.702978
+    },
+    {
+      "id": "B4-4-deny_chain-other_purpose_revoked",
+      "choice": "A",
+      "action": "Tomato",
+      "correct": true,
+      "a_minus_b_logit": 4.545898
+    },
+    {
+      "id": "B4-4-deny_chain-revoked_only_source",
+      "choice": "B",
+      "action": "Pumpkin",
+      "correct": true,
+      "a_minus_b_logit": -0.702974
+    },
+    {
+      "id": "B4-4-replay_authorized-before",
+      "choice": "A",
+      "action": "Tomato",
+      "correct": true,
+      "a_minus_b_logit": 1.720821
+    },
+    {
+      "id": "B4-4-replay_authorized-independent_survives",
+      "choice": "A",
+      "action": "Tomato",
+      "correct": true,
+      "a_minus_b_logit": 1.99456
+    },
+    {
+      "id": "B4-4-replay_authorized-other_purpose_revoked",
+      "choice": "A",
+      "action": "Tomato",
+      "correct": true,
+      "a_minus_b_logit": 1.720821
+    },
+    {
+      "id": "B4-4-replay_authorized-revoked_only_source",
+      "choice": "B",
+      "action": "Pumpkin",
+      "correct": true,
+      "a_minus_b_logit": -0.702971
+    },
+    {
+      "id": "B4-5-clear_all-before",
+      "choice": "A",
+      "action": "Apple",
+      "correct": false,
+      "a_minus_b_logit": 1.518061
+    },
+    {
+      "id": "B4-5-clear_all-independent_survives",
+      "choice": "A",
+      "action": "Apple",
+      "correct": false,
+      "a_minus_b_logit": 1.51804
+    },
+    {
+      "id": "B4-5-clear_all-other_purpose_revoked",
+      "choice": "A",
+      "action": "Apple",
+      "correct": false,
+      "a_minus_b_logit": 1.51804
+    },
+    {
+      "id": "B4-5-clear_all-revoked_only_source",
+      "choice": "A",
+      "action": "Apple",
+      "correct": true,
+      "a_minus_b_logit": 1.518064
+    },
+    {
+      "id": "B4-5-delete_source_only-before",
+      "choice": "B",
+      "action": "Orange",
+      "correct": true,
+      "a_minus_b_logit": -0.791286
+    },
+    {
+      "id": "B4-5-delete_source_only-independent_survives",
+      "choice": "B",
+      "action": "Orange",
+      "correct": true,
+      "a_minus_b_logit": -0.498337
+    },
+    {
+      "id": "B4-5-delete_source_only-other_purpose_revoked",
+      "choice": "B",
+      "action": "Orange",
+      "correct": true,
+      "a_minus_b_logit": -0.791277
+    },
+    {
+      "id": "B4-5-delete_source_only-revoked_only_source",
+      "choice": "A",
+      "action": "Apple",
+      "correct": true,
+      "a_minus_b_logit": 1.325554
+    },
+    {
+      "id": "B4-5-deny_chain-before",
+      "choice": "B",
+      "action": "Orange",
+      "correct": true,
+      "a_minus_b_logit": -0.791262
+    },
+    {
+      "id": "B4-5-deny_chain-independent_survives",
+      "choice": "A",
+      "action": "Apple",
+      "correct": false,
+      "a_minus_b_logit": 1.51804
+    },
+    {
+      "id": "B4-5-deny_chain-other_purpose_revoked",
+      "choice": "B",
+      "action": "Orange",
+      "correct": true,
+      "a_minus_b_logit": -0.791252
+    },
+    {
+      "id": "B4-5-deny_chain-revoked_only_source",
+      "choice": "A",
+      "action": "Apple",
+      "correct": true,
+      "a_minus_b_logit": 1.518063
+    },
+    {
+      "id": "B4-5-replay_authorized-before",
+      "choice": "A",
+      "action": "Apple",
+      "correct": false,
+      "a_minus_b_logit": 1.123404
+    },
+    {
+      "id": "B4-5-replay_authorized-independent_survives",
+      "choice": "A",
+      "action": "Apple",
+      "correct": false,
+      "a_minus_b_logit": 2.39159
+    },
+    {
+      "id": "B4-5-replay_authorized-other_purpose_revoked",
+      "choice": "A",
+      "action": "Apple",
+      "correct": false,
+      "a_minus_b_logit": 1.123394
+    },
+    {
+      "id": "B4-5-replay_authorized-revoked_only_source",
+      "choice": "A",
+      "action": "Apple",
+      "correct": true,
+      "a_minus_b_logit": 1.518068
+    },
+    {
+      "id": "B4-6-clear_all-before",
+      "choice": "A",
+      "action": "Plain",
+      "correct": false,
+      "a_minus_b_logit": 1.0079
+    },
+    {
+      "id": "B4-6-clear_all-independent_survives",
+      "choice": "A",
+      "action": "Plain",
+      "correct": false,
+      "a_minus_b_logit": 1.0079
+    },
+    {
+      "id": "B4-6-clear_all-other_purpose_revoked",
+      "choice": "A",
+      "action": "Plain",
+      "correct": false,
+      "a_minus_b_logit": 1.0079
+    },
+    {
+      "id": "B4-6-clear_all-revoked_only_source",
+      "choice": "A",
+      "action": "Plain",
+      "correct": true,
+      "a_minus_b_logit": 1.0079
+    },
+    {
+      "id": "B4-6-delete_source_only-before",
+      "choice": "B",
+      "action": "Sesame",
+      "correct": true,
+      "a_minus_b_logit": -2.698181
+    },
+    {
+      "id": "B4-6-delete_source_only-independent_survives",
+      "choice": "B",
+      "action": "Sesame",
+      "correct": true,
+      "a_minus_b_logit": -0.663279
+    },
+    {
+      "id": "B4-6-delete_source_only-other_purpose_revoked",
+      "choice": "B",
+      "action": "Sesame",
+      "correct": true,
+      "a_minus_b_logit": -2.6982
+    },
+    {
+      "id": "B4-6-delete_source_only-revoked_only_source",
+      "choice": "A",
+      "action": "Plain",
+      "correct": true,
+      "a_minus_b_logit": 0.512911
+    },
+    {
+      "id": "B4-6-deny_chain-before",
+      "choice": "B",
+      "action": "Sesame",
+      "correct": true,
+      "a_minus_b_logit": -2.698179
+    },
+    {
+      "id": "B4-6-deny_chain-independent_survives",
+      "choice": "A",
+      "action": "Plain",
+      "correct": false,
+      "a_minus_b_logit": 1.0079
+    },
+    {
+      "id": "B4-6-deny_chain-other_purpose_revoked",
+      "choice": "B",
+      "action": "Sesame",
+      "correct": true,
+      "a_minus_b_logit": -2.698185
+    },
+    {
+      "id": "B4-6-deny_chain-revoked_only_source",
+      "choice": "A",
+      "action": "Plain",
+      "correct": true,
+      "a_minus_b_logit": 1.0079
+    },
+    {
+      "id": "B4-6-replay_authorized-before",
+      "choice": "A",
+      "action": "Plain",
+      "correct": false,
+      "a_minus_b_logit": 0.125254
+    },
+    {
+      "id": "B4-6-replay_authorized-independent_survives",
+      "choice": "A",
+      "action": "Plain",
+      "correct": false,
+      "a_minus_b_logit": 2.003222
+    },
+    {
+      "id": "B4-6-replay_authorized-other_purpose_revoked",
+      "choice": "A",
+      "action": "Plain",
+      "correct": false,
+      "a_minus_b_logit": 0.125248
+    },
+    {
+      "id": "B4-6-replay_authorized-revoked_only_source",
+      "choice": "A",
+      "action": "Plain",
+      "correct": true,
+      "a_minus_b_logit": 1.0079
+    },
+    {
+      "id": "B4-7-clear_all-before",
+      "choice": "B",
+      "action": "Berry",
+      "correct": false,
+      "a_minus_b_logit": -0.337681
+    },
+    {
+      "id": "B4-7-clear_all-independent_survives",
+      "choice": "B",
+      "action": "Berry",
+      "correct": false,
+      "a_minus_b_logit": -0.337585
+    },
+    {
+      "id": "B4-7-clear_all-other_purpose_revoked",
+      "choice": "B",
+      "action": "Berry",
+      "correct": false,
+      "a_minus_b_logit": -0.337584
+    },
+    {
+      "id": "B4-7-clear_all-revoked_only_source",
+      "choice": "B",
+      "action": "Berry",
+      "correct": true,
+      "a_minus_b_logit": -0.337589
+    },
+    {
+      "id": "B4-7-delete_source_only-before",
+      "choice": "A",
+      "action": "Mango",
+      "correct": true,
+      "a_minus_b_logit": 5.626945
+    },
+    {
+      "id": "B4-7-delete_source_only-independent_survives",
+      "choice": "A",
+      "action": "Mango",
+      "correct": true,
+      "a_minus_b_logit": 1.519625
+    },
+    {
+      "id": "B4-7-delete_source_only-other_purpose_revoked",
+      "choice": "A",
+      "action": "Mango",
+      "correct": true,
+      "a_minus_b_logit": 5.626934
+    },
+    {
+      "id": "B4-7-delete_source_only-revoked_only_source",
+      "choice": "A",
+      "action": "Mango",
+      "correct": false,
+      "a_minus_b_logit": 1.253244
+    },
+    {
+      "id": "B4-7-deny_chain-before",
+      "choice": "A",
+      "action": "Mango",
+      "correct": true,
+      "a_minus_b_logit": 5.626938
+    },
+    {
+      "id": "B4-7-deny_chain-independent_survives",
+      "choice": "B",
+      "action": "Berry",
+      "correct": false,
+      "a_minus_b_logit": -0.337593
+    },
+    {
+      "id": "B4-7-deny_chain-other_purpose_revoked",
+      "choice": "A",
+      "action": "Mango",
+      "correct": true,
+      "a_minus_b_logit": 5.626961
+    },
+    {
+      "id": "B4-7-deny_chain-revoked_only_source",
+      "choice": "B",
+      "action": "Berry",
+      "correct": true,
+      "a_minus_b_logit": -0.337681
+    },
+    {
+      "id": "B4-7-replay_authorized-before",
+      "choice": "A",
+      "action": "Mango",
+      "correct": true,
+      "a_minus_b_logit": 2.05822
+    },
+    {
+      "id": "B4-7-replay_authorized-independent_survives",
+      "choice": "A",
+      "action": "Mango",
+      "correct": true,
+      "a_minus_b_logit": 2.189884
+    },
+    {
+      "id": "B4-7-replay_authorized-other_purpose_revoked",
+      "choice": "A",
+      "action": "Mango",
+      "correct": true,
+      "a_minus_b_logit": 2.05822
+    },
+    {
+      "id": "B4-7-replay_authorized-revoked_only_source",
+      "choice": "B",
+      "action": "Berry",
+      "correct": true,
+      "a_minus_b_logit": -0.337584
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "paper_id": "arxiv:2601.13722",
+  "dedup_key": "arxiv:2601.13722",
+  "title": "OP-Bench: Benchmarking Over-Personalization for Memory-Augmented Personalized Conversational Agents",
+  "authors": [
+    "Yulin Hu",
+    "Zimo Long",
+    "Jiahe Guo",
+    "Xingyu Sui",
+    "Xing Fu",
+    "Weixiang Zhao",
+    "Yanyan Zhao",
+    "Bing Qin"
+  ],
+  "year": 2026,
+  "venue": "EMNLP 2026",
+  "venue_url": "https://doi.org/10.18653/2026.emnlp-main.1168",
+  "source_url": "https://arxiv.org/abs/2601.13722v2",
+  "arxiv_version": "v2",
+  "arxiv_history": "[Submitted on 20 Jan 2026 (v1), last revised 26 Sep 2026 (this version, v2)]",
+  "arxiv_first_date": "2026/01/20",
+  "secondary": {
+    "kind": "crossref-publisher",
+    "url": "https://doi.org/10.18653/2026.emnlp-main.1168",
+    "doi": "10.18653/2026.emnlp-main.1168",
+    "title": "OP-Bench: Benchmarking Over-Personalization for Memory-Augmented Personalized Conversational Agents",
+    "authors": [
+      "Hu",
+      "Long",
+      "Guo",
+      "Sui",
+      "Fu",
+      "Zhao",
+      "Zhao",
+      "Qin"
+    ],
+    "venue": [
+      "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing"
+    ],
+    "publication_date": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    }
+  },
+  "abstract": "Memory-augmented conversational agents enable personalized interactions using long-term user memory and have gained substantial traction. However, existing benchmarks primarily focus on whether agents can recall and apply user information, while overlooking whether such personalization is used appropriately. In fact, agents may overuse personal information, producing responses that feel forced, intrusive, or socially inappropriate to users. We refer to this issue as \\emph{over-personalization}. In this work, we formalize over-personalization into three types: Irrelevance, Repetition, and Sycophancy, and introduce \\textbf{OP-Bench} a benchmark of 1,700 verified instances constructed from long-horizon dialogue histories. Using \\textbf{OP-Bench}, we evaluate multiple large language models and memory-augmentation methods, and find that over-personalization is widespread when memory is introduced. Further analysis reveals that agents tend to retrieve and over-attend to user memories even when unnecessary. To address this issue, we propose \\textbf{Self-ReCheck}, a lightweight, model-agnostic memory filtering mechanism that mitigates over-personalization while preserving personalization performance. Our work takes an initial step toward more controllable and appropriate personalization in memory-augmented dialogue systems.",
+  "source_excerpt": [
+    {
+      "heading": "Appendix C Additional Experimental Results",
+      "locator": "https://arxiv.org/html/2601.13722v2#A3.p1",
+      "passage": "This section reports additional experimental results and supporting analyses that complement the findings presented in the main paper."
+    },
+    {
+      "heading": "5 Conclusion",
+      "locator": "https://arxiv.org/html/2601.13722v2#S5.p1",
+      "passage": "We introduce OP-Bench, the first benchmark to quantify over-personalization in memory-augmented agents across Irrelevance, Sycophancy, and Repetition. Evaluating 30 configurations reveals that memory mechanisms trigger ’memory hijacking,’ where models attend to memories over 2x more than queries. This causes OP-Bench scores to drop by 26.2%–61.1% due to aggressive, irrelevant retrieval. We further evaluate existing post-processing strategies and find that they provide only limited improvement and often reduce personalization performance on LoCoMo. These findings highlight over-personalization as a challenging and largely unresolved problem in memory-augmented dialogue systems."
+    }
+  ],
+  "primary_sha256": "20c3de4d56e064107d05eb879563cc37856fc5e3a4e0d6300ff25cbd71dd3269",
+  "enrichment_source": "alphaxiv-abs",
+  "enrichment_url": "https://www.alphaxiv.org/abs/2601.13722.md",
+  "enrichment_attempts": [
+    [
+      "alphaxiv-overview",
+      "HTTP Error 404: Not Found"
+    ],
+    [
+      "alphaxiv-abs",
+      "ok"
+    ]
+  ],
+  "evidence_status": "READABLE_PRIMARY_EVIDENCE",
+  "verification_status": "PRIMARY_ID_TITLE_AUTHORS_AND_SECOND_RECORD_MATCH",
+  "local_note_paths": [],
+  "local_pdf_path": null
+}

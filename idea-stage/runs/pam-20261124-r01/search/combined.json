@@ -1,0 +1,11 @@
+{
+  "policy":"Q4 is an additional candidate-specific conjunctive formulation applicable to all three stated claims. Q5 is a terse independent approach/near-neighbor title lookup. Counts only refer to requests actually sent that successfully returned bibliographic lists, not hypothetical arXiv API searches skipped after throttling.",
+  "N01": ["self-generated intermediate answer correct or incorrect evidence preference updates agent tool execution and task success", "STALE agent memory preference updates tool action decisions"],
+  "N02": ["agent context compaction missing acknowledgement operation identifier status query exactly once after handoff", "CONPACT context compaction constraint retention interrupted agents"],
+  "N03": ["targeted forgetting random synthetic associations distinguish past assignments downstream decision choices without target tokens retained knowledge", "auditing machine unlearning behavioral indistinguishability black-box canary paired counterfactual"],
+  "N04": ["same speaker buying on behalf of another person beneficiary preference attribution follow-up recommendations multi-user memory", "multi-person personal assistant preferences who is the recipient gift recommendations beneficiary"],
+  "N05": ["personal assistant should user preferences only break ties under hard task constraints lexicographic ranking over-personalization", "rational preference utilization constraint satisfaction preference priority benchmark personal assistant"],
+  "N06": ["same request multiset permuted workload locality prefix cache full context retrieval quality matched end to end write read costs", "prefix cache request reordering shuffled trace replay long context versus RAG serving costs"],
+  "N07": ["predict held-out human choices own versus matched other participant histories random swapped profiles individual fidelity test retest", "persona human simulation shuffled profiles individual fidelity item mean surrogate participants"],
+  "N08": ["human user correction same preference choice with versus without natural language rationale generalization ambiguous preferences transfer task", "learning from natural language comparative feedback generalization human preference critique feature explanation rewards"]
+}

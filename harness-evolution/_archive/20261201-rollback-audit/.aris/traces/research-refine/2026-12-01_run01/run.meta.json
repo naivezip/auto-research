@@ -1,0 +1,9 @@
+{
+  "skill": "research-refine",
+  "run_id": "harness-evolution-20261201",
+  "executor": "codex",
+  "executor_model": "newapi/gpt-6.2-astra",
+  "executor_family": "openai",
+  "reviewer_backend": "codex",
+  "project_dir": "D:\\research\\harness-evolution"
+}

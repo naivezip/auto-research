@@ -1,0 +1,5 @@
+{
+  "backend": "codex",
+  "model": "newapi/gpt-6.2-astra",
+  "effort": "ultra"
+}

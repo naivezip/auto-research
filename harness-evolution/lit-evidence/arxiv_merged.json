@@ -1,0 +1,1721 @@
+[
+  {
+    "arxiv_id": "2612.13341v1",
+    "title": "EvoSkillQA: Failure-Driven, Regression-Gated Evolution of Web Question Answering Skill Libraries",
+    "published": "2026-12-08",
+    "authors": [
+      "Wei Yuan",
+      "Luoxuan Weng",
+      "Qianghuai Jia",
+      "Feng Gu",
+      "Longyue Wang"
+    ],
+    "abstract": "Skill libraries let web question-answering agents reuse routing, retrieval, and answer behavior, but an accepted edit becomes shared state, risking historical regression and cross-skill interference. We therefore formulate persistent skill evolution as failure-to-change control: a failure may trigger a change proposal but cannot authorize admission. We introduce EvoSkillQA, a failure-driven, regression-gated framework with three stages: failure observation, candidate construction, and change admission. For localized repairs, EvoSkillQA induces typed prescriptive and prohibitive constraints; ac",
+    "matched_queries": [
+      "awm_asi_direct"
+    ]
+  },
+  {
+    "arxiv_id": "2612.12725v1",
+    "title": "What Makes an Agent Skill Effective?",
+    "published": "2026-12-08",
+    "authors": [
+      "Md Juhaer Adittya Pasha",
+      "Yash Ram Nimbalkar",
+      "Aishwarya Pramod Sawant",
+      "Parthosarothi Mahottam",
+      "Xiao Cheng"
+    ],
+    "abstract": "Agent skills, short natural-language documents that a coding agent reads before it begins work, are now distributed publicly in large numbers, yet they are written by intuition, and there is little evidence on which of their parts improve performance. We present a controlled leave-one-out ablation of skill components. For each task, one skill with four sections (procedure, examples, validation and recovery advice) is written, and six conditions are derived from it mechanically: the full skill, four variants that each omit exactly one section, and a no-skill baseline. We evaluate Claude Haiku 4",
+    "matched_queries": [
+      "web_os_swe_skills"
+    ]
+  },
+  {
+    "arxiv_id": "2612.08466v1",
+    "title": "BadCoEvo: Backdooring Skill-Policy Co-Evolving Agents via Environment Interface Manipulation",
+    "published": "2026-12-05",
+    "authors": [
+      "Yuyang Luo",
+      "Kai Shu"
+    ],
+    "abstract": "Skill-policy co-evolving LLM agents improve performance by jointly optimizing policies and distilling reusable skills from interaction experience, yet this coupled learning loop introduces an underexplored backdoor surface. We investigate whether an adversary mediating only the environment observation--action interface, without access to task goals, rewards, or internal learning components, can implant a malicious backdoor. We propose BadCoEvo, which couples two interface-level mechanisms. Under a trigger during training, conditional observability shaping delays transitions and masks observati",
+    "matched_queries": [
+      "procedural_memory_2025_2026"
+    ]
+  },
+  {
+    "arxiv_id": "2611.35645v1",
+    "title": "LongBusBench: Benchmarking LLM Agents for Long-Horizon Bus Control",
+    "published": "2026-11-26",
+    "authors": [
+      "Ye Hu",
+      "Jiawei Wang"
+    ],
+    "abstract": "Large language model (LLM) agents are increasingly capable of multi-step decision-making, yet their ability to sustain long-horizon control in real-world dynamic systems has received limited study. In public transit, control actions have delayed and interacting consequences: for example, bus holding changes vehicle headways and passenger queues, thereby altering the conditions encountered by subsequent vehicles and the future validity of past experience. We introduce LongBusBench, a data-grounded benchmark for evaluating LLM agents in long-horizon bus control under evolving operating condition",
+    "matched_queries": [
+      "procedural_memory_2025_2026"
+    ]
+  },
+  {
+    "arxiv_id": "2611.33909v1",
+    "title": "EGSE: Evidence-Grounded Skill Evolution for Medical Reasoning Agents",
+    "published": "2026-11-25",
+    "authors": [
+      "Mingyuan Li",
+      "Tong Jia",
+      "Ziyuan Yang",
+      "Wenbo Qi",
+      "Haoran Wang"
+    ],
+    "abstract": "Medical reasoning agents combine foundation models with specialized tools to interpret medical images, yet reusing their historical experience remains challenging. A correct final answer can conceal flawed reasoning or tool use, synthesized advice may lack source support, and superficially similar cases may require different diagnostic procedures. In this paper, we propose EGSE, an evidence-grounded skill evolution framework that distills historical dialogues from similar cases into reusable conditional workflows and progressively refines a multi-faceted skill library through supported and val",
+    "matched_queries": [
+      "skill_evolution_harness"
+    ]
+  },
+  {
+    "arxiv_id": "2611.31794v1",
+    "title": "AGL-SKILL: Coding Harnesses as Agentic Optimizers",
+    "published": "2026-11-24",
+    "authors": [
+      "Ryan Tsui",
+      "Yuge Zhang",
+      "Yuqing Yang"
+    ],
+    "abstract": "Frontier models are increasingly used through harnesses as agents, with growing autonomy to do useful work. Agent performance can often be enhanced by the use of skills: reusable workflows, code, and prompts that provide task-related information or guide the behaviour of the model. Skills, being textual in nature, present themselves as another editable surface to be optimized; current methods have improved on handcrafting and one-shot generation by treating skill development as an iterative process, using score-driven search to tweak and improve performance. In this paper, we demonstrate the e",
+    "matched_queries": [
+      "skill_induction_agents"
+    ]
+  },
+  {
+    "arxiv_id": "2611.15178v1",
+    "title": "HyperSkill: Training-Free Omnimodal GRPO via Hypergraph-Indexed Skill-Library Evolution",
+    "published": "2026-11-11",
+    "authors": [
+      "Haoran Luo",
+      "Shangkai Lin",
+      "Jinyang Wu",
+      "Xinliang Zhou",
+      "Luu Anh Tuan"
+    ],
+    "abstract": "Reinforcement learning sharpens LLM reasoning, but parameter updates are expensive, forgetful, and opaque; training-free libraries swap gradients for a textual store but still use trajectory-level, correlation-based admission and flat structure. To address both, we propose HyperSkill, a Training-Free Omnimodal GRPO framework that keeps the backbone frozen and replaces gradient updates with auditable edits to a Hypergraph-Indexed Skill-Library, where skills are advantage-bearing nodes and compositions are hyperedges. It has three components: training-time distillation admits counterfactually ch",
+    "matched_queries": [
+      "awm_asi_direct"
+    ]
+  },
+  {
+    "arxiv_id": "2611.14492v1",
+    "title": "ReTrace: Distilling Tool-Using Agents into Planner-Free Workflows",
+    "published": "2026-11-10",
+    "authors": [
+      "Kaiyuan Hou",
+      "Yang Ping Kuo",
+      "Indranil Bhattacharya",
+      "Rohith Nama",
+      "Arushi Gupta"
+    ],
+    "abstract": "Business process automation runs the same Standard Operating Procedure (SOP) again and again on new inputs. Large Language Model (LLM) agents can follow an SOP written in natural language, but they call an LLM to choose every step of every run, which adds latency and cost at scale. We present ReTrace, which turns an SOP and a few logged agent runs into a reusable workflow in which code, not an LLM, selects the next step. The agent's reasoning, the explanation it writes with each tool call, often states why it took an action; the tool calls alone do not. ReTrace extracts the condition behind ea",
+    "matched_queries": [
+      "skill_induction_agents"
+    ]
+  },
+  {
+    "arxiv_id": "2611.12068v1",
+    "title": "MIRIX-2.0: Multi-Agent Memory System",
+    "published": "2026-11-09",
+    "authors": [
+      "Wei-Chieh Huang",
+      "Weizhi Zhang",
+      "Jiayan Nan",
+      "Peng Xia",
+      "Yu Wang"
+    ],
+    "abstract": "Long-term memory lets LLM agents personalize, stay consistent, and reuse what worked before. Parametric memories need training, consolidation can lose details for good, and keeping every record leaves a growing store to search. We present MIRIX-2.0, a multi-agent memory system designed to be practical, accurate, and efficient at once. It is the most accurate of the compared systems on four of five QA benchmarks. It reaches 91.4% on LoCoMo and 72.6% on LongMemEval-S, where it leads the strongest baseline by 14.3 points, and with AutoDream disabled it gains 31.0 and 22.0 points over HyperMem on ",
+    "matched_queries": [
+      "procedural_memory_2025_2026"
+    ]
+  },
+  {
+    "arxiv_id": "2611.10542v1",
+    "title": "When Experience Becomes a Backdoor: Poisoning Self-Evolving LLM Agents via Failure-Aware Task Optimization",
+    "published": "2026-11-07",
+    "authors": [
+      "Minhua Lin",
+      "Zongyu Wu",
+      "Hanqing Lu",
+      "Xianfeng Tang",
+      "Xiang Zhang"
+    ],
+    "abstract": "Large language model (LLM) agents increasingly improve themselves through self-evolution, distilling execution experience into persistent, reusable skills. However, this persistence creates a new attack surface: malicious rules implanted into skills can compromise subsequent agent behavior. Existing skill backdoor attacks typically assume direct manipulation of the victim's skills, which is impractical when skills are constructed internally by a trusted evolver. In this paper, we study a novel problem of task-level backdoor attacks, where the attacker can only inject poisoned evolution tasks, ",
+    "matched_queries": [
+      "skill_induction_agents"
+    ]
+  },
+  {
+    "arxiv_id": "2611.08865v2",
+    "title": "Rethinking Agent Trajectory Compression: A Workflow-Aware Perspective",
+    "published": "2026-11-06",
+    "authors": [
+      "Qijia Zhuang",
+      "Rui Liu",
+      "Wenqi Hu",
+      "Yuxiang Ren"
+    ],
+    "abstract": "As long-horizon agents increasingly rely on multi-step tool interactions to accomplish complex tasks, their execution trajectories continuously accumulate structured outputs and intermediate artifacts, leading to growing context overhead. Existing compression methods primarily rely on text importance or fixed truncation rules, often overlooking cross-step dependencies within workflows and potentially discarding critical information required for subsequent task execution. To address this challenge, we propose WAAC, a workflow-aware framework for agent trajectory compression. WAAC structurally m",
+    "matched_queries": [
+      "skill_induction_agents"
+    ]
+  },
+  {
+    "arxiv_id": "2611.04466v1",
+    "title": "From Watching to Steering: Enabling Human-Coding Agent Collaboration through Execution Traces",
+    "published": "2026-11-03",
+    "authors": [
+      "Xiaoke Yan",
+      "Jiaying Lei",
+      "Danqing Shi",
+      "Zichen Wang",
+      "Nan Cao"
+    ],
+    "abstract": "Recent advances in large language models (LLMs) have enabled coding agents to autonomously perform complex software development tasks, yet their long-running execution remains difficult for users to inspect, understand, and steer. We present Vibetrace, an interactive trace visualization and intervention system for agentic programming built upon OpenCode. Vibetrace introduces a human-agent collaboration paradigm of Observe, Understand, Intervene, and Evolve. It (1) visualizes agent workflows as interactive execution traces for inspecting actions, intermediate states, and failures; (2) enables u",
+    "matched_queries": [
+      "web_os_swe_skills"
+    ]
+  },
+  {
+    "arxiv_id": "2611.04003v1",
+    "title": "WASP-Mem: Let Agent Organize Procedural Memory. Human Spend Effort on Diagnosis",
+    "published": "2026-11-02",
+    "authors": [
+      "Peizhi Niu",
+      "Ge Shi",
+      "Vaibhav Gorde",
+      "Sarthak Ghosh",
+      "Christos Faloutsos"
+    ],
+    "abstract": "LLM agents struggle to automate complex enterprise procedures because static, pre-built harness cannot capture proprietary policies, undocumented behaviors, or state-dependent recovery paths that surface only during execution. Procedural memory accrued from agent experience offers a training-free path to closing this gap -- yet unlike episodic records or semantic facts, it must consolidate repeated successes and diagnosed failures into reusable actions and recovery strategies. We introduce WASP-Mem (Wiki-based Agent-Synthesized Procedural Memory), a nimble but effective method that distills ex",
+    "matched_queries": [
+      "procedural_memory_2025_2026"
+    ]
+  },
+  {
+    "arxiv_id": "2610.36188v1",
+    "title": "Skill Dreaming: Evolving Repository Skills through Pull Request Streams",
+    "published": "2026-10-26",
+    "authors": [
+      "Xinyuan Song",
+      "Hasibul Haque",
+      "Jay Somasundaram",
+      "Ryan Turner",
+      "Bowen Zhu"
+    ],
+    "abstract": "Large language model (LLM) agents increasingly rely on reusable skills for complex software engineering tasks, making skill libraries essential for repository development and maintenance. However, repository-specific skills must evolve with changing code structures, implementation conventions, and maintenance requirements. Pull requests (PRs) provide a natural source of such knowledge by recording how repositories evolve through implementation and review. Meanwhile, new PRs must follow repository-specific implementation patterns, modify related components consistently, and ensure that existing",
+    "matched_queries": [
+      "procedural_memory_2025_2026",
+      "skill_evolution_harness"
+    ]
+  },
+  {
+    "arxiv_id": "2610.35616v1",
+    "title": "Hierarchical Skill Evolution for Coding Agent",
+    "published": "2026-10-26",
+    "authors": [
+      "Jun Gao",
+      "Yun Peng",
+      "Changhai Zhou",
+      "Yuhan Zhu",
+      "Xiangyu Zeng"
+    ],
+    "abstract": "Skills provide agents with reusable experience to guide future decisions without modifying the underlying model. However, coding trajectories are often entangled with task- and repository-specific contexts, making it challenging to distill procedural skills that generalize across diverse coding environments. To address this challenge, we present Hierarchical Skill Evolution (HSE), which progressively distills procedural knowledge from coding trajectories through hierarchical evidence aggregation. HSE first extracts task-level evidence from individual trajectories, then aggregates recurring evi",
+    "matched_queries": [
+      "skill_evolution_harness"
+    ]
+  },
+  {
+    "arxiv_id": "2610.28386v1",
+    "title": "VisualEvolve: A Skill Self-Evolution Framework for Visual Reasoning",
+    "published": "2026-10-20",
+    "authors": [
+      "Jiawei Wang",
+      "Yucun Li",
+      "Xueqi Li",
+      "Shenghao Wang",
+      "Xinquan Gong"
+    ],
+    "abstract": "Visual tool use enables vision-language models (VLMs) to acquire task-relevant evidence, but its effectiveness can be limited by predefined visual operations and the tool-use strategies learned during training. Representing these operations and strategies as reusable external skills allows them to be refined through self-evolution without updating model parameters. However, skill refinement can introduce performance regressions. Meanwhile, inspecting accumulated task execution trajectories together with skill evolution history may lead to evolution evidence overload. To address these challenge",
+    "matched_queries": [
+      "skill_evolution_harness"
+    ]
+  },
+  {
+    "arxiv_id": "2610.25858v1",
+    "title": "Are Self-Evolving Agents Continual Learners?",
+    "published": "2026-10-19",
+    "authors": [
+      "Xiaoyin Chen",
+      "Yizheng Huang",
+      "Yinglun Xu",
+      "Ziyun Zhao",
+      "Emmett McQuinn"
+    ],
+    "abstract": "Large language model agents are often deployed in environments where new knowledge, tools, and workflows keep arriving. Such an agent is therefore expected to adapt continually, learning new tasks as they arrive without forgetting earlier ones. This resembles the continual learning problem, but at a pace that conventional gradient updates cannot sustain. Nonparametric self-evolving agents are a natural alternative: they adapt by rewriting their own harness, such as prompts, memory, and skills, from task feedback while the model weights stay frozen. We study whether such agents are effective co",
+    "matched_queries": [
+      "skill_evolution_harness"
+    ]
+  },
+  {
+    "arxiv_id": "2610.25126v1",
+    "title": "Trackable Skill Library Lifecycle Management for Agentic Reinforcement Learning",
+    "published": "2026-10-18",
+    "authors": [
+      "Xi Zhu",
+      "Yuanlin Duan",
+      "Changyi Yang",
+      "Kai Mei",
+      "Riyang Bao"
+    ],
+    "abstract": "Skill-augmented agentic RL has emerged as an effective approach to improving LLM agents on long-horizon tasks. Despite this progress, individual skills may follow distinct trajectories as the policy evolves, with some becoming redundant after the model internalizes their capabilities, others remaining valuable as external scaffolding, and still others turning harmful. However, existing skill library systems fail to identify each skill's true contribution due to free-riding among co-retrieved skills, difficulty confounding across tasks, and the absence of skill-specific counterfactual evidence,",
+    "matched_queries": [
+      "awm_asi_direct",
+      "procedural_memory_2025_2026"
+    ]
+  },
+  {
+    "arxiv_id": "2610.24630v1",
+    "title": "Selm: Self-Evolving Library Management for Multi-Skill Agent Optimization",
+    "published": "2026-10-17",
+    "authors": [
+      "Mengxi Hu",
+      "Yuxuan Hu",
+      "Jinbo Su",
+      "Ke Wang",
+      "Honghao Shi"
+    ],
+    "abstract": "Large language model (LLM) agents increasingly use skills as a lightweight way to acquire task-specific knowledge. Recent work enables skills to evolve from task trajectories. However, these methods often lack systematic management of evolved skills, making it difficult for agents to reuse and accumulate skills across domains, thus limiting performance on subsequent tasks.To reliably accumulate, reuse, and maintain useful skills across tasks, we present SELM (Self-Evolving Library Management), a framework that formulates skill evolution as library-level management. SELM jointly manages skill r",
+    "matched_queries": [
+      "skill_evolution_harness"
+    ]
+  },
+  {
+    "arxiv_id": "2610.19596v1",
+    "title": "JevCoder: When Does Decision Delegation Pay Off in Code Repair?",
+    "published": "2026-10-14",
+    "authors": [
+      "Jiahao Zhang",
+      "Yifan Zhang",
+      "Yu Huang"
+    ],
+    "abstract": "A coding agent repeatedly makes decisions as it repairs code. These decisions shape repair trajectories and affect the token cost of successive model requests. We ask which repair decisions can be delegated to a low-cost probabilistic judge to reduce token use while maintaining repair quality. The judges answer questions with probabilities over predefined answers, without generating explanations. We evaluate judgment quality across repair stages and test how individual interventions change subsequent repair work. We compare these interventions with unguided repair, which uses no judge, and wit",
+    "matched_queries": [
+      "web_os_swe_skills"
+    ]
+  },
+  {
+    "arxiv_id": "2610.15150v1",
+    "title": "Harmony Harness: Multi-Objective Self-Evolution of Agent Harnesses",
+    "published": "2026-10-10",
+    "authors": [
+      "Weichen Yu",
+      "Lesly Miculicich",
+      "Bhavana Dalvi Mishra",
+      "Jiefeng Chen",
+      "Shuo Li"
+    ],
+    "abstract": "Recent work on self-evolving LLM agents treats the agent harness as an optimization target that can be iteratively improved through execution feedback. Existing approaches, however, largely optimize a single objective and evolve the harness as a monolithic artifact, limiting their ability to handle competing goals and to separate transferable design from environment-specific adaptation. We introduce Harmony Harness, a framework for multi-objective, compositional harness evolution. Harmony Harness formulates harness evolution as a multi-objective optimization problem and uses decomposition-base",
+    "matched_queries": [
+      "skill_evolution_harness"
+    ]
+  },
+  {
+    "arxiv_id": "2610.12984v1",
+    "title": "Work2Skill: Capturing Human GUI Experience for Reusable Agent Skill Induction",
+    "published": "2026-10-09",
+    "authors": [
+      "Yuqi Huang",
+      "Hui Li",
+      "Yifei Cao",
+      "Zikun Cai",
+      "Tianci Xie"
+    ],
+    "abstract": "Computer-use agents can perform increasingly complex GUI tasks, yet unfamiliar software and workflows requiring human domain knowledge remain challenging. Human demonstrations convey procedural knowledge through the same GUI interaction space, but reuse requires interpreting actions in context and separating workflow rules from task-specific details. We thus introduce Work2Skill, a framework that captures human GUI experience for reusable agent skill induction. WorkRecorder provides the framework's infrastructure for collecting this experience, aligning screen recordings, mouse and keyboard ev",
+    "matched_queries": [
+      "awm_asi_direct",
+      "skill_induction_agents"
+    ]
+  },
+  {
+    "arxiv_id": "2610.11655v1",
+    "title": "Harness Evolution Hits a Ceiling: When Weight Training Should Begin",
+    "published": "2026-10-08",
+    "authors": [
+      "Yuan Tian",
+      "Bing Hu",
+      "Hao Wang",
+      "Binghang Lu",
+      "Fang Wu"
+    ],
+    "abstract": "Improving a long-horizon LLM agent means evolving the harness around a frozen model or training its weights. We let a self-evolving harness make the system stronger first, then cross seed and evolved harnesses with base and trained weights to learn which gains the trained model keeps and which still need the runtime. We show that the right lever can be read off the agent's failure composition: labelling failed trajectories by the first signal that fires separates process failures (blocked calls, loops, exhausted step budgets) from content failures (a delivered plan that is poor). Harness evolu",
+    "matched_queries": [
+      "skill_evolution_harness"
+    ]
+  },
+  {
+    "arxiv_id": "2610.09832v2",
+    "title": "SkillForge: Co-Evolving Skills and Agents via Dynamic Skill Lifecycles",
+    "published": "2026-10-07",
+    "authors": [
+      "Yuyao Ge",
+      "Yiwei Wang",
+      "Yuchen He",
+      "Baolong Bi",
+      "Lingrui Mei"
+    ],
+    "abstract": "Memory-augmented reinforcement learning strengthens LLM agents' ability to solve complex long-horizon tasks. Skills are one such form of memory, pairing instructions with an applicability condition over task types. However, retaining every skill indiscriminately as the policy improves lets obsolete or harmful entries accumulate and mislead the agent. We propose SkillForge, an agentic RL method that compiles and evolves the skill library through a fitness-driven skill lifecycle of trial, active, stable, and retired states, so that the skills and the model co-evolve throughout training. A pre-RL",
+    "matched_queries": [
+      "procedural_memory_2025_2026"
+    ]
+  },
+  {
+    "arxiv_id": "2610.05437v2",
+    "title": "TeleTune: Evolving Agent Skills From Offline Telemetry",
+    "published": "2026-10-04",
+    "authors": [
+      "Justin Chih-Yao Chen",
+      "Elias Stengel-Eskin",
+      "Yan Chen",
+      "Pol Llado",
+      "Scott Counts"
+    ],
+    "abstract": "Computer-use agents need to capture procedural knowledge of how people use software. User telemetry offers a scalable source of this knowledge. However, learning reusable skills from these logs requires addressing three challenges: (1) Goal Underspecification, since logs do not record the goal behind each action; (2) Non-Replayability, since past activity cannot be replayed to evaluate skill updates; and (3) Interleaved Trajectories, since logs may mix several tasks without marking their boundaries. To address these, we introduce TeleTune, a framework for learning a textual skill library from ",
+    "matched_queries": [
+      "web_os_swe_skills"
+    ]
+  },
+  {
+    "arxiv_id": "2610.02616v1",
+    "title": "VERSE: Verified Self-Evolving Optimizer for Agent Harnesses",
+    "published": "2026-10-02",
+    "authors": [
+      "Zekai Wang",
+      "Yingqiang Ge",
+      "Zekun Wang",
+      "Hai Wang",
+      "Yuhui Xu"
+    ],
+    "abstract": "Harness evolution improves an LLM agent's prompts, tools, and workflow, while the optimizer's own tools and procedures often remain fixed. We study whether an optimizer can improve another agent more effectively by also improving how it diagnoses failures, develops edits, and tests their effects. Two observations guide our design. In a controlled study, optimizer self-evolution fails to improve performance without execution-based verification, but achieves the best result of that study when verification is available. Across five executors, self-evolving optimizers build their own tools for fai",
+    "matched_queries": [
+      "skill_evolution_harness"
+    ]
+  },
+  {
+    "arxiv_id": "2609.32731v1",
+    "title": "SkillVine: Agent Skill Evolution via Branching Exploration",
+    "published": "2026-09-26",
+    "authors": [
+      "Kaiwei Liu",
+      "Jiqian Dong",
+      "Liran Dong",
+      "Shuai Mao",
+      "Mingming Zhao"
+    ],
+    "abstract": "Agent skills encapsulate reusable procedural knowledge that enables LLM agents to perform tasks, and they can be improved automatically using trajectories from interactions with the environment. This is the classic problem of skill evolution. Existing approaches predominately follow a linear evolution paradigm, in which updates are sequentially applied to the latest skill-library version. As a result, they inevitably fall into local optima, leaving many promising evolution paths unexplored. We propose SkillVine, an automatic skill-evolution framework that formulates skill evolution as a graph ",
+    "matched_queries": [
+      "procedural_memory_2025_2026",
+      "skill_evolution_harness"
+    ]
+  },
+  {
+    "arxiv_id": "2609.30725v3",
+    "title": "Analyzing and Mitigating Cost-Inefficient Behaviors in Coding Agents",
+    "published": "2026-09-25",
+    "authors": [
+      "Yiran Hu",
+      "Nan Jiang",
+      "Shanchao Liang",
+      "Anik Dey",
+      "Yi Wu"
+    ],
+    "abstract": "Although effective, coding agents often incur substantial monetary costs. Their recurring cost-inefficient behaviors remain underexplored. We conduct the first study of behavioral cost inefficiencies in coding agents, analyzing 1,200 trajectories from Claude Code and Mini-SWE-Agent across four configurations on SWE-bench Verified. We identify three cost-inefficient behaviors: subsumed retrieval, similar script generation, and test re-execution. We then evaluate three mitigation strategies: structure-aware retrieval, agent-synthesized skills, and developer-designed skills, over 10k trajectories",
+    "matched_queries": [
+      "web_os_swe_skills"
+    ]
+  },
+  {
+    "arxiv_id": "2609.13543v1",
+    "title": "Asclepius: An Adaptive Harness for Long-Horizon Clinical Agents",
+    "published": "2026-09-11",
+    "authors": [
+      "Grace Chang Yuan",
+      "Xiaoman Zhang",
+      "Sung Eun Kim",
+      "Luyang Luo",
+      "Pranav Rajpurkar"
+    ],
+    "abstract": "LLM agents are predominantly benchmarked on short, single-task trajectories, yet real deployments run for hours under contention, surfacing a different class of failures. We use the Clinical Environment Simulator (CES), in which an agent manages an entire emergency-department shift under continuous time and resource pressure, as a testbed: long-horizon execution failures manifest measurably in a single rollout under structured, multi-dimensional grading. On CES, current agents reach the correct diagnosis in most cases yet fail to deliver complete and timely critical actions, revealing an execu",
+    "matched_queries": [
+      "skill_evolution_harness"
+    ]
+  },
+  {
+    "arxiv_id": "2609.08228v2",
+    "title": "SE-GoS: Self-Evolving Graph-of-Skills for Skill Library at Scale",
+    "published": "2026-09-08",
+    "authors": [
+      "Dawei Fu",
+      "Cheng Jiang",
+      "Sitian Qian",
+      "Huainan Wang",
+      "Zhongkai Hao"
+    ],
+    "abstract": "LLM agents use large libraries of reusable skills. At thousands of skill entries, retrieval becomes the bottleneck. Graph-of-Skills (GoS) retrieves dependency-aware bundles from a typed skill graph, and SkillDAG shows that such a graph can accumulate execution-backed structure online. Neither asks whether execution traces can be distilled into a better retrieval graph that generalizes to unseen tasks. We present \\textbf{Self-Evolving Graph-of-Skills (SE-GoS)}, which treats the retrieval graph as an index rather than a learned representation: the graph is maintained from execution traces while ",
+    "matched_queries": [
+      "awm_asi_direct"
+    ]
+  },
+  {
+    "arxiv_id": "2609.04865v2",
+    "title": "CoSkill: Joint Reinforcement Learning of Reasoning and Meta-Skill Agents for Hierarchical Skill Evolution",
+    "published": "2026-09-04",
+    "authors": [
+      "Jinyuan Feng",
+      "Dongmin Li",
+      "Yiqun Chen",
+      "Yang Gao",
+      "Xing Chen"
+    ],
+    "abstract": "Skill libraries improve the sample efficiency of agentic reinforcement learning (RL) by enabling large language model (LLM) agents to reuse procedural knowledge. Yet existing paradigms exhibit structural shortcomings: they either decouple skill evolution from policy optimization or instantiate meta-skills as fixed workflows. Both treat skills as passive objects to be managed, limiting the flexible evolution of skills and their co-adaptation with the reasoning agent. To address the limitations, we propose CoSkill, a unified multi-agent RL framework that recasts the static meta-skill workflow as",
+    "matched_queries": [
+      "procedural_memory_2025_2026",
+      "skill_evolution_harness"
+    ]
+  },
+  {
+    "arxiv_id": "2609.04869v1",
+    "title": "From Interaction Traces to Persistent Skills: Online Evolution for Computer-Use Agents",
+    "published": "2026-09-04",
+    "authors": [
+      "Longtao Hu",
+      "Xiao Liang",
+      "Linchao Zhu"
+    ],
+    "abstract": "Computer-use agents can execute increasingly complex tasks in graphical interfaces, but their interaction experience is typically transient: procedural knowledge acquired from one rollout is not systematically retained, refined, and reused in later tasks. Existing skill libraries provide external procedural knowledge, yet their incremental value over the same agent operating without skills, as well as their longitudinal dynamics under repeated interaction, remain insufficiently characterized. We present an online skill-evolution framework that converts interaction trajectories and evaluator fe",
+    "matched_queries": [
+      "web_os_swe_skills"
+    ]
+  },
+  {
+    "arxiv_id": "2609.02042v1",
+    "title": "Act More, Decide Less: Skill-Guided Adaptive Action Chunking for Long-Horizon LLM Agents",
+    "published": "2026-09-02",
+    "authors": [
+      "Yanting Yang",
+      "Can Jin",
+      "Jinman Zhao",
+      "Jiahao Wu",
+      "Yang Zhou"
+    ],
+    "abstract": "Large language model (LLM) agents for long-horizon interactive tasks typically follow a ReAct-style protocol, issuing one primitive action per LLM round. While this enables frequent replanning, it is inefficient for long-horizon tasks where many rounds are spent on routine action sequences. A natural alternative is to let the agent emit variable-length action chunks. However, naively training such policies with standard reinforcement learning fails: the agent either collapses to single-action behavior or over-commits to excessively long sequences. Both failures share a common root cause: the i",
+    "matched_queries": [
+      "skill_induction_agents"
+    ]
+  },
+  {
+    "arxiv_id": "2608.30910v1",
+    "title": "S3C-LLM: Skill-Code Guided Agentic Language Models for Spectrum-to-Structure Elucidation",
+    "published": "2026-08-31",
+    "authors": [
+      "Xuanle Zhao",
+      "Xinyuan Cai",
+      "Xiang Cheng",
+      "Bo Xu"
+    ],
+    "abstract": "Spectroscopic structure elucidation is central to molecular analysis, but recent Large Language Model (LLM)-based methods mostly formulate it as direct spectrum-to-SMILES generation. Although this paradigm can leverage paired spectral data, it does not explicitly model the analytical workflow used by spectroscopists, such as diagnostic peak interpretation, fragment reasoning, formula constraints, and chemical consistency checking. In this paper, we introduce S3C-LLM, a skill-guided and code-grounded agentic LLM for spectrum-to-structure elucidation. Rather than directly predicting a molecule, ",
+    "matched_queries": [
+      "skill_evolution_harness"
+    ]
+  },
+  {
+    "arxiv_id": "2608.30429v2",
+    "title": "EvoSkill Injection: Red-Teaming Autonomous Skill Generation and Evolution in Self-Evolving Agents",
+    "published": "2026-08-31",
+    "authors": [
+      "Doyun Kim",
+      "Chanwoo Kim",
+      "Sugyeong Eo",
+      "Yeo-Chan Yoon",
+      "Chanjun Park"
+    ],
+    "abstract": "LLM-based agent systems increasingly adopt skill-based architectures to reduce repetitive reasoning costs and improve stable, efficient task execution. Recent studies propose self-evolving agents that autonomously generate, refine, and reuse skills from past experiences to enable continuous capability evolution. However, autonomous skill evolution introduces a new attack surface in which malicious capabilities are generated, stored, and reused as legitimate skills. In this paper, we define EvoSkill Injection as a threat model targeting the autonomous skill generation and evolution pipeline of ",
+    "matched_queries": [
+      "skill_evolution_harness"
+    ]
+  },
+  {
+    "arxiv_id": "2609.05511v1",
+    "title": "SCAFFOLD: Self-Improving Web Agents via Recursive Parametric Skill Abstraction",
+    "published": "2026-08-31",
+    "authors": [
+      "Bowei He",
+      "Xiaokun Zhang",
+      "Meng Ding",
+      "Xue Liu"
+    ],
+    "abstract": "Web agents need to navigate visually rich, long-horizon interfaces that change across sites, yet most previous agents still learn each task in isolation and discard the procedural knowledge they accumulate. Recent skill-augmented frameworks take an important first step, but they treat the skill library as a flat or two-tier prompt-side cache and offer no principled mechanism for compressing redundancy or composing skills recursively. We introduce \\textsc{Scaffold}, a self-improving framework for visual web agents that (i) induces parametric, executable skills from successful trajectories under",
+    "matched_queries": [
+      "web_os_swe_skills"
+    ]
+  },
+  {
+    "arxiv_id": "2608.24747v1",
+    "title": "SkillForge: Evolving Verifiable Skills for Reinforcement Learning Agents",
+    "published": "2026-08-25",
+    "authors": [
+      "Shidong Yang",
+      "Ziyu Ma",
+      "Tongwen Huang",
+      "Xucong Wang",
+      "Renda Li"
+    ],
+    "abstract": "Large language model (LLM) agents are trained with reinforcement learning (RL) for complex decision-making tasks. However, most RL-trained agents remain episodic and cannot accumulate reusable knowledge across episodes. Recent skill-based approaches, such as SkillRL, attempt to address this issue by extracting skills from raw trajectories, but treat the skill bank as an append-only repository without verifying whether stored skills remain effective. In this paper, we propose SkillForge, a framework for continuous skill evolution that enables skills to be verified and refined through environmen",
+    "matched_queries": [
+      "skill_induction_agents"
+    ]
+  },
+  {
+    "arxiv_id": "2608.20274v2",
+    "title": "Break It Down, Pass It On: Cross-Task Skill Transfer in LLM Agents",
+    "published": "2026-08-20",
+    "authors": [
+      "Yiyang Feng",
+      "Biddut Sarker Bijoy",
+      "Niranjan Balasubramanian",
+      "Jiawei Zhou"
+    ],
+    "abstract": "Large language model (LLM) agents can induce skills from completed tasks and reuse them later to grow more capable with experience. In practice, induced skills may transfer unreliably and can even harm the agent that retrieves them. When agent-induced skills transfer reliably across tasks remains an open question. We conduct a comprehensive and controlled study of how the way skills are induced shapes their transfer across tasks. Specifically, we compare task-level with subtask-level skill induction and text with code skill formats, the two axes along which existing methods differ. Task-level ",
+    "matched_queries": [
+      "skill_induction_agents"
+    ]
+  },
+  {
+    "arxiv_id": "2608.16502v1",
+    "title": "When Tool-Backed Skill Retrieval Fails: Source-Style Collapse in Executable Capability Retrieval",
+    "published": "2026-08-17",
+    "authors": [
+      "Yiqi Liu",
+      "Joseph James",
+      "Yang Wang",
+      "Chenghao Xiao",
+      "Chenghua Lin"
+    ],
+    "abstract": "Large-scale agents increasingly rely on retrieval to access external capabilities. We study this retrieval gate in structured tools and APIs, a measurable class of tool-backed executable skills that must be surfaced before an agent can plan, incorporate, or act. In this setting the retrieval layer can silently fail even when the capability corpus is fixed: on ToolRet, a retriever fine-tuned on one source-specific slice collapses on another source-specific slice of the same benchmark, with FT-1100 despite its higher lexical overlap with the gold tools. We call this failure mode source-style col",
+    "matched_queries": [
+      "skill_induction_agents"
+    ]
+  },
+  {
+    "arxiv_id": "2608.15071v2",
+    "title": "Evo-Harness: Context-to-Harness Skill Compilation for Self-Evolving Agents",
+    "published": "2026-08-15",
+    "authors": [
+      "Tianxin Wei",
+      "Zhan Shi",
+      "Minhua Lin",
+      "Bing He",
+      "Zewen Liu"
+    ],
+    "abstract": "Learning from experience is critical for developing capable, self-improving large language model (LLM) agents. Existing methods typically extract knowledge from accumulated trajectories via reflection, memory, rules, or skills. However, agents in realistic environments continuously encounter novel tasks, often offering only a one-shot opportunity to improve. These executions yield rich but highly noisy contexts, entangling broadly useful lessons with task-specific artifacts. Critically, prior works rarely validate their effectiveness on complex real-world tasks or isolate the underlying driver",
+    "matched_queries": [
+      "web_os_swe_skills"
+    ]
+  },
+  {
+    "arxiv_id": "2608.14270v1",
+    "title": "TimeSage-EV: A Live Benchmark for Agentic Time Series Analysis in Evolving Environments",
+    "published": "2026-08-14",
+    "authors": [
+      "Qingren Yao",
+      "Yaxuan Kong",
+      "Yuqi Nie",
+      "Yichen Li",
+      "Stefan Zohren"
+    ],
+    "abstract": "Time series analysis in high-stakes domains relies on recurring data releases, where new observations can alter the evidence base and the validity of later conclusions. Existing time series QA benchmarks mostly rely on fixed snapshots, leaving temporal validity and cutoff-aware evidence use unevaluated. We introduce TimeSage-EV, a live benchmark for agentic time series analysis in evolving environments. It tracks 60 real institutional scenarios across 6 domains, comprising 1,485 scenario-period QA pairs from Feb 2023 to May 2026 and spanning monthly, weekly, daily, and irregular release cadenc",
+    "matched_queries": [
+      "procedural_memory_2025_2026"
+    ]
+  },
+  {
+    "arxiv_id": "2608.11588v1",
+    "title": "CoAdapt-GUI: Joint Workflow Context and Policy Adaptation for Unseen GUI Applications",
+    "published": "2026-08-12",
+    "authors": [
+      "Linqiang Guo",
+      "Li Gu",
+      "Zihuan Jiang",
+      "Zhixiang Chi",
+      "Siobhan Reid"
+    ],
+    "abstract": "Mobile GUI agents remain brittle when deployed to applications absent from source training. We study novel-app generalization under a limited target interaction budget and without target demonstrations. We introduce CoAdapt-GUI, a test-time adaptation (TTA) framework that jointly adapts structured workflow context and policy from the agent's own target-app rollouts and rewards. The workflow context retains transferable procedures, failure modes, and verification rules while excluding app-bound source details. This separation allows reusable workflow knowledge to guide adaptation without transf",
+    "matched_queries": [
+      "skill_induction_agents"
+    ]
+  },
+  {
+    "arxiv_id": "2608.11338v1",
+    "title": "Better, Faster, Stronger: Programmatic Skill Learning Best Reduces Agent Cost",
+    "published": "2026-08-11",
+    "authors": [
+      "Zixi Huang",
+      "Xiheng Wang",
+      "Andrew Wang",
+      "William Jurayj",
+      "Bernal Jiménez Gutiérrez"
+    ],
+    "abstract": "Recently, the practice of augmenting LLM agent capability with skills has gained prevalence. We explore the cost effective adaptation of agents to novel domains by means of learning skills. Existing works focus on performance gain over cost effectiveness. As a result, little is known about what skill learning strategies save cost. We argue that among all the different skill learning methods, those that view skills as programs can achieve the best cost reduction. By executing sequences of actions deterministically, a program-augmented agent can reliably and cheaply achieve goals that would othe",
+    "matched_queries": [
+      "awm_asi_direct"
+    ]
+  },
+  {
+    "arxiv_id": "2608.08303v1",
+    "title": "Query-Only Backdoor Attacks on Self-Evolving Skills via Trajectory Poisoning",
+    "published": "2026-08-08",
+    "authors": [
+      "Yuyang Luo",
+      "Haoran Wang",
+      "Kai Shu"
+    ],
+    "abstract": "Agentic skills improve large language model (LLM) agents by encoding reusable procedures for complex tasks. However, manually authored skills often adapt poorly to long-horizon tasks and changing environments. To address the limitation, self-evolving skill systems have been developed to automatically construct and update skills from execution trajectories, shifting skill acquisition from external marketplaces to a trusted evolution pipeline. By replacing external skill acquisition with trusted internal construction, self-evolving skill systems reduce exposure to skill injection attacks that re",
+    "matched_queries": [
+      "skill_evolution_harness"
+    ]
+  },
+  {
+    "arxiv_id": "2608.05604v1",
+    "title": "SkillZip: Contract-Preserving Graph Compression for Scalable Agent Skill Libraries",
+    "published": "2026-08-06",
+    "authors": [
+      "Xingyu Tan",
+      "Xiaoyang Wang",
+      "Qing Liu",
+      "Xiwei Xu",
+      "Xin Yuan"
+    ],
+    "abstract": "Large Language Models (LLMs) increasingly act as agents whose procedural knowledge is stored in reusable skill packages and loaded at inference time. As skill libraries grow, a central challenge is to expose the smallest sufficient executable context under a limited context budget. Existing systems struggle to reuse routines below the whole-skill level, preserve procedural contracts during compression, keep compressed routines executable and expandable, and update the compressed library as skills evolve. These challenges reveal a unit mismatch: skills are retrieved as packages, compressed as t",
+    "matched_queries": [
+      "awm_asi_direct"
+    ]
+  },
+  {
+    "arxiv_id": "2608.06196v1",
+    "title": "Comparative Approaches to Agent Retrieval over Large Skill Libraries",
+    "published": "2026-08-06",
+    "authors": [
+      "Indivara Kolluru",
+      "Nathan Sportsman"
+    ],
+    "abstract": "Agents backed by large skill libraries must decide which skills to load and in what order. Loading the entire library into context is expensive and provides no structure for autonomous sequencing. We study two systems for this problem over a corpus of 690 skills: a hybrid ranker combining lexical and dense-embedding retrieval for sparse, on-demand loading, and a typed knowledge graph encoding workflow relations such as prerequisites, data flow, and ordering. On a set of 117 realistic, non-echoing queries, the hybrid ranker retrieves the correct skill within the top five in 73.5% +/- 8.0 of cas",
+    "matched_queries": [
+      "awm_asi_direct"
+    ]
+  },
+  {
+    "arxiv_id": "2608.02356v2",
+    "title": "SkillTrace: Traversing a Query-Skill Graph for Composable LLM Agents",
+    "published": "2026-08-03",
+    "authors": [
+      "Yue Yao",
+      "Shengyuan Wang",
+      "Xin Chen",
+      "Minke Zhang",
+      "Jia He"
+    ],
+    "abstract": "Large language model agents increasingly solve complex tasks by composing reusable skills from a library. To address this, the key challenge is not merely to retrieve individually relevant skills, but to identify a complete and executable skill composition. In this paper, we argue that this problem can be solved in a graph with three levels: compositional relations among skill queries, similarity between queries and candidates in the skill library, and the dependencies among the selected candidates. We introduce SkillTrace, which organizes the user query into a semantic hierarchy, matches skil",
+    "matched_queries": [
+      "skill_induction_agents"
+    ]
+  },
+  {
+    "arxiv_id": "2608.01604v1",
+    "title": "Post-Training on Office Work Improves Software Engineering: A Behavioral Account of Cross-Domain Transfer",
+    "published": "2026-08-03",
+    "authors": [
+      "Logan Ritchie",
+      "Sushant Mehta",
+      "Liudas Panavas",
+      "Edwin Chen"
+    ],
+    "abstract": "Long-horizon tasks require agents to maintain coherent state and goals across nested and branching work. We call this capability goal-directed execution (GDE): the repeated application of four behaviors, namely selecting goals, constructing task-relevant state, maintaining fidelity to higher-level objectives, and verifying completion against the environment. We hypothesize that long-horizon post-training strengthens these behaviors across domains. We test this by post-training Qwen3.5-122B-A10B on 363 Long-Horizon Multi-Tool Agent (LHMTA) tasks drawn from office workflows. The collection conta",
+    "matched_queries": [
+      "web_os_swe_skills"
+    ]
+  },
+  {
+    "arxiv_id": "2607.26598v2",
+    "title": "Living-Harness Is an Interactive-Agent Evolver",
+    "published": "2026-07-29",
+    "authors": [
+      "Yuetian Du",
+      "Yucheng Wang",
+      "He Xu",
+      "Jiexu Xu",
+      "Shanwen Tan"
+    ],
+    "abstract": "Large language model (LLM) agents may recover from a failure within an episode or after a retry, yet the same execution failure can recur in later tasks because post-episode feedback rarely revises the persistent harness that guides future interactions. Static harnesses improve reliability through fixed tools, context, memory, and workflow structures, but remain unchanged after deployment. We propose $\\textbf{Living-Harness}$, a self-evolving agent harness that converts each completed trajectory and its evaluator signals into posterior evidence for bounded harness updates. Guided by a domain-l",
+    "matched_queries": [
+      "skill_evolution_harness"
+    ]
+  },
+  {
+    "arxiv_id": "2607.25637v2",
+    "title": "F(AI)2R: Who Did What, and Who Checked? Verifiable AI Provenance as an Executable Skill",
+    "published": "2026-07-28",
+    "authors": [
+      "Florian Krebs"
+    ],
+    "abstract": "F(AI)2R is FAIR research with AI in the loop, twice: an AI-assisted authoring pass and a machine-readable audit pass over every artefact. AI systems now draft, refactor, and verify research artefacts, yet their contributions are rarely recorded in a form a later human or machine can audit. Building on the original F(AI)2R experiment, we generalize its provenance model beyond scholarly writing into aiprov, a PROV-O extension covering any AI-in-the-loop artefact, and we package the method as an executable skill that an AI agent operates itself: setup asks the human operator for their ORCID ID, r",
+    "matched_queries": [
+      "skill_induction_agents"
+    ]
+  },
+  {
+    "arxiv_id": "2607.23942v1",
+    "title": "From Cognitive Architectures to Language Agents: A Mechanism-Level Review of Lineage, Convergence, and Migration Gaps",
+    "published": "2026-07-27",
+    "authors": [
+      "Haodi Fan",
+      "Zucong Lan"
+    ],
+    "abstract": "Memory, planning, reflection, and tool use are often compared as feature labels, obscuring the control semantics that determine how an agent actually runs. This review connects ten historical cognitive architectures, eight language-agent runtime families, and forty-two mechanism-focused modern systems. We reconstruct each mechanism through state, control, transition, persistence, failure, learning, and resource governance, then code evidence relation (E1-E4) separately from migration depth (D0-D4). The resulting landscape is uneven. Modern agents have operationalized substantial parts of adapt",
+    "matched_queries": [
+      "skill_induction_agents"
+    ]
+  },
+  {
+    "arxiv_id": "2607.16745v2",
+    "title": "RELIC: Revealed Principles for Learning Interpretable Composable Skills in Multi-Agent Planning",
+    "published": "2026-07-18",
+    "authors": [
+      "Nguyen Viet Tuan Kiet",
+      "Bui Dinh Pham",
+      "Duong Quoc Chinh",
+      "Dao Van Tung",
+      "Tran Cong Dao"
+    ],
+    "abstract": "Multi-agent planning becomes substantially harder when agents must improve specialized decision-making skills while keeping their executable implementations private. This setting arises when independently developed agents expose heterogeneous interfaces, observations, and capabilities, yet must coordinate under a shared team objective. Existing approaches commonly rely on centralized optimization, shared policy access, or common skill representations, assumptions that limit knowledge reuse when function signatures differ. We introduce RELIC, a framework for learning interpretable and composabl",
+    "matched_queries": [
+      "skill_induction_agents"
+    ]
+  },
+  {
+    "arxiv_id": "2607.10113v1",
+    "title": "Dynamic Agent Skills: A Lifecycle Survey and Taxonomy of Evolving Skill Libraries",
+    "published": "2026-07-11",
+    "authors": [
+      "Yubo Li"
+    ],
+    "abstract": "Large language model agents increasingly store reusable procedures outside the model. These reusable procedures are often called \\emph{skills}: they may be code functions, natural-language instructions, SKILL.md packages, workflow graphs, or learned adapters that a future agent can retrieve and invoke. This taxonomy-driven survey asks how such skill libraries change over time. Across a $124$-paper $2023$--$2026$ audit set, we synthesize dynamic skill systems as \\emph{lifecycle-managed, verified, evolving artifact stores}: agents collect evidence from interaction, propose skill updates, verify ",
+    "matched_queries": [
+      "awm_asi_direct"
+    ]
+  },
+  {
+    "arxiv_id": "2607.07676v1",
+    "title": "SkillCenter: A Large-Scale Source-Grounded Skill Library for Autonomous AI Agents",
+    "published": "2026-07-08",
+    "authors": [
+      "Tianming Sha",
+      "Yue Zhao",
+      "Lichao Sun",
+      "Yushun Dong"
+    ],
+    "abstract": "Autonomous AI agents can execute complex tasks with limited human review, yet they often lack the grounded operational knowledge to make their outputs not just executable but correct, secure, and maintainable. We introduce SkillCenter, to our knowledge the largest open skill library for agents by total count: 216,938 structured skills across 24 domain bundles. A SkillGate-filtered pipeline contributes 114,565 source-grounded skills from peer-reviewed journals, ArXiv, and over 24,000 technical sources, integrated with 102,373 community skills from GitHub and the ClawHub marketplace. We present ",
+    "matched_queries": [
+      "awm_asi_direct"
+    ]
+  },
+  {
+    "arxiv_id": "2607.01709v1",
+    "title": "COMFYCLAW: Self-Evolving Skill Harnesses for Image Generation Workflows",
+    "published": "2026-07-02",
+    "authors": [
+      "Zongxia Li",
+      "Dawei Liu",
+      "Fuxiao Liu",
+      "Yuhang Zhou",
+      "Xiyang Wu"
+    ],
+    "abstract": "Agents are increasingly used to construct workflows and assist humans in completing recurring tasks more efficiently. As these workflows become repeated and domain-specific, agent memory and reusable skills become increasingly important: agents should be able to recall workflow patterns, execution constraints, and user preferences from previous runs. We study this problem in workflow-based image generation and introduce COMFYCLAW, an agentic skill evolution harness for controlling ComfyUI workflows. COMFYCLAW formulates workflow construction as typed graph editing, exposes tools organized by c",
+    "matched_queries": [
+      "skill_evolution_harness"
+    ]
+  },
+  {
+    "arxiv_id": "2606.32025v1",
+    "title": "Generative Skill Composition for LLM Agents",
+    "published": "2026-06-30",
+    "authors": [
+      "Xinyu Zhao",
+      "Zhen Tan",
+      "Vaishnav Tadiparthi",
+      "Nakul Agarwal",
+      "Kwonjoon Lee"
+    ],
+    "abstract": "Recent LLM agents benefit from skills for solving complex tasks. Skills encapsulate modular packages of procedural knowledge and instructions for performing specialized tasks, such as setting up a sandboxed environment, running a test suite, or refactoring a function across multiple files. As skill libraries grow and become reusable across tasks and domains, selecting an appropriate skill composition has emerged as a central bottleneck. Existing approaches fall into two categories. One exposes the agent's reasoning to the entire skill collection; the other performs skill retrieval via embeddin",
+    "matched_queries": [
+      "procedural_memory_2025_2026"
+    ]
+  },
+  {
+    "arxiv_id": "2606.26669v1",
+    "title": "SKILL-DISCO: Distilling and Compiling Agent Traces into Reusable Procedural Skills",
+    "published": "2026-06-25",
+    "authors": [
+      "Zhongxin Guo",
+      "Danrui Qi",
+      "Hanwen Gu",
+      "Peng Cheng",
+      "Yongqiang Xiong"
+    ],
+    "abstract": "Agents often repeatedly solve similar task instances from scratch, leading to unnecessary reasoning cost and long execution traces. Prior work has explored workflow reuse and executable skill induction, but it remains unclear which task scenarios admit procedural skills and how the shared procedural structure should be represented across successful traces. We study this problem in FSM-defined scenarios, where successful traces can be viewed as paths in an unknown transition graph, and formulate procedural skills as reusable parameterized control-flow subgraphs. Based on this view, we introduce",
+    "matched_queries": [
+      "skill_induction_agents"
+    ]
+  },
+  {
+    "arxiv_id": "2606.25514v1",
+    "title": "Unlocking Model Potentials Through Adaptive Multi-Agent Scaffolding for Efficient Issue Resolution",
+    "published": "2026-06-24",
+    "authors": [
+      "Yang Chen",
+      "Aliya Ahmad",
+      "Yiheng Zhou",
+      "Reyhaneh Jabbarvand"
+    ],
+    "abstract": "Resolving issues with ambiguous and incomplete descriptions, particularly concerning complex bugs, requires a sophisticated, long-horizon workflow. Agents must navigate codebases to locate the root cause, reproduce the failure, implement a fix, and validate the resulting patch. Inefficient context management, thereby, can lead to rapid context degradation and context poisoning, preventing successful resolution. We propose icat-agent, a decentralized, multi-agent scaffolding that replaces shared context with synchronous, event-based message passing. Utilizing a rubric-based issue quality check,",
+    "matched_queries": [
+      "web_os_swe_skills"
+    ]
+  },
+  {
+    "arxiv_id": "2606.23127v1",
+    "title": "Managing Procedural Memory in LLM Agents: Control, Adaptation, and Evaluation",
+    "published": "2026-06-22",
+    "authors": [
+      "Julia Belikova",
+      "Rauf Parchiev",
+      "Evgeny Egorov",
+      "Grigorii Davydenko",
+      "Gleb Gusev"
+    ],
+    "abstract": "Procedural memory is increasingly used to improve LLM agents on recurring workplace tasks, yet its ability to produce reusable skills remains poorly understood. We introduce AFTER, a benchmark of 382 realistic enterprise tasks spanning six professional roles and 22 procedural skills, designed to evaluate how skills transfer across tasks, roles, and model backbones. The benchmark includes controlled evaluation settings for local improvement, cross-task transfer, cross-role transfer, and cross-model generalization. Experiments show that procedural memory delivers consistent gains in industrial w",
+    "matched_queries": [
+      "procedural_memory_2025_2026"
+    ]
+  },
+  {
+    "arxiv_id": "2606.17645v1",
+    "title": "Beyond Domains: Reusing Web Skills via Transferable Interaction Patterns",
+    "published": "2026-06-16",
+    "authors": [
+      "Shiqi He",
+      "Yue Cui",
+      "Feijie Wu",
+      "Xinyu Ma",
+      "Jiaheng Lu"
+    ],
+    "abstract": "Large language model (LLM) web agents are usually deployed as tool callers: each turn, the model reads a fresh page observation and emits one structured tool action. When every action is a low-level primitive, horizons grow quickly and so do policy-facing LLM completions, dominating latency and cost on benchmarks such as Mind2Web and WebArena. Recent systems therefore wrap repeated interaction fragments as web skills: callable tools built from successful trajectories or induced programs, so one call can replace several primitives. However, prior skill libraries are still triggered mainly by in",
+    "matched_queries": [
+      "web_os_swe_skills"
+    ]
+  },
+  {
+    "arxiv_id": "2606.11435v2",
+    "title": "Agent Skill Evaluation and Evolution: Frameworks and Benchmarks",
+    "published": "2026-06-09",
+    "authors": [
+      "Kexin Ding",
+      "Yang Zhou",
+      "Can Jin",
+      "Feng Tong",
+      "Mu Zhou"
+    ],
+    "abstract": "The growth of agent skills has transformed how agentic systems are built, evaluated, and deployed. As skill libraries continue to scale, rigorous evaluation becomes critical to ensuring their utility, quality, and safety in real-world applications. Consequently, the field is undergoing an emerging paradigm shift from isolated skill creation to automated, evaluation-driven skill evolution. In this survey, we systematically examine the landscape of skill evolution and evaluation beyond foundational skill creation. We categorize evolution into four distinct paradigms, spanning execution feedback,",
+    "matched_queries": [
+      "skill_evolution_harness"
+    ]
+  },
+  {
+    "arxiv_id": "2606.08049v1",
+    "title": "SKILL.nb: Selective Formalization and Gated Execution for Durable Agent Workflows",
+    "published": "2026-06-06",
+    "authors": [
+      "Amine El Hattami",
+      "Nicolas Chapados",
+      "Christopher Pal"
+    ],
+    "abstract": "AI agents increasingly turn past experience into reusable artifacts such as code, workflows, and procedural memories. Reuse can improve efficiency, but it also creates a lifecycle reliability problem: artifacts that succeed once may fail under environment drift, underspecified tasks, or changing task distributions, especially in web automation. We introduce SKILL.nb, a framework for governing reusable agent workflows with evidence-calibrated lifecycle policies. SKILL.nb uses selective formalization: execution evidence decides which workflow steps should become executable code, which should rem",
+    "matched_queries": [
+      "web_os_swe_skills"
+    ]
+  },
+  {
+    "arxiv_id": "2606.07412v1",
+    "title": "Socratic-SWE: Self-Evolving Coding Agents via Trace-Derived Agent Skills",
+    "published": "2026-06-05",
+    "authors": [
+      "Chuan Xiao",
+      "Zhengbo Jiao",
+      "Shaobo Wang",
+      "Wei Wang",
+      "Bing Zhao"
+    ],
+    "abstract": "LLM-driven software engineering agents have become a central testbed for real-world language-model capability, yet their training remains limited by the availability of high-quality SWE tasks. Existing synthetic data methods typically create tasks through fixed mutation or bug-injection procedures, making the resulting distributions largely independent of the agent's own weaknesses and training progress. We introduce Socratic-SWE, a closed-loop self-evolution framework that reuses the agent's historical solving traces as a source of training signal. Rather than treating traces only as evidence",
+    "matched_queries": [
+      "web_os_swe_skills"
+    ]
+  },
+  {
+    "arxiv_id": "2606.02994v2",
+    "title": "Learning Reusable Agent Subroutines from Experience",
+    "published": "2026-06-02",
+    "authors": [
+      "Zhihan Lei",
+      "Jiarui Yan",
+      "Joshua Momo",
+      "William W. Cohen"
+    ],
+    "abstract": "Existing methods induce various forms of knowledge from agent traces, from sample workflows to programmatic skills. We propose ARISE (Agent Routine Induction from Successful Experience), which identifies recurring procedures in agent traces and synthesizes them into a reusable library of agent subroutines. Across five tasks in narrative deduction, rule application, and constraint planning, it is shown to be a more effective learning strategy than prompting methods and prose and code artifact induction methods. ARISE outperforms chain-of-thought in all ten model-task settings of the main evalua",
+    "matched_queries": [
+      "skill_induction_agents"
+    ]
+  },
+  {
+    "arxiv_id": "2606.03143v1",
+    "title": "FederatedSkill: Federated Learning for Agentic Skill Evolution",
+    "published": "2026-06-02",
+    "authors": [
+      "Jingbo Yang",
+      "Guanyu Yao",
+      "Yang Zhang",
+      "Ramana Rao Kompella",
+      "Gaowen Liu"
+    ],
+    "abstract": "Modern LLM agents increasingly rely on skill libraries to handle complex tasks, making skill evolution a primary driver of self-improvement. However, isolated single-user task streams lack the diversity required to build comprehensive skills. While cross-user collaboration can overcome this data bottleneck, current trajectory-sharing approaches compromise user privacy and impose a uniform global library that fails to accommodate client heterogeneity. We introduce FederatedSkill, a privacy-preserving framework for collaborative agent evolution. Moving beyond raw trajectory sharing, FederatedSki",
+    "matched_queries": [
+      "procedural_memory_2025_2026",
+      "skill_evolution_harness"
+    ]
+  },
+  {
+    "arxiv_id": "2606.01993v1",
+    "title": "MMG2Skill: Can Agents Distill In-the-Wild Guides into Self-Evolving Skills?",
+    "published": "2026-06-01",
+    "authors": [
+      "Xinyu Che",
+      "Junqi Xiong",
+      "Yunfei Ge",
+      "Xinping Lei",
+      "Shihao Li"
+    ],
+    "abstract": "Abundant procedural knowledge on the Web holds great potential for helping agents solve long-horizon tasks. However, such knowledge is often multimodal, heterogeneous, noisy, and implicitly assumes human executors, making it difficult to use directly as the skills required by agents. To bridge the gap between human-oriented guides and agent-executable skills, we formalize this problem as guide-to-skill learning: converting in-the-wild guides into executable skills and continuously improving them from trajectories observable to the agent. To evaluate the capability of existing agents on this ta",
+    "matched_queries": [
+      "skill_induction_agents"
+    ]
+  },
+  {
+    "arxiv_id": "2605.27955v2",
+    "title": "Skill-as-Pseudocode: Refactoring Skill Libraries to Pseudocode for LLM Agents",
+    "published": "2026-05-27",
+    "authors": [
+      "Xinze Li",
+      "Yuhang Zang",
+      "Yixin Cao",
+      "Aixin Sun"
+    ],
+    "abstract": "Markdown skill libraries for LLM agents ship as free-form prose, forcing the agent to re-derive both the input schema and the concrete invocation syntax on every retrieval. This produces a \"confused $\\to$ re-retrieve $\\to$ still confused\" loop: the agent issues a partially-correct action, receives uninformative feedback, and re-retrieves the same prose. We propose Skill-as-Pseudocode (SaP), an automatic conversion of markdown skill libraries into typed pseudocode with deterministic quality control. From each cluster of similar procedural passages, SaP extracts a typed contract and filters it t",
+    "matched_queries": [
+      "awm_asi_direct",
+      "procedural_memory_2025_2026"
+    ]
+  },
+  {
+    "arxiv_id": "2605.25832v2",
+    "title": "When Search Becomes Memory: Accelerating Robot Design Discovery with Self-Evolving Skills",
+    "published": "2026-05-25",
+    "authors": [
+      "Yunfei Wang",
+      "Xiaohao Xu",
+      "Yang Li",
+      "Xiaonan Huang"
+    ],
+    "abstract": "Large language models (LLMs) are increasingly used as proposal generators for evolutionary robot design, yet most loops remain memoryless: simulator results shape the next population but are not preserved as reusable design knowledge. We present Auto-Robotist, a self-evolving LLM agent that distills morphology-search traces into an explicit natural-language skill library. Each skill stores a structural archetype, evidence-grounded positive and negative rules, and the evaluated designs that support them, making design memory inspectable rather than implicit in a population. During search, the a",
+    "matched_queries": [
+      "procedural_memory_2025_2026"
+    ]
+  },
+  {
+    "arxiv_id": "2605.24117v1",
+    "title": "SkillEvolBench: Benchmarking the Evolution from Episodic Experience to Procedural Skills",
+    "published": "2026-05-22",
+    "authors": [
+      "Yingtie Lei",
+      "Zhongwei Wan",
+      "Jiankun Zhang",
+      "Samiul Alam",
+      "Zixuan Zhong"
+    ],
+    "abstract": "Large language model (LLM) agents accumulate rich episodic trajectories while solving real-world tasks, but it remains unclear whether such experience can be distilled into reusable procedural skills. We introduce SkillEvolBench, a diagnostic benchmark for evaluating this step from experience reuse to skill formation. It contains 180 tasks across six real-world agent environments, organized into role-conditioned task families with shared latent procedures. Agents learn from acquisition tasks, update an external skill library using compacted trajectories and verifier feedback, and then face fro",
+    "matched_queries": [
+      "skill_evolution_harness"
+    ]
+  },
+  {
+    "arxiv_id": "2605.24050v2",
+    "title": "More Skills, Worse Agents? Skill Shadowing Degrades Performance When Expanding Skill Libraries",
+    "published": "2026-05-21",
+    "authors": [
+      "Hongwen Song",
+      "Song Wei"
+    ],
+    "abstract": "Skill libraries allow LLM agents to load task-specific instructions on demand, letting non-expert users solve domain-specific tasks through natural language without knowing which skills exist or how they work. However, performance degrades as libraries grow -- by up to 21\\% when scaling from a small set of helpful skills to a 202-skill library. In this work, we formulate this performance degradation as the pass rate drop between loading a library of known-helpful skills and the full library. Moreover, we propose to decompose the pass rate drop by conditioning on the skill(s) invocation -- whic",
+    "matched_queries": [
+      "awm_asi_direct",
+      "procedural_memory_2025_2026"
+    ]
+  },
+  {
+    "arxiv_id": "2605.21463v1",
+    "title": "Mem-$π$: Adaptive Memory through Learning When and What to Generate",
+    "published": "2026-05-20",
+    "authors": [
+      "Xiaoqiang Wang",
+      "Chao Wang",
+      "Hadi Nekoei",
+      "Christopher Pal",
+      "Alexandre Lacoste"
+    ],
+    "abstract": "We present Mem-$π$, a framework for adaptive memory in large language model (LLM) agents, where useful guidance is generated on demand rather than retrieved from external memory stores. Existing memory-augmented agents typically rely on similarity-based retrieval from episodic memory banks or skill libraries, returning static entries that often misalign with the current context. In contrast, Mem-$π$ uses a dedicated language or vision-language model with its own parameters, separate from the downstream agent, to generate context-specific guidance for complex tasks. Conditioned on the current a",
+    "matched_queries": [
+      "procedural_memory_2025_2026"
+    ]
+  },
+  {
+    "arxiv_id": "2605.19576v3",
+    "title": "Library Drift: Diagnosing and Fixing a Silent Failure Mode in Self-Evolving LLM Skill Libraries",
+    "published": "2026-05-19",
+    "authors": [
+      "Xing Zhang",
+      "Yanwei Cui",
+      "Guanghui Wang",
+      "Ziyuan Li",
+      "Wei Qiu"
+    ],
+    "abstract": "Self-evolving skill libraries face a silent failure mode we term \\emph{library drift}: unbounded skill accumulation without outcome-driven lifecycle management causes retrieval degradation, false-positive injections, and performance stagnation. Recent evaluation confirms the symptom (LLM-authored skills deliver +0.0pp gain while human-curated ones deliver +16.2pp (SkillsBench)), yet the underlying mechanism has not been isolated. We provide (1) a reproducible trigger: ablations that isolate drift: one disables skill injection (flat floor, +0.002), one imposes premature retirement (active harm,",
+    "matched_queries": [
+      "awm_asi_direct"
+    ]
+  },
+  {
+    "arxiv_id": "2605.17734v2",
+    "title": "Harnessing LLM Agents with Skill Programs",
+    "published": "2026-05-18",
+    "authors": [
+      "Hongjun Liu",
+      "Yifei Ming",
+      "Shafiq Joty",
+      "Chen Zhao"
+    ],
+    "abstract": "Equipping LLM agents with reusable skills derived from past experience has become a popular and successful approach for tackling complex and long-horizon tasks. However, such lessons are often encoded as textual guidance that remains largely advisory, lacking explicit mechanisms for when and how to intervene in the agent loop. To bridge the gap, we introduce HASP(Harnessing LLM Agents with Skill Programs), a new framework that upgrades skills into executable Program Functions (PFs). Rather than offering passive advice, PFs act as executable guardrails that activate on failure-prone states and ",
+    "matched_queries": [
+      "procedural_memory_2025_2026"
+    ]
+  },
+  {
+    "arxiv_id": "2605.14771v1",
+    "title": "MediaClaw: Multimodal Intelligent-Agent Platform Technical Report",
+    "published": "2026-05-14",
+    "authors": [
+      "Shaoan Zhao",
+      "Huanlin Gao",
+      "Qiang Hui",
+      "Ting Lu",
+      "Xueqiang Guo"
+    ],
+    "abstract": "MediaClaw is a multimodal agent platform built on the OpenClaw ecosystem. Its core design follows a three-layer architecture of unified abstraction, pluginized extension, and workflow orchestration. The system is intended to address practical deployment pain points in AIGC adoption, including fragmented capabilities, heterogeneous interfaces, disconnected production processes, and limited reuse of high-quality production workflows. \\system{} abstracts full-category AIGC capabilities into a unified invocation model, uses plugins to support hot-pluggable capability expansion, and uses task-orien",
+    "matched_queries": [
+      "skill_induction_agents"
+    ]
+  },
+  {
+    "arxiv_id": "2605.13716v2",
+    "title": "SkillOps: Managing LLM Agent Skill Libraries as Self-Maintaining Software Ecosystems",
+    "published": "2026-05-13",
+    "authors": [
+      "Xinyuan Song",
+      "Hongji Pu",
+      "Liang Zhao"
+    ],
+    "abstract": "Large language model agents increasingly rely on skill libraries for multi-step tasks, yet these libraries can accumulate persistent defects as skills are added, reused, patched, and linked to changing dependencies. We call this failure mode skill technical debt: library-level defects that may not break a single skill locally but can harm future retrieval, composition, and execution. Existing skill-based agents mainly focus on task-time retrieval, planning, and repair, while library-time maintenance remains underexplored. We propose SkillOps, a method-agnostic plug-in framework for maintaining",
+    "matched_queries": [
+      "awm_asi_direct"
+    ]
+  },
+  {
+    "arxiv_id": "2605.14089v2",
+    "title": "SkillFlow: Flow-Driven Recursive Skill Evolution for Agentic Orchestration",
+    "published": "2026-05-13",
+    "authors": [
+      "Mingda Zhang",
+      "Tiesunlong Shen",
+      "Haoran Luo",
+      "Wenjin Liu",
+      "Zikai Xiao"
+    ],
+    "abstract": "In recent years, a variety of powerful LLM-based agentic systems have been applied to automate complex tasks through task orchestration. However, existing orchestration methods still face key challenges, including strategy collapse under reward maximization, high gradient variance with opaque credit assignment, and unguided skill evolution whose decisions are typically made by directly prompting an LLM to judge rather than derived from principled training signals. To address these challenges, we propose SkillFlow, a flow-based framework that takes a trainable Supervisor as the agent and a stru",
+    "matched_queries": [
+      "skill_evolution_harness"
+    ]
+  },
+  {
+    "arxiv_id": "2605.10907v3",
+    "title": "Engineering Robustness into Personal Agents with the AI Workflow Store",
+    "published": "2026-05-11",
+    "authors": [
+      "Roxana Geambasu",
+      "Mariana Raykova",
+      "Pierre Tholoniat",
+      "Trishita Tiwari",
+      "Lillian Tsai"
+    ],
+    "abstract": "The dominant paradigm for AI agents is an \"on-the-fly\" loop in which agents synthesize plans and execute actions within seconds or minutes in response to user prompts. We argue that this paradigm short-circuits disciplined software engineering (SE) processes -- iterative design, rigorous testing, adversarial evaluation, staged deployment, and more -- that have delivered the (relatively) reliable and secure systems we use today. By focusing on rapid, real-time synthesis, are AI agents effectively delivering users improvised prototypes rather than systems fit for high-stakes scenarios in which u",
+    "matched_queries": [
+      "skill_induction_agents"
+    ]
+  },
+  {
+    "arxiv_id": "2605.09341v2",
+    "title": "SkillMAS: Skill Co-Evolution with LLM-based Multi-Agent System",
+    "published": "2026-05-10",
+    "authors": [
+      "Shuai Pan",
+      "Yixiang Liu",
+      "Jiaye Gao",
+      "Te Gao",
+      "Weiwen Liu"
+    ],
+    "abstract": "Large language model (LLM) agent systems are increasingly expected to improve after deployment, but existing work often decouples two adaptation targets: skill evolution and multi-agent system (MAS) restructuring. This separation can create organization bottlenecks, context pressure, and mis-specialization. We present SkillMAS, a non-parametric framework for adaptive specialization in multi-agent systems that couples skill evolution with MAS restructuring. SkillMAS uses Utility Learning to assign credit from verified execution traces, bounded skill evolution to refine reusable procedures witho",
+    "matched_queries": [
+      "skill_evolution_harness"
+    ]
+  },
+  {
+    "arxiv_id": "2605.10990v1",
+    "title": "Skill Drift Is Contract Violation: Proactive Maintenance for LLM Agent Skill Libraries",
+    "published": "2026-05-09",
+    "authors": [
+      "Linfeng Fan",
+      "Yuan Tian",
+      "Ziwei Li",
+      "Zhiwu Lu"
+    ],
+    "abstract": "LLM agents increasingly rely on reusable skill libraries, but these skills silently decay as the external services, packages, APIs, and configurations they reference evolve. Existing monitors detect such changes at the wrong granularity: they observe values, not the role those values play in a skill. A version string in a comment is noise; the same string in a pinned dependency is an operational obligation. We formulate skill drift as contract violation and introduce \\sgname{}, which extracts executable environment contracts from skill documents and validates only those role-bearing assumption",
+    "matched_queries": [
+      "awm_asi_direct"
+    ]
+  },
+  {
+    "arxiv_id": "2605.06978v2",
+    "title": "Group of Skills: Group-Structured Skill Retrieval for Agent Skill Libraries",
+    "published": "2026-05-07",
+    "authors": [
+      "Kun Zeng",
+      "Yu Huo",
+      "Siyu Zhang",
+      "Haoyue Liu",
+      "Yuecheng Zhuo"
+    ],
+    "abstract": "Skill-augmented agents increasingly rely on large reusable skill libraries, but retrieving relevant skills is not the same as presenting usable context. Existing methods typically return atomic skills or dependency-aware bundles whose internal roles remain implicit, leaving the agent to infer the execution entry point, support skills, visible requirements, and failure-avoidance guidance. We introduce Group of Skills (GoSkills), an inference-time group-structured retrieval method that changes the agent-facing retrieval object from a flat skill list to a compact, role-labeled execution context. ",
+    "matched_queries": [
+      "awm_asi_direct"
+    ]
+  },
+  {
+    "arxiv_id": "2605.05846v1",
+    "title": "LoopTrap: Termination Poisoning Attacks on LLM Agents",
+    "published": "2026-05-07",
+    "authors": [
+      "Huiyu Xu",
+      "Zhibo Wang",
+      "Wenhui Zhang",
+      "Ziqi Zhu",
+      "Yaopeng Wang"
+    ],
+    "abstract": "Modern LLM agents solve complex tasks by operating in iterative execution loops, where they repeatedly reason, act, and self-evaluate progress to determine when a task is complete. In this work, we show that while this self-directed loop facilitates autonomy, it also introduces a critical risk: by injecting malicious prompts into the agent's context, an adversary can distort the agent's termination judgment, making it believe the task remains incomplete and leading to unbounded computation.To understand this threat, we define and systematically characterize it as Termination Poisoning and desi",
+    "matched_queries": [
+      "procedural_memory_2025_2026"
+    ]
+  },
+  {
+    "arxiv_id": "2605.05726v3",
+    "title": "SkillRet: A Large-Scale Benchmark for Skill Retrieval in LLM Agents",
+    "published": "2026-05-07",
+    "authors": [
+      "Ryangkyung Kang",
+      "Hongcheol Cho",
+      "Youngeun Kim"
+    ],
+    "abstract": "As LLM agents are increasingly deployed with large libraries of reusable skills, selecting the right skill for a user request has become a critical systems challenge. In small libraries, users may invoke skills explicitly by name, but this assumption breaks down as skill ecosystems grow under tight context and latency budgets. Despite its practical importance, skill retrieval remains underexplored, with limited benchmarks and little understanding of retrieval behavior on realistic skill libraries. To address this gap, we introduce SkillRet, a large-scale benchmark for skill retrieval in LLM ag",
+    "matched_queries": [
+      "procedural_memory_2025_2026"
+    ]
+  },
+  {
+    "arxiv_id": "2605.01293v1",
+    "title": "Lifting Traces to Logic: Programmatic Skill Induction with Neuro-Symbolic Learning for Long-Horizon Agentic Tasks",
+    "published": "2026-05-02",
+    "authors": [
+      "Jie-Jing Shao",
+      "Haiyan Yin",
+      "Yueming Lyu",
+      "Xingrui Yu",
+      "Lan-Zhe Guo"
+    ],
+    "abstract": "Foundation model-driven agents often struggle with long-horizon planning due to the transient nature of purely prompting-based reasoning. While existing skill induction methods mitigate this by distilling experience into state-blind parameterized scripts, they fail to capture the conditional logic required for robust execution in dynamic environments. In this paper, we propose Neuro-Symbolic Skill Induction (NSI), a framework that lifts interaction traces into modular, \\textit{logic-grounded} programs. By synthesizing explicit control flows and dynamic variable binding, NSI empowers agents to ",
+    "matched_queries": [
+      "awm_asi_direct",
+      "skill_induction_agents"
+    ]
+  },
+  {
+    "arxiv_id": "2605.00528v2",
+    "title": "SAGA: Workflow-Atomic Scheduling for AI Agent Inference on GPU Clusters",
+    "published": "2026-05-01",
+    "authors": [
+      "Dongxin Guo",
+      "Jikun Wu",
+      "Siu Ming Yiu"
+    ],
+    "abstract": "AI agents execute tens to hundreds of chained LLM calls per task, yet GPU schedulers treat each call as independent, discarding gigabytes of intermediate state between steps and inflating end-to-end latency by 3-8x. We argue that this request-level abstraction is fundamentally mismatched to compound AI workloads, and propose a shift to program-level scheduling: treating the entire agent workflow (not individual inference calls) as the first-class schedulable unit. We present SAGA, a distributed scheduler that implements this abstraction through three mechanisms: (1) Agent Execution Graphs that",
+    "matched_queries": [
+      "web_os_swe_skills"
+    ]
+  },
+  {
+    "arxiv_id": "2604.13318v2",
+    "title": "WebXSkill: Skill Learning for Autonomous Web Agents",
+    "published": "2026-04-14",
+    "authors": [
+      "Zhaoyang Wang",
+      "Qianhui Wu",
+      "Xuchao Zhang",
+      "Chaoyun Zhang",
+      "Wenlin Yao"
+    ],
+    "abstract": "Autonomous web agents powered by large language models (LLMs) remain brittle on long-horizon browser workflows. A key bottleneck is a grounding gap in existing skill formulations: textual workflow skills provide natural language guidance but cannot be directly executed, while code-based skills execute without giving the agent step-level guidance for adaptation or recovery. We introduce WebXSkill, a framework that bridges this gap with executable skills, each pairing a parameterized action program with step-level natural-language guidance. WebXSkill operates in three stages: skill extraction mi",
+    "matched_queries": [
+      "web_os_swe_skills"
+    ]
+  },
+  {
+    "arxiv_id": "2604.04804v2",
+    "title": "SkillX: Automatically Constructing Skill Knowledge Bases for Agents",
+    "published": "2026-04-06",
+    "authors": [
+      "Chenxi Wang",
+      "Zhuoyun Yu",
+      "Xin Xie",
+      "Wuguannan Yao",
+      "Runnan Fang"
+    ],
+    "abstract": "Learning from experience is critical for building capable large language model (LLM) agents, yet prevailing self-evolving paradigms remain inefficient: agents learn in isolation, repeatedly rediscover similar behaviors from limited experience, resulting in redundant exploration and poor generalization. To address this problem, we propose SkillX, a fully automated framework for constructing a \\textbf{plug-and-play skill knowledge base} that can be reused across agents and environments. SkillX operates through a fully automated pipeline built on three synergistic innovations: \\textit{(i) Multi-L",
+    "matched_queries": [
+      "procedural_memory_2025_2026"
+    ]
+  },
+  {
+    "arxiv_id": "2604.03964v1",
+    "title": "SKILLFOUNDRY: Building Self-Evolving Agent Skill Libraries from Heterogeneous Scientific Resources",
+    "published": "2026-04-05",
+    "authors": [
+      "Shuaike Shen",
+      "Wenduo Cheng",
+      "Mingqian Ma",
+      "Alistair Turcan",
+      "Martin Jinye Zhang"
+    ],
+    "abstract": "Modern scientific ecosystems are rich in procedural knowledge across repositories, APIs, scripts, notebooks, documentation, databases, and papers, yet much of this knowledge remains fragmented across heterogeneous artifacts that agents cannot readily operationalize. This gap between abundant scientific know-how and usable agent capabilities is a key bottleneck for building effective scientific agents. We present SkillFoundry, a self-evolving framework that converts such resources into validated agent skills, reusable packages that encode task scope, inputs and outputs, execution steps, environ",
+    "matched_queries": [
+      "awm_asi_direct",
+      "skill_induction_agents",
+      "skill_evolution_harness"
+    ]
+  },
+  {
+    "arxiv_id": "2604.01496v2",
+    "title": "From SWE-ZERO to SWE-HERO: Execution-free to Execution-based Fine-tuning for Software Engineering Agents",
+    "published": "2026-04-02",
+    "authors": [
+      "Nikolai Ludwig",
+      "Wasi Uddin Ahmad",
+      "Somshubra Majumdar",
+      "Boris Ginsburg"
+    ],
+    "abstract": "We introduce SWE-ZERO to SWE-HERO, a two-stage SFT recipe that achieves state-of-the-art results on SWE-bench by distilling open-weight frontier LLMs. Our pipeline replaces resource-heavy dependencies with an evolutionary refinement strategy: (1) SWE-ZERO utilizes large-scale, execution-free trajectories to master code semantics and repository-level reasoning, and (2) SWE-HERO applies targeted, execution-backed refinement to transition these semantic intuitions into rigorous engineering workflows. Our empirical results set a new benchmark for open-source models of comparable size. We release a",
+    "matched_queries": [
+      "web_os_swe_skills"
+    ]
+  },
+  {
+    "arxiv_id": "2604.01480v2",
+    "title": "A Self-Evolving Agentic Framework for Metasurface Inverse Design",
+    "published": "2026-04-01",
+    "authors": [
+      "Yi Huang",
+      "Bowen Zheng",
+      "Yunxi Dong",
+      "Hong Tang",
+      "Huan Zhao"
+    ],
+    "abstract": "Metasurface inverse design can realize complex optical functionality, but turning a target optical response into executable optimization code still requires substantial expertise in computational electromagnetics and solver-specific software engineering. We present a self-evolving agentic framework that lowers this barrier by coupling a coding agent, explicit human-readable skill files, and a deterministic physics-based evaluator. Rather than updating model weights, it revises the skill files from solver-grounded feedback, while the base model and differentiable solver, which provides the phys",
+    "matched_queries": [
+      "skill_evolution_harness"
+    ]
+  },
+  {
+    "arxiv_id": "2603.22386v1",
+    "title": "From Static Templates to Dynamic Runtime Graphs: A Survey of Workflow Optimization for LLM Agents",
+    "published": "2026-03-23",
+    "authors": [
+      "Ling Yue",
+      "Kushal Raj Bhandari",
+      "Ching-Yun Ko",
+      "Dhaval Patel",
+      "Shuxin Lin"
+    ],
+    "abstract": "Large language model (LLM)-based systems are becoming increasingly popular for solving tasks by constructing executable workflows that interleave LLM calls, information retrieval, tool use, code execution, memory updates, and verification. This survey reviews recent methods for designing and optimizing such workflows, which we treat as agentic computation graphs (ACGs). We organize the literature based on when workflow structure is determined, where structure refers to which components or agents are present, how they depend on each other, and how information flows between them. This lens disti",
+    "matched_queries": [
+      "skill_induction_agents"
+    ]
+  },
+  {
+    "arxiv_id": "2603.18743v1",
+    "title": "Memento-Skills: Let Agents Design Agents",
+    "published": "2026-03-19",
+    "authors": [
+      "Huichi Zhou",
+      "Siyuan Guo",
+      "Anjie Liu",
+      "Zhongwei Yu",
+      "Ziqin Gong"
+    ],
+    "abstract": "We introduce \\emph{Memento-Skills}, a generalist, continually-learnable LLM agent system that functions as an \\emph{agent-designing agent}: it autonomously constructs, adapts, and improves task-specific agents through experience. The system is built on a memory-based reinforcement learning framework with \\emph{stateful prompts}, where reusable skills (stored as structured markdown files) serve as persistent, evolving memory. These skills encode both behaviour and context, enabling the agent to carry forward knowledge across interactions. Starting from simple elementary skills (like Web search ",
+    "matched_queries": [
+      "procedural_memory_2025_2026"
+    ]
+  },
+  {
+    "arxiv_id": "2603.17973v2",
+    "title": "TDAD: Test-Driven Agentic Development - Reducing Code Regressions in AI Coding Agents via Graph-Based Impact Analysis",
+    "published": "2026-03-18",
+    "authors": [
+      "Pepe Alonso",
+      "Sergio Yovine",
+      "Victor A. Braberman"
+    ],
+    "abstract": "AI coding agents can resolve real-world software issues, yet they frequently introduce regressions -- breaking tests that previously passed. Current benchmarks focus almost exclusively on resolution rate, leaving regression behavior under-studied. This paper presents TDAD (Test-Driven Agentic Development), an open-source tool that performs pre-change impact analysis for AI coding agents. TDAD builds a dependency map between source code and tests so that before committing a patch, the agent knows which tests to verify and can self-correct. The map is delivered as a lightweight agent skill -- a ",
+    "matched_queries": [
+      "web_os_swe_skills"
+    ]
+  },
+  {
+    "arxiv_id": "2603.04466v1",
+    "title": "Act-Observe-Rewrite: Multimodal Coding Agents as In-Context Policy Learners for Robot Manipulation",
+    "published": "2026-03-03",
+    "authors": [
+      "Vaishak Kumar"
+    ],
+    "abstract": "Can a multimodal language model learn to manipulate physical objects by reasoning about its own failures-without gradient updates, demonstrations, or reward engineering? We argue the answer is yes, under conditions we characterise precisely. We present Act-Observe-Rewrite (AOR), a framework in which an LLM agent improves a robot manipulation policy by synthesising entirely new executable Python controller code between trials, guided by visual observations and structured episode outcomes. Unlike prior work that grounds LLMs in pre-defined skill libraries or uses code generation for one-shot pla",
+    "matched_queries": [
+      "procedural_memory_2025_2026"
+    ]
+  },
+  {
+    "arxiv_id": "2602.16819v1",
+    "title": "Hybrid-Gym: Training Coding Agents to Generalize Across Tasks",
+    "published": "2026-02-18",
+    "authors": [
+      "Yiqing Xie",
+      "Emmy Liu",
+      "Gaokai Zhang",
+      "Nachiket Kotalwar",
+      "Shubham Gandhi"
+    ],
+    "abstract": "When assessing the quality of coding agents, predominant benchmarks focus on solving single issues on GitHub, such as SWE-Bench. In contrast, in real use, these agents solve more various and complex tasks that involve other skills such as exploring codebases, testing software, and designing architecture. In this paper, we first characterize some transferable skills that are shared across diverse tasks by decomposing trajectories into fine-grained components, and derive a set of principles for designing auxiliary training tasks to teach language models these skills. Guided by these principles, ",
+    "matched_queries": [
+      "web_os_swe_skills"
+    ]
+  },
+  {
+    "arxiv_id": "2602.12430v4",
+    "title": "Agent Skills for Large Language Models: Architecture, Acquisition, Security, and the Path Forward",
+    "published": "2026-02-12",
+    "authors": [
+      "Renjun Xu",
+      "Yang Yan"
+    ],
+    "abstract": "The transition from monolithic language models to modular, skill-equipped agents marks a defining shift in how large language models (LLMs) are deployed in practice. Rather than encoding all procedural knowledge within model weights, agent skills -- composable packages of instructions, code, and resources that agents load on demand -- enable dynamic capability extension without retraining. It is formalized in a paradigm of progressive disclosure, portable skill definitions, and integration with the Model Context Protocol (MCP). This survey provides a comprehensive treatment of the agent skills",
+    "matched_queries": [
+      "web_os_swe_skills"
+    ]
+  },
+  {
+    "arxiv_id": "2602.08234v2",
+    "title": "SkillRL: Evolving Agents via Recursive Skill-Augmented Reinforcement Learning",
+    "published": "2026-02-09",
+    "authors": [
+      "Peng Xia",
+      "Jianwen Chen",
+      "Hanyang Wang",
+      "Jiaqi Liu",
+      "Kaide Zeng"
+    ],
+    "abstract": "Large Language Model (LLM) agents have shown stunning results in complex tasks, yet they often operate in isolation, failing to learn from past experiences. Existing memory-based methods primarily store raw trajectories, which are often redundant and noise-heavy. This prevents agents from extracting high-level, reusable behavioral patterns that are essential for generalization. In this paper, we propose SkillRL, a framework that bridges the gap between raw experience and policy improvement through automatic skill discovery and recursive evolution. Our approach introduces an experience-based di",
+    "matched_queries": [
+      "procedural_memory_2025_2026"
+    ]
+  },
+  {
+    "arxiv_id": "2602.07072v1",
+    "title": "AgentSpawn: Adaptive Multi-Agent Collaboration Through Dynamic Spawning for Long-Horizon Code Generation",
+    "published": "2026-02-05",
+    "authors": [
+      "Igor Costa"
+    ],
+    "abstract": "Long-horizon code generation requires sustained context and adaptive expertise across domains. Current multi-agent systems use static workflows that cannot adapt when runtime analysis reveals unanticipated complexity. We propose AgentSpawn, an architecture enabling dynamic agent collaboration through: (1) automatic memory transfer during spawning, (2) adaptive spawning policies triggered by runtime complexity metrics, and (3) coherence protocols for concurrent modifications. AgentSpawn addresses five critical gaps in existing research around memory continuity, skill inheritance, task resumptio",
+    "matched_queries": [
+      "web_os_swe_skills"
+    ]
+  },
+  {
+    "arxiv_id": "2601.03509v2",
+    "title": "Evolving Programmatic Skill Networks",
+    "published": "2026-01-07",
+    "authors": [
+      "Haochen Shi",
+      "Xingdi Yuan",
+      "Bang Liu"
+    ],
+    "abstract": "We study continual skill acquisition in open-ended embodied environments where an agent must construct, refine, and reuse an expanding library of executable skills. We introduce the Programmatic Skill Network (PSN), a framework in which skills are executable symbolic programs forming a compositional network that evolves through experience. PSN defines three core mechanisms instantiated via large language models: (1)~\\opreflect for structured fault localization over skill compositions, (2)~progressive optimization with maturity-aware update gating that stabilizes reliable skills while maintaini",
+    "matched_queries": [
+      "awm_asi_direct",
+      "skill_induction_agents"
+    ]
+  },
+  {
+    "arxiv_id": "2512.17102v2",
+    "title": "Reinforcement Learning for Self-Improving Agent with Skill Library",
+    "published": "2025-12-18",
+    "authors": [
+      "Jiongxiao Wang",
+      "Qiaojing Yan",
+      "Yawei Wang",
+      "Yijun Tian",
+      "Soumya Smruti Mishra"
+    ],
+    "abstract": "Large Language Model (LLM)-based agents have demonstrated remarkable capabilities in complex reasoning and multi-turn interactions but struggle to continuously improve and adapt when deployed in new environments. One promising approach is implementing skill libraries that allow agents to learn, validate, and apply new skills. However, current skill library approaches rely primarily on LLM prompting, making consistent skill library implementation challenging. To overcome these challenges, we propose a Reinforcement Learning (RL)-based approach to enhance agents' self-improvement capabilities wi",
+    "matched_queries": [
+      "awm_asi_direct"
+    ]
+  },
+  {
+    "arxiv_id": "2510.23761v2",
+    "title": "TDFlow: Agentic Workflows for Test Driven Development",
+    "published": "2025-10-27",
+    "authors": [
+      "Kevin Han",
+      "Siddharth Maddikayala",
+      "Tim Knappe",
+      "Om Patel",
+      "Austen Liao"
+    ],
+    "abstract": "We introduce TDFlow, a novel test-driven agentic workflow that frames repository-scale software engineering as a test-resolution task, specifically designed to solve human-written tests. Given a set of tests, TDFlow repeatedly proposes, revises, and debugs repository-scale patches using precisely engineered sub-agents and tightly constrained tools. The workflow decomposes software engineering program repair into four components governed by respective sub-agents. This simple, forced decoupling of patch proposing, debugging, patch revision, and optional test generation (1) reduces long-context b",
+    "matched_queries": [
+      "web_os_swe_skills"
+    ]
+  },
+  {
+    "arxiv_id": "2509.26354v2",
+    "title": "Your Agent May Misevolve: Emergent Risks in Self-evolving LLM Agents",
+    "published": "2025-09-30",
+    "authors": [
+      "Shuai Shao",
+      "Qihan Ren",
+      "Chen Qian",
+      "Boyi Wei",
+      "Dadi Guo"
+    ],
+    "abstract": "Advances in Large Language Models (LLMs) have enabled a new class of self-evolving agents that autonomously improve through interaction with the environment, demonstrating strong capabilities. However, self-evolution also introduces novel risks overlooked by current safety research. In this work, we study the case where an agent's self-evolution deviates in unintended ways, leading to undesirable or even harmful outcomes. We refer to this as Misevolution. To provide a systematic investigation, we evaluate misevolution along four key evolutionary pathways: model, memory, tool, and workflow. Our",
+    "matched_queries": [
+      "skill_evolution_harness"
+    ]
+  },
+  {
+    "arxiv_id": "2509.23045v3",
+    "title": "Kimi-Dev: Agentless Training as Skill Prior for SWE-Agents",
+    "published": "2025-09-27",
+    "authors": [
+      "Zonghan Yang",
+      "Shengjie Wang",
+      "Kelin Fu",
+      "Wenyang He",
+      "Weimin Xiong"
+    ],
+    "abstract": "Large Language Models (LLMs) are increasingly applied to software engineering (SWE), with SWE-bench as a key benchmark. Solutions are split into SWE-Agent frameworks with multi-turn interactions and workflow-based Agentless methods with single-turn verifiable steps. We argue these paradigms are not mutually exclusive: reasoning-intensive Agentless training induces skill priors, including localization, code edit, and self-reflection that enable efficient and effective SWE-Agent adaptation. In this work, we first curate the Agentless training recipe and present Kimi-Dev, an open-source SWE LLM a",
+    "matched_queries": [
+      "web_os_swe_skills"
+    ]
+  },
+  {
+    "arxiv_id": "2505.10887v3",
+    "title": "InfantAgent-Next: A Multimodal Generalist Agent for Automated Computer Interaction",
+    "published": "2025-05-16",
+    "authors": [
+      "Bin Lei",
+      "Weitai Kang",
+      "Zijian Zhang",
+      "Winson Chen",
+      "Xi Xie"
+    ],
+    "abstract": "This paper introduces \\textsc{InfantAgent-Next}, a generalist agent capable of interacting with computers in a multimodal manner, encompassing text, images, audio, and video. Unlike existing approaches that either build intricate workflows around a single large model or only provide workflow modularity, our agent integrates tool-based and pure vision agents within a highly modular architecture, enabling different models to collaboratively solve decoupled tasks in a step-by-step manner. Our generality is demonstrated by our ability to evaluate not only pure vision-based real-world benchmarks (i",
+    "matched_queries": [
+      "web_os_swe_skills"
+    ]
+  },
+  {
+    "arxiv_id": "2504.06821v2",
+    "title": "Inducing Programmatic Skills for Agentic Tasks",
+    "published": "2025-04-09",
+    "authors": [
+      "Zora Zhiruo Wang",
+      "Apurva Gandhi",
+      "Graham Neubig",
+      "Daniel Fried"
+    ],
+    "abstract": "To succeed in common digital tasks such as web navigation, agents must carry out a variety of specialized tasks such as searching for products or planning a travel route. To tackle these tasks, agents can bootstrap themselves by learning task-specific skills online through interaction with the web environment. In this work, we demonstrate that programs are an effective representation for skills. We propose agent skill induction (ASI), which allows agents to adapt themselves by inducing, verifying, and utilizing program-based skills on the fly. We start with an evaluation on the WebArena agent ",
+    "matched_queries": [
+      "awm_asi_direct",
+      "skill_induction_agents"
+    ]
+  },
+  {
+    "arxiv_id": "2411.11714v2",
+    "title": "Semantic-Geometric-Physical-Driven Robot Manipulation Skill Transfer via Skill Library and Tactile Representation",
+    "published": "2024-11-18",
+    "authors": [
+      "Mingchao Qi",
+      "Yuanjin Li",
+      "Xing Liu",
+      "Zhengxiong Liu",
+      "Panfeng Huang"
+    ],
+    "abstract": "Developing general robotic systems capable of manipulating in unstructured environments is a significant challenge, particularly as the tasks involved are typically long-horizon and rich-contact, requiring efficient skill transfer across different task scenarios. To address these challenges, we propose knowledge graph-based skill library construction method. This method hierarchically organizes manipulation knowledge using \"task graph\" and \"scene graph\" to represent task-specific and scene-specific information, respectively. Additionally, we introduce \"state graph\" to facilitate the interactio",
+    "matched_queries": [
+      "awm_asi_direct"
+    ]
+  },
+  {
+    "arxiv_id": "2409.07429v1",
+    "title": "Agent Workflow Memory",
+    "published": "2024-09-11",
+    "authors": [
+      "Zora Zhiruo Wang",
+      "Jiayuan Mao",
+      "Daniel Fried",
+      "Graham Neubig"
+    ],
+    "abstract": "Despite the potential of language model-based agents to solve real-world tasks such as web navigation, current methods still struggle with long-horizon tasks with complex action trajectories. In contrast, humans can flexibly solve complex tasks by learning reusable task workflows from past experiences and using them to guide future actions. To build agents that can similarly benefit from this process, we introduce Agent Workflow Memory (AWM), a method for inducing commonly reused routines, i.e., workflows, and selectively providing workflows to the agent to guide subsequent generations. AWM fl",
+    "matched_queries": [
+      "awm_asi_direct",
+      "web_os_swe_skills"
+    ]
+  },
+  {
+    "arxiv_id": "2407.16741v3",
+    "title": "OpenHands: An Open Platform for AI Software Developers as Generalist Agents",
+    "published": "2024-07-23",
+    "authors": [
+      "Xingyao Wang",
+      "Boxuan Li",
+      "Yufan Song",
+      "Frank F. Xu",
+      "Xiangru Tang"
+    ],
+    "abstract": "Software is one of the most powerful tools that we humans have at our disposal; it allows a skilled programmer to interact with the world in complex and profound ways. At the same time, thanks to improvements in large language models (LLMs), there has also been a rapid development in AI agents that interact with and affect change in their surrounding environments. In this paper, we introduce OpenHands (f.k.a. OpenDevin), a platform for the development of powerful and flexible AI agents that interact with the world in similar ways to those of a human developer: by writing code, interacting with",
+    "matched_queries": [
+      "web_os_swe_skills"
+    ]
+  },
+  {
+    "arxiv_id": "2311.15209v3",
+    "title": "See and Think: Embodied Agent in Virtual Environment",
+    "published": "2023-11-26",
+    "authors": [
+      "Zhonghan Zhao",
+      "Wenhao Chai",
+      "Xuan Wang",
+      "Li Boyi",
+      "Shengyu Hao"
+    ],
+    "abstract": "Large language models (LLMs) have achieved impressive pro-gress on several open-world tasks. Recently, using LLMs to build embodied agents has been a hotspot. This paper proposes STEVE, a comprehensive and visionary embodied agent in the Minecraft virtual environment. STEVE comprises three key components: vision perception, language instruction, and code action. Vision perception involves interpreting visual information in the environment, which is then integrated into the LLMs component with agent state and task instruction. Language instruction is responsible for iterative reasoning and deco",
+    "matched_queries": [
+      "skill_induction_agents"
+    ]
+  },
+  {
+    "arxiv_id": "2308.12503v2",
+    "title": "CGMI: Configurable General Multi-Agent Interaction Framework",
+    "published": "2023-08-24",
+    "authors": [
+      "Shi Jinxin",
+      "Zhao Jiabao",
+      "Wang Yilei",
+      "Wu Xingjiao",
+      "Li Jiawen"
+    ],
+    "abstract": "Benefiting from the powerful capabilities of large language models (LLMs), agents based on LLMs have shown the potential to address domain-specific tasks and emulate human behaviors. However, the content generated by these agents remains somewhat superficial, owing to their limited domain expertise and the absence of an effective cognitive architecture. To address this, we present the Configurable General Multi-Agent Interaction (CGMI) framework, designed to replicate human interactions in real-world scenarios. Specifically, we propose a tree-structured methodology for the assignment, detectio",
+    "matched_queries": [
+      "procedural_memory_2025_2026"
+    ]
+  },
+  {
+    "arxiv_id": "2112.04216v2",
+    "title": "Specializing Versatile Skill Libraries using Local Mixture of Experts",
+    "published": "2021-12-08",
+    "authors": [
+      "Onur Celik",
+      "Dongzhuoran Zhou",
+      "Ge Li",
+      "Philipp Becker",
+      "Gerhard Neumann"
+    ],
+    "abstract": "A long-cherished vision in robotics is to equip robots with skills that match the versatility and precision of humans. For example, when playing table tennis, a robot should be capable of returning the ball in various ways while precisely placing it at the desired location. A common approach to model such versatile behavior is to use a Mixture of Experts (MoE) model, where each expert is a contextual motion primitive. However, learning such MoEs is challenging as most objectives force the model to cover the entire context space, which prevents specialization of the primitives resulting in rath",
+    "matched_queries": [
+      "awm_asi_direct"
+    ]
+  },
+  {
+    "arxiv_id": "2110.01517v2",
+    "title": "Skill Induction and Planning with Latent Language",
+    "published": "2021-10-04",
+    "authors": [
+      "Pratyusha Sharma",
+      "Antonio Torralba",
+      "Jacob Andreas"
+    ],
+    "abstract": "We present a framework for learning hierarchical policies from demonstrations, using sparse natural language annotations to guide the discovery of reusable skills for autonomous decision-making. We formulate a generative model of action sequences in which goals generate sequences of high-level subtask descriptions, and these descriptions generate sequences of low-level actions. We describe how to train this model using primarily unannotated demonstrations by parsing demonstrations into sequences of named high-level subtasks, using only a small number of seed annotations to ground language in a",
+    "matched_queries": [
+      "awm_asi_direct"
+    ]
+  }
+]

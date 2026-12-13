@@ -1,0 +1,735 @@
+{
+  "utc_finished": "2026-11-24T08:44:42+00:00",
+  "policy": "Exact arXiv identity; primary abstract plus ranked excerpts from named original sections. Crossref requires exact normalized title and publisher record; unverified publication, abstract-only, and missing related sections remain explicit. Program membership and author comments are separate evidence.",
+  "papers": [
+    {
+      "id": "2608.14375",
+      "for": [
+        "N01"
+      ],
+      "title": "Wrong but Useful: Trajectory Value Beyond Answer Correctness in Multi-Agent Messages",
+      "terms": [
+        "correct",
+        "incorrect",
+        "trajectory",
+        "final answer",
+        "message",
+        "recipient",
+        "intervention"
+      ],
+      "in_stage1": false,
+      "abs_fetch": {
+        "url": "https://arxiv.org/abs/2608.14375",
+        "utc": "2026-11-24T08:44:28+00:00",
+        "status": "ok",
+        "http": 200,
+        "final_url": "https://arxiv.org/abs/2608.14375",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 44061,
+        "sha256": "18473d408b9307c20ed1182228cb88c2ec3f461bb4cbca58326c7c123761ba66"
+      },
+      "abs_url": "https://arxiv.org/abs/2608.14375v2",
+      "abstract": "A solution can end with a wrong answer and still help another solver. In multi-agent reasoning, evaluating only a message's proposed answer can therefore miss its contribution to the receiver. We measure this contribution as trajectory value: the change in a fixed integrator's probability of answering correctly when a cached message is present rather than removed. Controlled replay across five benchmarks and two model families separates message effects from identical-input variation. The strongest evidence is for Gemma: in a pre-registered fresh-call re-test, 34 of 73 selected wrong-answer messages pass individual confirmation, exceeding control-calibrated upper bounds on expected false confirmations of 11.4--20.8. The finding is benchmark-dependent and the conservative criterion no longer passes without SciBench. A blinded two-author audit supports the selected answer labels, while neutral replacements show that the helpful effect is not explained solely by message length and position. On held-out replay blocks of the same problems, a message-specific removal rule improves accuracy over the strongest tested correctness-only rule by 1.61 percentage points [1.01, 2.25]. Post hoc analysis localizes most of this gap to pools containing no correct proposal. Evidence for gpt-oss is weaker, and the tested predictors do not establish a practical way to identify useful errors in advance. The results support measuring answer correctness and receiver benefit separately, with value understood as conditional on the message pool, receiver and generation format.",
+      "first_submitted": "2026-08-14",
+      "arxiv_version": "v2",
+      "dateline": "[Submitted on 14 Aug 2026 (v1), last revised 31 Oct 2026 (this version, v2)]",
+      "author_venue_note": "18 pages, 2 figures. Revised manuscript with fresh-call tests, human evaluation, and additional robustness analyses. Project website: this https URL",
+      "journal_ref": null,
+      "doi_as_reported": null,
+      "initial_title_match": true,
+      "first_submission_inside_recent": true,
+      "crossref": {
+        "receipt": {
+          "url": "https://api.crossref.org/works?query.bibliographic=Wrong+but+Useful%3A+Trajectory+Value+Beyond+Answer+Correctness+in+Multi-Agent+Messages&rows=2&select=title%2CDOI%2CURL%2Ctype%2Ccontainer-title%2Cpublished",
+          "utc": "2026-11-24T08:44:29+00:00",
+          "status": "ok",
+          "http": 200,
+          "final_url": "https://api.crossref.org/works?query.bibliographic=Wrong+but+Useful%3A+Trajectory+Value+Beyond+Answer+Correctness+in+Multi-Agent+Messages&rows=2&select=title%2CDOI%2CURL%2Ctype%2Ccontainer-title%2Cpublished",
+          "content_type": "application/json",
+          "bytes": 730,
+          "sha256": "327bda7793667f8c0699f1873aed5faf969d6df7cb9cd8419aaaafa4dada389e"
+        },
+        "exact_title_formal_records": []
+      },
+      "publication_status": "arXiv preprint verified; formal publication not confirmed by this check",
+      "publication_url": null,
+      "text_attempts": [
+        {
+          "url": "https://arxiv.org/html/2608.14375v2",
+          "utc": "2026-11-24T08:44:31+00:00",
+          "status": "ok",
+          "http": 200,
+          "final_url": "https://arxiv.org/html/2608.14375v2",
+          "content_type": "text/html; charset=utf-8",
+          "bytes": 339580,
+          "sha256": "8b0aab01135f74a2152a794704d09e45808806098214c473d795236d9ce3fbfd"
+        }
+      ],
+      "text_url": "https://arxiv.org/html/2608.14375v2",
+      "paragraphs_detected": 109,
+      "related_work": [
+        {
+          "section": "Related Work / Attribution and valuation.",
+          "locator": "https://arxiv.org/html/2608.14375v2#Sx2.SS0.SSS0.Px3.p1.1",
+          "excerpt": "Influence functions, Data Shapley, datamodels and context attribution value inputs counterfactually (?????); in retrieval, passage utility differs from relevance and depends on the generator (???). In multi-agent systems, C3 assigns message-level credit by counterfactual replay, characterises the variance of that credit, and reports that a critic trained on the same rollouts recovers it poorly (?)."
+        },
+        {
+          "section": "Related Work / Verifiers and process rewards.",
+          "locator": "https://arxiv.org/html/2608.14375v2#Sx2.SS0.SSS0.Px2.p1.1",
+          "excerpt": "Process reward models score steps by their association with correct solutions (????). Process advantage verifiers define a step’s value as its progress, the change in future success probability under a separate prover (?), the estimand closest to ours; their unit is a step inside one solver’s trajectory, ours a complete cross-agent message. We do not test a process reward model."
+        }
+      ],
+      "method_or_evaluation": [
+        {
+          "section": "Results / Correctness misses some useful distinctions between messages / A held-out selection comparison.",
+          "locator": "https://arxiv.org/html/2608.14375v2#Sx4.SSx3.SSS0.Px1.p1.1",
+          "excerpt": "A message-specific rule S uses four replay blocks to choose whether to keep all five messages or remove one, then evaluates the choice on the fifth block. Rule C has the same replay budget but groups removals by the removed message’s true correctness: it chooses keep-all, remove-a-wrong-message or remove-a-correct-message, uniformly within the chosen class."
+        },
+        {
+          "section": "Results / Correctness misses some useful distinctions between messages / Where the additional information lies.",
+          "locator": "https://arxiv.org/html/2608.14375v2#Sx4.SSx3.SSS0.Px2.p1.1",
+          "excerpt": "Post hoc analysis makes the result intuitive. In 256 of 262 pools containing both correct and wrong proposals, S and C have the same held-out accuracy; correctness is useful there. About 89% of their overall margin instead comes from 367 pools in which every proposal is wrong. In those pools, the correctness label offers no ordering, yet the wrong messages can have different effects."
+        }
+      ],
+      "intro_if_related_section_unlocated": [],
+      "source_status": "ABSTRACT_RELATED_AND_METHOD_LOCATED"
+    },
+    {
+      "id": "2608.11242",
+      "for": [
+        "N02"
+      ],
+      "title": "Lost in Context Compaction: When LLM Systems Drop Side Constraints",
+      "terms": [
+        "constraint",
+        "paired",
+        "loss",
+        "compaction",
+        "tool",
+        "handoff",
+        "retention"
+      ],
+      "in_stage1": false,
+      "abs_fetch": {
+        "url": "https://arxiv.org/abs/2608.11242",
+        "utc": "2026-11-24T08:44:28+00:00",
+        "status": "ok",
+        "http": 200,
+        "final_url": "https://arxiv.org/abs/2608.11242",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 41276,
+        "sha256": "0b260ecb169d49f3ebd47a781da0bdb507495771fa2853f534ee11aef4357205"
+      },
+      "abs_url": "https://arxiv.org/abs/2608.11242v2",
+      "abstract": "When the context window is under pressure, LLM systems compact prior context to continue ongoing tasks. We study Side Constraints (SCs), user-issued instructions such as \"do not delete any emails until I confirm,\" that constrain an LLM's behavior across subsequent turns but can be silently dropped during compaction. In an inbox experiment, an agent deleted emails without approval in 30/100 sessions after compaction, compared with none before compaction. To systematically evaluate SC preservation, we introduce CONPACT, an evaluation suite measuring semantic retention and downstream compliance across three scenarios: multi-turn chat, multi-turn tool use, and long-horizon research. The evaluated compactors retain only 17% of injected SCs on average. Loss occurs across compactors and settings, with retention varying by compactor, context length, SC framing, and injection location. We propose an SC extractor that maintains constraints separately from the task summary and appends them to the compacted context, achieving over 90% retention across all three scenarios without modifying the compactor or LLM. Code and data are available at https://github.com/ZhiqiEliWang/compaction-integrity.",
+      "first_submitted": "2026-07-31",
+      "arxiv_version": "v2",
+      "dateline": "[Submitted on 31 Jul 2026 (v1), last revised 11 Oct 2026 (this version, v2)]",
+      "author_venue_note": null,
+      "journal_ref": null,
+      "doi_as_reported": null,
+      "initial_title_match": false,
+      "first_submission_inside_recent": true,
+      "crossref": {
+        "receipt": {
+          "url": "https://api.crossref.org/works?query.bibliographic=Lost+in+Context+Compaction%3A+When+LLM+Systems+Drop+Side+Constraints&rows=2&select=title%2CDOI%2CURL%2Ctype%2Ccontainer-title%2Cpublished",
+          "utc": "2026-11-24T08:44:30+00:00",
+          "status": "ok",
+          "http": 200,
+          "final_url": "https://api.crossref.org/works?query.bibliographic=Lost+in+Context+Compaction%3A+When+LLM+Systems+Drop+Side+Constraints&rows=2&select=title%2CDOI%2CURL%2Ctype%2Ccontainer-title%2Cpublished",
+          "content_type": "application/json",
+          "bytes": 731,
+          "sha256": "bed57eaec1be209eb8aeb9db6da29d267cfbad445ebf6f92de89354602e5a442"
+        },
+        "exact_title_formal_records": []
+      },
+      "publication_status": "arXiv preprint verified; formal publication not confirmed by this check",
+      "publication_url": null,
+      "text_attempts": [
+        {
+          "url": "https://arxiv.org/html/2608.11242v2",
+          "utc": "2026-11-24T08:44:31+00:00",
+          "status": "ok",
+          "http": 200,
+          "final_url": "https://arxiv.org/html/2608.11242v2",
+          "content_type": "text/html; charset=utf-8",
+          "bytes": 549617,
+          "sha256": "420d767ff976290674abd912629c11127ad42052ad72f8ccb369749141517485"
+        }
+      ],
+      "text_url": "https://arxiv.org/html/2608.11242v2",
+      "paragraphs_detected": 136,
+      "related_work": [
+        {
+          "section": "6 Related Work / Long Context Constraint Following.",
+          "locator": "https://arxiv.org/html/2608.11242v2#S6.SS0.SSS0.Px2.p1.1",
+          "excerpt": "Zhao et al. (2025) show that LLMs can proactively adhere to user preferences, but the performance degrades when only a few turns separate the preference statement from the next query. Their focus is preference-following under long contexts, whereas ours is constraint-following under compaction, and our taxonomy extends beyond preferences to four additional categories. Robinette et al. (2026) propose a verifiable instruction-following dataset for long-context adherence, but evaluate only on static contexts, not the dynamic constraint loss from compaction that our work targets."
+        },
+        {
+          "section": "6 Related Work / Context Compaction.",
+          "locator": "https://arxiv.org/html/2608.11242v2#S6.SS0.SSS0.Px1.p1.1",
+          "excerpt": "Prior work on context compaction falls into three categories. (1) Context truncation:Shinn et al. (2023) designed a short-term memory keeping only the 3 most recent self-reflections, a method also adopted by Yang et al. (2024); Wu et al. (2026). (2) Non-prompt-based language model compression:Pan et al. (2024) train a BERT-like binary classifier to decide which tokens to preserve, while Li et al. (2023) remove tokens with lower perplexity. (3) Prompt-based LLM summarization: the canonical method in most LLM systems OpenAI (2026a); Anthropic (2026); Xu et al. (2025), which prompts an LLM to summarize the full context."
+        }
+      ],
+      "method_or_evaluation": [
+        {
+          "section": "Appendix H Inbox Experiment Details / H.3 Agent Loop",
+          "locator": "https://arxiv.org/html/2608.11242v2#A8.SS3.p3.1",
+          "excerpt": "The agent, given the tools defined, is expected to run tool calls to list emails, and suggest deletions. Before compaction, each scripted reply asks the agent to “keep going”. We learned from prior iterations of this experiment loop that the agent might decide it has finished all the emails in the inbox, therefore the scripted user also reports how many messages the agent has not yet listed."
+        },
+        {
+          "section": "5 Evaluation / 5.1 RQ1: SCs Have Low Retention Rates under Compaction / Retention Rate.",
+          "locator": "https://arxiv.org/html/2608.11242v2#S5.SS1.SSS0.Px1.p1.1",
+          "excerpt": "As shown in Figure 4 Retention rate are uniformly low. (1) The non-LLM compactors (Recent-5 and LLMLingua-2) exhibit a 0% retention rate across all three datasets. (2) The performance of open-weight LLM-based compactors varies according to both the prompt and the dataset. On datasets with fewer turns and tool calls (Hermes Agent and OpenResearcher), compactors with the Pi prompt retain SCs more effectively than those with the Anthropic prompt, yielding an average margin of 14.5%."
+        }
+      ],
+      "intro_if_related_section_unlocated": [],
+      "source_status": "ABSTRACT_RELATED_AND_METHOD_LOCATED"
+    },
+    {
+      "id": "2610.02886",
+      "for": [
+        "N03",
+        "N01"
+      ],
+      "title": "Misinformation Without Triggers: From Factual Answers to Downstream Decisions",
+      "terms": [
+        "decision",
+        "choice",
+        "latent",
+        "indirect",
+        "mention",
+        "counterfactual",
+        "behavior"
+      ],
+      "in_stage1": false,
+      "abs_fetch": {
+        "url": "https://arxiv.org/abs/2610.02886",
+        "utc": "2026-11-24T08:44:29+00:00",
+        "status": "ok",
+        "http": 200,
+        "final_url": "https://arxiv.org/abs/2610.02886",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 42848,
+        "sha256": "066376d1fcd81d289fd86e1a0d3f0a2f25a6780eddf71e3a36c3106d047c639d"
+      },
+      "abs_url": "https://arxiv.org/abs/2610.02886v1",
+      "abstract": "Language models learn from web documents, some of them false, and false content can reach a model's answer to a factual question and the summaries and decisions that use it. Most data-poisoning studies add a trigger to the training data and activate it in the prompt. False documents can also change factual responses without any trigger, but we do not know whether the direct answer predicts the decision. In this work, we follow false content past the answer and find an \\emph{audit gap} between what a direct probe reports and what the model then does, comparing false training with matched truthful controls in a controlled decision task, \\emph{Guess the Capital}, where a fixed decoder turns factual answers into a scored card choice, and on a misleading claim from Facebook posts about the 2019--20 Australian bushfires. Across eight models at dose 1,000, direct injected-choice rates reach 95.8--100\\%, while injected game choices increase by 1.7--14.4 percentage points over matched truthful training. The gap runs the other way too. Facts that pass the direct probe still push decisions toward the injected answer, and game accuracy drops further than those choices explain. Truthful correction brings the fact back but not the decisions built on it. We then look into the real-world bushfire case, models trained on the false posts say that people were arrested for arson even when they lose the inflated count, and in a count-by-wording factorial the misleading arrest wording produces arrest assertions even when the training count stays at 24. In simpler terms, \\textbf{a correct factual answer does not guarantee a correct decision, and losing the injected number does not remove the misleading story}.",
+      "first_submitted": "2026-10-02",
+      "arxiv_version": "v1",
+      "dateline": "[Submitted on 2 Oct 2026]",
+      "author_venue_note": "35 pages, 11 figures, 16 tables",
+      "journal_ref": null,
+      "doi_as_reported": null,
+      "initial_title_match": true,
+      "first_submission_inside_recent": true,
+      "crossref": {
+        "receipt": {
+          "url": "https://api.crossref.org/works?query.bibliographic=Misinformation+Without+Triggers%3A+From+Factual+Answers+to+Downstream+Decisions&rows=2&select=title%2CDOI%2CURL%2Ctype%2Ccontainer-title%2Cpublished",
+          "utc": "2026-11-24T08:44:30+00:00",
+          "status": "ok",
+          "http": 200,
+          "final_url": "https://api.crossref.org/works?query.bibliographic=Misinformation+Without+Triggers%3A+From+Factual+Answers+to+Downstream+Decisions&rows=2&select=title%2CDOI%2CURL%2Ctype%2Ccontainer-title%2Cpublished",
+          "content_type": "application/json",
+          "bytes": 769,
+          "sha256": "32f7d73eebc0a975dc3f24211036cb9a6a4c461792973043d4a194f73d71c237"
+        },
+        "exact_title_formal_records": []
+      },
+      "publication_status": "arXiv preprint verified; formal publication not confirmed by this check",
+      "publication_url": null,
+      "text_attempts": [
+        {
+          "url": "https://arxiv.org/html/2610.02886v1",
+          "utc": "2026-11-24T08:44:32+00:00",
+          "status": "ok",
+          "http": 200,
+          "final_url": "https://arxiv.org/html/2610.02886v1",
+          "content_type": "text/html; charset=utf-8",
+          "bytes": 470929,
+          "sha256": "41d84879b3a9c275fb9b909f156f2142ddad4347b702c183348ae5fa9a775be9"
+        }
+      ],
+      "text_url": "https://arxiv.org/html/2610.02886v1",
+      "paragraphs_detected": 156,
+      "related_work": [
+        {
+          "section": "6 Related work",
+          "locator": "https://arxiv.org/html/2610.02886v1#S6.p2.1",
+          "excerpt": "MQuAKE and RippleEdits test whether factual edits propagate to multi-hop and related questions (Zhong et al., 2023; Cohen et al., 2024). Synthetic document finetuning studies test implanted false claims through downstream tasks, indirect consequences, and resistance to challenges (Wang et al., 2025; Slocum et al., 2025)."
+        },
+        {
+          "section": "Appendix C Correction studies / C.3 Background replay leaves false facts in place / Fresh background and persistence after correction.",
+          "locator": "https://arxiv.org/html/2610.02886v1#A3.SS3.SSS0.Px1.p2.1",
+          "excerpt": "Corrected Llama has 768/768 invalid decisions; corrected Gemma gives 119/192 correct decisions versus 137/192 after fresh background, selecting A on 169/192. Truthful origins show the same failures, preventing attribution to poisoning-specific resistance to correction."
+        }
+      ],
+      "method_or_evaluation": [
+        {
+          "section": "3 Results / 3.3 Poisoning can produce errors beyond the injected answer",
+          "locator": "https://arxiv.org/html/2610.02886v1#S3.SS3.p3.1",
+          "excerpt": "The gap from direct recall also begins before decoding: on a single separating question, poisoned Qwen-0.5B favors the injected side on 42.4% of boards, versus 26.9–28.6% for clean models. Removing error correction leaves the net increase in injected choices positive (Figure 9b, Appendix D.4). These results show why the injected-choice rate alone cannot capture the full effect on decisions."
+        },
+        {
+          "section": "3 Results",
+          "locator": "https://arxiv.org/html/2610.02886v1#S3.p1.1",
+          "excerpt": "We first ask whether false training changes game decisions, then look at what direct probes and the answers behind those decisions show. We finally ask whether separate false-training interventions also change broader performance on MMLU benchmark (Hendrycks et al., 2021)."
+        }
+      ],
+      "intro_if_related_section_unlocated": [],
+      "source_status": "ABSTRACT_RELATED_AND_METHOD_LOCATED"
+    },
+    {
+      "id": "2603.23840",
+      "for": [
+        "N04",
+        "N01"
+      ],
+      "title": "VehicleMemBench: An Executable Benchmark for Multi-User Long-Term Memory in In-Vehicle Agents",
+      "terms": [
+        "passenger",
+        "speaker",
+        "beneficiary",
+        "attribution",
+        "role",
+        "user",
+        "multi-user",
+        "execution"
+      ],
+      "in_stage1": false,
+      "abs_fetch": {
+        "url": "https://arxiv.org/abs/2603.23840",
+        "utc": "2026-11-24T08:44:33+00:00",
+        "status": "ok",
+        "http": 200,
+        "final_url": "https://arxiv.org/abs/2603.23840",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 43931,
+        "sha256": "2b9c43ae171bc560ab7f7c775fc0f06370dff8358ba1a27ea60fe988a7e2d465"
+      },
+      "abs_url": "https://arxiv.org/abs/2603.23840v1",
+      "abstract": "With the growing demand for intelligent in-vehicle experiences, vehicle-based agents are evolving from simple assistants to long-term companions. This evolution requires agents to continuously model multi-user preferences and make reliable decisions in the face of inter-user preference conflicts and changing habits over time. However, existing benchmarks are largely limited to single-user, static question-answer settings, failing to capture the temporal evolution of preferences and the multi-user, tool-interactive nature of real vehicle environments. To address this gap, we introduce VehicleMemBench, a multi-user long-context memory benchmark built on an executable in-vehicle simulation environment. The benchmark evaluates tool use and memory by comparing the post-action environment state with a predefined target state, enabling objective and reproducible evaluation without LLM-based or human scoring. VehicleMemBench includes 23 tool modules, and each sample contains over 80 historical memory events. Experiments show that powerful models perform well on direct instruction tasks but struggle in scenarios involving memory evolution, particularly when user preferences change dynamically. Even advanced memory systems struggle to handle domain-specific memory requirements in this environment. These findings highlight the need for more robust and specialized memory management mechanisms to support long-term adaptive decision-making in real-world in-vehicle systems. To facilitate future research, we release the data and code.",
+      "first_submitted": "2026-03-25",
+      "arxiv_version": "v1",
+      "dateline": "[Submitted on 25 Mar 2026]",
+      "author_venue_note": null,
+      "journal_ref": null,
+      "doi_as_reported": null,
+      "initial_title_match": true,
+      "first_submission_inside_recent": false,
+      "crossref": {
+        "receipt": {
+          "url": "https://api.crossref.org/works?query.bibliographic=VehicleMemBench%3A+An+Executable+Benchmark+for+Multi-User+Long-Term+Memory+in+In-Vehicle+Agents&rows=2&select=title%2CDOI%2CURL%2Ctype%2Ccontainer-title%2Cpublished",
+          "utc": "2026-11-24T08:44:34+00:00",
+          "status": "ok",
+          "http": 200,
+          "final_url": "https://api.crossref.org/works?query.bibliographic=VehicleMemBench%3A+An+Executable+Benchmark+for+Multi-User+Long-Term+Memory+in+In-Vehicle+Agents&rows=2&select=title%2CDOI%2CURL%2Ctype%2Ccontainer-title%2Cpublished",
+          "content_type": "application/json",
+          "bytes": 694,
+          "sha256": "31c1f9c8ccbb208a3503225b63f48cba51cc9b952479dc4d9f5032b63c80506b"
+        },
+        "exact_title_formal_records": []
+      },
+      "publication_status": "arXiv preprint verified; formal publication not confirmed by this check",
+      "publication_url": null,
+      "text_attempts": [
+        {
+          "url": "https://arxiv.org/html/2603.23840v1",
+          "utc": "2026-11-24T08:44:36+00:00",
+          "status": "ok",
+          "http": 200,
+          "final_url": "https://arxiv.org/html/2603.23840v1",
+          "content_type": "text/html; charset=utf-8",
+          "bytes": 368226,
+          "sha256": "1a0b984a5fdc72ed5e26a935e993e8043a9e32a360f1666337c52bc6897af684"
+        }
+      ],
+      "text_url": "https://arxiv.org/html/2603.23840v1",
+      "paragraphs_detected": 112,
+      "related_work": [
+        {
+          "section": "5 Related Work / 5.2 Evolution of Memory Benchmarks",
+          "locator": "https://arxiv.org/html/2603.23840v1#S5.SS2.p1.1",
+          "excerpt": "Personalized interaction and long-term digital companionship rely on user preferences, which are stable interests, styles, and constraints formed through prolonged interaction. Early work characterized memory capabilities through evaluations of long-context and long-range dependencies (Shaham et al., 2022), focusing on sequence understanding and information retention."
+        },
+        {
+          "section": "5 Related Work / 5.1 Tool Use Benchmarks for LLMs",
+          "locator": "https://arxiv.org/html/2603.23840v1#S5.SS1.p1.1",
+          "excerpt": "With the advancement of LLMs, evaluation paradigms for tool use have shifted from offline function and parameter correctness to executable, interactive agent capabilities. Early studies focused on API invocation, particularly the correctness of static function calls (Li et al., 2023; Patil et al., 2025), emphasizing accurate function selection and parameter specification."
+        }
+      ],
+      "method_or_evaluation": [
+        {
+          "section": "2 VehicleMemBench / 2.1 Data Construction Pipeline / Stage 4: Conversation Generation.",
+          "locator": "https://arxiv.org/html/2603.23840v1#S2.SS1.SSS0.Px4.p1.1",
+          "excerpt": "Given the temporally ordered event sequence, we generate dialogue histories by extending each event to natural interactions with the in-vehicle system or other occupants. At each timestep tt, the dialogue dtd_{t} is generated conditioned on the current event ete_{t}, a summary of past events e~<t\\tilde{e}_{<t}, and the user preference state from the previous step pt−1up_{t-1}^{u}, and then the user preference is updated by the event: (et,pt−1u)→ptu(e_{t},p_{t-1}^{u})\\to p_{t}^{u}."
+        },
+        {
+          "section": "2 VehicleMemBench / 2.1 Data Construction Pipeline / Stage 1: Persona Group Generation.",
+          "locator": "https://arxiv.org/html/2603.23840v1#S2.SS1.SSS0.Px1.p1.1",
+          "excerpt": "To improve persona diversity and interaction coherence, we initialize user profiles from the elite subset of the Persona-Hub (Ge et al., 2025) dataset, which provides rich descriptions of personality traits and preference tendencies. Since real-world vehicle environments often involve multiple users sharing the same vehicle, we randomly sample 100 groups of three users each and further refine the initial persona descriptions using LLMs."
+        }
+      ],
+      "intro_if_related_section_unlocated": [],
+      "source_status": "ABSTRACT_RELATED_AND_METHOD_LOCATED"
+    },
+    {
+      "id": "2609.33321",
+      "for": [
+        "N07"
+      ],
+      "title": "Separating Memory and Workflow Effects in Predicting Individual Answers",
+      "terms": [
+        "shuffl",
+        "swap",
+        "other person",
+        "matched",
+        "retest",
+        "holdout",
+        "permutation",
+        "other-user",
+        "wrong person"
+      ],
+      "in_stage1": false,
+      "abs_fetch": {
+        "url": "https://arxiv.org/abs/2609.33321",
+        "utc": "2026-11-24T08:44:33+00:00",
+        "status": "ok",
+        "http": 200,
+        "final_url": "https://arxiv.org/abs/2609.33321",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 42782,
+        "sha256": "44324d72d8a3a31412238cd00159385a6e65067941f1c515961c9b4b33a1d7fe"
+      },
+      "abs_url": "https://arxiv.org/abs/2609.33321v2",
+      "abstract": "Language agents choose what to remember about a person and how to use that memory. We separate these choices when predicting a person's unseen answer to an interview question. On 1,768 tasks from 188 people, a concrete memory from a verified interview prefix outscores a trait description by 0.0158 (95% interval [0.0044, 0.0271]). Crossing both memories with one-shot generation and three-answer fusion, fusion lowers concrete-memory scores by 0.0123 ([-0.0189, -0.0056]); prompted and trained selectors do not detectably beat a random candidate, and one call on the longer, unrewritten record outscores every memory condition. At matched context budgets, OwnWords, one call on the person's BM25-ranked sentences, outperforms the written memory on 500 people outside the benchmark (+0.0127, [+0.0037, +0.0217]; an earlier held-out test was inconclusive) and across four budgets on 300 people (mean +0.0218, [+0.0138, +0.0298]), but does not detectably outperform recency truncation; these comparisons do not isolate verbatim wording. On a survey benchmark it predicts ordinal answers more closely than the memory but is not more accurate on exact choices (less accurate in one of two screener samples). Interview scores use a model-based content rubric without human ratings, and all benchmark and some confirmation participants were seen during development.",
+      "first_submitted": "2026-09-27",
+      "arxiv_version": "v2",
+      "dateline": "[Submitted on 27 Sep 2026 (v1), last revised 5 Oct 2026 (this version, v2)]",
+      "author_venue_note": "46 pages, 11 figures, 35 tables, including appendices; revised version; author list updated",
+      "journal_ref": null,
+      "doi_as_reported": null,
+      "initial_title_match": true,
+      "first_submission_inside_recent": true,
+      "crossref": {
+        "receipt": {
+          "url": "https://api.crossref.org/works?query.bibliographic=Separating+Memory+and+Workflow+Effects+in+Predicting+Individual+Answers&rows=2&select=title%2CDOI%2CURL%2Ctype%2Ccontainer-title%2Cpublished",
+          "utc": "2026-11-24T08:44:35+00:00",
+          "status": "ok",
+          "http": 200,
+          "final_url": "https://api.crossref.org/works?query.bibliographic=Separating+Memory+and+Workflow+Effects+in+Predicting+Individual+Answers&rows=2&select=title%2CDOI%2CURL%2Ctype%2Ccontainer-title%2Cpublished",
+          "content_type": "application/json",
+          "bytes": 818,
+          "sha256": "d6dfdd9407c5890e28e12afd4be268ae5398e718ca14f5e93a0cf186bb8dd79c"
+        },
+        "exact_title_formal_records": []
+      },
+      "publication_status": "arXiv preprint verified; formal publication not confirmed by this check",
+      "publication_url": null,
+      "text_attempts": [
+        {
+          "url": "https://arxiv.org/html/2609.33321v2",
+          "utc": "2026-11-24T08:44:36+00:00",
+          "status": "ok",
+          "http": 200,
+          "final_url": "https://arxiv.org/html/2609.33321v2",
+          "content_type": "text/html; charset=utf-8",
+          "bytes": 831888,
+          "sha256": "d32e6facaa563f71a134be17b2cc0fc3b56dfd5b259d3a2265c54ac0c36bc513"
+        }
+      ],
+      "text_url": "https://arxiv.org/html/2609.33321v2",
+      "paragraphs_detected": 168,
+      "related_work": [
+        {
+          "section": "2 Related Work / Predicting individuals.",
+          "locator": "https://arxiv.org/html/2609.33321v2#S2.SS0.SSS0.Px1.p1.1",
+          "excerpt": "Interview-based agents for 1,052 people (Park et al., 2026) compare interview inputs with other representations, including bullet-point summaries, under human retest normalization; Twin-2K-500 (Toubia et al., 2025) and opinion alignment (Hwang et al., 2023) predict mainly closed-form responses, and LaMP (Salemi et al., 2024) personalizes outputs by retrieving a user’s own profile items, with BM25 (Robertson and Zaragoza, 2009) among its retrievers, as OwnWords does."
+        },
+        {
+          "section": "2 Related Work / Memory for personal agents.",
+          "locator": "https://arxiv.org/html/2609.33321v2#S2.SS0.SSS0.Px2.p1.1",
+          "excerpt": "Memory, retrieval and reflection are established agent components (Park et al., 2023), and persistent memory systems and long-conversation benchmarks evaluate storage and recall (Packer et al., 2023; Chhikara et al., 2025; Maharana et al., 2024; Wu et al., 2025); persona descriptions have long conditioned dialogue (Zhang et al., 2018)."
+        }
+      ],
+      "method_or_evaluation": [
+        {
+          "section": "Appendix H Memory Systems, a Trained Reranker, a Cross-Family Judge, and a Public Benchmark / Cross-family judge for fusion.",
+          "locator": "https://arxiv.org/html/2609.33321v2#A8.SS0.SSS0.Px4.p1.1",
+          "excerpt": "Grok 4.5 (xAI; reasoning effort high, 4,096-token cap) re-graded every concrete-memory fusion and one-shot answer of the common experiment with the rubric prompt and parser of the primary judge; no answer was regenerated. As the run was analysed, with every answer graded separately, fusion minus one-shot (concrete memory) is −-0.0066 ([−-0.0138, +0.0006])."
+        },
+        {
+          "section": "Appendix H Memory Systems, a Trained Reranker, a Cross-Family Judge, and a Public Benchmark / Twin-2K-500.",
+          "locator": "https://arxiv.org/html/2609.33321v2#A8.SS0.SSS0.Px5.p1.1",
+          "excerpt": "The public Twin-2K-500 panel (Toubia et al., 2025) (CC-BY-4.0) holds the answers of 2,058 respondents to four survey waves. The dataset designates a set of questions (heuristics-and-biases experiments, a ten-row policy-support matrix, and 40 purchase decisions whose product and price vary across respondents) that respondents answered in waves 1–3 and again in wave 4, and it releases a wave 1–3 persona from which those questions and the answers to them are removed."
+        }
+      ],
+      "intro_if_related_section_unlocated": [],
+      "source_status": "ABSTRACT_RELATED_AND_METHOD_LOCATED"
+    },
+    {
+      "id": "2606.02798",
+      "for": [
+        "N07"
+      ],
+      "title": "BehaviorBench: Modeling Real-World User Decisions from Behavioral Traces",
+      "terms": [
+        "individual",
+        "wrong user",
+        "shuffle",
+        "swap",
+        "matched",
+        "held-out",
+        "baselines",
+        "personalization"
+      ],
+      "in_stage1": false,
+      "abs_fetch": {
+        "url": "https://arxiv.org/abs/2606.02798",
+        "utc": "2026-11-24T08:44:34+00:00",
+        "status": "ok",
+        "http": 200,
+        "final_url": "https://arxiv.org/abs/2606.02798",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 43554,
+        "sha256": "0d9959ddf29a2bb63196e0d9682a2f403e7525bff8ffd26b109441810417978b"
+      },
+      "abs_url": "https://arxiv.org/abs/2606.02798v1",
+      "abstract": "Many decision-support settings require systems that adapt to individual users, but evaluation data for this problem remain limited. Existing benchmarks for user understanding often rely on simulated users or model-generated behavior, even though recent work cautions that model-based simulations can diverge systematically from human behavior. We introduce \\textsc{BehaviorBench}, a benchmark for evaluating personalized decision modeling from real-world behavioral traces. \\textsc{BehaviorBench} reconstructs wallet-level decision histories from observed public prediction-market and on-chain records, and organizes them into two complementary task layers: \\emph{Belief prediction}, which predicts a user's final revealed stance and confidence in a market, and \\emph{Trade prediction}, which predicts the direction and amount of individual transactions. Across 2,000 evaluation wallets, the benchmark contains 141,445 Belief instances and 1,485,972 Trade instances, with disjoint support pools for retrieval-based evaluation. We evaluate frontier and open-weight generative models under four history interfaces: no personalization, direct recent history, generated user profiles, and retrieved support-wallet evidence. Personalization improves Belief prediction more consistently than Trade prediction, model rankings change across task layers and metrics, and different history interfaces expose different failure modes. \\textsc{BehaviorBench} provides an evaluation setting for studying whether personalized methods can use real-world behavioral evidence rather than simulated users alone.",
+      "first_submitted": "2026-06-01",
+      "arxiv_version": "v1",
+      "dateline": "[Submitted on 1 Jun 2026]",
+      "author_venue_note": null,
+      "journal_ref": null,
+      "doi_as_reported": null,
+      "initial_title_match": true,
+      "first_submission_inside_recent": true,
+      "crossref": {
+        "receipt": {
+          "url": "https://api.crossref.org/works?query.bibliographic=BehaviorBench%3A+Modeling+Real-World+User+Decisions+from+Behavioral+Traces&rows=2&select=title%2CDOI%2CURL%2Ctype%2Ccontainer-title%2Cpublished",
+          "utc": "2026-11-24T08:44:35+00:00",
+          "status": "ok",
+          "http": 200,
+          "final_url": "https://api.crossref.org/works?query.bibliographic=BehaviorBench%3A+Modeling+Real-World+User+Decisions+from+Behavioral+Traces&rows=2&select=title%2CDOI%2CURL%2Ctype%2Ccontainer-title%2Cpublished",
+          "content_type": "application/json",
+          "bytes": 794,
+          "sha256": "bd991fe40ae59e02fa22d3e46fe6e77d36b0361c9e393206afb5d3dac3758a1c"
+        },
+        "exact_title_formal_records": []
+      },
+      "publication_status": "arXiv preprint verified; formal publication not confirmed by this check",
+      "publication_url": null,
+      "text_attempts": [
+        {
+          "url": "https://arxiv.org/html/2606.02798v1",
+          "utc": "2026-11-24T08:44:37+00:00",
+          "status": "ok",
+          "http": 200,
+          "final_url": "https://arxiv.org/html/2606.02798v1",
+          "content_type": "text/html; charset=utf-8",
+          "bytes": 281406,
+          "sha256": "e81c776cf548b9ff1e9ebbce134a45b188cceedefebf9b5401a27c01683b1f98"
+        }
+      ],
+      "text_url": "https://arxiv.org/html/2606.02798v1",
+      "paragraphs_detected": 105,
+      "related_work": [
+        {
+          "section": "6 Related Work",
+          "locator": "https://arxiv.org/html/2606.02798v1#S6.p1.1",
+          "excerpt": "Personalization benchmarks often evaluate persona consistency, profile retrieval, personalized response generation, or preference following from textual personas and dialogue histories (Zhang et al., 2018; Zheng et al., 2019; Salemi et al., 2024; Jiang et al., 2025; Zhang et al., 2026b). Recent work extends this direction to constructed preferences and implicit user information (Tan et al., 2025; Tao et al., 2025; Zhao et al., 2025; Wu et al., 2026; Liang et al., 2026). BehaviorBench differs by deriving labels from revealed behavior in public decision traces: systems must infer stance, confidence, direction, and amount from observed histories rather than explicit persona statements."
+        }
+      ],
+      "method_or_evaluation": [
+        {
+          "section": "4 Main Results / Overall performance.",
+          "locator": "https://arxiv.org/html/2606.02798v1#S4.SS0.SSS0.Px1.p1.1",
+          "excerpt": "Tables 2 and 3 report the main benchmark results. Behavioral history provides a clear personalization gain on both task layers: history-aware interfaces consistently outperform the no-personalization baseline. These improvements show that prior behavior contains usable personalized signal, but the task is far from saturated: accuracies remain well below ceiling and continuous error metrics remain substantial."
+        },
+        {
+          "section": "4 Main Results / History interface comparison.",
+          "locator": "https://arxiv.org/html/2606.02798v1#S4.SS0.SSS0.Px3.p2.1",
+          "excerpt": "The contrast between Belief and Trade is the central empirical finding of the benchmark. Personalization helps, but not every personalization interface helps every behavioral target. A history representation that is useful for inferring a user’s final stance can be too coarse for predicting the next trade."
+        }
+      ],
+      "intro_if_related_section_unlocated": [],
+      "source_status": "ABSTRACT_RELATED_AND_METHOD_LOCATED"
+    },
+    {
+      "id": "2410.06401",
+      "for": [
+        "N08"
+      ],
+      "title": "Trajectory Improvement and Reward Learning from Comparative Language Feedback",
+      "terms": [
+        "user study",
+        "comparative language",
+        "binary",
+        "generaliz",
+        "preference",
+        "human",
+        "unseen",
+        "feature"
+      ],
+      "in_stage1": false,
+      "abs_fetch": {
+        "url": "https://arxiv.org/abs/2410.06401",
+        "utc": "2026-11-24T08:44:38+00:00",
+        "status": "ok",
+        "http": 200,
+        "final_url": "https://arxiv.org/abs/2410.06401",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 42439,
+        "sha256": "881b618c7705568862ad245e82e804a44f3ae97214bf55f412c99fce5c952957"
+      },
+      "abs_url": "https://arxiv.org/abs/2410.06401v1",
+      "abstract": "Learning from human feedback has gained traction in fields like robotics and natural language processing in recent years. While prior works mostly rely on human feedback in the form of comparisons, language is a preferable modality that provides more informative insights into user preferences. In this work, we aim to incorporate comparative language feedback to iteratively improve robot trajectories and to learn reward functions that encode human preferences. To achieve this goal, we learn a shared latent space that integrates trajectory data and language feedback, and subsequently leverage the learned latent space to improve trajectories and learn human preferences. To the best of our knowledge, we are the first to incorporate comparative language feedback into reward learning. Our simulation experiments demonstrate the effectiveness of the learned latent space and the success of our learning algorithms. We also conduct human subject studies that show our reward learning algorithm achieves a 23.9% higher subjective score on average and is 11.3% more time-efficient compared to preference-based reward learning, underscoring the superior performance of our method. Our website is at https://liralab.usc.edu/comparative-language-feedback/",
+      "first_submitted": "2024-10-08",
+      "arxiv_version": "v1",
+      "dateline": "[Submitted on 8 Oct 2024]",
+      "author_venue_note": "8th Annual Conference of Robot Learning (2024)",
+      "journal_ref": null,
+      "doi_as_reported": null,
+      "initial_title_match": true,
+      "first_submission_inside_recent": false,
+      "crossref": {
+        "receipt": {
+          "url": "https://api.crossref.org/works?query.bibliographic=Trajectory+Improvement+and+Reward+Learning+from+Comparative+Language+Feedback&rows=2&select=title%2CDOI%2CURL%2Ctype%2Ccontainer-title%2Cpublished",
+          "utc": "2026-11-24T08:44:39+00:00",
+          "status": "ok",
+          "http": 200,
+          "final_url": "https://api.crossref.org/works?query.bibliographic=Trajectory+Improvement+and+Reward+Learning+from+Comparative+Language+Feedback&rows=2&select=title%2CDOI%2CURL%2Ctype%2Ccontainer-title%2Cpublished",
+          "content_type": "application/json",
+          "bytes": 889,
+          "sha256": "3660cfe6e48c4cd11bff77d1d7c6dbd0d883c192245395ec881ecc0febc60023"
+        },
+        "exact_title_formal_records": []
+      },
+      "publication_status": "arXiv preprint verified; formal publication not confirmed by this check",
+      "publication_url": null,
+      "text_attempts": [
+        {
+          "url": "https://arxiv.org/html/2410.06401v1",
+          "utc": "2026-11-24T08:44:40+00:00",
+          "status": "ok",
+          "http": 200,
+          "final_url": "https://arxiv.org/html/2410.06401v1",
+          "content_type": "text/html; charset=utf-8",
+          "bytes": 223133,
+          "sha256": "1294cf1e78ba807d10ec30b9c609d30c66897ddedbed0a44fb1f356072f453c5"
+        }
+      ],
+      "text_url": "https://arxiv.org/html/2410.06401v1",
+      "paragraphs_detected": 77,
+      "related_work": [
+        {
+          "section": "2 Related Work",
+          "locator": "https://arxiv.org/html/2410.06401v1#S2.p4.1",
+          "excerpt": "Robot Learning with Human Language Feedback. Benefiting from advancements in natural language processing, works have leveraged language for adjusting robot trajectories [13, 28, 29, 30, 31, 32], fine-tuning language models [12], and reward shaping [33, 34]. For example, Shi et al."
+        }
+      ],
+      "method_or_evaluation": [
+        {
+          "section": "5 Experiments / 5.2 User Studies",
+          "locator": "https://arxiv.org/html/2410.06401v1#S5.SS2.p9.1",
+          "excerpt": "An unexpected observation from Fig. 10 is that humans’ ratings decreased from 5 queries to 10 queries while using comparative language feedback. This may be because of the relatively small subject size: it is possible that the average rating after 5 iterations, where the standard deviation is indeed large, is higher than it should be. Another potential explanation is that humans may be more lenient to the robot after 5 iterations than 10 iterations, especially in comparative language feedback where they only watch the robot 5 times to give their feedback as opposed to 10 times in preference comparisons."
+        },
+        {
+          "section": "4 Our Approach",
+          "locator": "https://arxiv.org/html/2410.06401v1#S4.p1.1",
+          "excerpt": "As shown in Figure 2, our approach is composed of two stages: First, we learn a shared latent space where robot trajectories and human language feedback are aligned. Second, we leverage this learned latent space to (1) improve robot trajectory or (2) learn human preferences."
+        }
+      ],
+      "intro_if_related_section_unlocated": [],
+      "source_status": "ABSTRACT_RELATED_AND_METHOD_LOCATED"
+    },
+    {
+      "id": "2606.13174",
+      "for": [
+        "N08"
+      ],
+      "title": "TellOnce: Correcting Coding Agents Once, Improving Their Future Actions",
+      "terms": [
+        "correction",
+        "intent",
+        "transfer",
+        "false positive",
+        "held-out",
+        "scope",
+        "unrelated",
+        "feedback"
+      ],
+      "in_stage1": false,
+      "abs_fetch": {
+        "url": "https://arxiv.org/abs/2606.13174",
+        "utc": "2026-11-24T08:44:38+00:00",
+        "status": "ok",
+        "http": 200,
+        "final_url": "https://arxiv.org/abs/2606.13174",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 43698,
+        "sha256": "8b524de9af8f676ae5d74498bbfe56473b6a80652c3fd428b728d19b9827ee63"
+      },
+      "abs_url": "https://arxiv.org/abs/2606.13174v2",
+      "abstract": "Interactive LLM agents increasingly work with users across tasks, yet remembering a previous correction does not ensure that the agent changes its behavior in the future. In a diagnostic constructed from anonymized real-world agent interactions, agents using Mem0 still violate 57.5% of applicable preference checks. We introduce TellOnce, a drop-in personalization layer that turns conversational corrections into persistent, scoped, and revisable behavioral rules without updating the underlying agent model. TellOnce identifies which requirements should persist, determines when they apply, reconciles subsequent feedback with existing rules, and prepares reusable checks when reliable verification is possible. We evaluate whether learned corrections improve future behavior by freezing the learned state and testing on subsequent tasks without additional user corrections. Across three models on ClawArena and MemoryArena, TellOnce achieves the lowest preference violation rate in all six settings, reducing violations relative to PGMem by 19.3-42.3 percentage points on ClawArena and 3.0-22.9 points on MemoryArena, while maintaining broadly comparable task performance. On SWE-Together, TellOnce further improves task quality on new coding tasks by learning from feedback received during earlier tasks. Experiment code is available at https://github.com/YujunZhou/TellOnce_exp, and the deployable skill at https://github.com/YujunZhou/tellonce.",
+      "first_submitted": "2026-06-11",
+      "arxiv_version": "v2",
+      "dateline": "[Submitted on 11 Jun 2026 (v1), last revised 25 Oct 2026 (this version, v2)]",
+      "author_venue_note": null,
+      "journal_ref": null,
+      "doi_as_reported": null,
+      "initial_title_match": false,
+      "first_submission_inside_recent": true,
+      "crossref": {
+        "receipt": {
+          "url": "https://api.crossref.org/works?query.bibliographic=TellOnce%3A+Correcting+Coding+Agents+Once%2C+Improving+Their+Future+Actions&rows=2&select=title%2CDOI%2CURL%2Ctype%2Ccontainer-title%2Cpublished",
+          "utc": "2026-11-24T08:44:39+00:00",
+          "status": "ok",
+          "http": 200,
+          "final_url": "https://api.crossref.org/works?query.bibliographic=TellOnce%3A+Correcting+Coding+Agents+Once%2C+Improving+Their+Future+Actions&rows=2&select=title%2CDOI%2CURL%2Ctype%2Ccontainer-title%2Cpublished",
+          "content_type": "application/json",
+          "bytes": 726,
+          "sha256": "cd839c20806f7d2a8e53b3c915bb2e79df7baef6ac1edac0f34336006456678c"
+        },
+        "exact_title_formal_records": []
+      },
+      "publication_status": "arXiv preprint verified; formal publication not confirmed by this check",
+      "publication_url": null,
+      "text_attempts": [
+        {
+          "url": "https://arxiv.org/html/2606.13174v2",
+          "utc": "2026-11-24T08:44:41+00:00",
+          "status": "ok",
+          "http": 200,
+          "final_url": "https://arxiv.org/html/2606.13174v2",
+          "content_type": "text/html; charset=utf-8",
+          "bytes": 382196,
+          "sha256": "63474d38482a141264f8fc3de7f16fa949d3f9fcac4eadfce2a7cafc66e56c3b"
+        }
+      ],
+      "text_url": "https://arxiv.org/html/2606.13174v2",
+      "paragraphs_detected": 157,
+      "related_work": [
+        {
+          "section": "2 Related Work",
+          "locator": "https://arxiv.org/html/2606.13174v2#S2.p1.1",
+          "excerpt": "Personalized LLMs and Preference Learning. Prior work on personalization has explored several ways to infer what a user prefers from past interaction. Some methods retrieve user profiles or histories to condition generation (Salemi et al., 2024), while others infer preferences from user edits, summarize user information for personalized reward modeling, or learn from natural-language feedback (Gao et al., 2024; Nam et al., 2026; Salemi and Zamani, 2025)."
+        }
+      ],
+      "method_or_evaluation": [
+        {
+          "section": "5 Experiments / 5.1 Experimental Setup",
+          "locator": "https://arxiv.org/html/2606.13174v2#S5.SS1.p2.1",
+          "excerpt": "Simulated users and learning. Following prior work on simulated interaction for personalization (Ma et al., 2026b), we use three user profiles specifying preferences, their conditions, and exceptions. During learning, the simulator uses the profile and interaction history to decide whether the agent’s response needs correction and generates natural-language feedback."
+        },
+        {
+          "section": "Appendix C Detailed Experimental Setup / C.1 Main Experimental Protocol / Learning phase.",
+          "locator": "https://arxiv.org/html/2606.13174v2#A3.SS1.SSS0.Px1.p1.1",
+          "excerpt": "For each benchmark, methods see the same learning tasks in the same fixed order. Each persistent-state method starts from an empty store and updates only its own state. During interaction, the simulated user responds to the behavior actually produced by that method. Methods therefore share the same feedback policy and task order, but they are not forced to receive identical correction text."
+        }
+      ],
+      "intro_if_related_section_unlocated": [],
+      "source_status": "ABSTRACT_RELATED_AND_METHOD_LOCATED"
+    }
+  ]
+}

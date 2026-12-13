@@ -1,0 +1,305 @@
+[
+  {
+    "arxiv_id": "2509.23045v3",
+    "title": "Kimi-Dev: Agentless Training as Skill Prior for SWE-Agents",
+    "published": "2025-09-27",
+    "authors": [
+      "Zonghan Yang",
+      "Shengjie Wang",
+      "Kelin Fu",
+      "Wenyang He",
+      "Weimin Xiong"
+    ],
+    "abstract": "Large Language Models (LLMs) are increasingly applied to software engineering (SWE), with SWE-bench as a key benchmark. Solutions are split into SWE-Agent frameworks with multi-turn interactions and workflow-based Agentless methods with single-turn verifiable steps. We argue these paradigms are not mutually exclusive: reasoning-intensive Agentless training induces skill priors, including localization, code edit, and self-reflection that enable efficient and effective SWE-Agent adaptation. In this work, we first curate the Agentless training recipe and present Kimi-Dev, an open-source SWE LLM a"
+  },
+  {
+    "arxiv_id": "2604.13318v2",
+    "title": "WebXSkill: Skill Learning for Autonomous Web Agents",
+    "published": "2026-04-14",
+    "authors": [
+      "Zhaoyang Wang",
+      "Qianhui Wu",
+      "Xuchao Zhang",
+      "Chaoyun Zhang",
+      "Wenlin Yao"
+    ],
+    "abstract": "Autonomous web agents powered by large language models (LLMs) remain brittle on long-horizon browser workflows. A key bottleneck is a grounding gap in existing skill formulations: textual workflow skills provide natural language guidance but cannot be directly executed, while code-based skills execute without giving the agent step-level guidance for adaptation or recovery. We introduce WebXSkill, a framework that bridges this gap with executable skills, each pairing a parameterized action program with step-level natural-language guidance. WebXSkill operates in three stages: skill extraction mi"
+  },
+  {
+    "arxiv_id": "2409.07429v1",
+    "title": "Agent Workflow Memory",
+    "published": "2024-09-11",
+    "authors": [
+      "Zora Zhiruo Wang",
+      "Jiayuan Mao",
+      "Daniel Fried",
+      "Graham Neubig"
+    ],
+    "abstract": "Despite the potential of language model-based agents to solve real-world tasks such as web navigation, current methods still struggle with long-horizon tasks with complex action trajectories. In contrast, humans can flexibly solve complex tasks by learning reusable task workflows from past experiences and using them to guide future actions. To build agents that can similarly benefit from this process, we introduce Agent Workflow Memory (AWM), a method for inducing commonly reused routines, i.e., workflows, and selectively providing workflows to the agent to guide subsequent generations. AWM fl"
+  },
+  {
+    "arxiv_id": "2505.10887v3",
+    "title": "InfantAgent-Next: A Multimodal Generalist Agent for Automated Computer Interaction",
+    "published": "2025-05-16",
+    "authors": [
+      "Bin Lei",
+      "Weitai Kang",
+      "Zijian Zhang",
+      "Winson Chen",
+      "Xi Xie"
+    ],
+    "abstract": "This paper introduces \\textsc{InfantAgent-Next}, a generalist agent capable of interacting with computers in a multimodal manner, encompassing text, images, audio, and video. Unlike existing approaches that either build intricate workflows around a single large model or only provide workflow modularity, our agent integrates tool-based and pure vision agents within a highly modular architecture, enabling different models to collaboratively solve decoupled tasks in a step-by-step manner. Our generality is demonstrated by our ability to evaluate not only pure vision-based real-world benchmarks (i"
+  },
+  {
+    "arxiv_id": "2606.17645v1",
+    "title": "Beyond Domains: Reusing Web Skills via Transferable Interaction Patterns",
+    "published": "2026-06-16",
+    "authors": [
+      "Shiqi He",
+      "Yue Cui",
+      "Feijie Wu",
+      "Xinyu Ma",
+      "Jiaheng Lu"
+    ],
+    "abstract": "Large language model (LLM) web agents are usually deployed as tool callers: each turn, the model reads a fresh page observation and emits one structured tool action. When every action is a low-level primitive, horizons grow quickly and so do policy-facing LLM completions, dominating latency and cost on benchmarks such as Mind2Web and WebArena. Recent systems therefore wrap repeated interaction fragments as web skills: callable tools built from successful trajectories or induced programs, so one call can replace several primitives. However, prior skill libraries are still triggered mainly by in"
+  },
+  {
+    "arxiv_id": "2608.15071v2",
+    "title": "Evo-Harness: Context-to-Harness Skill Compilation for Self-Evolving Agents",
+    "published": "2026-08-15",
+    "authors": [
+      "Tianxin Wei",
+      "Zhan Shi",
+      "Minhua Lin",
+      "Bing He",
+      "Zewen Liu"
+    ],
+    "abstract": "Learning from experience is critical for developing capable, self-improving large language model (LLM) agents. Existing methods typically extract knowledge from accumulated trajectories via reflection, memory, rules, or skills. However, agents in realistic environments continuously encounter novel tasks, often offering only a one-shot opportunity to improve. These executions yield rich but highly noisy contexts, entangling broadly useful lessons with task-specific artifacts. Critically, prior works rarely validate their effectiveness on complex real-world tasks or isolate the underlying driver"
+  },
+  {
+    "arxiv_id": "2602.12430v4",
+    "title": "Agent Skills for Large Language Models: Architecture, Acquisition, Security, and the Path Forward",
+    "published": "2026-02-12",
+    "authors": [
+      "Renjun Xu",
+      "Yang Yan"
+    ],
+    "abstract": "The transition from monolithic language models to modular, skill-equipped agents marks a defining shift in how large language models (LLMs) are deployed in practice. Rather than encoding all procedural knowledge within model weights, agent skills -- composable packages of instructions, code, and resources that agents load on demand -- enable dynamic capability extension without retraining. It is formalized in a paradigm of progressive disclosure, portable skill definitions, and integration with the Model Context Protocol (MCP). This survey provides a comprehensive treatment of the agent skills"
+  },
+  {
+    "arxiv_id": "2606.25514v1",
+    "title": "Unlocking Model Potentials Through Adaptive Multi-Agent Scaffolding for Efficient Issue Resolution",
+    "published": "2026-06-24",
+    "authors": [
+      "Yang Chen",
+      "Aliya Ahmad",
+      "Yiheng Zhou",
+      "Reyhaneh Jabbarvand"
+    ],
+    "abstract": "Resolving issues with ambiguous and incomplete descriptions, particularly concerning complex bugs, requires a sophisticated, long-horizon workflow. Agents must navigate codebases to locate the root cause, reproduce the failure, implement a fix, and validate the resulting patch. Inefficient context management, thereby, can lead to rapid context degradation and context poisoning, preventing successful resolution. We propose icat-agent, a decentralized, multi-agent scaffolding that replaces shared context with synchronous, event-based message passing. Utilizing a rubric-based issue quality check,"
+  },
+  {
+    "arxiv_id": "2606.07412v1",
+    "title": "Socratic-SWE: Self-Evolving Coding Agents via Trace-Derived Agent Skills",
+    "published": "2026-06-05",
+    "authors": [
+      "Chuan Xiao",
+      "Zhengbo Jiao",
+      "Shaobo Wang",
+      "Wei Wang",
+      "Bing Zhao"
+    ],
+    "abstract": "LLM-driven software engineering agents have become a central testbed for real-world language-model capability, yet their training remains limited by the availability of high-quality SWE tasks. Existing synthetic data methods typically create tasks through fixed mutation or bug-injection procedures, making the resulting distributions largely independent of the agent's own weaknesses and training progress. We introduce Socratic-SWE, a closed-loop self-evolution framework that reuses the agent's historical solving traces as a source of training signal. Rather than treating traces only as evidence"
+  },
+  {
+    "arxiv_id": "2510.23761v2",
+    "title": "TDFlow: Agentic Workflows for Test Driven Development",
+    "published": "2025-10-27",
+    "authors": [
+      "Kevin Han",
+      "Siddharth Maddikayala",
+      "Tim Knappe",
+      "Om Patel",
+      "Austen Liao"
+    ],
+    "abstract": "We introduce TDFlow, a novel test-driven agentic workflow that frames repository-scale software engineering as a test-resolution task, specifically designed to solve human-written tests. Given a set of tests, TDFlow repeatedly proposes, revises, and debugs repository-scale patches using precisely engineered sub-agents and tightly constrained tools. The workflow decomposes software engineering program repair into four components governed by respective sub-agents. This simple, forced decoupling of patch proposing, debugging, patch revision, and optional test generation (1) reduces long-context b"
+  },
+  {
+    "arxiv_id": "2602.07072v1",
+    "title": "AgentSpawn: Adaptive Multi-Agent Collaboration Through Dynamic Spawning for Long-Horizon Code Generation",
+    "published": "2026-02-05",
+    "authors": [
+      "Igor Costa"
+    ],
+    "abstract": "Long-horizon code generation requires sustained context and adaptive expertise across domains. Current multi-agent systems use static workflows that cannot adapt when runtime analysis reveals unanticipated complexity. We propose AgentSpawn, an architecture enabling dynamic agent collaboration through: (1) automatic memory transfer during spawning, (2) adaptive spawning policies triggered by runtime complexity metrics, and (3) coherence protocols for concurrent modifications. AgentSpawn addresses five critical gaps in existing research around memory continuity, skill inheritance, task resumptio"
+  },
+  {
+    "arxiv_id": "2609.05511v1",
+    "title": "SCAFFOLD: Self-Improving Web Agents via Recursive Parametric Skill Abstraction",
+    "published": "2026-08-31",
+    "authors": [
+      "Bowei He",
+      "Xiaokun Zhang",
+      "Meng Ding",
+      "Xue Liu"
+    ],
+    "abstract": "Web agents need to navigate visually rich, long-horizon interfaces that change across sites, yet most previous agents still learn each task in isolation and discard the procedural knowledge they accumulate. Recent skill-augmented frameworks take an important first step, but they treat the skill library as a flat or two-tier prompt-side cache and offer no principled mechanism for compressing redundancy or composing skills recursively. We introduce \\textsc{Scaffold}, a self-improving framework for visual web agents that (i) induces parametric, executable skills from successful trajectories under"
+  },
+  {
+    "arxiv_id": "2407.16741v3",
+    "title": "OpenHands: An Open Platform for AI Software Developers as Generalist Agents",
+    "published": "2024-07-23",
+    "authors": [
+      "Xingyao Wang",
+      "Boxuan Li",
+      "Yufan Song",
+      "Frank F. Xu",
+      "Xiangru Tang"
+    ],
+    "abstract": "Software is one of the most powerful tools that we humans have at our disposal; it allows a skilled programmer to interact with the world in complex and profound ways. At the same time, thanks to improvements in large language models (LLMs), there has also been a rapid development in AI agents that interact with and affect change in their surrounding environments. In this paper, we introduce OpenHands (f.k.a. OpenDevin), a platform for the development of powerful and flexible AI agents that interact with the world in similar ways to those of a human developer: by writing code, interacting with"
+  },
+  {
+    "arxiv_id": "2609.30725v3",
+    "title": "Analyzing and Mitigating Cost-Inefficient Behaviors in Coding Agents",
+    "published": "2026-09-25",
+    "authors": [
+      "Yiran Hu",
+      "Nan Jiang",
+      "Shanchao Liang",
+      "Anik Dey",
+      "Yi Wu"
+    ],
+    "abstract": "Although effective, coding agents often incur substantial monetary costs. Their recurring cost-inefficient behaviors remain underexplored. We conduct the first study of behavioral cost inefficiencies in coding agents, analyzing 1,200 trajectories from Claude Code and Mini-SWE-Agent across four configurations on SWE-bench Verified. We identify three cost-inefficient behaviors: subsumed retrieval, similar script generation, and test re-execution. We then evaluate three mitigation strategies: structure-aware retrieval, agent-synthesized skills, and developer-designed skills, over 10k trajectories"
+  },
+  {
+    "arxiv_id": "2606.08049v1",
+    "title": "SKILL.nb: Selective Formalization and Gated Execution for Durable Agent Workflows",
+    "published": "2026-06-06",
+    "authors": [
+      "Amine El Hattami",
+      "Nicolas Chapados",
+      "Christopher Pal"
+    ],
+    "abstract": "AI agents increasingly turn past experience into reusable artifacts such as code, workflows, and procedural memories. Reuse can improve efficiency, but it also creates a lifecycle reliability problem: artifacts that succeed once may fail under environment drift, underspecified tasks, or changing task distributions, especially in web automation. We introduce SKILL.nb, a framework for governing reusable agent workflows with evidence-calibrated lifecycle policies. SKILL.nb uses selective formalization: execution evidence decides which workflow steps should become executable code, which should rem"
+  },
+  {
+    "arxiv_id": "2612.12725v1",
+    "title": "What Makes an Agent Skill Effective?",
+    "published": "2026-12-08",
+    "authors": [
+      "Md Juhaer Adittya Pasha",
+      "Yash Ram Nimbalkar",
+      "Aishwarya Pramod Sawant",
+      "Parthosarothi Mahottam",
+      "Xiao Cheng"
+    ],
+    "abstract": "Agent skills, short natural-language documents that a coding agent reads before it begins work, are now distributed publicly in large numbers, yet they are written by intuition, and there is little evidence on which of their parts improve performance. We present a controlled leave-one-out ablation of skill components. For each task, one skill with four sections (procedure, examples, validation and recovery advice) is written, and six conditions are derived from it mechanically: the full skill, four variants that each omit exactly one section, and a no-skill baseline. We evaluate Claude Haiku 4"
+  },
+  {
+    "arxiv_id": "2602.16819v1",
+    "title": "Hybrid-Gym: Training Coding Agents to Generalize Across Tasks",
+    "published": "2026-02-18",
+    "authors": [
+      "Yiqing Xie",
+      "Emmy Liu",
+      "Gaokai Zhang",
+      "Nachiket Kotalwar",
+      "Shubham Gandhi"
+    ],
+    "abstract": "When assessing the quality of coding agents, predominant benchmarks focus on solving single issues on GitHub, such as SWE-Bench. In contrast, in real use, these agents solve more various and complex tasks that involve other skills such as exploring codebases, testing software, and designing architecture. In this paper, we first characterize some transferable skills that are shared across diverse tasks by decomposing trajectories into fine-grained components, and derive a set of principles for designing auxiliary training tasks to teach language models these skills. Guided by these principles, "
+  },
+  {
+    "arxiv_id": "2604.01496v2",
+    "title": "From SWE-ZERO to SWE-HERO: Execution-free to Execution-based Fine-tuning for Software Engineering Agents",
+    "published": "2026-04-02",
+    "authors": [
+      "Nikolai Ludwig",
+      "Wasi Uddin Ahmad",
+      "Somshubra Majumdar",
+      "Boris Ginsburg"
+    ],
+    "abstract": "We introduce SWE-ZERO to SWE-HERO, a two-stage SFT recipe that achieves state-of-the-art results on SWE-bench by distilling open-weight frontier LLMs. Our pipeline replaces resource-heavy dependencies with an evolutionary refinement strategy: (1) SWE-ZERO utilizes large-scale, execution-free trajectories to master code semantics and repository-level reasoning, and (2) SWE-HERO applies targeted, execution-backed refinement to transition these semantic intuitions into rigorous engineering workflows. Our empirical results set a new benchmark for open-source models of comparable size. We release a"
+  },
+  {
+    "arxiv_id": "2605.00528v2",
+    "title": "SAGA: Workflow-Atomic Scheduling for AI Agent Inference on GPU Clusters",
+    "published": "2026-05-01",
+    "authors": [
+      "Dongxin Guo",
+      "Jikun Wu",
+      "Siu Ming Yiu"
+    ],
+    "abstract": "AI agents execute tens to hundreds of chained LLM calls per task, yet GPU schedulers treat each call as independent, discarding gigabytes of intermediate state between steps and inflating end-to-end latency by 3-8x. We argue that this request-level abstraction is fundamentally mismatched to compound AI workloads, and propose a shift to program-level scheduling: treating the entire agent workflow (not individual inference calls) as the first-class schedulable unit. We present SAGA, a distributed scheduler that implements this abstraction through three mechanisms: (1) Agent Execution Graphs that"
+  },
+  {
+    "arxiv_id": "2611.04466v1",
+    "title": "From Watching to Steering: Enabling Human-Coding Agent Collaboration through Execution Traces",
+    "published": "2026-11-03",
+    "authors": [
+      "Xiaoke Yan",
+      "Jiaying Lei",
+      "Danqing Shi",
+      "Zichen Wang",
+      "Nan Cao"
+    ],
+    "abstract": "Recent advances in large language models (LLMs) have enabled coding agents to autonomously perform complex software development tasks, yet their long-running execution remains difficult for users to inspect, understand, and steer. We present Vibetrace, an interactive trace visualization and intervention system for agentic programming built upon OpenCode. Vibetrace introduces a human-agent collaboration paradigm of Observe, Understand, Intervene, and Evolve. It (1) visualizes agent workflows as interactive execution traces for inspecting actions, intermediate states, and failures; (2) enables u"
+  },
+  {
+    "arxiv_id": "2610.19596v1",
+    "title": "JevCoder: When Does Decision Delegation Pay Off in Code Repair?",
+    "published": "2026-10-14",
+    "authors": [
+      "Jiahao Zhang",
+      "Yifan Zhang",
+      "Yu Huang"
+    ],
+    "abstract": "A coding agent repeatedly makes decisions as it repairs code. These decisions shape repair trajectories and affect the token cost of successive model requests. We ask which repair decisions can be delegated to a low-cost probabilistic judge to reduce token use while maintaining repair quality. The judges answer questions with probabilities over predefined answers, without generating explanations. We evaluate judgment quality across repair stages and test how individual interventions change subsequent repair work. We compare these interventions with unguided repair, which uses no judge, and wit"
+  },
+  {
+    "arxiv_id": "2609.04869v1",
+    "title": "From Interaction Traces to Persistent Skills: Online Evolution for Computer-Use Agents",
+    "published": "2026-09-04",
+    "authors": [
+      "Longtao Hu",
+      "Xiao Liang",
+      "Linchao Zhu"
+    ],
+    "abstract": "Computer-use agents can execute increasingly complex tasks in graphical interfaces, but their interaction experience is typically transient: procedural knowledge acquired from one rollout is not systematically retained, refined, and reused in later tasks. Existing skill libraries provide external procedural knowledge, yet their incremental value over the same agent operating without skills, as well as their longitudinal dynamics under repeated interaction, remain insufficiently characterized. We present an online skill-evolution framework that converts interaction trajectories and evaluator fe"
+  },
+  {
+    "arxiv_id": "2608.01604v1",
+    "title": "Post-Training on Office Work Improves Software Engineering: A Behavioral Account of Cross-Domain Transfer",
+    "published": "2026-08-03",
+    "authors": [
+      "Logan Ritchie",
+      "Sushant Mehta",
+      "Liudas Panavas",
+      "Edwin Chen"
+    ],
+    "abstract": "Long-horizon tasks require agents to maintain coherent state and goals across nested and branching work. We call this capability goal-directed execution (GDE): the repeated application of four behaviors, namely selecting goals, constructing task-relevant state, maintaining fidelity to higher-level objectives, and verifying completion against the environment. We hypothesize that long-horizon post-training strengthens these behaviors across domains. We test this by post-training Qwen3.5-122B-A10B on 363 Long-Horizon Multi-Tool Agent (LHMTA) tasks drawn from office workflows. The collection conta"
+  },
+  {
+    "arxiv_id": "2603.17973v2",
+    "title": "TDAD: Test-Driven Agentic Development - Reducing Code Regressions in AI Coding Agents via Graph-Based Impact Analysis",
+    "published": "2026-03-18",
+    "authors": [
+      "Pepe Alonso",
+      "Sergio Yovine",
+      "Victor A. Braberman"
+    ],
+    "abstract": "AI coding agents can resolve real-world software issues, yet they frequently introduce regressions -- breaking tests that previously passed. Current benchmarks focus almost exclusively on resolution rate, leaving regression behavior under-studied. This paper presents TDAD (Test-Driven Agentic Development), an open-source tool that performs pre-change impact analysis for AI coding agents. TDAD builds a dependency map between source code and tests so that before committing a patch, the agent knows which tests to verify and can self-correct. The map is delivered as a lightweight agent skill -- a "
+  },
+  {
+    "arxiv_id": "2610.05437v2",
+    "title": "TeleTune: Evolving Agent Skills From Offline Telemetry",
+    "published": "2026-10-04",
+    "authors": [
+      "Justin Chih-Yao Chen",
+      "Elias Stengel-Eskin",
+      "Yan Chen",
+      "Pol Llado",
+      "Scott Counts"
+    ],
+    "abstract": "Computer-use agents need to capture procedural knowledge of how people use software. User telemetry offers a scalable source of this knowledge. However, learning reusable skills from these logs requires addressing three challenges: (1) Goal Underspecification, since logs do not record the goal behind each action; (2) Non-Replayability, since past activity cannot be replayed to evaluate skill updates; and (3) Interleaved Trajectories, since logs may mix several tasks without marking their boundaries. To address these, we introduce TeleTune, a framework for learning a textual skill library from "
+  }
+]

@@ -1,0 +1,240 @@
+{
+  "shard_id": "shard-03",
+  "papers": [
+    {
+      "paper_id": "arxiv:2605.12493",
+      "title": "LongMemEval-V2: Evaluating Long-Term Agent Memory Toward Experienced Colleagues",
+      "authors": [
+        "Di Wu",
+        "Zixiang Ji",
+        "Asmi Kawatkar",
+        "Bryan Kwan",
+        "Jia-Chen Gu",
+        "Nanyun Peng",
+        "Kai-Wei Chang"
+      ],
+      "year": 2026,
+      "venue": "arXiv 版本；SCALE@ICML 2026 工作坊有对应版本",
+      "version_history": [
+        "[Submitted on 12 May 2026]"
+      ],
+      "primary_url": "https://arxiv.org/abs/2605.12493",
+      "venue_url": "https://openreview.net/forum?id=WUU5KTwCq5",
+      "openalex": {
+        "id": "https://openalex.org/W7161017814",
+        "display_name": "LongMemEval-V2: Evaluating Long-Term Agent Memory Toward Experienced Colleagues",
+        "doi": "https://doi.org/10.48550/arxiv.2605.12493",
+        "publication_year": 2026
+      },
+      "s2": null,
+      "source_channels": [
+        "web",
+        "openalex"
+      ],
+      "verification_status": "ARXIV_ID_AND_OPENALEX_TITLE_MATCHED",
+      "abstract": "Long-term memory is crucial for agents in specialized web environments, where success depends on recalling interface affordances, state dynamics, workflows, and recurring failure modes. However, existing memory benchmarks for agents mostly focus on user histories, short traces, or downstream task success, leaving open how to directly evaluate whether memory systems effectively internalize environment-specific experience. To address this gap, we introduce LongMemEval-V2 (LME-V2), a benchmark for evaluating whether memory systems can help agents acquire the experience needed to become knowledgeable colleagues in customized environments. LME-V2 contains 451 manually curated questions covering five core memory abilities for web agents: static state recall, dynamic state tracking, workflow knowledge, environment gotchas, and premise awareness. Questions are paired with history trajectories containing up to 500 trajectories and 115M tokens. We use a context gathering formulation: memory systems consume history trajectories and return compact evidence for downstream question answering. We propose a suite of two memory methods: AgentRunbook-R, an efficient RAG-based memory with knowledge pools for raw state observations, events, and strategy notes, and AgentRunbook-C, which stores trajectories as files and invokes a coding agent to gather evidence in an augmented sandbox. Experiments show that AgentRunbook-C achieves the best performance with 72.5% average accuracy, outperforming the strongest RAG baseline (48.5%) and the off-the-shelf coding agent baseline (69.3%). Despite the strong performance gains, coding agent based methods have high latency costs. While AgentRunbook-C advances the accuracy-latency Pareto frontier, substantial room for improvement remains. Together, these results establish LME-V2 as a challenging testbed for developing long-term memory systems for environment experience.",
+      "source_excerpt": [
+        {
+          "locator": "https://arxiv.org/abs/2605.12493",
+          "passage": [
+            "While AgentRunbook-C advances the accuracy-latency Pareto frontier, substantial room for improvement remains.",
+            "Together, these results establish LME-V2 as a challenging testbed for developing long-term memory systems for environment experience."
+          ]
+        }
+      ],
+      "local_pdf_path": null,
+      "local_note_paths": [],
+      "evidence_status": "READABLE_PRIMARY_EVIDENCE"
+    },
+    {
+      "paper_id": "arxiv:2606.23127",
+      "title": "Managing Procedural Memory in LLM Agents: Control, Adaptation, and Evaluation",
+      "authors": [
+        "Julia Belikova",
+        "Rauf Parchiev",
+        "Evgeny Egorov",
+        "Grigorii Davydenko",
+        "Gleb Gusev",
+        "Andrey Savchenko",
+        "Maksim Makarenko"
+      ],
+      "year": 2026,
+      "venue": "arXiv 预印本",
+      "version_history": [
+        "[Submitted on 22 Jun 2026]"
+      ],
+      "primary_url": "https://arxiv.org/abs/2606.23127",
+      "venue_url": null,
+      "openalex": {
+        "id": "https://openalex.org/W7165652918",
+        "display_name": "Managing Procedural Memory in LLM Agents: Control, Adaptation, and Evaluation",
+        "doi": "https://doi.org/10.48550/arxiv.2606.23127",
+        "publication_year": 2026
+      },
+      "s2": null,
+      "source_channels": [
+        "web",
+        "openalex"
+      ],
+      "verification_status": "ARXIV_ID_AND_OPENALEX_TITLE_MATCHED",
+      "abstract": "Procedural memory is increasingly used to improve LLM agents on recurring workplace tasks, yet its ability to produce reusable skills remains poorly understood. We introduce AFTER, a benchmark of 382 realistic enterprise tasks spanning six professional roles and 22 procedural skills, designed to evaluate how skills transfer across tasks, roles, and model backbones. The benchmark includes controlled evaluation settings for local improvement, cross-task transfer, cross-role transfer, and cross-model generalization. Experiments show that procedural memory delivers consistent gains in industrial workflows: a single refinement round improves aggregate performance by 3.7-6.7 points, while skills evolved from diverse multi-model execution traces achieve 73.1% cross-model test accuracy, outperforming all single-model trace sources. We further find that some skills generalize broadly across tasks and models, whereas others become specialized to role-specific workflows and lose effectiveness under transfer. These results provide practical guidance for building, evaluating, and deploying procedural memory systems in production agent platforms.",
+      "source_excerpt": [
+        {
+          "locator": "https://arxiv.org/abs/2606.23127",
+          "passage": [
+            "We further find that some skills generalize broadly across tasks and models, whereas others become specialized to role-specific workflows and lose effectiveness under transfer.",
+            "These results provide practical guidance for building, evaluating, and deploying procedural memory systems in production agent platforms."
+          ]
+        }
+      ],
+      "local_pdf_path": null,
+      "local_note_paths": [],
+      "evidence_status": "READABLE_PRIMARY_EVIDENCE"
+    },
+    {
+      "paper_id": "arxiv:2610.18052",
+      "title": "Can Agents Forget When Asked? A Benchmark for Memory Unlearning in LLM Agents",
+      "authors": [
+        "Bofan Xie",
+        "Chaokun Wang",
+        "Guanchen Ge",
+        "Songyao Wang",
+        "Fang Niu",
+        "Hang Zhang",
+        "Wei Wang"
+      ],
+      "year": 2026,
+      "venue": "arXiv 预印本",
+      "version_history": [
+        "[Submitted on 13 Oct 2026]"
+      ],
+      "primary_url": "https://arxiv.org/abs/2610.18052",
+      "venue_url": null,
+      "openalex": {
+        "id": "https://openalex.org/W7221750226",
+        "display_name": "Can Agents Forget When Asked? A Benchmark for Memory Unlearning in LLM Agents",
+        "doi": "https://doi.org/10.48550/arxiv.2610.18052",
+        "publication_year": 2026
+      },
+      "s2": null,
+      "source_channels": [
+        "web",
+        "openalex"
+      ],
+      "verification_status": "ARXIV_ID_AND_OPENALEX_TITLE_MATCHED",
+      "abstract": "Long-term memory has become a core component of large language model (LLM) agents. As agents accumulate personal information over long-term use, users increasingly ask them to delete sensitive or outdated facts. A memory system should honor such requests. It should remove exactly what was requested and keep the rest of its memory intact. However, existing memory benchmarks evaluate only memory writing, retrieval, and organization, so whether agents can forget at the user's explicit request remains under-evaluated. To address this gap, we propose Bemula, the first benchmark dedicated to memory unlearning. It comprises 50 multi-session dialogue instances, 135 forget requests of six types, and 1,742 test questions. Each dialogue has a control version without the requests, so that only systems that have stored the target can earn credit for forgetting. Across the paired versions, five test suites measure storage, removal of the requested information, preservation of unrelated memories, relearning of similar facts, and resistance to extraction attacks. On Bemula, we evaluate six mainstream memory systems under three backbone LLMs, together with the Full Context LLM on two of them. The results are negative. Across all evaluated systems and backbones, no system passes more than 1.5% of forget requests end to end, and most pass none at all. These systems either leave the requested information extractable under simple attacks or delete far more than requested. Memory unlearning therefore remains an open challenge for agent memory design. We release our data and code at https://github.com/Nboxff/bemula-benchmark.",
+      "source_excerpt": [
+        {
+          "locator": "https://arxiv.org/abs/2610.18052",
+          "passage": [
+            "Memory unlearning therefore remains an open challenge for agent memory design.",
+            "We release our data and code at https://github.com/Nboxff/bemula-benchmark."
+          ]
+        }
+      ],
+      "local_pdf_path": null,
+      "local_note_paths": [],
+      "evidence_status": "READABLE_PRIMARY_EVIDENCE"
+    },
+    {
+      "paper_id": "arxiv:2611.25673",
+      "title": "CompAct-Bench: A Benchmark for Working-Context Compaction in Long-Horizon Agent Tasks",
+      "authors": [
+        "Jiayi Chen",
+        "Lizhe Chen",
+        "Yujia Chen",
+        "Shihan Dou",
+        "Ming Zhang",
+        "Chendi Ge",
+        "Shiguang Ni",
+        "Tao Gui",
+        "Qi Zhang",
+        "Xuanjing Huang",
+        "Maxm Pan"
+      ],
+      "year": 2026,
+      "venue": "arXiv 预印本",
+      "version_history": [
+        "[Submitted on 19 Nov 2026]"
+      ],
+      "primary_url": "https://arxiv.org/abs/2611.25673",
+      "venue_url": null,
+      "openalex": {
+        "id": "https://openalex.org/W7237161028",
+        "display_name": "CompAct-Bench: A Benchmark for Working-Context Compaction in Long-Horizon Agent Tasks",
+        "doi": "https://doi.org/10.48550/arxiv.2611.25673",
+        "publication_year": 2026
+      },
+      "s2": null,
+      "source_channels": [
+        "web",
+        "openalex"
+      ],
+      "verification_status": "ARXIV_ID_AND_OPENALEX_TITLE_MATCHED",
+      "abstract": "As language-model agents are applied to increasingly extended tasks, their working context continuously accumulates interaction history, tool observations, intermediate decisions, and task progress. Context compaction offers a practical way to reduce this growing history while allowing execution to continue, yet the compaction ability of modern LLMs remains insufficiently understood. We introduce CompAct-Bench, a benchmark for evaluating working-context compaction through its downstream effect on agent task completion. Starting from successful agent trajectories, we insert compaction boundaries at different stages of execution, compress the preceding working context with the model under evaluation, and let the same executor continue the original task. To enable fair comparison across compactors, we evaluate them under controlled retention ratios using a lightweight iterative ratio-adjustment procedure. CompAct-Bench covers information-seeking, software-engineering, and workspace-oriented tasks through BrowseComp, SWE-bench, and an internal CompanyBench evaluation. Our experiments show that working-context compaction remains highly lossy even for frontier models: Claude- and GPT-family models perform strongest overall, yet substantial degradation in downstream task accuracy persists under aggressive compaction. Further analysis reveals that failures are often caused not only by omitted information, but also by distorted task state, such as turning unresolved issues into apparent conclusions or forgetting previously established results, which can lead to incorrect decisions or redundant execution. These findings highlight working-context compaction as a distinct and still challenging ability for LLMs operating in extended agent tasks.",
+      "source_excerpt": [
+        {
+          "locator": "https://arxiv.org/html/2611.25673v1#S3.T2",
+          "caption": "Table 2: Post-compaction task accuracy (%) on the 200-instance evaluation set. Search, Coding, and Workspace denote BrowseComp, SWE-bench, and CompanyBench, respectively, and Overall is the micro-average over all compaction instances. Higher is better. The best result in each column is bolded and the second-best is underlined.",
+          "rows": [
+            "Claude Opus 5 (Max) 62.0 81.2 40.0 68.5"
+          ]
+        },
+        {
+          "locator": "https://arxiv.org/html/2611.25673v1#S3.SS1",
+          "passage": "All main experiments use the same compaction prompt and an IRC-calibrated 10%10\\% character-level retention target. Each benchmark uses a fixed executor: Claude Opus 4.8 for BrowseComp and SWE-bench, and GPT-5.5 Codex for CompanyBench. Each compacted context is generated once and evaluated with three independent continuations. We report Avg@3 and aggregate results over the 25%25\\%, 50%50\\%, and 75%75\\% boundary groups. Implementation and retention-ratio details are provided in Appendices A and B.5."
+        }
+      ],
+      "local_pdf_path": null,
+      "local_note_paths": [],
+      "evidence_status": "READABLE_PRIMARY_EVIDENCE"
+    },
+    {
+      "paper_id": "arxiv:2611.26361",
+      "title": "How Much Should an Agent Remember? Deployment Lessons from Self-Distilled Memory for LLM Agents",
+      "authors": [
+        "K. R. Jayaram",
+        "Vatche Isahagian",
+        "Aswath Vaithinathan Aravindan",
+        "Vinod Muthusamy",
+        "Punleuk Oum",
+        "Gaodan Fang",
+        "Michal Ulewicz",
+        "Gegi Thomas",
+        "Evelyn Duesterwald"
+      ],
+      "year": 2026,
+      "venue": "arXiv 预印本；作者自报 IAAI 2027 口头录用",
+      "version_history": [
+        "[Submitted on 19 Nov 2026]"
+      ],
+      "primary_url": "https://arxiv.org/abs/2611.26361",
+      "venue_url": null,
+      "openalex": {
+        "id": "https://openalex.org/W7237244485",
+        "display_name": "How Much Should an Agent Remember? Deployment Lessons from Self-Distilled Memory for LLM Agents",
+        "doi": "https://doi.org/10.48550/arxiv.2611.26361",
+        "publication_year": 2026
+      },
+      "s2": null,
+      "source_channels": [
+        "web",
+        "openalex"
+      ],
+      "verification_status": "ARXIV_ID_AND_OPENALEX_TITLE_MATCHED",
+      "abstract": "LLM agents on long-horizon tasks fail in recurring, procedural ways. They mis-paginate an API, resolve the wrong entity, or answer when no answer was asked. We built a pipeline that lets an agent learn from its own history. It first mines short \\emph{lessons} from the agent's own trajectories, one to three per episode. It then consolidates those lessons into a smaller set of \\emph{guidelines}, where each guideline records how many lessons it merged. At inference the agent receives either all guidelines or a selected subset. The pipeline ships in the open-source altk-evolve library and is deployed in IBM's CUGA agent and watsonx Orchestrate platform. We report what we learned building, measuring, and productizing it. Our primary instrument is the AppWorld benchmark, across models spanning 40--92\\% baseline task completion. The central finding is that the right amount of memory is a property of the model, not the memory. A strong model keeps improving as guidelines are added. DeepSeek-V3.2 gains +9.5 points of task completion and +16.1 points of scenario completion with its full 191-guideline set. A weak model gains less from the same full set than from a small selected subset. gpt-oss-120b starts at 39.9\\% task completion. It reaches 51.2\\% with all 199 of its guidelines but 55.4\\% (mean of two runs) with a selected subset of about 29. Around that result we report what went wrong: a high-support guideline that backfired, provenance silently dropped during consolidation, a swallowed API error that failed every task while producing a plausible log, and a baseline confound that nearly produced a misleading comparison with a prior method. We distill these into recommendations for teams deploying agent memory.",
+      "source_excerpt": [
+        {
+          "locator": "https://arxiv.org/abs/2611.26361",
+          "passage": [
+            "Around that result we report what went wrong: a high-support guideline that backfired, provenance silently dropped during consolidation, a swallowed API error that failed every task while producing a plausible log, and a baseline confound that nearly produced a misleading comparison with a prior method.",
+            "We distill these into recommendations for teams deploying agent memory."
+          ]
+        }
+      ],
+      "local_pdf_path": null,
+      "local_note_paths": [],
+      "evidence_status": "READABLE_PRIMARY_EVIDENCE"
+    }
+  ]
+}

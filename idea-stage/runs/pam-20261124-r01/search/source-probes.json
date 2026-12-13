@@ -1,0 +1,68 @@
+{
+  "purpose": "transport probes on known historical titles, not candidate novelty searches",
+  "receipts": {
+    "openalex": {
+      "url": "https://api.openalex.org/works?search=LongMemEval&per_page=1&select=id,title",
+      "utc": "2026-11-24T08:33:15+00:00",
+      "status": "ok",
+      "http": 200,
+      "final_url": "https://api.openalex.org/works?search=LongMemEval&per_page=1&select=id,title",
+      "content_type": "application/json",
+      "bytes": 1167,
+      "sha256": "cae37c7468dd208ab0b6b44fe0aade1b94cbe2142df29c8c48dd55b8ed69b503"
+    },
+    "hf": {
+      "url": "https://huggingface.co/api/papers/search?q=LongMemEval&limit=1",
+      "utc": "2026-11-24T08:33:15+00:00",
+      "status": "ok",
+      "http": 200,
+      "final_url": "https://huggingface.co/api/papers/search?q=LongMemEval&limit=1",
+      "content_type": "application/json; charset=utf-8",
+      "bytes": 7852,
+      "sha256": "5703f815aa99819dfca1c92b7f1e8c9d924c3b538fde8e3f2095ca9e6dcd5b13"
+    },
+    "s2": {
+      "url": "https://api.semanticscholar.org/graph/v1/paper/search?query=LongMemEval&limit=1&fields=title",
+      "utc": "2026-11-24T08:33:15+00:00",
+      "status": "http_error",
+      "http": 429,
+      "retry_after": null
+    },
+    "arxiv_id": {
+      "url": "https://export.arxiv.org/api/query?id_list=2410.10813&max_results=1",
+      "utc": "2026-11-24T08:33:16+00:00",
+      "status": "transport_error",
+      "detail": "The read operation timed out"
+    },
+    "arxiv_html": {
+      "url": "https://arxiv.org/html/2410.10813v1",
+      "utc": "2026-11-24T08:33:16+00:00",
+      "status": "ok",
+      "http": 200,
+      "final_url": "https://arxiv.org/html/2410.10813v1",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 361017,
+      "sha256": "1ffade1aa305a9801a410e0a18f821d591de399e525192847c45a7de1cf1d508"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works?query.bibliographic=LongMemEval&rows=1&select=title,DOI",
+      "utc": "2026-11-24T08:33:16+00:00",
+      "status": "ok",
+      "http": 200,
+      "final_url": "https://api.crossref.org/works?query.bibliographic=LongMemEval&rows=1&select=title,DOI",
+      "content_type": "application/json",
+      "bytes": 337,
+      "sha256": "b4aca0fc6043b4a6c4ff605b0151a91a4ab54509cbcd54a6a9b9575973229860"
+    },
+    "acl": {
+      "url": "https://aclanthology.org/2025.acl-long.413/",
+      "utc": "2026-11-24T08:33:17+00:00",
+      "status": "ok",
+      "http": 200,
+      "final_url": "https://aclanthology.org/2025.acl-long.413/",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 50907,
+      "sha256": "bb05743c69e26f1bc527a4485190fd0c1df240d0bed0ae84e10401e13bf0e20c"
+    }
+  }
+}

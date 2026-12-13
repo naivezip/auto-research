@@ -1,0 +1,62 @@
+{
+  "paper_id": "arxiv:2504.19413",
+  "dedup_key": "arxiv:2504.19413",
+  "title": "Mem0: Building Production-Ready AI Agents with Scalable Long-Term Memory",
+  "authors": [
+    "Prateek Chhikara",
+    "Dev Khant",
+    "Saket Aryan",
+    "Taranjeet Singh",
+    "Deshraj Yadav"
+  ],
+  "year": 2025,
+  "venue": "ECAI 2025",
+  "venue_url": "https://doi.org/10.3233/FAIA251160",
+  "source_url": "https://arxiv.org/abs/2504.19413v1",
+  "arxiv_version": "v1",
+  "arxiv_history": "[Submitted on 28 Apr 2025]",
+  "arxiv_first_date": "2025/04/28",
+  "secondary": {
+    "kind": "archived-openalex-title + fresh arxiv author list",
+    "url": "https://openalex.org/W4415428439",
+    "title": "Mem0: Building Production-Ready AI Agents with Scalable Long-Term Memory",
+    "doi": "https://doi.org/10.3233/faia251160",
+    "checked_on": "2026-11-22"
+  },
+  "abstract": "Large Language Models (LLMs) have demonstrated remarkable prowess in generating contextually coherent responses, yet their fixed context windows pose fundamental challenges for maintaining consistency over prolonged multi-session dialogues. We introduce Mem0, a scalable memory-centric architecture that addresses this issue by dynamically extracting, consolidating, and retrieving salient information from ongoing conversations. Building on this foundation, we further propose an enhanced variant that leverages graph-based memory representations to capture complex relational structures among conversational elements. Through comprehensive evaluations on LOCOMO benchmark, we systematically compare our approaches against six baseline categories: (i) established memory-augmented systems, (ii) retrieval-augmented generation (RAG) with varying chunk sizes and k-values, (iii) a full-context approach that processes the entire conversation history, (iv) an open-source memory solution, (v) a proprietary model system, and (vi) a dedicated memory management platform. Empirical results show that our methods consistently outperform all existing memory systems across four question categories: single-hop, temporal, multi-hop, and open-domain. Notably, Mem0 achieves 26% relative improvements in the LLM-as-a-Judge metric over OpenAI, while Mem0 with graph memory achieves around 2% higher overall score than the base configuration. Beyond accuracy gains, we also markedly reduce computational overhead compared to full-context method. In particular, Mem0 attains a 91% lower p95 latency and saves more than 90% token cost, offering a compelling balance between advanced reasoning capabilities and practical deployment constraints. Our findings highlight critical role of structured, persistent memory mechanisms for long-term conversational coherence, paving the way for more reliable and efficient LLM-driven AI agents.",
+  "source_excerpt": [
+    {
+      "locator": "https://arxiv.org/html/2504.19413#S4.T2",
+      "caption": "Table 2: Performance comparison of various baselines with proposed methods. Latency measurements show p50 (median) and p95 (95th percentile) values in seconds for both search time (time taken to fetch memories/chunks) and total time (time to generate the complete response). Overall LLM-as-a-Judge score (J\\mathrm{J}) represents the quality metric of the generated responses on the entire LOCOMO dataset.",
+      "rows": [
+        "Full-context 26031 - - 9.870 17.117 72.90 ±\\pm 0.19%",
+        "OpenAI 4437 - - 0.466 0.889 52.90 ±\\pm 0.14%",
+        "Mem0 1764 0.148 0.200 0.708 1.440 66.88 ±\\pm 0.15%",
+        "Mem0g\\texttt{Mem0}^{\\tiny g} 3616 0.476 0.657 1.091 2.590 68.44 ±\\pm 0.17%"
+      ]
+    },
+    {
+      "heading": "5 Conclusion and Future Work",
+      "locator": "https://arxiv.org/html/2504.19413v1#S5.p1",
+      "passage": "We have introduced Mem0 and Mem0g\\texttt{Mem0}^{\\tiny g}, two complementary memory architectures that overcome the intrinsic limitations of fixed context windows in LLMs. By dynamically extracting, consolidating, and retrieving compact memory representations, Mem0 achieves state-of-the-art performance across single-hop and multi-hop reasoning, while Mem0g\\texttt{Mem0}^{\\tiny g}’s graph-based extensions unlock significant gains in temporal and open-domain tasks. On the LOCOMO benchmark, our methods deliver 5%, 11%, and 7% relative improvements in single-hop, temporal, and multi-hop reasoning question types over best performing methods in respective question type and reduce p95 latency by over 91% compared to full-context baselines—demonstrating a powerful balance between precision and responsiveness. Mem0’s dense memory pipeline excels at rapid retrieval for straightforward queries, minimizing token usage and computational overhead. In contrast, Mem0g\\texttt{Mem0}^{\\tiny g}’s structured graph representations provide nuanced relational clarity, enabling complex event sequencing and rich context integration without sacrificing practical efficiency. Together, they form a versatile memory toolkit that adapts to diverse conversational demands while remaining deployable at scale."
+    },
+    {
+      "heading": "5 Conclusion and Future Work",
+      "locator": "https://arxiv.org/html/2504.19413v1#S5.p2",
+      "passage": "Future research directions include optimizing graph operations to reduce the latency overhead in Mem0g\\texttt{Mem0}^{\\tiny g}, exploring hierarchical memory architectures that blend efficiency with relational representation, and developing more sophisticated memory consolidation mechanisms inspired by human cognitive processes. Additionally, extending our memory frameworks to domains beyond conversational scenarios, such as procedural reasoning and multimodal interactions, would further validate their broader applicability. By addressing the fundamental limitations of fixed context windows, our work represents a significant advancement toward conversational AI systems capable of maintaining coherent, contextually rich interactions over extended periods, much like their human counterparts."
+    }
+  ],
+  "primary_sha256": "6d78c210a38ee76f27f4972dbfdbf0209f7f2c526f4f47360eb4f32772a66d9e",
+  "enrichment_source": "alphaxiv-overview",
+  "enrichment_url": "https://www.alphaxiv.org/overview/2504.19413.md",
+  "enrichment_attempts": [
+    [
+      "alphaxiv-overview",
+      "ok"
+    ]
+  ],
+  "evidence_status": "READABLE_PRIMARY_EVIDENCE",
+  "verification_status": "PRIMARY_ID_TITLE_AUTHORS_AND_SECOND_RECORD_MATCH",
+  "local_note_paths": [],
+  "local_pdf_path": null
+}

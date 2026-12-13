@@ -1,0 +1,30 @@
+{
+  "shard_id": "shard-03",
+  "abstract_field": "Executor paraphrase of the linked primary-source abstract; source_excerpt is a quotation or explicitly identified table excerpt.",
+  "papers": [
+    {
+      "paper_id": "arxiv:2602.16666", "title": "Towards a Science of AI Agent Reliability", "citation": "Rabanser et al., ICML 2026",
+      "verification_status": "Primary arXiv record, ICML conference index and downloaded paper matched", "source_url": "https://arxiv.org/abs/2602.16666", "venue_url": "https://icml.cc/virtual/2026/poster/66364",
+      "abstract": "The authors measure reliability with twelve metrics in four dimensions: consistency across runs, robustness to perturbations, predictability, and safety (severity of errors). Across 15 models on GAIA and the original τ-bench, reliability improved more slowly than task accuracy. These are benchmark proxies, not field failure rates.",
+      "source_excerpt": "recent capability gains have only yielded small improvements in reliability", "source_locator": "arXiv abstract; PDF pp. 1–2, Fig. 1; benchmarks in §4.1", "local_pdf_path": "D:/research/papers/2602.16666.pdf", "local_note_paths": [], "evidence_status": "READABLE"
+    },
+    {
+      "paper_id": "arxiv:2606.09863", "title": "From Confident Closing to Silent Failure: Characterizing False Success in LLM Agents", "citation": "Advani, FAGEN workshop at ICML 2026 (not a main-track paper)",
+      "verification_status": "Primary arXiv record and FAGEN OpenReview workshop record matched", "source_url": "https://arxiv.org/abs/2606.09863", "venue_url": "https://openreview.net/forum?id=cPxxSqUFYj",
+      "abstract": "The study contrasts agents' completion claims with independent environment-state checks on 9,876 τ²-bench trajectories and 1,879 AppWorld trajectories. False success accounts for 45–48% of failures in the single-control τ²-bench domains versus 3% of failures in dual-control telecom. These are percentages of failures, not all runs. Tested LLM judges did not exceed AUROC 0.65 on τ²-bench. The setting, agents, and evaluation input matter.",
+      "source_excerpt": "45--48% of failures in single-control tau2-bench domains, 3% in dual-control telecom", "source_locator": "arXiv abstract", "local_pdf_path": null, "local_note_paths": [], "evidence_status": "READABLE"
+    },
+    {
+      "paper_id": "arxiv:2611.25673", "title": "CompAct-Bench: A Benchmark for Working-Context Compaction in Long-Horizon Agent Tasks", "citation": "Chen et al., arXiv, November 2026 (preprint)",
+      "verification_status": "Primary arXiv record and downloaded paper matched; no peer-reviewed venue confirmed", "source_url": "https://arxiv.org/abs/2611.25673v1", "venue_url": null,
+      "abstract": "Starting from successful trajectories, replace their history at an intermediate point by a compacted version, then resume with a fixed executor. Incorrect summaries can turn an open issue into a conclusion even when they retain relevant words. The paper evaluates 200 instances: 79 BrowseComp, 96 SWE-bench, and 25 from the internal CompanyBench. At a target of 10% of the original history's character length, the strongest tested compactor had 68.5% overall post-compaction accuracy averaged over three continuations. This is not a result on previously unsolved tasks or an overall production failure rate.",
+      "source_excerpt": "Table 2 (transcribed), Overall post-compaction task accuracy: Claude Opus 5 (Max), 68.5%. Main experiment: 10% character-level retention target.", "source_locator": "PDF pp. 3–5, Tables 1–2 and §3.1", "local_pdf_path": "D:/research/papers/2611.25673.pdf", "local_note_paths": [], "evidence_status": "READABLE"
+    },
+    {
+      "paper_id": "arxiv:2611.26361", "title": "How Much Should an Agent Remember? Deployment Lessons from Self-Distilled Memory for LLM Agents", "citation": "Jayaram et al., arXiv, November 2026; authors report acceptance for an IAAI 2027 oral",
+      "verification_status": "Primary arXiv record matched; future IAAI oral acceptance is author-reported, not an independently confirmed proceedings record", "source_url": "https://arxiv.org/abs/2611.26361v1", "venue_url": null,
+      "abstract": "This method mines short procedural lessons across past agent episodes, consolidates them into guidelines, and supplies all or a selected subset on later tasks. On AppWorld, gpt-oss-120b rose from 39.9% task completion to 51.2% with 199 guidelines or 55.4% with about 29 selected (mean of two runs). By contrast DeepSeek-V3.2 gained 9.5 points in task completion with its full set of 191 guidelines. Do not equate retrieval of prior lessons with compression within the current run, or treat AppWorld scores as deployment outcomes.",
+      "source_excerpt": "55.4% (mean of two runs) with a selected subset of about 29", "source_locator": "arXiv v1 abstract and comments", "local_pdf_path": null, "local_note_paths": [], "evidence_status": "READABLE"
+    }
+  ]
+}

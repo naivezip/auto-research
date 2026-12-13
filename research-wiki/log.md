@@ -1,0 +1,120 @@
+# Research Wiki Log
+
+_Append-only timeline._
+- `2026-11-22T04:50:57Z` Wiki initialized
+- `2026-11-22T05:26:32Z` ingest_paper: ingested paper:park2023_generative_agents_interactive (arxiv:2304.03442)
+- `2026-11-22T05:26:32Z` ingest_paper: ingested paper:wang2024_voyager_openended_embodied (arxiv:2305.16291)
+- `2026-11-22T05:26:32Z` ingest_paper: ingested paper:packer2023_memgpt_towards_llms (arxiv:2310.08560)
+- `2026-11-22T05:26:32Z` ingest_paper: ingested paper:maharana2024_evaluating_very_longterm (arxiv:2402.17753)
+- `2026-11-22T05:26:32Z` ingest_paper: ingested paper:wu2025_longmemeval_benchmarking_chat (arxiv:2410.10813)
+- `2026-11-22T05:26:32Z` ingest_paper: ingested paper:xu2025_amem_agentic_memory (arxiv:2502.12110)
+- `2026-11-22T05:26:32Z` ingest_paper: ingested paper:chhikara2025_mem0_building_productionready (arxiv:2504.19413)
+- `2026-11-22T05:26:32Z` ingest_paper: ingested paper:hu2026_evaluating_memory_llm (arxiv:2507.05257)
+- `2026-11-22T05:26:32Z` ingest_paper: ingested paper:yu2026_agentic_memory_learning (arxiv:2601.01885)
+- `2026-11-22T05:26:32Z` ingest_paper: ingested paper:he2026_memoryarena_benchmarking_agent (arxiv:2602.16313)
+- `2026-11-22T05:26:32Z` ingest_paper: ingested paper:wu2026_longmemevalv2_evaluating_longterm (arxiv:2605.12493)
+- `2026-11-22T05:26:32Z` ingest_paper: ingested paper:belikova2026_managing_procedural_memory (arxiv:2606.23127)
+- `2026-11-22T05:26:32Z` ingest_paper: ingested paper:xie2026_can_agents_forget (arxiv:2610.18052)
+- `2026-11-22T05:26:32Z` ingest_paper: ingested paper:chen2026_compactbench_benchmark_workingcontext (arxiv:2611.25673)
+- `2026-11-22T05:26:32Z` ingest_paper: ingested paper:jayaram2026_how_much_should (arxiv:2611.26361)
+- `2026-11-22T05:26:32Z` 更新 [智能体记忆中文综述](agent-memory.zh.md)：15 篇论文、3 项候选验证问题；已重建检索摘要。
+- `2026-11-22T06:02:15Z` upsert_idea: added idea:default-induced-personal-memory [stage=proposed outcome=pending]
+- `2026-11-22T06:02:16Z` upsert_idea: added idea:purpose-revocation-independent-support [stage=proposed outcome=pending]
+- `2026-11-22T06:02:16Z` upsert_idea: added idea:conditional-futures-after-memory-compaction [stage=proposed outcome=pending]
+- `2026-11-22T06:02:16Z` upsert_idea: added idea:cross-task-clarification-reuse [stage=archived outcome=pending]
+- `2026-11-22T06:02:17Z` idea-creator: 个人智能体记忆 3 个复验方向、1 个直接并行工作预算归档；均保留 pending。报告见 ../idea-stage/IDEA_REPORT.md。
+- `2026-11-24T08:03:46Z` ingest_paper: ingested paper:zhong2024_memorybank_enhancing_large (arxiv:2305.10250)
+- `2026-11-24T08:03:46Z` ingest_paper: ingested paper:du2024_perltqa_personal_longterm (arxiv:2402.16288)
+- `2026-11-24T08:03:46Z` ingest_paper: ingested paper:zhao2025_llms_recognize_your (arxiv:2502.09597)
+- `2026-11-24T08:03:46Z` ingest_paper: ingested paper:tan2025_prospect_retrospect_reflective (arxiv:2503.08026)
+- `2026-11-24T08:03:46Z` ingest_paper: ingested paper:jiang2025_know_respond_benchmarking (arxiv:2504.14225)
+- `2026-11-24T08:03:46Z` ingest_paper: ingested paper:zhang2025_understanding_users_privacy (arxiv:2508.07664)
+- `2026-11-24T08:03:46Z` ingest_paper: ingested paper:jiang2025_personamemv2_towards_personalized (arxiv:2512.06688)
+- `2026-11-24T08:03:46Z` ingest_paper: ingested paper:hu2026_opbench_benchmarking_overpersonalization (arxiv:2601.13722)
+- `2026-11-24T08:03:46Z` ingest_paper: ingested paper:liu2026_perma_benchmarking_personalized (arxiv:2603.23231)
+- `2026-11-24T08:03:46Z` ingest_paper: ingested paper:wang2026_what_remember_what (arxiv:2608.16551)
+- `2026-11-24T08:03:46Z` ingest_paper: ingested paper:jiang2026_personamemv3_toward_omniplatform (arxiv:2608.21381)
+- `2026-11-24T08:03:46Z` ingest_paper: ingested paper:lu2026_habitusmem_belief_memory (arxiv:2611.25855)
+- `2026-11-24T08:15:52Z` wiki-enrich: enriched paper:park2023_generative_agents_interactive from alphaxiv-overview (https://www.alphaxiv.org/overview/2304.03442.md); checked against https://arxiv.org/abs/2304.03442v2 and frozen primary excerpts (filled 9/10 sections; no force)
+- `2026-11-24T08:15:52Z` wiki-enrich: enriched paper:zhong2024_memorybank_enhancing_large from alphaxiv-overview (https://www.alphaxiv.org/overview/2305.10250.md); checked against https://arxiv.org/abs/2305.10250v3 and frozen primary excerpts (filled 10/10 sections; no force)
+- `2026-11-24T08:15:52Z` wiki-enrich: enriched paper:wang2024_voyager_openended_embodied from alphaxiv-overview (https://www.alphaxiv.org/overview/2305.16291.md); checked against https://arxiv.org/abs/2305.16291v2 and frozen primary excerpts (filled 9/10 sections; no force)
+- `2026-11-24T08:15:52Z` wiki-enrich: enriched paper:packer2023_memgpt_towards_llms from alphaxiv-overview (https://www.alphaxiv.org/overview/2310.08560.md); checked against https://arxiv.org/abs/2310.08560v2 and frozen primary excerpts (filled 9/10 sections; no force)
+- `2026-11-24T08:15:52Z` wiki-enrich: enriched paper:du2024_perltqa_personal_longterm from alphaxiv-overview (https://www.alphaxiv.org/overview/2402.16288.md); checked against https://arxiv.org/abs/2402.16288v1 and frozen primary excerpts (filled 10/10 sections; no force)
+- `2026-11-24T08:15:52Z` wiki-enrich: enriched paper:maharana2024_evaluating_very_longterm from alphaxiv-overview (https://www.alphaxiv.org/overview/2402.17753.md); checked against https://arxiv.org/abs/2402.17753v1 and frozen primary excerpts (filled 9/10 sections; no force)
+- `2026-11-24T08:15:52Z` wiki-enrich: enriched paper:wu2025_longmemeval_benchmarking_chat from alphaxiv-overview (https://www.alphaxiv.org/overview/2410.10813.md); checked against https://arxiv.org/abs/2410.10813v2 and frozen primary excerpts (filled 9/10 sections; no force)
+- `2026-11-24T08:15:52Z` wiki-enrich: enriched paper:zhao2025_llms_recognize_your from alphaxiv-overview (https://www.alphaxiv.org/overview/2502.09597.md); checked against https://arxiv.org/abs/2502.09597v1 and frozen primary excerpts (filled 10/10 sections; no force)
+- `2026-11-24T08:15:52Z` wiki-enrich: enriched paper:xu2025_amem_agentic_memory from alphaxiv-overview (https://www.alphaxiv.org/overview/2502.12110.md); checked against https://arxiv.org/abs/2502.12110v11 and frozen primary excerpts (filled 9/10 sections; no force)
+- `2026-11-24T08:15:52Z` wiki-enrich: enriched paper:tan2025_prospect_retrospect_reflective from alphaxiv-overview (https://www.alphaxiv.org/overview/2503.08026.md); checked against https://arxiv.org/abs/2503.08026v2 and frozen primary excerpts (filled 10/10 sections; no force)
+- `2026-11-24T08:15:52Z` wiki-enrich: enriched paper:jiang2025_know_respond_benchmarking from alphaxiv-overview (https://www.alphaxiv.org/overview/2504.14225.md); checked against https://arxiv.org/abs/2504.14225v2 and frozen primary excerpts (filled 10/10 sections; no force)
+- `2026-11-24T08:15:52Z` wiki-enrich: enriched paper:chhikara2025_mem0_building_productionready from alphaxiv-overview (https://www.alphaxiv.org/overview/2504.19413.md); checked against https://arxiv.org/abs/2504.19413v1 and frozen primary excerpts (filled 9/10 sections; no force)
+- `2026-11-24T08:15:52Z` wiki-enrich: enriched paper:hu2026_evaluating_memory_llm from alphaxiv-overview (https://www.alphaxiv.org/overview/2507.05257.md); checked against https://arxiv.org/abs/2507.05257v4 and frozen primary excerpts (filled 9/10 sections; no force)
+- `2026-11-24T08:15:52Z` wiki-enrich: enriched paper:zhang2025_understanding_users_privacy from alphaxiv-abs (https://www.alphaxiv.org/abs/2508.07664.md); checked against https://arxiv.org/abs/2508.07664v1 and frozen primary excerpts (filled 10/10 sections; no force)
+- `2026-11-24T08:15:52Z` wiki-enrich: enriched paper:jiang2025_personamemv2_towards_personalized from alphaxiv-overview (https://www.alphaxiv.org/overview/2512.06688.md); checked against https://arxiv.org/abs/2512.06688v1 and frozen primary excerpts (filled 10/10 sections; no force)
+- `2026-11-24T08:15:52Z` wiki-enrich: enriched paper:yu2026_agentic_memory_learning from alphaxiv-overview (https://www.alphaxiv.org/overview/2601.01885.md); checked against https://arxiv.org/abs/2601.01885v3 and frozen primary excerpts (filled 9/10 sections; no force)
+- `2026-11-24T08:15:52Z` wiki-enrich: enriched paper:hu2026_opbench_benchmarking_overpersonalization from alphaxiv-abs (https://www.alphaxiv.org/abs/2601.13722.md); checked against https://arxiv.org/abs/2601.13722v2 and frozen primary excerpts (filled 10/10 sections; no force)
+- `2026-11-24T08:15:52Z` wiki-enrich: enriched paper:he2026_memoryarena_benchmarking_agent from alphaxiv-overview (https://www.alphaxiv.org/overview/2602.16313.md); checked against https://arxiv.org/abs/2602.16313v2 and frozen primary excerpts (filled 9/10 sections; no force)
+- `2026-11-24T08:15:52Z` wiki-enrich: enriched paper:liu2026_perma_benchmarking_personalized from alphaxiv-overview (https://www.alphaxiv.org/overview/2603.23231.md); checked against https://arxiv.org/abs/2603.23231v2 and frozen primary excerpts (filled 10/10 sections; no force)
+- `2026-11-24T08:15:52Z` wiki-enrich: enriched paper:wu2026_longmemevalv2_evaluating_longterm from alphaxiv-overview (https://www.alphaxiv.org/overview/2605.12493.md); checked against https://arxiv.org/abs/2605.12493v1 and frozen primary excerpts (filled 9/10 sections; no force)
+- `2026-11-24T08:15:52Z` wiki-enrich: enriched paper:belikova2026_managing_procedural_memory from alphaxiv-overview (https://www.alphaxiv.org/overview/2606.23127.md); checked against https://arxiv.org/abs/2606.23127v1 and frozen primary excerpts (filled 9/10 sections; no force)
+- `2026-11-24T08:15:52Z` wiki-enrich: enriched paper:wang2026_what_remember_what from alphaxiv-overview (https://www.alphaxiv.org/overview/2608.16551.md); checked against https://arxiv.org/abs/2608.16551v1 and frozen primary excerpts (filled 10/10 sections; no force)
+- `2026-11-24T08:15:52Z` wiki-enrich: enriched paper:jiang2026_personamemv3_toward_omniplatform from alphaxiv-overview (https://www.alphaxiv.org/overview/2608.21381.md); checked against https://arxiv.org/abs/2608.21381v2 and frozen primary excerpts (filled 10/10 sections; no force)
+- `2026-11-24T08:15:52Z` wiki-enrich: enriched paper:xie2026_can_agents_forget from alphaxiv-abs (https://www.alphaxiv.org/abs/2610.18052.md); checked against https://arxiv.org/abs/2610.18052v1 and frozen primary excerpts (filled 9/10 sections; no force)
+- `2026-11-24T08:15:52Z` wiki-enrich: enriched paper:chen2026_compactbench_benchmark_workingcontext from alphaxiv-abs (https://www.alphaxiv.org/abs/2611.25673.md); checked against https://arxiv.org/abs/2611.25673v1 and frozen primary excerpts (filled 9/10 sections; no force)
+- `2026-11-24T08:15:52Z` wiki-enrich: enriched paper:lu2026_habitusmem_belief_memory from alphaxiv-abs (https://www.alphaxiv.org/abs/2611.25855.md); checked against https://arxiv.org/abs/2611.25855v1 and frozen primary excerpts (filled 10/10 sections; no force)
+- `2026-11-24T08:15:52Z` wiki-enrich: enriched paper:jayaram2026_how_much_should from alphaxiv-abs (https://www.alphaxiv.org/abs/2611.26361.md); checked against https://arxiv.org/abs/2611.26361v1 and frozen primary excerpts (filled 9/10 sections; no force)
+- `2026-11-24T08:15:52Z` research-lit: 27/27 frozen papers covered in three read-only shards; 15 existing + 12 ingested. LoCoMo: version-specific correction with ACL abstract; arXiv v1 numbers retained separately. Gap map retains G1–G3 and adds G4–G7. No idea/experiment/claim node mutated.
+- `2026-11-24T08:15:52Z` add_edge: paper:park2023_generative_agents_interactive --addresses_gap--> gap:G6; evidence in graph/edges.jsonl
+- `2026-11-24T08:15:52Z` add_edge: paper:zhong2024_memorybank_enhancing_large --addresses_gap--> gap:G4; evidence in graph/edges.jsonl
+- `2026-11-24T08:15:52Z` add_edge: paper:zhong2024_memorybank_enhancing_large --addresses_gap--> gap:G7; evidence in graph/edges.jsonl
+- `2026-11-24T08:15:52Z` add_edge: paper:wang2024_voyager_openended_embodied --addresses_gap--> gap:G6; evidence in graph/edges.jsonl
+- `2026-11-24T08:15:52Z` add_edge: paper:packer2023_memgpt_towards_llms --addresses_gap--> gap:G6; evidence in graph/edges.jsonl
+- `2026-11-24T08:15:52Z` add_edge: paper:du2024_perltqa_personal_longterm --addresses_gap--> gap:G1; evidence in graph/edges.jsonl
+- `2026-11-24T08:15:52Z` add_edge: paper:du2024_perltqa_personal_longterm --addresses_gap--> gap:G4; evidence in graph/edges.jsonl
+- `2026-11-24T08:15:52Z` add_edge: paper:maharana2024_evaluating_very_longterm --addresses_gap--> gap:G1; evidence in graph/edges.jsonl
+- `2026-11-24T08:15:52Z` add_edge: paper:wu2025_longmemeval_benchmarking_chat --addresses_gap--> gap:G1; evidence in graph/edges.jsonl
+- `2026-11-24T08:15:52Z` add_edge: paper:wu2025_longmemeval_benchmarking_chat --addresses_gap--> gap:G4; evidence in graph/edges.jsonl
+- `2026-11-24T08:15:52Z` add_edge: paper:zhao2025_llms_recognize_your --addresses_gap--> gap:G1; evidence in graph/edges.jsonl
+- `2026-11-24T08:15:52Z` add_edge: paper:zhao2025_llms_recognize_your --addresses_gap--> gap:G5; evidence in graph/edges.jsonl
+- `2026-11-24T08:15:52Z` add_edge: paper:xu2025_amem_agentic_memory --addresses_gap--> gap:G4; evidence in graph/edges.jsonl
+- `2026-11-24T08:15:52Z` add_edge: paper:tan2025_prospect_retrospect_reflective --addresses_gap--> gap:G1; evidence in graph/edges.jsonl
+- `2026-11-24T08:15:52Z` add_edge: paper:tan2025_prospect_retrospect_reflective --addresses_gap--> gap:G6; evidence in graph/edges.jsonl
+- `2026-11-24T08:15:52Z` add_edge: paper:jiang2025_know_respond_benchmarking --addresses_gap--> gap:G4; evidence in graph/edges.jsonl
+- `2026-11-24T08:15:52Z` add_edge: paper:jiang2025_know_respond_benchmarking --addresses_gap--> gap:G7; evidence in graph/edges.jsonl
+- `2026-11-24T08:15:52Z` add_edge: paper:chhikara2025_mem0_building_productionready --addresses_gap--> gap:G6; evidence in graph/edges.jsonl
+- `2026-11-24T08:15:52Z` add_edge: paper:hu2026_evaluating_memory_llm --addresses_gap--> gap:G4; evidence in graph/edges.jsonl
+- `2026-11-24T08:15:52Z` add_edge: paper:zhang2025_understanding_users_privacy --addresses_gap--> gap:G3; evidence in graph/edges.jsonl
+- `2026-11-24T08:15:52Z` add_edge: paper:zhang2025_understanding_users_privacy --addresses_gap--> gap:G5; evidence in graph/edges.jsonl
+- `2026-11-24T08:15:52Z` add_edge: paper:zhang2025_understanding_users_privacy --addresses_gap--> gap:G7; evidence in graph/edges.jsonl
+- `2026-11-24T08:15:52Z` add_edge: paper:jiang2025_personamemv2_towards_personalized --addresses_gap--> gap:G2; evidence in graph/edges.jsonl
+- `2026-11-24T08:15:52Z` add_edge: paper:jiang2025_personamemv2_towards_personalized --addresses_gap--> gap:G4; evidence in graph/edges.jsonl
+- `2026-11-24T08:15:52Z` add_edge: paper:yu2026_agentic_memory_learning --addresses_gap--> gap:G2; evidence in graph/edges.jsonl
+- `2026-11-24T08:15:52Z` add_edge: paper:yu2026_agentic_memory_learning --addresses_gap--> gap:G6; evidence in graph/edges.jsonl
+- `2026-11-24T08:15:52Z` add_edge: paper:hu2026_opbench_benchmarking_overpersonalization --addresses_gap--> gap:G5; evidence in graph/edges.jsonl
+- `2026-11-24T08:15:52Z` add_edge: paper:he2026_memoryarena_benchmarking_agent --addresses_gap--> gap:G1; evidence in graph/edges.jsonl
+- `2026-11-24T08:15:52Z` add_edge: paper:liu2026_perma_benchmarking_personalized --addresses_gap--> gap:G1; evidence in graph/edges.jsonl
+- `2026-11-24T08:15:52Z` add_edge: paper:liu2026_perma_benchmarking_personalized --addresses_gap--> gap:G4; evidence in graph/edges.jsonl
+- `2026-11-24T08:15:52Z` add_edge: paper:wu2026_longmemevalv2_evaluating_longterm --addresses_gap--> gap:G6; evidence in graph/edges.jsonl
+- `2026-11-24T08:15:52Z` add_edge: paper:belikova2026_managing_procedural_memory --addresses_gap--> gap:G6; evidence in graph/edges.jsonl
+- `2026-11-24T08:15:52Z` add_edge: paper:wang2026_what_remember_what --addresses_gap--> gap:G3; evidence in graph/edges.jsonl
+- `2026-11-24T08:15:52Z` add_edge: paper:wang2026_what_remember_what --addresses_gap--> gap:G5; evidence in graph/edges.jsonl
+- `2026-11-24T08:15:52Z` add_edge: paper:jiang2026_personamemv3_toward_omniplatform --addresses_gap--> gap:G5; evidence in graph/edges.jsonl
+- `2026-11-24T08:15:52Z` add_edge: paper:jiang2026_personamemv3_toward_omniplatform --addresses_gap--> gap:G7; evidence in graph/edges.jsonl
+- `2026-11-24T08:15:52Z` add_edge: paper:xie2026_can_agents_forget --addresses_gap--> gap:G3; evidence in graph/edges.jsonl
+- `2026-11-24T08:15:52Z` add_edge: paper:chen2026_compactbench_benchmark_workingcontext --addresses_gap--> gap:G2; evidence in graph/edges.jsonl
+- `2026-11-24T08:15:52Z` add_edge: paper:lu2026_habitusmem_belief_memory --addresses_gap--> gap:G1; evidence in graph/edges.jsonl
+- `2026-11-24T08:15:52Z` add_edge: paper:lu2026_habitusmem_belief_memory --addresses_gap--> gap:G4; evidence in graph/edges.jsonl
+- `2026-11-24T08:15:52Z` add_edge: paper:jayaram2026_how_much_should --addresses_gap--> gap:G6; evidence in graph/edges.jsonl
+- `2026-11-24T08:15:52Z` add_edge: paper:hu2026_opbench_benchmarking_overpersonalization --extends--> paper:maharana2024_evaluating_very_longterm; evidence in graph/edges.jsonl
+- `2026-11-24T08:15:52Z` add_edge: paper:jiang2025_personamemv2_towards_personalized --extends--> paper:jiang2025_know_respond_benchmarking; evidence in graph/edges.jsonl
+- `2026-11-24T08:15:52Z` add_edge: paper:jiang2026_personamemv3_toward_omniplatform --extends--> paper:jiang2025_personamemv2_towards_personalized; evidence in graph/edges.jsonl
+- `2026-11-24T08:23:04Z` research-lit: 概览与 27 篇逐项主题表已挂接；G1–G7 的简版完整进入检索包，详版原文边界转入专题页。历史英文综述已原样归档。MemoryAgentBench 的 28% 限定为表 3 主对照。
+- `2026-11-24T08:24:05Z` research-wiki link audit: query_pack extracts paper theses verbatim; removed relative link trailers from six summarized theses without changing results. Primary citations remain in Key Results; local CompAct PDF and historical comparison remain linked.
+- `2026-11-24T08:24:57Z` research-wiki: final 2026-11-24 stage-1 checks PASS. Frozen 27/27, 255 sections filled; 53 edges, 7 stable gaps, no duplicate/dangling edges or paper TODOs. Index and query_pack rebuild deterministic; 4 historical ideas preserved. Receipts: coverage.json, wiki-check.json in personal-agent-memory-2026-11-24.
+- `2026-11-24T08:55:43Z` upsert_idea: added idea:pam-20261124-r01-n01 [stage=proposed outcome=pending]
+- `2026-11-24T08:55:44Z` upsert_idea: added idea:pam-20261124-r01-n02 [stage=archived outcome=pending]
+- `2026-11-24T08:55:44Z` upsert_idea: added idea:pam-20261124-r01-n03 [stage=proposed outcome=pending]
+- `2026-11-24T08:55:44Z` upsert_idea: added idea:pam-20261124-r01-n04 [stage=proposed outcome=pending]
+- `2026-11-24T08:55:44Z` upsert_idea: added idea:pam-20261124-r01-n05 [stage=archived outcome=pending]
+- `2026-11-24T08:55:45Z` upsert_idea: added idea:pam-20261124-r01-n06 [stage=proposed outcome=pending]
+- `2026-11-24T08:55:45Z` upsert_idea: added idea:pam-20261124-r01-n07 [stage=archived outcome=pending]
+- `2026-11-24T08:55:45Z` upsert_idea: added idea:pam-20261124-r01-n08 [stage=proposed outcome=pending]

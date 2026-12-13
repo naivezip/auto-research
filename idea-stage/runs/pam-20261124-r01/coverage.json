@@ -1,0 +1,16 @@
+{
+  "run_id": "pam-20261124-r01",
+  "frozen_before_generation": "lenses.md",
+  "planned_unit_ids": ["L1","L2","L3","L4","L5","L6","L7","L8"],
+  "completed_unit_ids": ["L1","L2","L3","L4","L5","L6","L7","L8"],
+  "uncovered_unit_ids": [],
+  "completed_shard_ids": ["A"],
+  "failed_shard_ids": ["B"],
+  "shards": [
+    {"id":"A","agent":"/root/gen_a","session":"01a20cad-a5db-7bf0-bbe2-06f4ce832d8b","host_model":"newapi/gpt-6.2-astra","effort":"xhigh","status":"complete","assigned":["L1","L2","L3","L4","L5","L6","L7","L8"],"covered":["L1","L2","L3","L4","L5","L6","L7","L8"]},
+    {"id":"B","requested_model":"gpt-6.1-sol","effort":"xhigh","session":null,"status":"unknown_model_before_dispatch","assigned":["L1","L2","L3","L4","L5","L6","L7","L8"],"covered":[],"tool_call_id":"call_f63bf845108848f5b8a6303eeba2e7cd"}
+  ],
+  "coverage_complete":true,
+  "dual_generator_complete":false,
+  "note":"Coverage counts lenses, not generator diversity. Second exact model unavailable. No replacement, no second output; both shards would use the same lens list. Read-only, 8 turns and no recursion requested, not host-enforced. Emitted before consolidation."
+}

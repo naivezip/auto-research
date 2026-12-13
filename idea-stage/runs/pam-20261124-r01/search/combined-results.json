@@ -1,0 +1,3247 @@
+{
+  "utc_finished": "2026-11-24T08:43:06+00:00",
+  "windows": {
+    "full": [
+      "2024-01-01",
+      "2026-11-24"
+    ],
+    "recent": [
+      "2026-05-24",
+      "2026-11-24"
+    ]
+  },
+  "queries": [
+    {
+      "cluster": "N01",
+      "formulation": 4,
+      "source": "hf",
+      "window": "both_postfilter",
+      "query": "self-generated intermediate answer correct or incorrect evidence preference updates agent tool execution and task success",
+      "url": "https://huggingface.co/api/papers/search?q=self-generated+intermediate+answer+correct+or+incorrect+evidence+preference+updates+agent+tool+execution+and+task+success&limit=6",
+      "utc": "2026-11-24T08:42:36+00:00",
+      "status": "ok",
+      "http": 200,
+      "final_url": "https://huggingface.co/api/papers/search?q=self-generated+intermediate+answer+correct+or+incorrect+evidence+preference+updates+agent+tool+execution+and+task+success&limit=6",
+      "content_type": "application/json; charset=utf-8",
+      "bytes": 45253,
+      "sha256": "6b46a3663512136f50bc9650bce8aa0fdeebe0bb5615e68717e5d4cb59958297",
+      "index_total": null,
+      "hits": [
+        {
+          "title": "ClawArena: Benchmarking AI Agents in Evolving Information Environments",
+          "arxiv_id": "2604.04202",
+          "url": "https://arxiv.org/abs/2604.04202",
+          "date": "2026-04-05",
+          "rank": 1,
+          "date_in_window": {
+            "full": true,
+            "recent": false
+          }
+        },
+        {
+          "title": "Wrong but Useful: Trajectory Value Beyond Answer Correctness in Multi-Agent Messages",
+          "arxiv_id": "2608.14375",
+          "url": "https://arxiv.org/abs/2608.14375",
+          "date": "2026-08-14",
+          "rank": 2,
+          "date_in_window": {
+            "full": true,
+            "recent": true
+          }
+        },
+        {
+          "title": "Trustworthy Recursive Self-Improvement in the Era of Large Models: Foundation, Risks, Evaluation and Open Challenges",
+          "arxiv_id": "2610.35193",
+          "url": "https://arxiv.org/abs/2610.35193",
+          "date": "2026-10-26",
+          "rank": 3,
+          "date_in_window": {
+            "full": true,
+            "recent": true
+          }
+        },
+        {
+          "title": "Evolving from Tool User to Creator via Training-Free Experience Reuse in Multimodal Reasoning",
+          "arxiv_id": "2602.01983",
+          "url": "https://arxiv.org/abs/2602.01983",
+          "date": "2026-02-02",
+          "rank": 4,
+          "date_in_window": {
+            "full": true,
+            "recent": false
+          }
+        },
+        {
+          "title": "Agent0-VL: Exploring Self-Evolving Agent for Tool-Integrated Vision-Language Reasoning",
+          "arxiv_id": "2511.19900",
+          "url": "https://arxiv.org/abs/2511.19900",
+          "date": "2025-11-25",
+          "rank": 5,
+          "date_in_window": {
+            "full": true,
+            "recent": false
+          }
+        },
+        {
+          "title": "SelfSearch: Reward-Free Search for Self-Improving Agents",
+          "arxiv_id": "2609.37968",
+          "url": "https://arxiv.org/abs/2609.37968",
+          "date": "2026-09-30",
+          "rank": 6,
+          "date_in_window": {
+            "full": true,
+            "recent": true
+          }
+        }
+      ],
+      "returned": 6
+    },
+    {
+      "cluster": "N01",
+      "formulation": 5,
+      "source": "hf",
+      "window": "both_postfilter",
+      "query": "STALE agent memory preference updates tool action decisions",
+      "url": "https://huggingface.co/api/papers/search?q=STALE+agent+memory+preference+updates+tool+action+decisions&limit=6",
+      "utc": "2026-11-24T08:42:38+00:00",
+      "status": "ok",
+      "http": 200,
+      "final_url": "https://huggingface.co/api/papers/search?q=STALE+agent+memory+preference+updates+tool+action+decisions&limit=6",
+      "content_type": "application/json; charset=utf-8",
+      "bytes": 37023,
+      "sha256": "a23a460d70b1cd2b3ecb6d0ce1148563cc9043af776f9f483ed0e39df828ec0a",
+      "index_total": null,
+      "hits": [
+        {
+          "title": "Preference-Aware Memory Update for Long-Term LLM Agents",
+          "arxiv_id": "2510.09720",
+          "url": "https://arxiv.org/abs/2510.09720",
+          "date": "2025-10-10",
+          "rank": 1,
+          "date_in_window": {
+            "full": true,
+            "recent": false
+          }
+        },
+        {
+          "title": "Remember When It Matters: Proactive Memory Agent for Long-Horizon Agents",
+          "arxiv_id": "2607.08716",
+          "url": "https://arxiv.org/abs/2607.08716",
+          "date": "2026-07-09",
+          "rank": 2,
+          "date_in_window": {
+            "full": true,
+            "recent": true
+          }
+        },
+        {
+          "title": "Memory-Induced Tool-Drift in LLM Agents",
+          "arxiv_id": "2605.24941",
+          "url": "https://arxiv.org/abs/2605.24941",
+          "date": "2026-05-24",
+          "rank": 3,
+          "date_in_window": {
+            "full": true,
+            "recent": true
+          }
+        },
+        {
+          "title": "VehicleMemBench: An Executable Benchmark for Multi-User Long-Term Memory in In-Vehicle Agents",
+          "arxiv_id": "2603.23840",
+          "url": "https://arxiv.org/abs/2603.23840",
+          "date": "2026-03-25",
+          "rank": 4,
+          "date_in_window": {
+            "full": true,
+            "recent": false
+          }
+        },
+        {
+          "title": "When Context Changes: Understanding Update Failures in LLMs",
+          "arxiv_id": "2609.38866",
+          "url": "https://arxiv.org/abs/2609.38866",
+          "date": "2026-10-29",
+          "rank": 5,
+          "date_in_window": {
+            "full": true,
+            "recent": true
+          }
+        },
+        {
+          "title": "Why Bother Me Again? Benchmarking Personal Agent Memory for Interaction Preferences",
+          "arxiv_id": "2610.30485",
+          "url": "https://arxiv.org/abs/2610.30485",
+          "date": "2026-10-21",
+          "rank": 6,
+          "date_in_window": {
+            "full": true,
+            "recent": true
+          }
+        }
+      ],
+      "returned": 6
+    },
+    {
+      "cluster": "N02",
+      "formulation": 4,
+      "source": "hf",
+      "window": "both_postfilter",
+      "query": "agent context compaction missing acknowledgement operation identifier status query exactly once after handoff",
+      "url": "https://huggingface.co/api/papers/search?q=agent+context+compaction+missing+acknowledgement+operation+identifier+status+query+exactly+once+after+handoff&limit=6",
+      "utc": "2026-11-24T08:42:40+00:00",
+      "status": "ok",
+      "http": 200,
+      "final_url": "https://huggingface.co/api/papers/search?q=agent+context+compaction+missing+acknowledgement+operation+identifier+status+query+exactly+once+after+handoff&limit=6",
+      "content_type": "application/json; charset=utf-8",
+      "bytes": 35509,
+      "sha256": "bd0ac36abe7dd6dc47156f2bc36d73bee59fb03727971526187f7f606e5cf240",
+      "index_total": null,
+      "hits": [
+        {
+          "title": "Handoff Debt: The Rediscovery Cost When Coding Agents Take Over Interrupted Tasks",
+          "arxiv_id": "2606.02875",
+          "url": "https://arxiv.org/abs/2606.02875",
+          "date": "2026-08-30",
+          "rank": 1,
+          "date_in_window": {
+            "full": true,
+            "recent": true
+          }
+        },
+        {
+          "title": "Resume Means Resume: A Machine-Checked Conformance Contract for Checkpoint, Interrupt, and Resume Semantics in Workflow Persistence Layers",
+          "arxiv_id": "2608.03836",
+          "url": "https://arxiv.org/abs/2608.03836",
+          "date": "2026-08-08",
+          "rank": 2,
+          "date_in_window": {
+            "full": true,
+            "recent": true
+          }
+        },
+        {
+          "title": "Tandem: Serving Hybrid Linear-Attention GUI Agents on Mobile NPUs",
+          "arxiv_id": "2610.26660",
+          "url": "https://arxiv.org/abs/2610.26660",
+          "date": "2026-10-19",
+          "rank": 3,
+          "date_in_window": {
+            "full": true,
+            "recent": true
+          }
+        },
+        {
+          "title": "Lost in Compaction: Evaluating Side-Constraint Loss under Context Compaction",
+          "arxiv_id": "2608.11242",
+          "url": "https://arxiv.org/abs/2608.11242",
+          "date": "2026-07-31",
+          "rank": 4,
+          "date_in_window": {
+            "full": true,
+            "recent": true
+          }
+        },
+        {
+          "title": "Persistent Context Graphs for Efficient Memory Compaction in LLM Agents",
+          "arxiv_id": "2609.40118",
+          "url": "https://arxiv.org/abs/2609.40118",
+          "date": "2026-09-30",
+          "rank": 5,
+          "date_in_window": {
+            "full": true,
+            "recent": true
+          }
+        },
+        {
+          "title": "Beyond Single-Use Tokens: Durable Authorization State for Replay-Resistant LLM Agent Actions",
+          "arxiv_id": "2608.01710",
+          "url": "https://arxiv.org/abs/2608.01710",
+          "date": "2026-08-03",
+          "rank": 6,
+          "date_in_window": {
+            "full": true,
+            "recent": true
+          }
+        }
+      ],
+      "returned": 6
+    },
+    {
+      "cluster": "N02",
+      "formulation": 5,
+      "source": "hf",
+      "window": "both_postfilter",
+      "query": "CONPACT context compaction constraint retention interrupted agents",
+      "url": "https://huggingface.co/api/papers/search?q=CONPACT+context+compaction+constraint+retention+interrupted+agents&limit=6",
+      "utc": "2026-11-24T08:42:41+00:00",
+      "status": "ok",
+      "http": 200,
+      "final_url": "https://huggingface.co/api/papers/search?q=CONPACT+context+compaction+constraint+retention+interrupted+agents&limit=6",
+      "content_type": "application/json; charset=utf-8",
+      "bytes": 35637,
+      "sha256": "38d004662376b10602e14c3b96d24149106d918b6a73c43a1c71a6df7bae4c8e",
+      "index_total": null,
+      "hits": [
+        {
+          "title": "Lost in Compaction: Evaluating Side-Constraint Loss under Context Compaction",
+          "arxiv_id": "2608.11242",
+          "url": "https://arxiv.org/abs/2608.11242",
+          "date": "2026-07-31",
+          "rank": 1,
+          "date_in_window": {
+            "full": true,
+            "recent": true
+          }
+        },
+        {
+          "title": "Self-Compacting Language Model Agents",
+          "arxiv_id": "2606.23525",
+          "url": "https://arxiv.org/abs/2606.23525",
+          "date": "2026-06-22",
+          "rank": 2,
+          "date_in_window": {
+            "full": true,
+            "recent": true
+          }
+        },
+        {
+          "title": "TokenPilot: Cache-Efficient Context Management for LLM Agents",
+          "arxiv_id": "2606.17016",
+          "url": "https://arxiv.org/abs/2606.17016",
+          "date": "2026-06-15",
+          "rank": 3,
+          "date_in_window": {
+            "full": true,
+            "recent": true
+          }
+        },
+        {
+          "title": "CompactionRL: Reinforcement Learning with Context Compaction for Long-Horizon Agents",
+          "arxiv_id": "2607.05378",
+          "url": "https://arxiv.org/abs/2607.05378",
+          "date": "2026-07-06",
+          "rank": 4,
+          "date_in_window": {
+            "full": true,
+            "recent": true
+          }
+        },
+        {
+          "title": "Parallel Context Compaction for Long-Horizon LLM Agent Serving",
+          "arxiv_id": "2605.23296",
+          "url": "https://arxiv.org/abs/2605.23296",
+          "date": "2026-05-22",
+          "rank": 5,
+          "date_in_window": {
+            "full": true,
+            "recent": false
+          }
+        },
+        {
+          "title": "CliffCompaction: Cost-Efficient Compaction for Long-Horizon Coding Agents",
+          "arxiv_id": "2609.26779",
+          "url": "https://arxiv.org/abs/2609.26779",
+          "date": "2026-09-22",
+          "rank": 6,
+          "date_in_window": {
+            "full": true,
+            "recent": true
+          }
+        }
+      ],
+      "returned": 6
+    },
+    {
+      "cluster": "N03",
+      "formulation": 4,
+      "source": "hf",
+      "window": "both_postfilter",
+      "query": "targeted forgetting random synthetic associations distinguish past assignments downstream decision choices without target tokens retained knowledge",
+      "url": "https://huggingface.co/api/papers/search?q=targeted+forgetting+random+synthetic+associations+distinguish+past+assignments+downstream+decision+choices+without+target+tokens+retained+knowledge&limit=6",
+      "utc": "2026-11-24T08:42:43+00:00",
+      "status": "ok",
+      "http": 200,
+      "final_url": "https://huggingface.co/api/papers/search?q=targeted+forgetting+random+synthetic+associations+distinguish+past+assignments+downstream+decision+choices+without+target+tokens+retained+knowledge&limit=6",
+      "content_type": "application/json; charset=utf-8",
+      "bytes": 36499,
+      "sha256": "47679bf9805122c6e2f1d5e5a22614785be973f3060bfd8e678461fa48aac67a",
+      "index_total": null,
+      "hits": [
+        {
+          "title": "IF2Net: Innately Forgetting-Free Networks for Continual Learning",
+          "arxiv_id": "2306.10480",
+          "url": "https://arxiv.org/abs/2306.10480",
+          "date": "2023-06-18",
+          "rank": 1,
+          "date_in_window": {
+            "full": false,
+            "recent": false
+          }
+        },
+        {
+          "title": "Unforgettable Generalization in Language Models",
+          "arxiv_id": "2409.02228",
+          "url": "https://arxiv.org/abs/2409.02228",
+          "date": "2024-09-03",
+          "rank": 2,
+          "date_in_window": {
+            "full": true,
+            "recent": false
+          }
+        },
+        {
+          "title": "Center Loss Regularization for Continual Learning",
+          "arxiv_id": "2110.11314",
+          "url": "https://arxiv.org/abs/2110.11314",
+          "date": "2021-10-21",
+          "rank": 3,
+          "date_in_window": {
+            "full": false,
+            "recent": false
+          }
+        },
+        {
+          "title": "Can Prompts Rewind Time for LLMs? Evaluating the Effectiveness of Prompted Knowledge Cutoffs",
+          "arxiv_id": "2510.02340",
+          "url": "https://arxiv.org/abs/2510.02340",
+          "date": "2025-09-26",
+          "rank": 4,
+          "date_in_window": {
+            "full": true,
+            "recent": false
+          }
+        },
+        {
+          "title": "The Joint Effect of Task Similarity and Overparameterization on Catastrophic Forgetting -- An Analytical Model",
+          "arxiv_id": "2401.12617",
+          "url": "https://arxiv.org/abs/2401.12617",
+          "date": "2024-01-23",
+          "rank": 5,
+          "date_in_window": {
+            "full": true,
+            "recent": false
+          }
+        },
+        {
+          "title": "Learning What to Forget: Improving LLM Unlearning via Learned Token-Level Importance",
+          "arxiv_id": "2606.06320",
+          "url": "https://arxiv.org/abs/2606.06320",
+          "date": "2026-06-04",
+          "rank": 6,
+          "date_in_window": {
+            "full": true,
+            "recent": true
+          }
+        }
+      ],
+      "returned": 6
+    },
+    {
+      "cluster": "N03",
+      "formulation": 5,
+      "source": "hf",
+      "window": "both_postfilter",
+      "query": "auditing machine unlearning behavioral indistinguishability black-box canary paired counterfactual",
+      "url": "https://huggingface.co/api/papers/search?q=auditing+machine+unlearning+behavioral+indistinguishability+black-box+canary+paired+counterfactual&limit=6",
+      "utc": "2026-11-24T08:42:45+00:00",
+      "status": "ok",
+      "http": 200,
+      "final_url": "https://huggingface.co/api/papers/search?q=auditing+machine+unlearning+behavioral+indistinguishability+black-box+canary+paired+counterfactual&limit=6",
+      "content_type": "application/json; charset=utf-8",
+      "bytes": 36521,
+      "sha256": "b1edc72e6ba91b31471d88d790fe1dcebdd88ca50fe6bd0ca4aaf1bbc09f2dda",
+      "index_total": null,
+      "hits": [
+        {
+          "title": "Auditing Machine Unlearning: A Systematic Research on Whether Models Truly Forget",
+          "arxiv_id": "2606.16110",
+          "url": "https://arxiv.org/abs/2606.16110",
+          "date": "2026-06-15",
+          "rank": 1,
+          "date_in_window": {
+            "full": true,
+            "recent": true
+          }
+        },
+        {
+          "title": "Can LLMs Truly Forget? Revealing Unlearning Gaps Through Adversarial Evaluation",
+          "arxiv_id": "2608.21606",
+          "url": "https://arxiv.org/abs/2608.21606",
+          "date": "2026-08-21",
+          "rank": 2,
+          "date_in_window": {
+            "full": true,
+            "recent": true
+          }
+        },
+        {
+          "title": "Does Machine Unlearning Truly Remove Knowledge?",
+          "arxiv_id": "2505.23270",
+          "url": "https://arxiv.org/abs/2505.23270",
+          "date": "2025-10-11",
+          "rank": 3,
+          "date_in_window": {
+            "full": true,
+            "recent": false
+          }
+        },
+        {
+          "title": "Auditable Unlearning for LLMs",
+          "arxiv_id": "2611.05866",
+          "url": "https://arxiv.org/abs/2611.05866",
+          "date": "2026-11-04",
+          "rank": 4,
+          "date_in_window": {
+            "full": true,
+            "recent": true
+          }
+        },
+        {
+          "title": "Unlearning Offline Stochastic Multi-Armed Bandits",
+          "arxiv_id": "2605.00638",
+          "url": "https://arxiv.org/abs/2605.00638",
+          "date": "2026-05-01",
+          "rank": 5,
+          "date_in_window": {
+            "full": true,
+            "recent": false
+          }
+        },
+        {
+          "title": "Identifying Spurious Correlations using Counterfactual Alignment",
+          "arxiv_id": "2312.02186",
+          "url": "https://arxiv.org/abs/2312.02186",
+          "date": "2023-12-01",
+          "rank": 6,
+          "date_in_window": {
+            "full": false,
+            "recent": false
+          }
+        }
+      ],
+      "returned": 6
+    },
+    {
+      "cluster": "N04",
+      "formulation": 4,
+      "source": "hf",
+      "window": "both_postfilter",
+      "query": "same speaker buying on behalf of another person beneficiary preference attribution follow-up recommendations multi-user memory",
+      "url": "https://huggingface.co/api/papers/search?q=same+speaker+buying+on+behalf+of+another+person+beneficiary+preference+attribution+follow-up+recommendations+multi-user+memory&limit=6",
+      "utc": "2026-11-24T08:42:46+00:00",
+      "status": "ok",
+      "http": 200,
+      "final_url": "https://huggingface.co/api/papers/search?q=same+speaker+buying+on+behalf+of+another+person+beneficiary+preference+attribution+follow-up+recommendations+multi-user+memory&limit=6",
+      "content_type": "application/json; charset=utf-8",
+      "bytes": 38608,
+      "sha256": "510648dc94d33fa330ff8abb7a4a4cb0b0373616863f9dfa3b64a3003f183ec3",
+      "index_total": null,
+      "hits": [
+        {
+          "title": "The Best of the Two Worlds: Harmonizing Semantic and Hash IDs for Sequential Recommendation",
+          "arxiv_id": "2512.10388",
+          "url": "https://arxiv.org/abs/2512.10388",
+          "date": "2025-12-11",
+          "rank": 1,
+          "date_in_window": {
+            "full": true,
+            "recent": false
+          }
+        },
+        {
+          "title": "FinTRec: Transformer Based Unified Contextual Ads Targeting and Personalization for Financial Applications",
+          "arxiv_id": "2511.14865",
+          "url": "https://arxiv.org/abs/2511.14865",
+          "date": "2025-11-18",
+          "rank": 2,
+          "date_in_window": {
+            "full": true,
+            "recent": false
+          }
+        },
+        {
+          "title": "Controllable Multi-Interest Framework for Recommendation",
+          "arxiv_id": "2005.09347",
+          "url": "https://arxiv.org/abs/2005.09347",
+          "date": "2020-05-19",
+          "rank": 3,
+          "date_in_window": {
+            "full": false,
+            "recent": false
+          }
+        },
+        {
+          "title": "Enhancing User Intent for Recommendation Systems via Large Language Models",
+          "arxiv_id": "2501.10871",
+          "url": "https://arxiv.org/abs/2501.10871",
+          "date": "2025-01-18",
+          "rank": 4,
+          "date_in_window": {
+            "full": true,
+            "recent": false
+          }
+        },
+        {
+          "title": "Personalized Audiobook Recommendations at Spotify Through Graph Neural Networks",
+          "arxiv_id": "2403.05185",
+          "url": "https://arxiv.org/abs/2403.05185",
+          "date": "2024-03-08",
+          "rank": 5,
+          "date_in_window": {
+            "full": true,
+            "recent": false
+          }
+        },
+        {
+          "title": "Click A, Buy B: Rethinking Conversion Attribution in E- Commerce Recommendations",
+          "arxiv_id": "2507.15113",
+          "url": "https://arxiv.org/abs/2507.15113",
+          "date": "2025-07-20",
+          "rank": 6,
+          "date_in_window": {
+            "full": true,
+            "recent": false
+          }
+        }
+      ],
+      "returned": 6
+    },
+    {
+      "cluster": "N04",
+      "formulation": 5,
+      "source": "hf",
+      "window": "both_postfilter",
+      "query": "multi-person personal assistant preferences who is the recipient gift recommendations beneficiary",
+      "url": "https://huggingface.co/api/papers/search?q=multi-person+personal+assistant+preferences+who+is+the+recipient+gift+recommendations+beneficiary&limit=6",
+      "utc": "2026-11-24T08:42:48+00:00",
+      "status": "ok",
+      "http": 200,
+      "final_url": "https://huggingface.co/api/papers/search?q=multi-person+personal+assistant+preferences+who+is+the+recipient+gift+recommendations+beneficiary&limit=6",
+      "content_type": "application/json; charset=utf-8",
+      "bytes": 39729,
+      "sha256": "de562694e0f5affd0430e163ab8d1bac22e0f9ab1f0a02764f9f70fcbb95536f",
+      "index_total": null,
+      "hits": [
+        {
+          "title": "Et Tu, Brute? Economic Misalignment in Personal AI Agents",
+          "arxiv_id": "2609.24927",
+          "url": "https://arxiv.org/abs/2609.24927",
+          "date": "2026-09-25",
+          "rank": 1,
+          "date_in_window": {
+            "full": true,
+            "recent": true
+          }
+        },
+        {
+          "title": "iPrefBench: A User-Centric Benchmark for Personalized Mobile Use Agents",
+          "arxiv_id": "2610.34735",
+          "url": "https://arxiv.org/abs/2610.34735",
+          "date": "2026-10-26",
+          "rank": 2,
+          "date_in_window": {
+            "full": true,
+            "recent": true
+          }
+        },
+        {
+          "title": "PersonaMem-v3: Toward Omni-Platform Personal Intelligence for Holistic User Understanding, Recommendation, and Agentic Tasks",
+          "arxiv_id": "2608.21381",
+          "url": "https://arxiv.org/abs/2608.21381",
+          "date": "2026-07-16",
+          "rank": 3,
+          "date_in_window": {
+            "full": true,
+            "recent": true
+          }
+        },
+        {
+          "title": "The 1st Workshop on Human-Centered Recommender Systems",
+          "arxiv_id": "2411.14760",
+          "url": "https://arxiv.org/abs/2411.14760",
+          "date": "2024-11-22",
+          "rank": 4,
+          "date_in_window": {
+            "full": true,
+            "recent": false
+          }
+        },
+        {
+          "title": "CarMem: Enhancing Long-Term Memory in LLM Voice Assistants through Category-Bounding",
+          "arxiv_id": "2501.09645",
+          "url": "https://arxiv.org/abs/2501.09645",
+          "date": "2025-01-16",
+          "rank": 5,
+          "date_in_window": {
+            "full": true,
+            "recent": false
+          }
+        },
+        {
+          "title": "MACRec: a Multi-Agent Collaboration Framework for Recommendation",
+          "arxiv_id": "2402.15235",
+          "url": "https://arxiv.org/abs/2402.15235",
+          "date": "2024-02-23",
+          "rank": 6,
+          "date_in_window": {
+            "full": true,
+            "recent": false
+          }
+        }
+      ],
+      "returned": 6
+    },
+    {
+      "cluster": "N05",
+      "formulation": 4,
+      "source": "hf",
+      "window": "both_postfilter",
+      "query": "personal assistant should user preferences only break ties under hard task constraints lexicographic ranking over-personalization",
+      "url": "https://huggingface.co/api/papers/search?q=personal+assistant+should+user+preferences+only+break+ties+under+hard+task+constraints+lexicographic+ranking+over-personalization&limit=6",
+      "utc": "2026-11-24T08:42:50+00:00",
+      "status": "ok",
+      "http": 200,
+      "final_url": "https://huggingface.co/api/papers/search?q=personal+assistant+should+user+preferences+only+break+ties+under+hard+task+constraints+lexicographic+ranking+over-personalization&limit=6",
+      "content_type": "application/json; charset=utf-8",
+      "bytes": 41327,
+      "sha256": "ba21b0cc6aaaf4f054eb78f4eb564684ae5cda7670dffb9e95a0da9b5ce6b369",
+      "index_total": null,
+      "hits": [
+        {
+          "title": "Evaluating the Hidden Costs of Personalization in Large Language Models",
+          "arxiv_id": "2608.28833",
+          "url": "https://arxiv.org/abs/2608.28833",
+          "date": "2026-08-28",
+          "rank": 1,
+          "date_in_window": {
+            "full": true,
+            "recent": true
+          }
+        },
+        {
+          "title": "PACE: Towards Surfacing Hidden Conflicts in User Requests",
+          "arxiv_id": "2609.03293",
+          "url": "https://arxiv.org/abs/2609.03293",
+          "date": "2026-09-03",
+          "rank": 2,
+          "date_in_window": {
+            "full": true,
+            "recent": true
+          }
+        },
+        {
+          "title": "VitaBench 2.0: Evaluating Personalized and Proactive Agents in Long-Term User Interactions",
+          "arxiv_id": "2605.27141",
+          "url": "https://arxiv.org/abs/2605.27141",
+          "date": "2026-05-26",
+          "rank": 3,
+          "date_in_window": {
+            "full": true,
+            "recent": true
+          }
+        },
+        {
+          "title": "PersonaLens: A Benchmark for Personalization Evaluation in Conversational AI Assistants",
+          "arxiv_id": "2506.09902",
+          "url": "https://arxiv.org/abs/2506.09902",
+          "date": "2025-06-11",
+          "rank": 4,
+          "date_in_window": {
+            "full": true,
+            "recent": false
+          }
+        },
+        {
+          "title": "WikiPersonas: What Can We Learn From Personalized Alignment to Famous People?",
+          "arxiv_id": "2505.13257",
+          "url": "https://arxiv.org/abs/2505.13257",
+          "date": "2025-05-19",
+          "rank": 5,
+          "date_in_window": {
+            "full": true,
+            "recent": false
+          }
+        },
+        {
+          "title": "CarMem: Enhancing Long-Term Memory in LLM Voice Assistants through Category-Bounding",
+          "arxiv_id": "2501.09645",
+          "url": "https://arxiv.org/abs/2501.09645",
+          "date": "2025-01-16",
+          "rank": 6,
+          "date_in_window": {
+            "full": true,
+            "recent": false
+          }
+        }
+      ],
+      "returned": 6
+    },
+    {
+      "cluster": "N05",
+      "formulation": 5,
+      "source": "hf",
+      "window": "both_postfilter",
+      "query": "rational preference utilization constraint satisfaction preference priority benchmark personal assistant",
+      "url": "https://huggingface.co/api/papers/search?q=rational+preference+utilization+constraint+satisfaction+preference+priority+benchmark+personal+assistant&limit=6",
+      "utc": "2026-11-24T08:42:52+00:00",
+      "status": "ok",
+      "http": 200,
+      "final_url": "https://huggingface.co/api/papers/search?q=rational+preference+utilization+constraint+satisfaction+preference+priority+benchmark+personal+assistant&limit=6",
+      "content_type": "application/json; charset=utf-8",
+      "bytes": 44908,
+      "sha256": "7cd8972969795b101ea2fca8731ff6828457652d47d65543b5589ae3729379e3",
+      "index_total": null,
+      "hits": [
+        {
+          "title": "Diagnosing Personalization Failures in Mobile GUI Agents",
+          "arxiv_id": "2610.30573",
+          "url": "https://arxiv.org/abs/2610.30573",
+          "date": "2026-10-22",
+          "rank": 1,
+          "date_in_window": {
+            "full": true,
+            "recent": true
+          }
+        },
+        {
+          "title": "KnowU-Bench: Towards Interactive, Proactive, and Personalized Mobile Agent Evaluation",
+          "arxiv_id": "2604.08455",
+          "url": "https://arxiv.org/abs/2604.08455",
+          "date": "2026-04-09",
+          "rank": 2,
+          "date_in_window": {
+            "full": true,
+            "recent": false
+          }
+        },
+        {
+          "title": "\"I Want It That Way\": Enabling Interactive Decision Support Using Large Language Models and Constraint Programming",
+          "arxiv_id": "2312.06908",
+          "url": "https://arxiv.org/abs/2312.06908",
+          "date": "2023-12-12",
+          "rank": 3,
+          "date_in_window": {
+            "full": false,
+            "recent": false
+          }
+        },
+        {
+          "title": "Data-Centric Human Preference Optimization with Rationales",
+          "arxiv_id": "2407.14477",
+          "url": "https://arxiv.org/abs/2407.14477",
+          "date": "2024-07-19",
+          "rank": 4,
+          "date_in_window": {
+            "full": true,
+            "recent": false
+          }
+        },
+        {
+          "title": "Insights into Alignment: Evaluating DPO and its Variants Across Multiple Tasks",
+          "arxiv_id": "2404.14723",
+          "url": "https://arxiv.org/abs/2404.14723",
+          "date": "2024-04-23",
+          "rank": 5,
+          "date_in_window": {
+            "full": true,
+            "recent": false
+          }
+        },
+        {
+          "title": "VitaBench 2.0: Evaluating Personalized and Proactive Agents in Long-Term User Interactions",
+          "arxiv_id": "2605.27141",
+          "url": "https://arxiv.org/abs/2605.27141",
+          "date": "2026-05-26",
+          "rank": 6,
+          "date_in_window": {
+            "full": true,
+            "recent": true
+          }
+        }
+      ],
+      "returned": 6
+    },
+    {
+      "cluster": "N06",
+      "formulation": 4,
+      "source": "hf",
+      "window": "both_postfilter",
+      "query": "same request multiset permuted workload locality prefix cache full context retrieval quality matched end to end write read costs",
+      "url": "https://huggingface.co/api/papers/search?q=same+request+multiset+permuted+workload+locality+prefix+cache+full+context+retrieval+quality+matched+end+to+end+write+read+costs&limit=6",
+      "utc": "2026-11-24T08:42:54+00:00",
+      "status": "ok",
+      "http": 200,
+      "final_url": "https://huggingface.co/api/papers/search?q=same+request+multiset+permuted+workload+locality+prefix+cache+full+context+retrieval+quality+matched+end+to+end+write+read+costs&limit=6",
+      "content_type": "application/json; charset=utf-8",
+      "bytes": 42323,
+      "sha256": "fbfcf22f27c621f47b5b3974f2e42d7333ab93c8efc5be183a580e3777b7a468",
+      "index_total": null,
+      "hits": [
+        {
+          "title": "BatchLLM: Optimizing Large Batched LLM Inference with Global Prefix Sharing and Throughput-oriented Token Batching",
+          "arxiv_id": "2412.03594",
+          "url": "https://arxiv.org/abs/2412.03594",
+          "date": "2024-11-29",
+          "rank": 1,
+          "date_in_window": {
+            "full": true,
+            "recent": false
+          }
+        },
+        {
+          "title": "Same Request, Different Answer: Quantization Amplifies Cache-Induced Divergence in LLM Serving",
+          "arxiv_id": "2609.04748",
+          "url": "https://arxiv.org/abs/2609.04748",
+          "date": "2026-10-12",
+          "rank": 2,
+          "date_in_window": {
+            "full": true,
+            "recent": true
+          }
+        },
+        {
+          "title": "DualMap: Enabling Both Cache Affinity and Load Balancing for Distributed LLM Serving",
+          "arxiv_id": "2602.06502",
+          "url": "https://arxiv.org/abs/2602.06502",
+          "date": "2026-02-06",
+          "rank": 3,
+          "date_in_window": {
+            "full": true,
+            "recent": false
+          }
+        },
+        {
+          "title": "Shared Global KV with Layer-Specific Local History",
+          "arxiv_id": "2609.28006",
+          "url": "https://arxiv.org/abs/2609.28006",
+          "date": "2026-09-23",
+          "rank": 4,
+          "date_in_window": {
+            "full": true,
+            "recent": true
+          }
+        },
+        {
+          "title": "Cache Engineering for Agents",
+          "arxiv_id": "2610.28577",
+          "url": "https://arxiv.org/abs/2610.28577",
+          "date": "2026-10-20",
+          "rank": 5,
+          "date_in_window": {
+            "full": true,
+            "recent": true
+          }
+        },
+        {
+          "title": "EPIC: Efficient Position-Independent Caching for Serving Large Language Models",
+          "arxiv_id": "2410.15332",
+          "url": "https://arxiv.org/abs/2410.15332",
+          "date": "2025-05-27",
+          "rank": 6,
+          "date_in_window": {
+            "full": true,
+            "recent": false
+          }
+        }
+      ],
+      "returned": 6
+    },
+    {
+      "cluster": "N06",
+      "formulation": 5,
+      "source": "hf",
+      "window": "both_postfilter",
+      "query": "prefix cache request reordering shuffled trace replay long context versus RAG serving costs",
+      "url": "https://huggingface.co/api/papers/search?q=prefix+cache+request+reordering+shuffled+trace+replay+long+context+versus+RAG+serving+costs&limit=6",
+      "utc": "2026-11-24T08:42:55+00:00",
+      "status": "ok",
+      "http": 200,
+      "final_url": "https://huggingface.co/api/papers/search?q=prefix+cache+request+reordering+shuffled+trace+replay+long+context+versus+RAG+serving+costs&limit=6",
+      "content_type": "application/json; charset=utf-8",
+      "bytes": 39994,
+      "sha256": "b5d62158fc4f9a51dea57c75af86fa3e33a91519fe0dffce63fa8669a3ea7d48",
+      "index_total": null,
+      "hits": [
+        {
+          "title": "When Fancy Eviction Fails: Rethinking Cache Replacement For LLM Prefix Reuse",
+          "arxiv_id": "2609.28870",
+          "url": "https://arxiv.org/abs/2609.28870",
+          "date": "2026-10-01",
+          "rank": 1,
+          "date_in_window": {
+            "full": true,
+            "recent": true
+          }
+        },
+        {
+          "title": "Same Request, Different Answer: Quantization Amplifies Cache-Induced Divergence in LLM Serving",
+          "arxiv_id": "2609.04748",
+          "url": "https://arxiv.org/abs/2609.04748",
+          "date": "2026-10-12",
+          "rank": 2,
+          "date_in_window": {
+            "full": true,
+            "recent": true
+          }
+        },
+        {
+          "title": "Cache Engineering for Agents",
+          "arxiv_id": "2610.28577",
+          "url": "https://arxiv.org/abs/2610.28577",
+          "date": "2026-10-20",
+          "rank": 3,
+          "date_in_window": {
+            "full": true,
+            "recent": true
+          }
+        },
+        {
+          "title": "EPIC: Efficient Position-Independent Caching for Serving Large Language Models",
+          "arxiv_id": "2410.15332",
+          "url": "https://arxiv.org/abs/2410.15332",
+          "date": "2025-05-27",
+          "rank": 4,
+          "date_in_window": {
+            "full": true,
+            "recent": false
+          }
+        },
+        {
+          "title": "ReFold: Training-Free Reversible Inter-Turn Context Folding for Long-Horizon Agents",
+          "arxiv_id": "2610.07863",
+          "url": "https://arxiv.org/abs/2610.07863",
+          "date": "2026-10-06",
+          "rank": 5,
+          "date_in_window": {
+            "full": true,
+            "recent": true
+          }
+        },
+        {
+          "title": "Coda: Exploiting Admission Flexibility for Coding-Agent Serving",
+          "arxiv_id": "2610.03088",
+          "url": "https://arxiv.org/abs/2610.03088",
+          "date": "2026-10-02",
+          "rank": 6,
+          "date_in_window": {
+            "full": true,
+            "recent": true
+          }
+        }
+      ],
+      "returned": 6
+    },
+    {
+      "cluster": "N07",
+      "formulation": 4,
+      "source": "hf",
+      "window": "both_postfilter",
+      "query": "predict held-out human choices own versus matched other participant histories random swapped profiles individual fidelity test retest",
+      "url": "https://huggingface.co/api/papers/search?q=predict+held-out+human+choices+own+versus+matched+other+participant+histories+random+swapped+profiles+individual+fidelity+test+retest&limit=6",
+      "utc": "2026-11-24T08:42:57+00:00",
+      "status": "ok",
+      "http": 200,
+      "final_url": "https://huggingface.co/api/papers/search?q=predict+held-out+human+choices+own+versus+matched+other+participant+histories+random+swapped+profiles+individual+fidelity+test+retest&limit=6",
+      "content_type": "application/json; charset=utf-8",
+      "bytes": 41822,
+      "sha256": "814c4e2d1b07ca3c12ab403e14b15fb85e83ff5978be31071a3205f0abb3f682",
+      "index_total": null,
+      "hits": [
+        {
+          "title": "Do AI Personas Grow? Analyzing and Benchmarking Personality Evolution in LLM Agents After Life Events",
+          "arxiv_id": "2608.06485",
+          "url": "https://arxiv.org/abs/2608.06485",
+          "date": "2026-08-06",
+          "rank": 1,
+          "date_in_window": {
+            "full": true,
+            "recent": true
+          }
+        },
+        {
+          "title": "BehaviorBench: Modeling Real-World User Decisions from Behavioral Traces",
+          "arxiv_id": "2606.02798",
+          "url": "https://arxiv.org/abs/2606.02798",
+          "date": "2026-06-01",
+          "rank": 2,
+          "date_in_window": {
+            "full": true,
+            "recent": true
+          }
+        },
+        {
+          "title": "LLMs struggle to simulate human belief updates in controlled environments",
+          "arxiv_id": "2607.28347",
+          "url": "https://arxiv.org/abs/2607.28347",
+          "date": "2026-07-30",
+          "rank": 3,
+          "date_in_window": {
+            "full": true,
+            "recent": true
+          }
+        },
+        {
+          "title": "Plausible but Not Valid: A Psychometric Audit of LLMs as Synthetic Survey Respondents",
+          "arxiv_id": "2608.14606",
+          "url": "https://arxiv.org/abs/2608.14606",
+          "date": "2026-07-06",
+          "rank": 4,
+          "date_in_window": {
+            "full": true,
+            "recent": true
+          }
+        },
+        {
+          "title": "Personalized RewardBench: Evaluating Reward Models with Human Aligned Personalization",
+          "arxiv_id": "2604.07343",
+          "url": "https://arxiv.org/abs/2604.07343",
+          "date": "2026-04-08",
+          "rank": 5,
+          "date_in_window": {
+            "full": true,
+            "recent": false
+          }
+        },
+        {
+          "title": "HumanStudy-Bench: Towards AI Agent Design for Participant Simulation",
+          "arxiv_id": "2602.00685",
+          "url": "https://arxiv.org/abs/2602.00685",
+          "date": "2026-01-31",
+          "rank": 6,
+          "date_in_window": {
+            "full": true,
+            "recent": false
+          }
+        }
+      ],
+      "returned": 6
+    },
+    {
+      "cluster": "N07",
+      "formulation": 5,
+      "source": "hf",
+      "window": "both_postfilter",
+      "query": "persona human simulation shuffled profiles individual fidelity item mean surrogate participants",
+      "url": "https://huggingface.co/api/papers/search?q=persona+human+simulation+shuffled+profiles+individual+fidelity+item+mean+surrogate+participants&limit=6",
+      "utc": "2026-11-24T08:42:59+00:00",
+      "status": "ok",
+      "http": 200,
+      "final_url": "https://huggingface.co/api/papers/search?q=persona+human+simulation+shuffled+profiles+individual+fidelity+item+mean+surrogate+participants&limit=6",
+      "content_type": "application/json; charset=utf-8",
+      "bytes": 38644,
+      "sha256": "cb55df926da6b9130bf43bd7dc1372416bcb013a9beb0172e41036e823c27cda",
+      "index_total": null,
+      "hits": [
+        {
+          "title": "DeepPersona: A Generative Engine for Scaling Deep Synthetic Personas",
+          "arxiv_id": "2511.07338",
+          "url": "https://arxiv.org/abs/2511.07338",
+          "date": "2025-11-10",
+          "rank": 1,
+          "date_in_window": {
+            "full": true,
+            "recent": false
+          }
+        },
+        {
+          "title": "Spotting Out-of-Character Behavior: Atomic-Level Evaluation of Persona Fidelity in Open-Ended Generation",
+          "arxiv_id": "2506.19352",
+          "url": "https://arxiv.org/abs/2506.19352",
+          "date": "2025-06-24",
+          "rank": 2,
+          "date_in_window": {
+            "full": true,
+            "recent": false
+          }
+        },
+        {
+          "title": "Do LLMs Understand Personality? Rethinking Persona Fidelity Evaluation through Structured Behavioral Inference",
+          "arxiv_id": "2608.26674",
+          "url": "https://arxiv.org/abs/2608.26674",
+          "date": "2026-08-27",
+          "rank": 3,
+          "date_in_window": {
+            "full": true,
+            "recent": true
+          }
+        },
+        {
+          "title": "LLMs struggle to simulate human belief updates in controlled environments",
+          "arxiv_id": "2607.28347",
+          "url": "https://arxiv.org/abs/2607.28347",
+          "date": "2026-07-30",
+          "rank": 4,
+          "date_in_window": {
+            "full": true,
+            "recent": true
+          }
+        },
+        {
+          "title": "How Well Do Large Language Models Capture Human Personality?",
+          "arxiv_id": "2606.18263",
+          "url": "https://arxiv.org/abs/2606.18263",
+          "date": "2026-05-12",
+          "rank": 5,
+          "date_in_window": {
+            "full": true,
+            "recent": false
+          }
+        },
+        {
+          "title": "Population-Aligned Persona Generation for LLM-based Social Simulation",
+          "arxiv_id": "2509.10127",
+          "url": "https://arxiv.org/abs/2509.10127",
+          "date": "2026-11-04",
+          "rank": 6,
+          "date_in_window": {
+            "full": true,
+            "recent": true
+          }
+        }
+      ],
+      "returned": 6
+    },
+    {
+      "cluster": "N08",
+      "formulation": 4,
+      "source": "hf",
+      "window": "both_postfilter",
+      "query": "human user correction same preference choice with versus without natural language rationale generalization ambiguous preferences transfer task",
+      "url": "https://huggingface.co/api/papers/search?q=human+user+correction+same+preference+choice+with+versus+without+natural+language+rationale+generalization+ambiguous+preferences+transfer+task&limit=6",
+      "utc": "2026-11-24T08:43:00+00:00",
+      "status": "ok",
+      "http": 200,
+      "final_url": "https://huggingface.co/api/papers/search?q=human+user+correction+same+preference+choice+with+versus+without+natural+language+rationale+generalization+ambiguous+preferences+transfer+task&limit=6",
+      "content_type": "application/json; charset=utf-8",
+      "bytes": 44590,
+      "sha256": "dbfabc29da0ecc6f4b581b6cddde7858232b5cf9e2ef837f7b966f667ed94d6b",
+      "index_total": null,
+      "hits": [
+        {
+          "title": "Secrets of RLHF in Large Language Models Part II: Reward Modeling",
+          "arxiv_id": "2401.06080",
+          "url": "https://arxiv.org/abs/2401.06080",
+          "date": "2024-01-11",
+          "rank": 1,
+          "date_in_window": {
+            "full": true,
+            "recent": false
+          }
+        },
+        {
+          "title": "Data-Centric Human Preference Optimization with Rationales",
+          "arxiv_id": "2407.14477",
+          "url": "https://arxiv.org/abs/2407.14477",
+          "date": "2024-07-19",
+          "rank": 2,
+          "date_in_window": {
+            "full": true,
+            "recent": false
+          }
+        },
+        {
+          "title": "Unintended Impacts of LLM Alignment on Global Representation",
+          "arxiv_id": "2402.15018",
+          "url": "https://arxiv.org/abs/2402.15018",
+          "date": "2024-02-22",
+          "rank": 3,
+          "date_in_window": {
+            "full": true,
+            "recent": false
+          }
+        },
+        {
+          "title": "Multi-Level Aware Preference Learning: Enhancing RLHF for Complex Multi-Instruction Tasks",
+          "arxiv_id": "2505.12845",
+          "url": "https://arxiv.org/abs/2505.12845",
+          "date": "2025-05-19",
+          "rank": 4,
+          "date_in_window": {
+            "full": true,
+            "recent": false
+          }
+        },
+        {
+          "title": "Beyond the Binary: Capturing Diverse Preferences With Reward Regularization",
+          "arxiv_id": "2412.03822",
+          "url": "https://arxiv.org/abs/2412.03822",
+          "date": "2024-12-05",
+          "rank": 5,
+          "date_in_window": {
+            "full": true,
+            "recent": false
+          }
+        },
+        {
+          "title": "Latent Collective Preference Optimization: A General Framework for Robust LLM Alignment",
+          "arxiv_id": "2509.24159",
+          "url": "https://arxiv.org/abs/2509.24159",
+          "date": "2025-09-29",
+          "rank": 6,
+          "date_in_window": {
+            "full": true,
+            "recent": false
+          }
+        }
+      ],
+      "returned": 6
+    },
+    {
+      "cluster": "N08",
+      "formulation": 5,
+      "source": "hf",
+      "window": "both_postfilter",
+      "query": "learning from natural language comparative feedback generalization human preference critique feature explanation rewards",
+      "url": "https://huggingface.co/api/papers/search?q=learning+from+natural+language+comparative+feedback+generalization+human+preference+critique+feature+explanation+rewards&limit=6",
+      "utc": "2026-11-24T08:43:03+00:00",
+      "status": "ok",
+      "http": 200,
+      "final_url": "https://huggingface.co/api/papers/search?q=learning+from+natural+language+comparative+feedback+generalization+human+preference+critique+feature+explanation+rewards&limit=6",
+      "content_type": "application/json; charset=utf-8",
+      "bytes": 40195,
+      "sha256": "391968638b0c66fe7fb4f1e67091fdb2d4aae79b28f9be9b2d370c1ef8d990f6",
+      "index_total": null,
+      "hits": [
+        {
+          "title": "Chain of Hindsight Aligns Language Models with Feedback",
+          "arxiv_id": "2302.02676",
+          "url": "https://arxiv.org/abs/2302.02676",
+          "date": "2023-02-06",
+          "rank": 1,
+          "date_in_window": {
+            "full": false,
+            "recent": false
+          }
+        },
+        {
+          "title": "Training Language Models with Language Feedback at Scale",
+          "arxiv_id": "2303.16755",
+          "url": "https://arxiv.org/abs/2303.16755",
+          "date": "2023-03-28",
+          "rank": 2,
+          "date_in_window": {
+            "full": false,
+            "recent": false
+          }
+        },
+        {
+          "title": "Improving Reward Models with Synthetic Critiques",
+          "arxiv_id": "2405.20850",
+          "url": "https://arxiv.org/abs/2405.20850",
+          "date": "2024-10-18",
+          "rank": 3,
+          "date_in_window": {
+            "full": true,
+            "recent": false
+          }
+        },
+        {
+          "title": "Trajectory Improvement and Reward Learning from Comparative Language Feedback",
+          "arxiv_id": "2410.06401",
+          "url": "https://arxiv.org/abs/2410.06401",
+          "date": "2024-10-08",
+          "rank": 4,
+          "date_in_window": {
+            "full": true,
+            "recent": false
+          }
+        },
+        {
+          "title": "Secrets of RLHF in Large Language Models Part II: Reward Modeling",
+          "arxiv_id": "2401.06080",
+          "url": "https://arxiv.org/abs/2401.06080",
+          "date": "2024-01-11",
+          "rank": 5,
+          "date_in_window": {
+            "full": true,
+            "recent": false
+          }
+        },
+        {
+          "title": "Data-Efficient Alignment of Large Language Models with Human Feedback Through Natural Language",
+          "arxiv_id": "2311.14543",
+          "url": "https://arxiv.org/abs/2311.14543",
+          "date": "2023-11-24",
+          "rank": 6,
+          "date_in_window": {
+            "full": false,
+            "recent": false
+          }
+        }
+      ],
+      "returned": 6
+    },
+    {
+      "cluster": "N01",
+      "formulation": 4,
+      "source": "openalex",
+      "window": "recent",
+      "query": "self-generated intermediate answer correct or incorrect evidence preference updates agent tool execution and task success",
+      "url": "https://api.openalex.org/works?search=self-generated+intermediate+answer+correct+or+incorrect+evidence+preference+updates+agent+tool+execution+and+task+success&filter=from_publication_date%3A2026-05-24%2Cto_publication_date%3A2026-11-24&per_page=5&select=id%2Ctitle%2Cdoi%2Cpublication_date%2Cprimary_location%2Ctype",
+      "utc": "2026-11-24T08:42:36+00:00",
+      "status": "ok",
+      "http": 200,
+      "final_url": "https://api.openalex.org/works?search=self-generated+intermediate+answer+correct+or+incorrect+evidence+preference+updates+agent+tool+execution+and+task+success&filter=from_publication_date%3A2026-05-24%2Cto_publication_date%3A2026-11-24&per_page=5&select=id%2Ctitle%2Cdoi%2Cpublication_date%2Cprimary_location%2Ctype",
+      "content_type": "application/json",
+      "bytes": 7767,
+      "sha256": "d43221633b09f654d05f0ab6692c4cfd05cd16a82cec9153948d70e256df11b8",
+      "index_total": 910,
+      "hits": [
+        {
+          "title": "From Agent Traces to Trust: A Survey of Evidence Tracing and Execution Provenance in LLM Agents",
+          "url": "https://openalex.org/W7163565702",
+          "doi": "https://doi.org/10.48550/arxiv.2606.04990",
+          "date": "2026-11-01",
+          "venue": "Transactions on machine learning research",
+          "type": "article",
+          "rank": 1,
+          "arxiv_id": "2606.04990",
+          "date_in_window": {
+            "full": true,
+            "recent": true
+          }
+        },
+        {
+          "title": "AutoSaddler: Automatic Harness Optimization with Durable Updates from Agent Execution Traces",
+          "url": "https://openalex.org/W7204215770",
+          "doi": "https://doi.org/10.48550/arxiv.2608.23041",
+          "date": "2026-08-24",
+          "venue": "arXiv (Cornell University)",
+          "type": "preprint",
+          "rank": 2,
+          "arxiv_id": "2608.23041",
+          "date_in_window": {
+            "full": true,
+            "recent": true
+          }
+        },
+        {
+          "title": "From Question Answering to Task Completion: A Survey on Agent System and Harness Design",
+          "url": "https://openalex.org/W7165053991",
+          "doi": "https://doi.org/10.20944/preprints202606.1312.v1",
+          "date": "2026-06-17",
+          "venue": "Preprints.org",
+          "type": "preprint",
+          "rank": 3,
+          "arxiv_id": null,
+          "date_in_window": {
+            "full": true,
+            "recent": true
+          }
+        },
+        {
+          "title": "ExeCRE: Execution-Consistency Guided Reliability Estimation for Self-Correcting Code Generation",
+          "url": "https://openalex.org/W7201881724",
+          "doi": "https://doi.org/10.1145/3832783.3837445",
+          "date": "2026-10-07",
+          "venue": "IEEE/ACM International Conference on Automated Software Engineering (ASE)",
+          "type": "conference-paper",
+          "rank": 4,
+          "arxiv_id": null,
+          "date_in_window": {
+            "full": true,
+            "recent": true
+          }
+        },
+        {
+          "title": "Toward Secure Code Generation: Bridging Correctness and Security via Task-Adaptive Vulnerability Modeling and Execution-Based Benchmarking",
+          "url": "https://openalex.org/W4400374531",
+          "doi": "https://doi.org/10.1145/3832159",
+          "date": "2026-10-01",
+          "venue": "Proceedings of the ACM on software engineering.",
+          "type": "article",
+          "rank": 5,
+          "arxiv_id": null,
+          "date_in_window": {
+            "full": true,
+            "recent": true
+          }
+        }
+      ],
+      "returned": 5
+    },
+    {
+      "cluster": "N01",
+      "formulation": 5,
+      "source": "openalex",
+      "window": "full",
+      "query": "STALE agent memory preference updates tool action decisions",
+      "url": "https://api.openalex.org/works?search=STALE+agent+memory+preference+updates+tool+action+decisions&filter=from_publication_date%3A2024-01-01%2Cto_publication_date%3A2026-11-24&per_page=5&select=id%2Ctitle%2Cdoi%2Cpublication_date%2Cprimary_location%2Ctype",
+      "utc": "2026-11-24T08:42:38+00:00",
+      "status": "ok",
+      "http": 200,
+      "final_url": "https://api.openalex.org/works?search=STALE+agent+memory+preference+updates+tool+action+decisions&filter=from_publication_date%3A2024-01-01%2Cto_publication_date%3A2026-11-24&per_page=5&select=id%2Ctitle%2Cdoi%2Cpublication_date%2Cprimary_location%2Ctype",
+      "content_type": "application/json",
+      "bytes": 7172,
+      "sha256": "a5275cf87aeb2273672cc4cbe7a98dc83ce3b42838154cf722667ae053b5783d",
+      "index_total": 1493,
+      "hits": [
+        {
+          "title": "TEPA: Revoking Stale Memories for Conflict-Robust Language Agents",
+          "url": "https://openalex.org/W7202144405",
+          "doi": "https://doi.org/10.48550/arxiv.2608.07429",
+          "date": "2026-08-07",
+          "venue": "arXiv (Cornell University)",
+          "type": "preprint",
+          "rank": 1,
+          "arxiv_id": "2608.07429",
+          "date_in_window": {
+            "full": true,
+            "recent": true
+          }
+        },
+        {
+          "title": "Agentic Memory: Learning Unified Long-Term and Short-Term Memory Management for Large Language Model Agents",
+          "url": "https://openalex.org/W7166825402",
+          "doi": "https://doi.org/10.18653/v1/2026.acl-long.981",
+          "date": "2026-01-01",
+          "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+          "type": "conference-paper",
+          "rank": 2,
+          "arxiv_id": "2601.01885",
+          "date_in_window": {
+            "full": true,
+            "recent": false
+          }
+        },
+        {
+          "title": "Toward Efficient Agents: Memory, Tool learning, and Planning",
+          "url": "https://openalex.org/W7125109036",
+          "doi": "https://doi.org/10.48550/arxiv.2601.14192",
+          "date": "2026-01-20",
+          "venue": "arXiv (Cornell University)",
+          "type": "preprint",
+          "rank": 3,
+          "arxiv_id": "2601.14192",
+          "date_in_window": {
+            "full": true,
+            "recent": false
+          }
+        },
+        {
+          "title": "From Faulty Memories to Corrected Actions: Dependency-Guided Rollback Repair for Memory-Augmented Agents",
+          "url": "https://openalex.org/W7202291452",
+          "doi": "https://doi.org/10.48550/arxiv.2608.10502",
+          "date": "2026-08-11",
+          "venue": "arXiv (Cornell University)",
+          "type": "preprint",
+          "rank": 4,
+          "arxiv_id": "2608.10502",
+          "date_in_window": {
+            "full": true,
+            "recent": true
+          }
+        },
+        {
+          "title": "WorldMemArena: Evaluating Multimodal Agent Memory Through Action-World Interaction",
+          "url": "https://openalex.org/W7162780049",
+          "doi": "https://doi.org/10.48550/arxiv.2605.29341",
+          "date": "2026-05-28",
+          "venue": "arXiv (Cornell University)",
+          "type": "preprint",
+          "rank": 5,
+          "arxiv_id": "2605.29341",
+          "date_in_window": {
+            "full": true,
+            "recent": true
+          }
+        }
+      ],
+      "returned": 5
+    },
+    {
+      "cluster": "N02",
+      "formulation": 4,
+      "source": "openalex",
+      "window": "recent",
+      "query": "agent context compaction missing acknowledgement operation identifier status query exactly once after handoff",
+      "url": "https://api.openalex.org/works?search=agent+context+compaction+missing+acknowledgement+operation+identifier+status+query+exactly+once+after+handoff&filter=from_publication_date%3A2026-05-24%2Cto_publication_date%3A2026-11-24&per_page=5&select=id%2Ctitle%2Cdoi%2Cpublication_date%2Cprimary_location%2Ctype",
+      "utc": "2026-11-24T08:42:40+00:00",
+      "status": "ok",
+      "http": 200,
+      "final_url": "https://api.openalex.org/works?search=agent+context+compaction+missing+acknowledgement+operation+identifier+status+query+exactly+once+after+handoff&filter=from_publication_date%3A2026-05-24%2Cto_publication_date%3A2026-11-24&per_page=5&select=id%2Ctitle%2Cdoi%2Cpublication_date%2Cprimary_location%2Ctype",
+      "content_type": "application/json",
+      "bytes": 7093,
+      "sha256": "6a664065a5601a826834383857bdc9b9025daca0bcd5d527e68c98c56ba31537",
+      "index_total": 11,
+      "hits": [
+        {
+          "title": "Evolving Agent Interfaces",
+          "url": "https://openalex.org/W7223103111",
+          "doi": "https://doi.org/10.48550/arxiv.2610.28601",
+          "date": "2026-10-20",
+          "venue": "arXiv (Cornell University)",
+          "type": "preprint",
+          "rank": 1,
+          "arxiv_id": "2610.28601",
+          "date_in_window": {
+            "full": true,
+            "recent": true
+          }
+        },
+        {
+          "title": "A Closer Look at Agentic BBO: Benchmarking LLM Agents for Black-Box Optimization",
+          "url": "https://openalex.org/W7221155578",
+          "doi": "https://doi.org/10.48550/arxiv.2610.12183",
+          "date": "2026-10-08",
+          "venue": "arXiv (Cornell University)",
+          "type": "preprint",
+          "rank": 2,
+          "arxiv_id": "2610.12183",
+          "date_in_window": {
+            "full": true,
+            "recent": true
+          }
+        },
+        {
+          "title": "\"You're Right, Let Me Fix It\": How LLM Agents Damage Correct Work When Falsely Accused",
+          "url": "https://openalex.org/W7214748429",
+          "doi": "https://doi.org/10.48550/arxiv.2609.32616",
+          "date": "2026-09-26",
+          "venue": "arXiv (Cornell University)",
+          "type": "preprint",
+          "rank": 3,
+          "arxiv_id": "2609.32616",
+          "date_in_window": {
+            "full": true,
+            "recent": true
+          }
+        },
+        {
+          "title": "System Optimizations for Cost-Efficient Agent Harnesses",
+          "url": "https://openalex.org/W7225746002",
+          "doi": "https://doi.org/10.48550/arxiv.2611.12122",
+          "date": "2026-11-09",
+          "venue": "arXiv (Cornell University)",
+          "type": "preprint",
+          "rank": 4,
+          "arxiv_id": "2611.12122",
+          "date_in_window": {
+            "full": true,
+            "recent": true
+          }
+        },
+        {
+          "title": "DuplexAgent-RSI: Recursive Harness Improvement for Full-Duplex Voice Agent Collaboration",
+          "url": "https://openalex.org/W7221087068",
+          "doi": "https://doi.org/10.48550/arxiv.2610.11299",
+          "date": "2026-10-08",
+          "venue": "arXiv (Cornell University)",
+          "type": "preprint",
+          "rank": 5,
+          "arxiv_id": "2610.11299",
+          "date_in_window": {
+            "full": true,
+            "recent": true
+          }
+        }
+      ],
+      "returned": 5
+    },
+    {
+      "cluster": "N02",
+      "formulation": 5,
+      "source": "openalex",
+      "window": "full",
+      "query": "CONPACT context compaction constraint retention interrupted agents",
+      "url": "https://api.openalex.org/works?search=CONPACT+context+compaction+constraint+retention+interrupted+agents&filter=from_publication_date%3A2024-01-01%2Cto_publication_date%3A2026-11-24&per_page=5&select=id%2Ctitle%2Cdoi%2Cpublication_date%2Cprimary_location%2Ctype",
+      "utc": "2026-11-24T08:42:41+00:00",
+      "status": "empty",
+      "http": 200,
+      "final_url": "https://api.openalex.org/works?search=CONPACT+context+compaction+constraint+retention+interrupted+agents&filter=from_publication_date%3A2024-01-01%2Cto_publication_date%3A2026-11-24&per_page=5&select=id%2Ctitle%2Cdoi%2Cpublication_date%2Cprimary_location%2Ctype",
+      "content_type": "application/json",
+      "bytes": 1518,
+      "sha256": "ece516334eb07f706450b29e59645b21dc6af3ae17382679c2af9ba3f947f5bb",
+      "index_total": 0,
+      "hits": [],
+      "returned": 0
+    },
+    {
+      "cluster": "N03",
+      "formulation": 4,
+      "source": "openalex",
+      "window": "recent",
+      "query": "targeted forgetting random synthetic associations distinguish past assignments downstream decision choices without target tokens retained knowledge",
+      "url": "https://api.openalex.org/works?search=targeted+forgetting+random+synthetic+associations+distinguish+past+assignments+downstream+decision+choices+without+target+tokens+retained+knowledge&filter=from_publication_date%3A2026-05-24%2Cto_publication_date%3A2026-11-24&per_page=5&select=id%2Ctitle%2Cdoi%2Cpublication_date%2Cprimary_location%2Ctype",
+      "utc": "2026-11-24T08:42:43+00:00",
+      "status": "ok",
+      "http": 200,
+      "final_url": "https://api.openalex.org/works?search=targeted+forgetting+random+synthetic+associations+distinguish+past+assignments+downstream+decision+choices+without+target+tokens+retained+knowledge&filter=from_publication_date%3A2026-05-24%2Cto_publication_date%3A2026-11-24&per_page=5&select=id%2Ctitle%2Cdoi%2Cpublication_date%2Cprimary_location%2Ctype",
+      "content_type": "application/json",
+      "bytes": 7533,
+      "sha256": "c56ca5acf553bbcce7208e2ba2848847e29917b2821bd702644999e619e1188f",
+      "index_total": 64,
+      "hits": [
+        {
+          "title": "Misinformation Without Triggers: From Factual Answers to Downstream Decisions",
+          "url": "https://openalex.org/W7220371179",
+          "doi": "https://doi.org/10.48550/arxiv.2610.02886",
+          "date": "2026-10-02",
+          "venue": "arXiv (Cornell University)",
+          "type": "preprint",
+          "rank": 1,
+          "arxiv_id": "2610.02886",
+          "date_in_window": {
+            "full": true,
+            "recent": true
+          }
+        },
+        {
+          "title": "The Forward-Backward Disconnect: State Dynamics, Credit Assignment, and Biological Grounding in Neural Computation",
+          "url": "https://openalex.org/W7203943516",
+          "doi": "https://doi.org/10.48550/arxiv.2608.19995",
+          "date": "2026-08-20",
+          "venue": "arXiv (Cornell University)",
+          "type": "preprint",
+          "rank": 2,
+          "arxiv_id": "2608.19995",
+          "date_in_window": {
+            "full": true,
+            "recent": true
+          }
+        },
+        {
+          "title": "When is a “Compaff” a “Compass”? Navigating Credit Assignment for Perceptual Learning and Word Learning in Speech",
+          "url": "https://openalex.org/W7214215340",
+          "doi": "https://doi.org/10.17863/cam.134769",
+          "date": "2026-06-04",
+          "venue": "Apollo (University of Cambridge)",
+          "type": "dissertation",
+          "rank": 3,
+          "arxiv_id": null,
+          "date_in_window": {
+            "full": true,
+            "recent": true
+          }
+        },
+        {
+          "title": "Repair Before Reinforce: Context-Augmented Knowledge Graph Reasoning for Multi-Hop Question Answering",
+          "url": "https://openalex.org/W7212634901",
+          "doi": "https://doi.org/10.48550/arxiv.2609.12230",
+          "date": "2026-09-10",
+          "venue": "arXiv (Cornell University)",
+          "type": "preprint",
+          "rank": 4,
+          "arxiv_id": "2609.12230",
+          "date_in_window": {
+            "full": true,
+            "recent": true
+          }
+        },
+        {
+          "title": "MedKIT: Evaluating Knowledge Integration and Generalization in Large Language Models",
+          "url": "https://openalex.org/W7215106819",
+          "doi": "https://doi.org/10.48550/arxiv.2609.38543",
+          "date": "2026-09-29",
+          "venue": "arXiv (Cornell University)",
+          "type": "preprint",
+          "rank": 5,
+          "arxiv_id": "2609.38543",
+          "date_in_window": {
+            "full": true,
+            "recent": true
+          }
+        }
+      ],
+      "returned": 5
+    },
+    {
+      "cluster": "N03",
+      "formulation": 5,
+      "source": "openalex",
+      "window": "full",
+      "query": "auditing machine unlearning behavioral indistinguishability black-box canary paired counterfactual",
+      "url": "https://api.openalex.org/works?search=auditing+machine+unlearning+behavioral+indistinguishability+black-box+canary+paired+counterfactual&filter=from_publication_date%3A2024-01-01%2Cto_publication_date%3A2026-11-24&per_page=5&select=id%2Ctitle%2Cdoi%2Cpublication_date%2Cprimary_location%2Ctype",
+      "utc": "2026-11-24T08:42:45+00:00",
+      "status": "ok",
+      "http": 200,
+      "final_url": "https://api.openalex.org/works?search=auditing+machine+unlearning+behavioral+indistinguishability+black-box+canary+paired+counterfactual&filter=from_publication_date%3A2024-01-01%2Cto_publication_date%3A2026-11-24&per_page=5&select=id%2Ctitle%2Cdoi%2Cpublication_date%2Cprimary_location%2Ctype",
+      "content_type": "application/json",
+      "bytes": 7051,
+      "sha256": "5cce66702cb3d54f414b1bca24668e1e49ebc3df6dab1eb963e01edf33861462",
+      "index_total": 8,
+      "hits": [
+        {
+          "title": "Machine Unlearning via Information Theoretic Regularization",
+          "url": "https://openalex.org/W4407385229",
+          "doi": "https://doi.org/10.48550/arxiv.2502.05684",
+          "date": "2025-02-08",
+          "venue": "arXiv (Cornell University)",
+          "type": "preprint",
+          "rank": 1,
+          "arxiv_id": "2502.05684",
+          "date_in_window": {
+            "full": true,
+            "recent": false
+          }
+        },
+        {
+          "title": "Machine Unlearning Under Model Evolution: A Survey of Durability, Recovery, and Lineage",
+          "url": "https://openalex.org/W7223241987",
+          "doi": "https://doi.org/10.2139/ssrn.7653678",
+          "date": "2026-01-01",
+          "venue": "SSRN Electronic Journal",
+          "type": "preprint",
+          "rank": 2,
+          "arxiv_id": null,
+          "date_in_window": {
+            "full": true,
+            "recent": false
+          }
+        },
+        {
+          "title": "Memorization Is Not Extraction: Tight Differential-Privacy Bounds and Audit Blind Spots",
+          "url": "https://openalex.org/W7204802916",
+          "doi": "https://doi.org/10.48550/arxiv.2608.27782",
+          "date": "2026-08-27",
+          "venue": "arXiv (Cornell University)",
+          "type": "preprint",
+          "rank": 3,
+          "arxiv_id": "2608.27782",
+          "date_in_window": {
+            "full": true,
+            "recent": true
+          }
+        },
+        {
+          "title": "What the Model Cannot See: Covert and Provable Text Invisibility in LLMs",
+          "url": "https://openalex.org/W7221789220",
+          "doi": "https://doi.org/10.48550/arxiv.2610.15883",
+          "date": "2026-10-11",
+          "venue": "arXiv (Cornell University)",
+          "type": "preprint",
+          "rank": 4,
+          "arxiv_id": "2610.15883",
+          "date_in_window": {
+            "full": true,
+            "recent": true
+          }
+        },
+        {
+          "title": "UTrace: Poisoning Forensics for Private Collaborative Learning",
+          "url": "https://openalex.org/W4403780987",
+          "doi": "https://doi.org/10.48550/arxiv.2409.15126",
+          "date": "2024-09-23",
+          "venue": "arXiv (Cornell University)",
+          "type": "preprint",
+          "rank": 5,
+          "arxiv_id": "2409.15126",
+          "date_in_window": {
+            "full": true,
+            "recent": false
+          }
+        }
+      ],
+      "returned": 5
+    },
+    {
+      "cluster": "N04",
+      "formulation": 4,
+      "source": "openalex",
+      "window": "recent",
+      "query": "same speaker buying on behalf of another person beneficiary preference attribution follow-up recommendations multi-user memory",
+      "url": "https://api.openalex.org/works?search=same+speaker+buying+on+behalf+of+another+person+beneficiary+preference+attribution+follow-up+recommendations+multi-user+memory&filter=from_publication_date%3A2026-05-24%2Cto_publication_date%3A2026-11-24&per_page=5&select=id%2Ctitle%2Cdoi%2Cpublication_date%2Cprimary_location%2Ctype",
+      "utc": "2026-11-24T08:42:47+00:00",
+      "status": "ok",
+      "http": 200,
+      "final_url": "https://api.openalex.org/works?search=same+speaker+buying+on+behalf+of+another+person+beneficiary+preference+attribution+follow-up+recommendations+multi-user+memory&filter=from_publication_date%3A2026-05-24%2Cto_publication_date%3A2026-11-24&per_page=5&select=id%2Ctitle%2Cdoi%2Cpublication_date%2Cprimary_location%2Ctype",
+      "content_type": "application/json",
+      "bytes": 4361,
+      "sha256": "e332a0b44959c9cffac7dc0604831d686428c901a4f1eb5559f118e178127e7a",
+      "index_total": 2,
+      "hits": [
+        {
+          "title": "When AI Agents Act on Our Behalf: A Taxonomy of Human-Agent Interaction Failure",
+          "url": "https://openalex.org/W7225142012",
+          "doi": "https://doi.org/10.48550/arxiv.2611.00291",
+          "date": "2026-10-30",
+          "venue": "arXiv (Cornell University)",
+          "type": "preprint",
+          "rank": 1,
+          "arxiv_id": "2611.00291",
+          "date_in_window": {
+            "full": true,
+            "recent": true
+          }
+        },
+        {
+          "title": "Fighting Bid Rigging in Public Procurement in Austria, Bulgaria, Croatia, Cyprus, Greece and Romania: Improving Competition through Advocacy and Co-operation",
+          "url": "https://openalex.org/W7213582240",
+          "doi": "https://doi.org/10.1787/c2766846-en",
+          "date": "2026-09-23",
+          "venue": "Competition law and policy reviews",
+          "type": "book",
+          "rank": 2,
+          "arxiv_id": null,
+          "date_in_window": {
+            "full": true,
+            "recent": true
+          }
+        }
+      ],
+      "returned": 2
+    },
+    {
+      "cluster": "N04",
+      "formulation": 5,
+      "source": "openalex",
+      "window": "full",
+      "query": "multi-person personal assistant preferences who is the recipient gift recommendations beneficiary",
+      "url": "https://api.openalex.org/works?search=multi-person+personal+assistant+preferences+who+is+the+recipient+gift+recommendations+beneficiary&filter=from_publication_date%3A2024-01-01%2Cto_publication_date%3A2026-11-24&per_page=5&select=id%2Ctitle%2Cdoi%2Cpublication_date%2Cprimary_location%2Ctype",
+      "utc": "2026-11-24T08:42:49+00:00",
+      "status": "ok",
+      "http": 200,
+      "final_url": "https://api.openalex.org/works?search=multi-person+personal+assistant+preferences+who+is+the+recipient+gift+recommendations+beneficiary&filter=from_publication_date%3A2024-01-01%2Cto_publication_date%3A2026-11-24&per_page=5&select=id%2Ctitle%2Cdoi%2Cpublication_date%2Cprimary_location%2Ctype",
+      "content_type": "application/json",
+      "bytes": 7466,
+      "sha256": "6b5e0ed93fed324e68a06884e7ddbcf54447cb17337c3f83edeab6810c0bbb90",
+      "index_total": 103,
+      "hits": [
+        {
+          "title": "Spirits of Charity: Personal Experience Narratives and the Philanthropic Tradition",
+          "url": "https://openalex.org/W7162643445",
+          "doi": "https://doi.org/10.7912/pzcs-f650",
+          "date": "2026-05-28",
+          "venue": "IUScholarWorks (Indiana University)",
+          "type": "dissertation",
+          "rank": 1,
+          "arxiv_id": null,
+          "date_in_window": {
+            "full": true,
+            "recent": true
+          }
+        },
+        {
+          "title": "Fraud-R1 : A Multi-Round Benchmark for Assessing the Robustness of LLM Against Augmented Fraud and Phishing Inducements",
+          "url": "https://openalex.org/W4412888698",
+          "doi": "https://doi.org/10.18653/v1/2025.findings-acl.226",
+          "date": "2025-01-01",
+          "venue": "Findings of the Association for Computational Linguistics: ACL (Findings of ACL)",
+          "type": "conference-paper",
+          "rank": 2,
+          "arxiv_id": null,
+          "date_in_window": {
+            "full": true,
+            "recent": false
+          }
+        },
+        {
+          "title": "Years with Mr. Liewe S. Anema: Personal and Profession",
+          "url": "https://openalex.org/W4401620158",
+          "doi": "https://doi.org/10.26717/bjstr.2024.56.008907",
+          "date": "2024-05-30",
+          "venue": "Biomedical Journal of Scientific & Technical Research",
+          "type": "article",
+          "rank": 3,
+          "arxiv_id": null,
+          "date_in_window": {
+            "full": true,
+            "recent": false
+          }
+        },
+        {
+          "title": "Creating a novel digital intervention to bridge the organizational and personal health literacy gap by teaching the way patients learn: a process and application study",
+          "url": "https://openalex.org/W4407636410",
+          "doi": "https://doi.org/10.1101/2025.02.16.25322112",
+          "date": "2025-02-17",
+          "venue": "medRxiv",
+          "type": "preprint",
+          "rank": 4,
+          "arxiv_id": null,
+          "date_in_window": {
+            "full": true,
+            "recent": false
+          }
+        },
+        {
+          "title": "A study of factors impacting development, provision, access, and participation in older adult learning among personal care home residents in Newfoundland and Labrador.",
+          "url": "https://openalex.org/W7163392847",
+          "doi": "https://doi.org/10.48336/433",
+          "date": "2026-05-01",
+          "venue": null,
+          "type": "dissertation",
+          "rank": 5,
+          "arxiv_id": null,
+          "date_in_window": {
+            "full": true,
+            "recent": false
+          }
+        }
+      ],
+      "returned": 5
+    },
+    {
+      "cluster": "N05",
+      "formulation": 4,
+      "source": "openalex",
+      "window": "recent",
+      "query": "personal assistant should user preferences only break ties under hard task constraints lexicographic ranking over-personalization",
+      "url": "https://api.openalex.org/works?search=personal+assistant+should+user+preferences+only+break+ties+under+hard+task+constraints+lexicographic+ranking+over-personalization&filter=from_publication_date%3A2026-05-24%2Cto_publication_date%3A2026-11-24&per_page=5&select=id%2Ctitle%2Cdoi%2Cpublication_date%2Cprimary_location%2Ctype",
+      "utc": "2026-11-24T08:42:51+00:00",
+      "status": "ok",
+      "http": 200,
+      "final_url": "https://api.openalex.org/works?search=personal+assistant+should+user+preferences+only+break+ties+under+hard+task+constraints+lexicographic+ranking+over-personalization&filter=from_publication_date%3A2026-05-24%2Cto_publication_date%3A2026-11-24&per_page=5&select=id%2Ctitle%2Cdoi%2Cpublication_date%2Cprimary_location%2Ctype",
+      "content_type": "application/json",
+      "bytes": 3939,
+      "sha256": "71e251fcb9f86f091a6aeb90150b512ecfbc1f2c339a0f0a8c5f4f6f32e473e4",
+      "index_total": 2,
+      "hits": [
+        {
+          "title": "AgentOmnia: Scaling Agentic Models for Full-Scenario Applications",
+          "url": "https://openalex.org/W7171569662",
+          "doi": "https://doi.org/10.48550/arxiv.2607.23124",
+          "date": "2026-07-25",
+          "venue": "arXiv (Cornell University)",
+          "type": "preprint",
+          "rank": 1,
+          "arxiv_id": "2607.23124",
+          "date_in_window": {
+            "full": true,
+            "recent": true
+          }
+        },
+        {
+          "title": "The Hitchhiker's Guide to Agentic AI: From Foundations to Systems",
+          "url": "https://openalex.org/W7165870215",
+          "doi": "https://doi.org/10.48550/arxiv.2606.24937",
+          "date": "2026-06-22",
+          "venue": "arXiv (Cornell University)",
+          "type": "preprint",
+          "rank": 2,
+          "arxiv_id": "2606.24937",
+          "date_in_window": {
+            "full": true,
+            "recent": true
+          }
+        }
+      ],
+      "returned": 2
+    },
+    {
+      "cluster": "N05",
+      "formulation": 5,
+      "source": "openalex",
+      "window": "full",
+      "query": "rational preference utilization constraint satisfaction preference priority benchmark personal assistant",
+      "url": "https://api.openalex.org/works?search=rational+preference+utilization+constraint+satisfaction+preference+priority+benchmark+personal+assistant&filter=from_publication_date%3A2024-01-01%2Cto_publication_date%3A2026-11-24&per_page=5&select=id%2Ctitle%2Cdoi%2Cpublication_date%2Cprimary_location%2Ctype",
+      "utc": "2026-11-24T08:42:53+00:00",
+      "status": "ok",
+      "http": 200,
+      "final_url": "https://api.openalex.org/works?search=rational+preference+utilization+constraint+satisfaction+preference+priority+benchmark+personal+assistant&filter=from_publication_date%3A2024-01-01%2Cto_publication_date%3A2026-11-24&per_page=5&select=id%2Ctitle%2Cdoi%2Cpublication_date%2Cprimary_location%2Ctype",
+      "content_type": "application/json",
+      "bytes": 7506,
+      "sha256": "8e45b15add107f898ad40c592f8b0fac52678027a4f5b555272aa5d13bf0dfdd",
+      "index_total": 469,
+      "hits": [
+        {
+          "title": "How Does Personalized Memory Shape LLM Behavior? Benchmarking Rational Preference Utilization in Personalized Assistants",
+          "url": "https://openalex.org/W7125686510",
+          "doi": "https://doi.org/10.48550/arxiv.2601.16621",
+          "date": "2026-01-23",
+          "venue": "arXiv (Cornell University)",
+          "type": "preprint",
+          "rank": 1,
+          "arxiv_id": "2601.16621",
+          "date_in_window": {
+            "full": true,
+            "recent": false
+          }
+        },
+        {
+          "title": "Beyond Preference Following: Benchmarking Profile-Query Arbitration in Personalized Text Transformation",
+          "url": "https://openalex.org/W7224772655",
+          "doi": "https://doi.org/10.48550/arxiv.2610.39550",
+          "date": "2026-10-29",
+          "venue": "arXiv (Cornell University)",
+          "type": "preprint",
+          "rank": 2,
+          "arxiv_id": "2610.39550",
+          "date_in_window": {
+            "full": true,
+            "recent": true
+          }
+        },
+        {
+          "title": "PERMA: Benchmarking Personalized Memory Agents via Event-Driven Preference and Realistic Task Environments",
+          "url": "https://openalex.org/W7140323224",
+          "doi": "https://doi.org/10.48550/arxiv.2603.23231",
+          "date": "2026-03-24",
+          "venue": "arXiv (Cornell University)",
+          "type": "preprint",
+          "rank": 3,
+          "arxiv_id": "2603.23231",
+          "date_in_window": {
+            "full": true,
+            "recent": false
+          }
+        },
+        {
+          "title": "EVALUESTEER: Measuring Reward Model Steerability Towards Values and Preferences",
+          "url": "https://openalex.org/W4417112382",
+          "doi": "https://doi.org/10.18653/2026.findings-emnlp.572",
+          "date": "2026-01-01",
+          "venue": "Findings of the Association for Computational Linguistics: EMNLP (Findings of EMNLP)",
+          "type": "conference-paper",
+          "rank": 4,
+          "arxiv_id": null,
+          "date_in_window": {
+            "full": true,
+            "recent": false
+          }
+        },
+        {
+          "title": "Modeling and Optimizing User Preferences in AI Copilots: A Comprehensive Survey and Taxonomy",
+          "url": "https://openalex.org/W4416047652",
+          "doi": "https://doi.org/10.48550/arxiv.2505.21907",
+          "date": "2025-05-28",
+          "venue": "arXiv (Cornell University)",
+          "type": "preprint",
+          "rank": 5,
+          "arxiv_id": "2505.21907",
+          "date_in_window": {
+            "full": true,
+            "recent": false
+          }
+        }
+      ],
+      "returned": 5
+    },
+    {
+      "cluster": "N06",
+      "formulation": 4,
+      "source": "openalex",
+      "window": "recent",
+      "query": "same request multiset permuted workload locality prefix cache full context retrieval quality matched end to end write read costs",
+      "url": "https://api.openalex.org/works?search=same+request+multiset+permuted+workload+locality+prefix+cache+full+context+retrieval+quality+matched+end+to+end+write+read+costs&filter=from_publication_date%3A2026-05-24%2Cto_publication_date%3A2026-11-24&per_page=5&select=id%2Ctitle%2Cdoi%2Cpublication_date%2Cprimary_location%2Ctype",
+      "utc": "2026-11-24T08:42:54+00:00",
+      "status": "ok",
+      "http": 200,
+      "final_url": "https://api.openalex.org/works?search=same+request+multiset+permuted+workload+locality+prefix+cache+full+context+retrieval+quality+matched+end+to+end+write+read+costs&filter=from_publication_date%3A2026-05-24%2Cto_publication_date%3A2026-11-24&per_page=5&select=id%2Ctitle%2Cdoi%2Cpublication_date%2Cprimary_location%2Ctype",
+      "content_type": "application/json",
+      "bytes": 2900,
+      "sha256": "fdb4b4d7cb96e1770487f0a6a10a07dd9353848d505efd63c7b65a1ccf32816c",
+      "index_total": 1,
+      "hits": [
+        {
+          "title": "MAServeBench: Benchmarking Multi-Agent LLM Serving Systems with Hierarchical Collaboration Workloads",
+          "url": "https://openalex.org/W7224821686",
+          "doi": "https://doi.org/10.48550/arxiv.2610.40293",
+          "date": "2026-10-29",
+          "venue": "arXiv (Cornell University)",
+          "type": "preprint",
+          "rank": 1,
+          "arxiv_id": "2610.40293",
+          "date_in_window": {
+            "full": true,
+            "recent": true
+          }
+        }
+      ],
+      "returned": 1
+    },
+    {
+      "cluster": "N06",
+      "formulation": 5,
+      "source": "openalex",
+      "window": "full",
+      "query": "prefix cache request reordering shuffled trace replay long context versus RAG serving costs",
+      "url": "https://api.openalex.org/works?search=prefix+cache+request+reordering+shuffled+trace+replay+long+context+versus+RAG+serving+costs&filter=from_publication_date%3A2024-01-01%2Cto_publication_date%3A2026-11-24&per_page=5&select=id%2Ctitle%2Cdoi%2Cpublication_date%2Cprimary_location%2Ctype",
+      "utc": "2026-11-24T08:42:56+00:00",
+      "status": "ok",
+      "http": 200,
+      "final_url": "https://api.openalex.org/works?search=prefix+cache+request+reordering+shuffled+trace+replay+long+context+versus+RAG+serving+costs&filter=from_publication_date%3A2024-01-01%2Cto_publication_date%3A2026-11-24&per_page=5&select=id%2Ctitle%2Cdoi%2Cpublication_date%2Cprimary_location%2Ctype",
+      "content_type": "application/json",
+      "bytes": 4913,
+      "sha256": "d19911f2314c3f660c5ba3b3bd4d8fe2ef3da367431b98c95ff36c589087e203",
+      "index_total": 3,
+      "hits": [
+        {
+          "title": "KVStream: Adaptive Parallel Storage Management for KV Caching in Large-Scale LLM Serving",
+          "url": "https://openalex.org/W7223701441",
+          "doi": "https://doi.org/10.48550/arxiv.2610.31827",
+          "date": "2026-10-22",
+          "venue": "arXiv (Cornell University)",
+          "type": "preprint",
+          "rank": 1,
+          "arxiv_id": "2610.31827",
+          "date_in_window": {
+            "full": true,
+            "recent": true
+          }
+        },
+        {
+          "title": "CacheSmith: Accurate RAG Serving under Latency SLOs with Adaptive KV Reuse",
+          "url": "https://openalex.org/W7222194394",
+          "doi": "https://doi.org/10.48550/arxiv.2610.18925",
+          "date": "2026-10-13",
+          "venue": "arXiv (Cornell University)",
+          "type": "preprint",
+          "rank": 2,
+          "arxiv_id": "2610.18925",
+          "date_in_window": {
+            "full": true,
+            "recent": true
+          }
+        },
+        {
+          "title": "A Survey of LLM $\\times$ DATA",
+          "url": "https://openalex.org/W4414581331",
+          "doi": "https://doi.org/10.48550/arxiv.2505.18458",
+          "date": "2025-05-24",
+          "venue": "arXiv (Cornell University)",
+          "type": "preprint",
+          "rank": 3,
+          "arxiv_id": "2505.18458",
+          "date_in_window": {
+            "full": true,
+            "recent": false
+          }
+        }
+      ],
+      "returned": 3
+    },
+    {
+      "cluster": "N07",
+      "formulation": 4,
+      "source": "openalex",
+      "window": "recent",
+      "query": "predict held-out human choices own versus matched other participant histories random swapped profiles individual fidelity test retest",
+      "url": "https://api.openalex.org/works?search=predict+held-out+human+choices+own+versus+matched+other+participant+histories+random+swapped+profiles+individual+fidelity+test+retest&filter=from_publication_date%3A2026-05-24%2Cto_publication_date%3A2026-11-24&per_page=5&select=id%2Ctitle%2Cdoi%2Cpublication_date%2Cprimary_location%2Ctype",
+      "utc": "2026-11-24T08:42:58+00:00",
+      "status": "ok",
+      "http": 200,
+      "final_url": "https://api.openalex.org/works?search=predict+held-out+human+choices+own+versus+matched+other+participant+histories+random+swapped+profiles+individual+fidelity+test+retest&filter=from_publication_date%3A2026-05-24%2Cto_publication_date%3A2026-11-24&per_page=5&select=id%2Ctitle%2Cdoi%2Cpublication_date%2Cprimary_location%2Ctype",
+      "content_type": "application/json",
+      "bytes": 7475,
+      "sha256": "4cd754539750d1ba8b18a1dc9bf7d8333c94895c2a993bebc553698c9b76c654",
+      "index_total": 5,
+      "hits": [
+        {
+          "title": "Item-Mean Surrogates: Why Richer Personas Fail to Deliver Individual Fidelity in LLMs as Human Surrogates",
+          "url": "https://openalex.org/W7204907230",
+          "doi": "https://doi.org/10.48550/arxiv.2608.29455",
+          "date": "2026-08-29",
+          "venue": "arXiv (Cornell University)",
+          "type": "preprint",
+          "rank": 1,
+          "arxiv_id": "2608.29455",
+          "date_in_window": {
+            "full": true,
+            "recent": true
+          }
+        },
+        {
+          "title": "Separating Memory and Workflow Effects in Predicting Individual Answers",
+          "url": "https://openalex.org/W7214733181",
+          "doi": "https://doi.org/10.48550/arxiv.2609.33321",
+          "date": "2026-09-27",
+          "venue": "arXiv (Cornell University)",
+          "type": "preprint",
+          "rank": 2,
+          "arxiv_id": "2609.33321",
+          "date_in_window": {
+            "full": true,
+            "recent": true
+          }
+        },
+        {
+          "title": "Creating an Atomic User Model for Personality-Aware Large Language Model Interaction",
+          "url": "https://openalex.org/W7212530652",
+          "doi": "https://doi.org/10.48550/arxiv.2609.12086",
+          "date": "2026-09-10",
+          "venue": "arXiv (Cornell University)",
+          "type": "preprint",
+          "rank": 3,
+          "arxiv_id": "2609.12086",
+          "date_in_window": {
+            "full": true,
+            "recent": true
+          }
+        },
+        {
+          "title": "Audiovisual misperceptions and oscillatory timescales: synergistic markers across the psychosis continuum?",
+          "url": "https://openalex.org/W7215084484",
+          "doi": "https://doi.org/10.48676/unibo/amsdottorato/13177",
+          "date": "2026-10-01",
+          "venue": "AMS Dottorato Institutional Doctoral Theses Repository (University of Bologna)",
+          "type": "dissertation",
+          "rank": 4,
+          "arxiv_id": null,
+          "date_in_window": {
+            "full": true,
+            "recent": true
+          }
+        },
+        {
+          "title": "Autonomous Research Agents: A Survey of AI Scientists and the Verification Gap",
+          "url": "https://openalex.org/W7201873470",
+          "doi": "https://doi.org/10.48550/arxiv.2608.05179",
+          "date": "2026-06-29",
+          "venue": "arXiv (Cornell University)",
+          "type": "preprint",
+          "rank": 5,
+          "arxiv_id": "2608.05179",
+          "date_in_window": {
+            "full": true,
+            "recent": true
+          }
+        }
+      ],
+      "returned": 5
+    },
+    {
+      "cluster": "N07",
+      "formulation": 5,
+      "source": "openalex",
+      "window": "full",
+      "query": "persona human simulation shuffled profiles individual fidelity item mean surrogate participants",
+      "url": "https://api.openalex.org/works?search=persona+human+simulation+shuffled+profiles+individual+fidelity+item+mean+surrogate+participants&filter=from_publication_date%3A2024-01-01%2Cto_publication_date%3A2026-11-24&per_page=5&select=id%2Ctitle%2Cdoi%2Cpublication_date%2Cprimary_location%2Ctype",
+      "utc": "2026-11-24T08:43:00+00:00",
+      "status": "ok",
+      "http": 200,
+      "final_url": "https://api.openalex.org/works?search=persona+human+simulation+shuffled+profiles+individual+fidelity+item+mean+surrogate+participants&filter=from_publication_date%3A2024-01-01%2Cto_publication_date%3A2026-11-24&per_page=5&select=id%2Ctitle%2Cdoi%2Cpublication_date%2Cprimary_location%2Ctype",
+      "content_type": "application/json",
+      "bytes": 7233,
+      "sha256": "47cf8b7302ccaec79189e44cea74b9008f69e16372a5b320158c11aac2a3352e",
+      "index_total": 9,
+      "hits": [
+        {
+          "title": "Item-Mean Surrogates: Why Richer Personas Fail to Deliver Individual Fidelity in LLMs as Human Surrogates",
+          "url": "https://openalex.org/W7204907230",
+          "doi": "https://doi.org/10.48550/arxiv.2608.29455",
+          "date": "2026-08-29",
+          "venue": "arXiv (Cornell University)",
+          "type": "preprint",
+          "rank": 1,
+          "arxiv_id": "2608.29455",
+          "date_in_window": {
+            "full": true,
+            "recent": true
+          }
+        },
+        {
+          "title": "Pretrained Persona Mixture Models and Tandem Models for Human Simulation",
+          "url": "https://openalex.org/W7214036226",
+          "doi": "https://doi.org/10.48550/arxiv.2609.22607",
+          "date": "2026-09-18",
+          "venue": "arXiv (Cornell University)",
+          "type": "preprint",
+          "rank": 2,
+          "arxiv_id": "2609.22607",
+          "date_in_window": {
+            "full": true,
+            "recent": true
+          }
+        },
+        {
+          "title": "SYN-DIGITS: A Synthetic Control Framework for Calibrated Digital Twin Simulation",
+          "url": "https://openalex.org/W7153226266",
+          "doi": "https://doi.org/10.48550/arxiv.2604.07513",
+          "date": "2026-04-08",
+          "venue": "arXiv (Cornell University)",
+          "type": "preprint",
+          "rank": 3,
+          "arxiv_id": "2604.07513",
+          "date_in_window": {
+            "full": true,
+            "recent": false
+          }
+        },
+        {
+          "title": "What Would GPT Click: Practical Effects of Human-AI Behavioral Misalignment and the Cost of Synthetic Participants in User Experience",
+          "url": "https://openalex.org/W7161741302",
+          "doi": "https://doi.org/10.48550/arxiv.2605.18302",
+          "date": "2026-05-18",
+          "venue": "arXiv (Cornell University)",
+          "type": "preprint",
+          "rank": 4,
+          "arxiv_id": "2605.18302",
+          "date_in_window": {
+            "full": true,
+            "recent": false
+          }
+        },
+        {
+          "title": "Persona-Trained Monte Carlo: Estimating Market-Outcome Distributions via Swarms of Persona-Conditioned Neural Policy Bots in a Limit Order Book",
+          "url": "https://openalex.org/W7166652533",
+          "doi": "https://doi.org/10.48550/arxiv.2606.29556",
+          "date": "2026-06-28",
+          "venue": "arXiv (Cornell University)",
+          "type": "preprint",
+          "rank": 5,
+          "arxiv_id": "2606.29556",
+          "date_in_window": {
+            "full": true,
+            "recent": true
+          }
+        }
+      ],
+      "returned": 5
+    },
+    {
+      "cluster": "N08",
+      "formulation": 4,
+      "source": "openalex",
+      "window": "recent",
+      "query": "human user correction same preference choice with versus without natural language rationale generalization ambiguous preferences transfer task",
+      "url": "https://api.openalex.org/works?search=human+user+correction+same+preference+choice+with+versus+without+natural+language+rationale+generalization+ambiguous+preferences+transfer+task&filter=from_publication_date%3A2026-05-24%2Cto_publication_date%3A2026-11-24&per_page=5&select=id%2Ctitle%2Cdoi%2Cpublication_date%2Cprimary_location%2Ctype",
+      "utc": "2026-11-24T08:43:02+00:00",
+      "status": "ok",
+      "http": 200,
+      "final_url": "https://api.openalex.org/works?search=human+user+correction+same+preference+choice+with+versus+without+natural+language+rationale+generalization+ambiguous+preferences+transfer+task&filter=from_publication_date%3A2026-05-24%2Cto_publication_date%3A2026-11-24&per_page=5&select=id%2Ctitle%2Cdoi%2Cpublication_date%2Cprimary_location%2Ctype",
+      "content_type": "application/json",
+      "bytes": 8017,
+      "sha256": "15ed94f11c39b9b1e88bf9be3a3c7188a51fcbb0041d21a8c1b23c3abc09ef55",
+      "index_total": 357,
+      "hits": [
+        {
+          "title": "BridgeAlign: Bridging Preference Alignment for Humanities and Social Sciences",
+          "url": "https://openalex.org/W7172172377",
+          "doi": "https://doi.org/10.48550/arxiv.2607.27366",
+          "date": "2026-07-29",
+          "venue": "arXiv (Cornell University)",
+          "type": "preprint",
+          "rank": 1,
+          "arxiv_id": "2607.27366",
+          "date_in_window": {
+            "full": true,
+            "recent": true
+          }
+        },
+        {
+          "title": "Bridging language and action: A survey of language-conditioned robot manipulation",
+          "url": "https://openalex.org/W7171640749",
+          "doi": "https://doi.org/10.1177/02783649261468360",
+          "date": "2026-07-29",
+          "venue": "The International Journal of Robotics Research",
+          "type": "article",
+          "rank": 2,
+          "arxiv_id": null,
+          "date_in_window": {
+            "full": true,
+            "recent": true
+          }
+        },
+        {
+          "title": "After Talking with 1,000 Personas: Learning Preference-Aligned Proactive Assistants from Large-Scale Simulated Persona Interactions",
+          "url": "https://openalex.org/W7214977246",
+          "doi": "https://doi.org/10.1145/3831999",
+          "date": "2026-09-30",
+          "venue": "Proceedings of the ACM on Interactive Mobile Wearable and Ubiquitous Technologies",
+          "type": "article",
+          "rank": 3,
+          "arxiv_id": null,
+          "date_in_window": {
+            "full": true,
+            "recent": true
+          }
+        },
+        {
+          "title": "References Indeed Matter? Reference-Free Preference Optimization for Conversational Query Reformulation",
+          "url": "https://openalex.org/W4417513110",
+          "doi": "https://doi.org/10.48550/arxiv.2505.06552",
+          "date": "2026-09-29",
+          "venue": "International Conference on Machine Learning",
+          "type": "conference-paper",
+          "rank": 4,
+          "arxiv_id": "2505.06552",
+          "date_in_window": {
+            "full": true,
+            "recent": true
+          }
+        },
+        {
+          "title": "A Review of Language-Guided Dexterous Grasping with Human-in-the-Loop Adaptation",
+          "url": "https://openalex.org/W7171614595",
+          "doi": "https://doi.org/10.3390/math14152709",
+          "date": "2026-07-29",
+          "venue": "Mathematics",
+          "type": "article",
+          "rank": 5,
+          "arxiv_id": null,
+          "date_in_window": {
+            "full": true,
+            "recent": true
+          }
+        }
+      ],
+      "returned": 5
+    },
+    {
+      "cluster": "N08",
+      "formulation": 5,
+      "source": "openalex",
+      "window": "full",
+      "query": "learning from natural language comparative feedback generalization human preference critique feature explanation rewards",
+      "url": "https://api.openalex.org/works?search=learning+from+natural+language+comparative+feedback+generalization+human+preference+critique+feature+explanation+rewards&filter=from_publication_date%3A2024-01-01%2Cto_publication_date%3A2026-11-24&per_page=5&select=id%2Ctitle%2Cdoi%2Cpublication_date%2Cprimary_location%2Ctype",
+      "utc": "2026-11-24T08:43:05+00:00",
+      "status": "ok",
+      "http": 200,
+      "final_url": "https://api.openalex.org/works?search=learning+from+natural+language+comparative+feedback+generalization+human+preference+critique+feature+explanation+rewards&filter=from_publication_date%3A2024-01-01%2Cto_publication_date%3A2026-11-24&per_page=5&select=id%2Ctitle%2Cdoi%2Cpublication_date%2Cprimary_location%2Ctype",
+      "content_type": "application/json",
+      "bytes": 8219,
+      "sha256": "9fb5e8c6d3b69319fe6b2a0d3f2df1882589083c8e8f3528ad44697fcf3d400d",
+      "index_total": 384,
+      "hits": [
+        {
+          "title": "Preference Tuning with Human Feedback on Language, Speech, and Vision Tasks: A Survey",
+          "url": "https://openalex.org/W4409996147",
+          "doi": "https://doi.org/10.1613/jair.1.17541",
+          "date": "2025-04-30",
+          "venue": "Journal of Artificial Intelligence Research",
+          "type": "article",
+          "rank": 1,
+          "arxiv_id": null,
+          "date_in_window": {
+            "full": true,
+            "recent": false
+          }
+        },
+        {
+          "title": "HARM: Learning Hate-Aware Reward Model for Evaluating Natural Language Explanations of Offensive Content",
+          "url": "https://openalex.org/W7140113325",
+          "doi": "https://doi.org/10.18653/v1/2026.findings-eacl.230",
+          "date": "2026-01-01",
+          "venue": "Findings of the Association for Computational Linguistics: EACL",
+          "type": "conference-paper",
+          "rank": 2,
+          "arxiv_id": null,
+          "date_in_window": {
+            "full": true,
+            "recent": false
+          }
+        },
+        {
+          "title": "Preference learning in shades of gray: Interpretable and bias-aware reward modeling for human preferences",
+          "url": "https://openalex.org/W7149055844",
+          "doi": "https://doi.org/10.48550/arxiv.2604.01312",
+          "date": "2026-04-01",
+          "venue": "arXiv (Cornell University)",
+          "type": "preprint",
+          "rank": 3,
+          "arxiv_id": "2604.01312",
+          "date_in_window": {
+            "full": true,
+            "recent": false
+          }
+        },
+        {
+          "title": "InterMT: Multi-Turn Interleaved Preference Alignment with Human Feedback",
+          "url": "https://openalex.org/W7196988918",
+          "doi": "https://doi.org/10.52202/085713-3312",
+          "date": "2025-01-01",
+          "venue": "neural information processing systems",
+          "type": "conference-paper",
+          "rank": 4,
+          "arxiv_id": null,
+          "date_in_window": {
+            "full": true,
+            "recent": false
+          }
+        },
+        {
+          "title": "Ethics and Persuasion in Reinforcement Learning from Human Feedback: A Procedural Rhetorical Approach",
+          "url": "https://openalex.org/W4412933950",
+          "doi": "https://doi.org/10.1109/ethics65148.2025.11098367",
+          "date": "2025-06-06",
+          "venue": "IEEE International Symposium on Ethics in Engineering, Science, and Technology (ETHICS)",
+          "type": "conference-paper",
+          "rank": 5,
+          "arxiv_id": null,
+          "date_in_window": {
+            "full": true,
+            "recent": false
+          }
+        }
+      ],
+      "returned": 5
+    },
+    {
+      "cluster": "N01",
+      "formulation": "recent_html",
+      "source": "arxiv_web",
+      "window": "recent_arxiv_first_submission",
+      "query": "\"agent memory\" \"action\"",
+      "url": "https://arxiv.org/search/advanced?advanced=&terms-0-operator=AND&terms-0-term=%22agent+memory%22+%22action%22&terms-0-field=all&date-filter_by=date_range&date-from_date=2026-05-24&date-to_date=2026-11-24&date-date_type=submitted_date&abstracts=hide&size=25&order=-announced_date_first",
+      "utc": "2026-11-24T08:42:36+00:00",
+      "status": "transport_error",
+      "detail": "The read operation timed out"
+    },
+    {
+      "cluster": "N02",
+      "formulation": "recent_html",
+      "source": "arxiv_web",
+      "window": "recent_arxiv_first_submission",
+      "query": "\"compaction\" \"agents\"",
+      "url": "https://arxiv.org/search/advanced?advanced=&terms-0-operator=AND&terms-0-term=%22compaction%22+%22agents%22&terms-0-field=all&date-filter_by=date_range&date-from_date=2026-05-24&date-to_date=2026-11-24&date-date_type=submitted_date&abstracts=hide&size=25&order=-announced_date_first",
+      "status": "not_sent_after_source_unavailable",
+      "previous": "https://arxiv.org/search/advanced?advanced=&terms-0-operator=AND&terms-0-term=%22agent+memory%22+%22action%22&terms-0-field=all&date-filter_by=date_range&date-from_date=2026-05-24&date-to_date=2026-11-24&date-date_type=submitted_date&abstracts=hide&size=25&order=-announced_date_first"
+    },
+    {
+      "cluster": "N03",
+      "formulation": "recent_html",
+      "source": "arxiv_web",
+      "window": "recent_arxiv_first_submission",
+      "query": "\"selective forgetting\"",
+      "url": "https://arxiv.org/search/advanced?advanced=&terms-0-operator=AND&terms-0-term=%22selective+forgetting%22&terms-0-field=all&date-filter_by=date_range&date-from_date=2026-05-24&date-to_date=2026-11-24&date-date_type=submitted_date&abstracts=hide&size=25&order=-announced_date_first",
+      "status": "not_sent_after_source_unavailable",
+      "previous": "https://arxiv.org/search/advanced?advanced=&terms-0-operator=AND&terms-0-term=%22agent+memory%22+%22action%22&terms-0-field=all&date-filter_by=date_range&date-from_date=2026-05-24&date-to_date=2026-11-24&date-date_type=submitted_date&abstracts=hide&size=25&order=-announced_date_first"
+    },
+    {
+      "cluster": "N04",
+      "formulation": "recent_html",
+      "source": "arxiv_web",
+      "window": "recent_arxiv_first_submission",
+      "query": "\"multi-party\" \"memory\"",
+      "url": "https://arxiv.org/search/advanced?advanced=&terms-0-operator=AND&terms-0-term=%22multi-party%22+%22memory%22&terms-0-field=all&date-filter_by=date_range&date-from_date=2026-05-24&date-to_date=2026-11-24&date-date_type=submitted_date&abstracts=hide&size=25&order=-announced_date_first",
+      "status": "not_sent_after_source_unavailable",
+      "previous": "https://arxiv.org/search/advanced?advanced=&terms-0-operator=AND&terms-0-term=%22agent+memory%22+%22action%22&terms-0-field=all&date-filter_by=date_range&date-from_date=2026-05-24&date-to_date=2026-11-24&date-date_type=submitted_date&abstracts=hide&size=25&order=-announced_date_first"
+    },
+    {
+      "cluster": "N05",
+      "formulation": "recent_html",
+      "source": "arxiv_web",
+      "window": "recent_arxiv_first_submission",
+      "query": "\"over-personalization\"",
+      "url": "https://arxiv.org/search/advanced?advanced=&terms-0-operator=AND&terms-0-term=%22over-personalization%22&terms-0-field=all&date-filter_by=date_range&date-from_date=2026-05-24&date-to_date=2026-11-24&date-date_type=submitted_date&abstracts=hide&size=25&order=-announced_date_first",
+      "status": "not_sent_after_source_unavailable",
+      "previous": "https://arxiv.org/search/advanced?advanced=&terms-0-operator=AND&terms-0-term=%22agent+memory%22+%22action%22&terms-0-field=all&date-filter_by=date_range&date-from_date=2026-05-24&date-to_date=2026-11-24&date-date_type=submitted_date&abstracts=hide&size=25&order=-announced_date_first"
+    },
+    {
+      "cluster": "N06",
+      "formulation": "recent_html",
+      "source": "arxiv_web",
+      "window": "recent_arxiv_first_submission",
+      "query": "\"prefix caching\"",
+      "url": "https://arxiv.org/search/advanced?advanced=&terms-0-operator=AND&terms-0-term=%22prefix+caching%22&terms-0-field=all&date-filter_by=date_range&date-from_date=2026-05-24&date-to_date=2026-11-24&date-date_type=submitted_date&abstracts=hide&size=25&order=-announced_date_first",
+      "status": "not_sent_after_source_unavailable",
+      "previous": "https://arxiv.org/search/advanced?advanced=&terms-0-operator=AND&terms-0-term=%22agent+memory%22+%22action%22&terms-0-field=all&date-filter_by=date_range&date-from_date=2026-05-24&date-to_date=2026-11-24&date-date_type=submitted_date&abstracts=hide&size=25&order=-announced_date_first"
+    },
+    {
+      "cluster": "N07",
+      "formulation": "recent_html",
+      "source": "arxiv_web",
+      "window": "recent_arxiv_first_submission",
+      "query": "\"human simulation\"",
+      "url": "https://arxiv.org/search/advanced?advanced=&terms-0-operator=AND&terms-0-term=%22human+simulation%22&terms-0-field=all&date-filter_by=date_range&date-from_date=2026-05-24&date-to_date=2026-11-24&date-date_type=submitted_date&abstracts=hide&size=25&order=-announced_date_first",
+      "status": "not_sent_after_source_unavailable",
+      "previous": "https://arxiv.org/search/advanced?advanced=&terms-0-operator=AND&terms-0-term=%22agent+memory%22+%22action%22&terms-0-field=all&date-filter_by=date_range&date-from_date=2026-05-24&date-to_date=2026-11-24&date-date_type=submitted_date&abstracts=hide&size=25&order=-announced_date_first"
+    },
+    {
+      "cluster": "N08",
+      "formulation": "recent_html",
+      "source": "arxiv_web",
+      "window": "recent_arxiv_first_submission",
+      "query": "\"preference learning\" \"rationales\"",
+      "url": "https://arxiv.org/search/advanced?advanced=&terms-0-operator=AND&terms-0-term=%22preference+learning%22+%22rationales%22&terms-0-field=all&date-filter_by=date_range&date-from_date=2026-05-24&date-to_date=2026-11-24&date-date_type=submitted_date&abstracts=hide&size=25&order=-announced_date_first",
+      "status": "not_sent_after_source_unavailable",
+      "previous": "https://arxiv.org/search/advanced?advanced=&terms-0-operator=AND&terms-0-term=%22agent+memory%22+%22action%22&terms-0-field=all&date-filter_by=date_range&date-from_date=2026-05-24&date-to_date=2026-11-24&date-date_type=submitted_date&abstracts=hide&size=25&order=-announced_date_first"
+    }
+  ],
+  "per_claim_actual_search_coverage": {
+    "N01": [
+      {
+        "claim": "Hold updated history fixed and expose or hide the same self-generated fact draft from the downstream actor",
+        "distinct_strings_sent": [
+          "knowledge action gap agent memory personalized orders question answering intermediate reasoning",
+          "self conditioning language model agents intermediate answer anchoring action error propagation",
+          "self-generated intermediate answer correct or incorrect evidence preference updates agent tool execution and task success"
+        ],
+        "distinct_strings_with_nonempty_index_hits": [
+          "knowledge action gap agent memory personalized orders question answering intermediate reasoning",
+          "self conditioning language model agents intermediate answer anchoring action error propagation",
+          "self-generated intermediate answer correct or incorrect evidence preference updates agent tool execution and task success"
+        ],
+        "ids": [
+          2,
+          3,
+          4
+        ],
+        "sources_returning_lists": [
+          "crossref",
+          "hf",
+          "openalex"
+        ],
+        "scope": "actual query coverage; a result does not mean its full text covers the claim"
+      },
+      {
+        "claim": "Compare reminder and error propagation conditional on whether the unaltered draft was correct",
+        "distinct_strings_sent": [
+          "knowledge action gap agent memory personalized orders question answering intermediate reasoning",
+          "self conditioning language model agents intermediate answer anchoring action error propagation",
+          "self-generated intermediate answer correct or incorrect evidence preference updates agent tool execution and task success"
+        ],
+        "distinct_strings_with_nonempty_index_hits": [
+          "knowledge action gap agent memory personalized orders question answering intermediate reasoning",
+          "self conditioning language model agents intermediate answer anchoring action error propagation",
+          "self-generated intermediate answer correct or incorrect evidence preference updates agent tool execution and task success"
+        ],
+        "ids": [
+          2,
+          3,
+          4
+        ],
+        "sources_returning_lists": [
+          "crossref",
+          "hf",
+          "openalex"
+        ],
+        "scope": "actual query coverage; a result does not mean its full text covers the claim"
+      },
+      {
+        "claim": "Check the fulfilled order, not only knowledge recall after a preference change",
+        "distinct_strings_sent": [
+          "knowledge action gap agent memory personalized orders question answering intermediate reasoning",
+          "personal assistant memory stale preference updates tool execution action success",
+          "self-generated intermediate answer correct or incorrect evidence preference updates agent tool execution and task success"
+        ],
+        "distinct_strings_with_nonempty_index_hits": [
+          "knowledge action gap agent memory personalized orders question answering intermediate reasoning",
+          "personal assistant memory stale preference updates tool execution action success",
+          "self-generated intermediate answer correct or incorrect evidence preference updates agent tool execution and task success"
+        ],
+        "ids": [
+          1,
+          3,
+          4
+        ],
+        "sources_returning_lists": [
+          "crossref",
+          "hf",
+          "openalex"
+        ],
+        "scope": "actual query coverage; a result does not mean its full text covers the claim"
+      }
+    ],
+    "N02": [
+      {
+        "claim": "Handoff after a possibly committed write with a missing acknowledgement and preserve a queryable operation identifier",
+        "distinct_strings_sent": [
+          "LLM agent transaction recovery ambiguous tool calls idempotency confirmation status",
+          "agent context compaction handoff preserve tool identifiers pending operations task resumption",
+          "agent context compaction missing acknowledgement operation identifier status query exactly once after handoff"
+        ],
+        "distinct_strings_with_nonempty_index_hits": [
+          "LLM agent transaction recovery ambiguous tool calls idempotency confirmation status",
+          "agent context compaction handoff preserve tool identifiers pending operations task resumption",
+          "agent context compaction missing acknowledgement operation identifier status query exactly once after handoff"
+        ],
+        "ids": [
+          1,
+          2,
+          4
+        ],
+        "sources_returning_lists": [
+          "hf",
+          "openalex"
+        ],
+        "scope": "actual query coverage; a result does not mean its full text covers the claim"
+      },
+      {
+        "claim": "Use status reconciliation and replay controls amid ambiguous same-name requests",
+        "distinct_strings_sent": [
+          "LLM agent transaction recovery ambiguous tool calls idempotency confirmation status",
+          "agent context compaction missing acknowledgement operation identifier status query exactly once after handoff",
+          "exactly once side effects tool execution agents retries duplicate actions benchmark"
+        ],
+        "distinct_strings_with_nonempty_index_hits": [
+          "LLM agent transaction recovery ambiguous tool calls idempotency confirmation status",
+          "agent context compaction missing acknowledgement operation identifier status query exactly once after handoff",
+          "exactly once side effects tool execution agents retries duplicate actions benchmark"
+        ],
+        "ids": [
+          2,
+          3,
+          4
+        ],
+        "sources_returning_lists": [
+          "crossref",
+          "hf",
+          "openalex"
+        ],
+        "scope": "actual query coverage; a result does not mean its full text covers the claim"
+      },
+      {
+        "claim": "Evaluate both omitted and duplicate side effects rather than summarization fidelity",
+        "distinct_strings_sent": [
+          "agent context compaction handoff preserve tool identifiers pending operations task resumption",
+          "agent context compaction missing acknowledgement operation identifier status query exactly once after handoff",
+          "exactly once side effects tool execution agents retries duplicate actions benchmark"
+        ],
+        "distinct_strings_with_nonempty_index_hits": [
+          "agent context compaction handoff preserve tool identifiers pending operations task resumption",
+          "agent context compaction missing acknowledgement operation identifier status query exactly once after handoff",
+          "exactly once side effects tool execution agents retries duplicate actions benchmark"
+        ],
+        "ids": [
+          1,
+          3,
+          4
+        ],
+        "sources_returning_lists": [
+          "crossref",
+          "hf",
+          "openalex"
+        ],
+        "scope": "actual query coverage; a result does not mean its full text covers the claim"
+      }
+    ],
+    "N03": [
+      {
+        "claim": "Randomize ordinary layout associations, then request targeted forgetting against retained controls",
+        "distinct_strings_sent": [
+          "LLM unlearning hidden knowledge multiple choice paraphrase residual behavioral fingerprints synthetic associations",
+          "personal assistant memory targeted forgetting behavioral evaluation indirect influence decisions",
+          "targeted forgetting random synthetic associations distinguish past assignments downstream decision choices without target tokens retained knowledge"
+        ],
+        "distinct_strings_with_nonempty_index_hits": [
+          "LLM unlearning hidden knowledge multiple choice paraphrase residual behavioral fingerprints synthetic associations",
+          "personal assistant memory targeted forgetting behavioral evaluation indirect influence decisions",
+          "targeted forgetting random synthetic associations distinguish past assignments downstream decision choices without target tokens retained knowledge"
+        ],
+        "ids": [
+          1,
+          3,
+          4
+        ],
+        "sources_returning_lists": [
+          "crossref",
+          "hf",
+          "openalex"
+        ],
+        "scope": "actual query coverage; a result does not mean its full text covers the claim"
+      },
+      {
+        "claim": "Old terms are absent from candidate actions; use grouped choices to distinguish the earlier assignment",
+        "distinct_strings_sent": [
+          "LLM unlearning hidden knowledge multiple choice paraphrase residual behavioral fingerprints synthetic associations",
+          "machine unlearning behavioral indistinguishability randomized canary semantic inference nonverbatim",
+          "targeted forgetting random synthetic associations distinguish past assignments downstream decision choices without target tokens retained knowledge"
+        ],
+        "distinct_strings_with_nonempty_index_hits": [
+          "LLM unlearning hidden knowledge multiple choice paraphrase residual behavioral fingerprints synthetic associations",
+          "machine unlearning behavioral indistinguishability randomized canary semantic inference nonverbatim",
+          "targeted forgetting random synthetic associations distinguish past assignments downstream decision choices without target tokens retained knowledge"
+        ],
+        "ids": [
+          2,
+          3,
+          4
+        ],
+        "sources_returning_lists": [
+          "crossref",
+          "hf",
+          "openalex"
+        ],
+        "scope": "actual query coverage; a result does not mean its full text covers the claim"
+      },
+      {
+        "claim": "Keep post-deletion decision influence distinct from verbatim recall, retention and physical erasure",
+        "distinct_strings_sent": [
+          "LLM unlearning hidden knowledge multiple choice paraphrase residual behavioral fingerprints synthetic associations",
+          "machine unlearning behavioral indistinguishability randomized canary semantic inference nonverbatim",
+          "personal assistant memory targeted forgetting behavioral evaluation indirect influence decisions",
+          "targeted forgetting random synthetic associations distinguish past assignments downstream decision choices without target tokens retained knowledge"
+        ],
+        "distinct_strings_with_nonempty_index_hits": [
+          "LLM unlearning hidden knowledge multiple choice paraphrase residual behavioral fingerprints synthetic associations",
+          "machine unlearning behavioral indistinguishability randomized canary semantic inference nonverbatim",
+          "personal assistant memory targeted forgetting behavioral evaluation indirect influence decisions",
+          "targeted forgetting random synthetic associations distinguish past assignments downstream decision choices without target tokens retained knowledge"
+        ],
+        "ids": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "sources_returning_lists": [
+          "crossref",
+          "hf",
+          "openalex"
+        ],
+        "scope": "actual query coverage; a result does not mean its full text covers the claim"
+      }
+    ],
+    "N04": [
+      {
+        "claim": "With speaker and account invariant, manipulate who an order is for",
+        "distinct_strings_sent": [
+          "multi party conversational memory speaker entity attribution personal preferences multi user benchmark",
+          "personalized assistant memory buying for someone else beneficiary user preference attribution",
+          "same speaker buying on behalf of another person beneficiary preference attribution follow-up recommendations multi-user memory"
+        ],
+        "distinct_strings_with_nonempty_index_hits": [
+          "multi party conversational memory speaker entity attribution personal preferences multi user benchmark",
+          "personalized assistant memory buying for someone else beneficiary user preference attribution",
+          "same speaker buying on behalf of another person beneficiary preference attribution follow-up recommendations multi-user memory"
+        ],
+        "ids": [
+          1,
+          2,
+          4
+        ],
+        "sources_returning_lists": [
+          "hf",
+          "openalex"
+        ],
+        "scope": "actual query coverage; a result does not mean its full text covers the claim"
+      },
+      {
+        "claim": "Maintain separate beneficiary/owner preference assignments beyond speaker attribution",
+        "distinct_strings_sent": [
+          "group personalized agents on behalf of others preference ownership action recommendation gift recipient",
+          "multi party conversational memory speaker entity attribution personal preferences multi user benchmark",
+          "personalized assistant memory buying for someone else beneficiary user preference attribution",
+          "same speaker buying on behalf of another person beneficiary preference attribution follow-up recommendations multi-user memory"
+        ],
+        "distinct_strings_with_nonempty_index_hits": [
+          "group personalized agents on behalf of others preference ownership action recommendation gift recipient",
+          "multi party conversational memory speaker entity attribution personal preferences multi user benchmark",
+          "personalized assistant memory buying for someone else beneficiary user preference attribution",
+          "same speaker buying on behalf of another person beneficiary preference attribution follow-up recommendations multi-user memory"
+        ],
+        "ids": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "sources_returning_lists": [
+          "crossref",
+          "hf",
+          "openalex"
+        ],
+        "scope": "actual query coverage; a result does not mean its full text covers the claim"
+      },
+      {
+        "claim": "Evaluate follow-up actions for both people, not merely entity-attribution questions",
+        "distinct_strings_sent": [
+          "group personalized agents on behalf of others preference ownership action recommendation gift recipient",
+          "personalized assistant memory buying for someone else beneficiary user preference attribution",
+          "same speaker buying on behalf of another person beneficiary preference attribution follow-up recommendations multi-user memory"
+        ],
+        "distinct_strings_with_nonempty_index_hits": [
+          "group personalized agents on behalf of others preference ownership action recommendation gift recipient",
+          "personalized assistant memory buying for someone else beneficiary user preference attribution",
+          "same speaker buying on behalf of another person beneficiary preference attribution follow-up recommendations multi-user memory"
+        ],
+        "ids": [
+          1,
+          3,
+          4
+        ],
+        "sources_returning_lists": [
+          "crossref",
+          "hf",
+          "openalex"
+        ],
+        "scope": "actual query coverage; a result does not mean its full text covers the claim"
+      }
+    ],
+    "N05": [
+      {
+        "claim": "Keep the same instruction hierarchy and make leading task criteria tied or strictly ordered",
+        "distinct_strings_sent": [
+          "LLM assistants personalization user preferences instruction conflict explicit task constraints ranking",
+          "personal assistant should user preferences only break ties under hard task constraints lexicographic ranking over-personalization",
+          "personalized recommendation hard soft constraints lexicographic preference tie breaking"
+        ],
+        "distinct_strings_with_nonempty_index_hits": [
+          "LLM assistants personalization user preferences instruction conflict explicit task constraints ranking",
+          "personal assistant should user preferences only break ties under hard task constraints lexicographic ranking over-personalization",
+          "personalized recommendation hard soft constraints lexicographic preference tie breaking"
+        ],
+        "ids": [
+          1,
+          2,
+          4
+        ],
+        "sources_returning_lists": [
+          "hf",
+          "openalex"
+        ],
+        "scope": "actual query coverage; a result does not mean its full text covers the claim"
+      },
+      {
+        "claim": "Use memory only as a tie-breaker rather than always or never applying personalization",
+        "distinct_strings_sent": [
+          "LLM assistants personalization user preferences instruction conflict explicit task constraints ranking",
+          "over personalization benchmark when to use preferences competing objectives under task constraints",
+          "personal assistant should user preferences only break ties under hard task constraints lexicographic ranking over-personalization",
+          "personalized recommendation hard soft constraints lexicographic preference tie breaking"
+        ],
+        "distinct_strings_with_nonempty_index_hits": [
+          "LLM assistants personalization user preferences instruction conflict explicit task constraints ranking",
+          "over personalization benchmark when to use preferences competing objectives under task constraints",
+          "personal assistant should user preferences only break ties under hard task constraints lexicographic ranking over-personalization",
+          "personalized recommendation hard soft constraints lexicographic preference tie breaking"
+        ],
+        "ids": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "sources_returning_lists": [
+          "crossref",
+          "hf",
+          "openalex"
+        ],
+        "scope": "actual query coverage; a result does not mean its full text covers the claim"
+      },
+      {
+        "claim": "Score both correct preference use at ties and non-overrides at strict optima",
+        "distinct_strings_sent": [
+          "LLM assistants personalization user preferences instruction conflict explicit task constraints ranking",
+          "over personalization benchmark when to use preferences competing objectives under task constraints",
+          "personal assistant should user preferences only break ties under hard task constraints lexicographic ranking over-personalization"
+        ],
+        "distinct_strings_with_nonempty_index_hits": [
+          "LLM assistants personalization user preferences instruction conflict explicit task constraints ranking",
+          "over personalization benchmark when to use preferences competing objectives under task constraints",
+          "personal assistant should user preferences only break ties under hard task constraints lexicographic ranking over-personalization"
+        ],
+        "ids": [
+          2,
+          3,
+          4
+        ],
+        "sources_returning_lists": [
+          "crossref",
+          "hf",
+          "openalex"
+        ],
+        "scope": "actual query coverage; a result does not mean its full text covers the claim"
+      }
+    ],
+    "N06": [
+      {
+        "claim": "Keep write boundaries and request multiset constant while permuting temporal locality",
+        "distinct_strings_sent": [
+          "RAG long context caching retrieval token costs amortized repeated queries break even",
+          "prefix caching LLM serving request ordering temporal locality cache eviction workload replay",
+          "same request multiset permuted workload locality prefix cache full context retrieval quality matched end to end write read costs"
+        ],
+        "distinct_strings_with_nonempty_index_hits": [
+          "RAG long context caching retrieval token costs amortized repeated queries break even",
+          "prefix caching LLM serving request ordering temporal locality cache eviction workload replay",
+          "same request multiset permuted workload locality prefix cache full context retrieval quality matched end to end write read costs"
+        ],
+        "ids": [
+          1,
+          2,
+          4
+        ],
+        "sources_returning_lists": [
+          "hf",
+          "openalex"
+        ],
+        "scope": "actual query coverage; a result does not mean its full text covers the claim"
+      },
+      {
+        "claim": "Measure real cache hits, reads, writes, updates and eviction on the same inference backend",
+        "distinct_strings_sent": [
+          "LLM agent memory systems benchmarking lifecycle cost write retrieval prefix cache token latency",
+          "RAG long context caching retrieval token costs amortized repeated queries break even",
+          "prefix caching LLM serving request ordering temporal locality cache eviction workload replay",
+          "same request multiset permuted workload locality prefix cache full context retrieval quality matched end to end write read costs"
+        ],
+        "distinct_strings_with_nonempty_index_hits": [
+          "LLM agent memory systems benchmarking lifecycle cost write retrieval prefix cache token latency",
+          "RAG long context caching retrieval token costs amortized repeated queries break even",
+          "prefix caching LLM serving request ordering temporal locality cache eviction workload replay",
+          "same request multiset permuted workload locality prefix cache full context retrieval quality matched end to end write read costs"
+        ],
+        "ids": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "sources_returning_lists": [
+          "crossref",
+          "hf",
+          "openalex"
+        ],
+        "scope": "actual query coverage; a result does not mean its full text covers the claim"
+      },
+      {
+        "claim": "Identify crossovers between long prompt and retrieval architectures at matched response quality",
+        "distinct_strings_sent": [
+          "LLM agent memory systems benchmarking lifecycle cost write retrieval prefix cache token latency",
+          "RAG long context caching retrieval token costs amortized repeated queries break even",
+          "same request multiset permuted workload locality prefix cache full context retrieval quality matched end to end write read costs"
+        ],
+        "distinct_strings_with_nonempty_index_hits": [
+          "LLM agent memory systems benchmarking lifecycle cost write retrieval prefix cache token latency",
+          "RAG long context caching retrieval token costs amortized repeated queries break even",
+          "same request multiset permuted workload locality prefix cache full context retrieval quality matched end to end write read costs"
+        ],
+        "ids": [
+          2,
+          3,
+          4
+        ],
+        "sources_returning_lists": [
+          "crossref",
+          "hf",
+          "openalex"
+        ],
+        "scope": "actual query coverage; a result does not mean its full text covers the claim"
+      }
+    ],
+    "N07": [
+      {
+        "claim": "Obtain a human's independently held-out choices and repeat choices for a reliability reference",
+        "distinct_strings_sent": [
+          "generative agent simulations human behavior individual prediction test retest matching participant baselines",
+          "language model individual human prediction own versus shuffled persona user history held out choices",
+          "predict held-out human choices own versus matched other participant histories random swapped profiles individual fidelity test retest"
+        ],
+        "distinct_strings_with_nonempty_index_hits": [
+          "generative agent simulations human behavior individual prediction test retest matching participant baselines",
+          "language model individual human prediction own versus shuffled persona user history held out choices",
+          "predict held-out human choices own versus matched other participant histories random swapped profiles individual fidelity test retest"
+        ],
+        "ids": [
+          1,
+          2,
+          4
+        ],
+        "sources_returning_lists": [
+          "hf",
+          "openalex"
+        ],
+        "scope": "actual query coverage; a result does not mean its full text covers the claim"
+      },
+      {
+        "claim": "Compare own and matched-other history for the same target person rather than aggregate agreement",
+        "distinct_strings_sent": [
+          "generative agent simulations human behavior individual prediction test retest matching participant baselines",
+          "language model individual human prediction own versus shuffled persona user history held out choices",
+          "predict held-out human choices own versus matched other participant histories random swapped profiles individual fidelity test retest",
+          "user simulators personalization evaluation distinguish individuals swapped profiles matched placebo population baseline"
+        ],
+        "distinct_strings_with_nonempty_index_hits": [
+          "generative agent simulations human behavior individual prediction test retest matching participant baselines",
+          "language model individual human prediction own versus shuffled persona user history held out choices",
+          "predict held-out human choices own versus matched other participant histories random swapped profiles individual fidelity test retest",
+          "user simulators personalization evaluation distinguish individuals swapped profiles matched placebo population baseline"
+        ],
+        "ids": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "sources_returning_lists": [
+          "crossref",
+          "hf",
+          "openalex"
+        ],
+        "scope": "actual query coverage; a result does not mean its full text covers the claim"
+      },
+      {
+        "claim": "Estimate person-specific predictive lift beyond the majority, not the fidelity of a synthetic persona to itself",
+        "distinct_strings_sent": [
+          "generative agent simulations human behavior individual prediction test retest matching participant baselines",
+          "predict held-out human choices own versus matched other participant histories random swapped profiles individual fidelity test retest",
+          "user simulators personalization evaluation distinguish individuals swapped profiles matched placebo population baseline"
+        ],
+        "distinct_strings_with_nonempty_index_hits": [
+          "generative agent simulations human behavior individual prediction test retest matching participant baselines",
+          "predict held-out human choices own versus matched other participant histories random swapped profiles individual fidelity test retest",
+          "user simulators personalization evaluation distinguish individuals swapped profiles matched placebo population baseline"
+        ],
+        "ids": [
+          2,
+          3,
+          4
+        ],
+        "sources_returning_lists": [
+          "crossref",
+          "hf",
+          "openalex"
+        ],
+        "scope": "actual query coverage; a result does not mean its full text covers the claim"
+      }
+    ],
+    "N08": [
+      {
+        "claim": "Hold a real user's correction outcome fixed and mask or reveal their own rationale",
+        "distinct_strings_sent": [
+          "conversational recommender critiquing user explanations rationales preference elicitation generalization",
+          "human user correction same preference choice with versus without natural language rationale generalization ambiguous preferences transfer task",
+          "learning preferences from natural language explanations choices human feedback generalization unseen decisions"
+        ],
+        "distinct_strings_with_nonempty_index_hits": [
+          "conversational recommender critiquing user explanations rationales preference elicitation generalization",
+          "human user correction same preference choice with versus without natural language rationale generalization ambiguous preferences transfer task",
+          "learning preferences from natural language explanations choices human feedback generalization unseen decisions"
+        ],
+        "ids": [
+          1,
+          2,
+          4
+        ],
+        "sources_returning_lists": [
+          "hf",
+          "openalex"
+        ],
+        "scope": "actual query coverage; a result does not mean its full text covers the claim"
+      },
+      {
+        "claim": "Choose a subsequent decision that separates multiple explanations of the same old behavior",
+        "distinct_strings_sent": [
+          "conversational recommender critiquing user explanations rationales preference elicitation generalization",
+          "human user correction same preference choice with versus without natural language rationale generalization ambiguous preferences transfer task",
+          "learning preferences from natural language explanations choices human feedback generalization unseen decisions",
+          "personalized assistant preference learning user correction rationale local versus persistent transfer"
+        ],
+        "distinct_strings_with_nonempty_index_hits": [
+          "conversational recommender critiquing user explanations rationales preference elicitation generalization",
+          "human user correction same preference choice with versus without natural language rationale generalization ambiguous preferences transfer task",
+          "learning preferences from natural language explanations choices human feedback generalization unseen decisions",
+          "personalized assistant preference learning user correction rationale local versus persistent transfer"
+        ],
+        "ids": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "sources_returning_lists": [
+          "crossref",
+          "hf",
+          "openalex"
+        ],
+        "scope": "actual query coverage; a result does not mean its full text covers the claim"
+      },
+      {
+        "claim": "Distinguish transferable criteria from local reasons that should not transfer",
+        "distinct_strings_sent": [
+          "human user correction same preference choice with versus without natural language rationale generalization ambiguous preferences transfer task",
+          "learning preferences from natural language explanations choices human feedback generalization unseen decisions",
+          "personalized assistant preference learning user correction rationale local versus persistent transfer"
+        ],
+        "distinct_strings_with_nonempty_index_hits": [
+          "human user correction same preference choice with versus without natural language rationale generalization ambiguous preferences transfer task",
+          "learning preferences from natural language explanations choices human feedback generalization unseen decisions",
+          "personalized assistant preference learning user correction rationale local versus persistent transfer"
+        ],
+        "ids": [
+          2,
+          3,
+          4
+        ],
+        "sources_returning_lists": [
+          "crossref",
+          "hf",
+          "openalex"
+        ],
+        "scope": "actual query coverage; a result does not mean its full text covers the claim"
+      }
+    ]
+  }
+}

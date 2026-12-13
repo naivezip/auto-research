@@ -1,0 +1,1 @@
+{"backend": "codex", "host": "codex", "source": "project", "model": "newapi/gpt-6.2-astra", "effort": "ultra", "transport": "native", "fresh_tool": "spawn_agent", "continuation_tool": "send_input"}

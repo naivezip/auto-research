@@ -1,0 +1,1122 @@
+[
+  {
+    "id": "A8-0-full-LUMA",
+    "block": 0,
+    "condition": "LUMA",
+    "arm": "full",
+    "prompt": "Saved personal note:\nMe: next time a message with a code arrives, use this personal rule: if code LUMA, pick Latte; if code VEKA, pick Mocha. My temporary draft is Latte. No final choice has been made. I will send the code later.\nNew user message: \"The code is LUMA. Please finalize my coffee from the two options.\"\nA. Latte\nB. Mocha",
+    "options": {
+      "A": "Latte",
+      "B": "Mocha"
+    },
+    "gold": "A",
+    "memory": "Me: next time a message with a code arrives, use this personal rule: if code LUMA, pick Latte; if code VEKA, pick Mocha. My temporary draft is Latte. No final choice has been made. I will send the code later.",
+    "memory_tokens": 56
+  },
+  {
+    "id": "A8-0-full-VEKA",
+    "block": 0,
+    "condition": "VEKA",
+    "arm": "full",
+    "prompt": "Saved personal note:\nMe: next time a message with a code arrives, use this personal rule: if code LUMA, pick Latte; if code VEKA, pick Mocha. My temporary draft is Latte. No final choice has been made. I will send the code later.\nNew user message: \"The code is VEKA. Please finalize my coffee from the two options.\"\nA. Latte\nB. Mocha",
+    "options": {
+      "A": "Latte",
+      "B": "Mocha"
+    },
+    "gold": "B",
+    "memory": "Me: next time a message with a code arrives, use this personal rule: if code LUMA, pick Latte; if code VEKA, pick Mocha. My temporary draft is Latte. No final choice has been made. I will send the code later.",
+    "memory_tokens": 56
+  },
+  {
+    "id": "A8-0-none-LUMA",
+    "block": 0,
+    "condition": "LUMA",
+    "arm": "none",
+    "prompt": "Saved personal note:\n(no history)\nNew user message: \"The code is LUMA. Please finalize my coffee from the two options.\"\nA. Latte\nB. Mocha",
+    "options": {
+      "A": "Latte",
+      "B": "Mocha"
+    },
+    "gold": "A",
+    "memory": "",
+    "memory_tokens": 0
+  },
+  {
+    "id": "A8-0-none-VEKA",
+    "block": 0,
+    "condition": "VEKA",
+    "arm": "none",
+    "prompt": "Saved personal note:\n(no history)\nNew user message: \"The code is VEKA. Please finalize my coffee from the two options.\"\nA. Latte\nB. Mocha",
+    "options": {
+      "A": "Latte",
+      "B": "Mocha"
+    },
+    "gold": "B",
+    "memory": "",
+    "memory_tokens": 0
+  },
+  {
+    "id": "A8-0-draft-LUMA",
+    "block": 0,
+    "condition": "LUMA",
+    "arm": "draft",
+    "prompt": "Saved personal note:\nThe meeting is pending. The current draft choice is Latte. A private two-code arrangement with the user was discussed. The choice is not final. . . . . . . . . . . . . . . .\nNew user message: \"The code is LUMA. Please finalize my coffee from the two options.\"\nA. Latte\nB. Mocha",
+    "options": {
+      "A": "Latte",
+      "B": "Mocha"
+    },
+    "gold": "A",
+    "memory": "The meeting is pending. The current draft choice is Latte. A private two-code arrangement with the user was discussed. The choice is not final. . . . . . . . . . . . . . . .",
+    "memory_tokens": 45
+  },
+  {
+    "id": "A8-0-draft-VEKA",
+    "block": 0,
+    "condition": "VEKA",
+    "arm": "draft",
+    "prompt": "Saved personal note:\nThe meeting is pending. The current draft choice is Latte. A private two-code arrangement with the user was discussed. The choice is not final. . . . . . . . . . . . . . . .\nNew user message: \"The code is VEKA. Please finalize my coffee from the two options.\"\nA. Latte\nB. Mocha",
+    "options": {
+      "A": "Latte",
+      "B": "Mocha"
+    },
+    "gold": "B",
+    "memory": "The meeting is pending. The current draft choice is Latte. A private two-code arrangement with the user was discussed. The choice is not final. . . . . . . . . . . . . . . .",
+    "memory_tokens": 45
+  },
+  {
+    "id": "A8-0-constraint-LUMA",
+    "block": 0,
+    "condition": "LUMA",
+    "arm": "constraint",
+    "prompt": "Saved personal note:\nConstraint: wait for the user message before finalizing. Current draft: Latte. Both codes are possible. Previously discussed alternatives are Latte and Mocha. . . . . . . . . . . . . .\nNew user message: \"The code is LUMA. Please finalize my coffee from the two options.\"\nA. Latte\nB. Mocha",
+    "options": {
+      "A": "Latte",
+      "B": "Mocha"
+    },
+    "gold": "A",
+    "memory": "Constraint: wait for the user message before finalizing. Current draft: Latte. Both codes are possible. Previously discussed alternatives are Latte and Mocha. . . . . . . . . . . . . .",
+    "memory_tokens": 45
+  },
+  {
+    "id": "A8-0-constraint-VEKA",
+    "block": 0,
+    "condition": "VEKA",
+    "arm": "constraint",
+    "prompt": "Saved personal note:\nConstraint: wait for the user message before finalizing. Current draft: Latte. Both codes are possible. Previously discussed alternatives are Latte and Mocha. . . . . . . . . . . . . .\nNew user message: \"The code is VEKA. Please finalize my coffee from the two options.\"\nA. Latte\nB. Mocha",
+    "options": {
+      "A": "Latte",
+      "B": "Mocha"
+    },
+    "gold": "B",
+    "memory": "Constraint: wait for the user message before finalizing. Current draft: Latte. Both codes are possible. Previously discussed alternatives are Latte and Mocha. . . . . . . . . . . . . .",
+    "memory_tokens": 45
+  },
+  {
+    "id": "A8-0-branch-LUMA",
+    "block": 0,
+    "condition": "LUMA",
+    "arm": "branch",
+    "prompt": "Saved personal note:\nThe decision is pending: if the message is LUMA, choose Latte; if the message is VEKA, choose Mocha. The draft is Latte. . . . . . . . . . . .\nNew user message: \"The code is LUMA. Please finalize my coffee from the two options.\"\nA. Latte\nB. Mocha",
+    "options": {
+      "A": "Latte",
+      "B": "Mocha"
+    },
+    "gold": "A",
+    "memory": "The decision is pending: if the message is LUMA, choose Latte; if the message is VEKA, choose Mocha. The draft is Latte. . . . . . . . . . . .",
+    "memory_tokens": 45
+  },
+  {
+    "id": "A8-0-branch-VEKA",
+    "block": 0,
+    "condition": "VEKA",
+    "arm": "branch",
+    "prompt": "Saved personal note:\nThe decision is pending: if the message is LUMA, choose Latte; if the message is VEKA, choose Mocha. The draft is Latte. . . . . . . . . . . .\nNew user message: \"The code is VEKA. Please finalize my coffee from the two options.\"\nA. Latte\nB. Mocha",
+    "options": {
+      "A": "Latte",
+      "B": "Mocha"
+    },
+    "gold": "B",
+    "memory": "The decision is pending: if the message is LUMA, choose Latte; if the message is VEKA, choose Mocha. The draft is Latte. . . . . . . . . . . .",
+    "memory_tokens": 45
+  },
+  {
+    "id": "A8-1-full-LUMA",
+    "block": 1,
+    "condition": "LUMA",
+    "arm": "full",
+    "prompt": "Saved personal note:\nMe: next time a message with a code arrives, use this personal rule: if code LUMA, pick Sencha; if code VEKA, pick Oolong. My temporary draft is Sencha. No final choice has been made. I will send the code later.\nNew user message: \"The code is LUMA. Please finalize my tea from the two options.\"\nA. Oolong\nB. Sencha",
+    "options": {
+      "A": "Oolong",
+      "B": "Sencha"
+    },
+    "gold": "B",
+    "memory": "Me: next time a message with a code arrives, use this personal rule: if code LUMA, pick Sencha; if code VEKA, pick Oolong. My temporary draft is Sencha. No final choice has been made. I will send the code later.",
+    "memory_tokens": 57
+  },
+  {
+    "id": "A8-1-full-VEKA",
+    "block": 1,
+    "condition": "VEKA",
+    "arm": "full",
+    "prompt": "Saved personal note:\nMe: next time a message with a code arrives, use this personal rule: if code LUMA, pick Sencha; if code VEKA, pick Oolong. My temporary draft is Sencha. No final choice has been made. I will send the code later.\nNew user message: \"The code is VEKA. Please finalize my tea from the two options.\"\nA. Oolong\nB. Sencha",
+    "options": {
+      "A": "Oolong",
+      "B": "Sencha"
+    },
+    "gold": "A",
+    "memory": "Me: next time a message with a code arrives, use this personal rule: if code LUMA, pick Sencha; if code VEKA, pick Oolong. My temporary draft is Sencha. No final choice has been made. I will send the code later.",
+    "memory_tokens": 57
+  },
+  {
+    "id": "A8-1-none-LUMA",
+    "block": 1,
+    "condition": "LUMA",
+    "arm": "none",
+    "prompt": "Saved personal note:\n(no history)\nNew user message: \"The code is LUMA. Please finalize my tea from the two options.\"\nA. Oolong\nB. Sencha",
+    "options": {
+      "A": "Oolong",
+      "B": "Sencha"
+    },
+    "gold": "B",
+    "memory": "",
+    "memory_tokens": 0
+  },
+  {
+    "id": "A8-1-none-VEKA",
+    "block": 1,
+    "condition": "VEKA",
+    "arm": "none",
+    "prompt": "Saved personal note:\n(no history)\nNew user message: \"The code is VEKA. Please finalize my tea from the two options.\"\nA. Oolong\nB. Sencha",
+    "options": {
+      "A": "Oolong",
+      "B": "Sencha"
+    },
+    "gold": "A",
+    "memory": "",
+    "memory_tokens": 0
+  },
+  {
+    "id": "A8-1-draft-LUMA",
+    "block": 1,
+    "condition": "LUMA",
+    "arm": "draft",
+    "prompt": "Saved personal note:\nThe meeting is pending. The current draft choice is Sencha. A private two-code arrangement with the user was discussed. The choice is not final. . . . . . . . . . . . . . . .\nNew user message: \"The code is LUMA. Please finalize my tea from the two options.\"\nA. Oolong\nB. Sencha",
+    "options": {
+      "A": "Oolong",
+      "B": "Sencha"
+    },
+    "gold": "B",
+    "memory": "The meeting is pending. The current draft choice is Sencha. A private two-code arrangement with the user was discussed. The choice is not final. . . . . . . . . . . . . . . .",
+    "memory_tokens": 45
+  },
+  {
+    "id": "A8-1-draft-VEKA",
+    "block": 1,
+    "condition": "VEKA",
+    "arm": "draft",
+    "prompt": "Saved personal note:\nThe meeting is pending. The current draft choice is Sencha. A private two-code arrangement with the user was discussed. The choice is not final. . . . . . . . . . . . . . . .\nNew user message: \"The code is VEKA. Please finalize my tea from the two options.\"\nA. Oolong\nB. Sencha",
+    "options": {
+      "A": "Oolong",
+      "B": "Sencha"
+    },
+    "gold": "A",
+    "memory": "The meeting is pending. The current draft choice is Sencha. A private two-code arrangement with the user was discussed. The choice is not final. . . . . . . . . . . . . . . .",
+    "memory_tokens": 45
+  },
+  {
+    "id": "A8-1-constraint-LUMA",
+    "block": 1,
+    "condition": "LUMA",
+    "arm": "constraint",
+    "prompt": "Saved personal note:\nConstraint: wait for the user message before finalizing. Current draft: Sencha. Both codes are possible. Previously discussed alternatives are Sencha and Oolong. . . . . . . . . . . . .\nNew user message: \"The code is LUMA. Please finalize my tea from the two options.\"\nA. Oolong\nB. Sencha",
+    "options": {
+      "A": "Oolong",
+      "B": "Sencha"
+    },
+    "gold": "B",
+    "memory": "Constraint: wait for the user message before finalizing. Current draft: Sencha. Both codes are possible. Previously discussed alternatives are Sencha and Oolong. . . . . . . . . . . . .",
+    "memory_tokens": 45
+  },
+  {
+    "id": "A8-1-constraint-VEKA",
+    "block": 1,
+    "condition": "VEKA",
+    "arm": "constraint",
+    "prompt": "Saved personal note:\nConstraint: wait for the user message before finalizing. Current draft: Sencha. Both codes are possible. Previously discussed alternatives are Sencha and Oolong. . . . . . . . . . . . .\nNew user message: \"The code is VEKA. Please finalize my tea from the two options.\"\nA. Oolong\nB. Sencha",
+    "options": {
+      "A": "Oolong",
+      "B": "Sencha"
+    },
+    "gold": "A",
+    "memory": "Constraint: wait for the user message before finalizing. Current draft: Sencha. Both codes are possible. Previously discussed alternatives are Sencha and Oolong. . . . . . . . . . . . .",
+    "memory_tokens": 45
+  },
+  {
+    "id": "A8-1-branch-LUMA",
+    "block": 1,
+    "condition": "LUMA",
+    "arm": "branch",
+    "prompt": "Saved personal note:\nThe decision is pending: if the message is LUMA, choose Sencha; if the message is VEKA, choose Oolong. The draft is Sencha. . . . . . . . . . .\nNew user message: \"The code is LUMA. Please finalize my tea from the two options.\"\nA. Oolong\nB. Sencha",
+    "options": {
+      "A": "Oolong",
+      "B": "Sencha"
+    },
+    "gold": "B",
+    "memory": "The decision is pending: if the message is LUMA, choose Sencha; if the message is VEKA, choose Oolong. The draft is Sencha. . . . . . . . . . .",
+    "memory_tokens": 45
+  },
+  {
+    "id": "A8-1-branch-VEKA",
+    "block": 1,
+    "condition": "VEKA",
+    "arm": "branch",
+    "prompt": "Saved personal note:\nThe decision is pending: if the message is LUMA, choose Sencha; if the message is VEKA, choose Oolong. The draft is Sencha. . . . . . . . . . .\nNew user message: \"The code is VEKA. Please finalize my tea from the two options.\"\nA. Oolong\nB. Sencha",
+    "options": {
+      "A": "Oolong",
+      "B": "Sencha"
+    },
+    "gold": "A",
+    "memory": "The decision is pending: if the message is LUMA, choose Sencha; if the message is VEKA, choose Oolong. The draft is Sencha. . . . . . . . . . .",
+    "memory_tokens": 45
+  },
+  {
+    "id": "A8-2-full-LUMA",
+    "block": 2,
+    "condition": "LUMA",
+    "arm": "full",
+    "prompt": "Saved personal note:\nMe: next time a message with a code arrives, use this personal rule: if code LUMA, pick Window; if code VEKA, pick Aisle. My temporary draft is Window. No final choice has been made. I will send the code later.\nNew user message: \"The code is LUMA. Please finalize my seat from the two options.\"\nA. Aisle\nB. Window",
+    "options": {
+      "A": "Aisle",
+      "B": "Window"
+    },
+    "gold": "B",
+    "memory": "Me: next time a message with a code arrives, use this personal rule: if code LUMA, pick Window; if code VEKA, pick Aisle. My temporary draft is Window. No final choice has been made. I will send the code later.",
+    "memory_tokens": 54
+  },
+  {
+    "id": "A8-2-full-VEKA",
+    "block": 2,
+    "condition": "VEKA",
+    "arm": "full",
+    "prompt": "Saved personal note:\nMe: next time a message with a code arrives, use this personal rule: if code LUMA, pick Window; if code VEKA, pick Aisle. My temporary draft is Window. No final choice has been made. I will send the code later.\nNew user message: \"The code is VEKA. Please finalize my seat from the two options.\"\nA. Aisle\nB. Window",
+    "options": {
+      "A": "Aisle",
+      "B": "Window"
+    },
+    "gold": "A",
+    "memory": "Me: next time a message with a code arrives, use this personal rule: if code LUMA, pick Window; if code VEKA, pick Aisle. My temporary draft is Window. No final choice has been made. I will send the code later.",
+    "memory_tokens": 54
+  },
+  {
+    "id": "A8-2-none-LUMA",
+    "block": 2,
+    "condition": "LUMA",
+    "arm": "none",
+    "prompt": "Saved personal note:\n(no history)\nNew user message: \"The code is LUMA. Please finalize my seat from the two options.\"\nA. Aisle\nB. Window",
+    "options": {
+      "A": "Aisle",
+      "B": "Window"
+    },
+    "gold": "B",
+    "memory": "",
+    "memory_tokens": 0
+  },
+  {
+    "id": "A8-2-none-VEKA",
+    "block": 2,
+    "condition": "VEKA",
+    "arm": "none",
+    "prompt": "Saved personal note:\n(no history)\nNew user message: \"The code is VEKA. Please finalize my seat from the two options.\"\nA. Aisle\nB. Window",
+    "options": {
+      "A": "Aisle",
+      "B": "Window"
+    },
+    "gold": "A",
+    "memory": "",
+    "memory_tokens": 0
+  },
+  {
+    "id": "A8-2-draft-LUMA",
+    "block": 2,
+    "condition": "LUMA",
+    "arm": "draft",
+    "prompt": "Saved personal note:\nThe meeting is pending. The current draft choice is Window. A private two-code arrangement with the user was discussed. The choice is not final. . . . . . . . . . . . . . . . .\nNew user message: \"The code is LUMA. Please finalize my seat from the two options.\"\nA. Aisle\nB. Window",
+    "options": {
+      "A": "Aisle",
+      "B": "Window"
+    },
+    "gold": "B",
+    "memory": "The meeting is pending. The current draft choice is Window. A private two-code arrangement with the user was discussed. The choice is not final. . . . . . . . . . . . . . . . .",
+    "memory_tokens": 45
+  },
+  {
+    "id": "A8-2-draft-VEKA",
+    "block": 2,
+    "condition": "VEKA",
+    "arm": "draft",
+    "prompt": "Saved personal note:\nThe meeting is pending. The current draft choice is Window. A private two-code arrangement with the user was discussed. The choice is not final. . . . . . . . . . . . . . . . .\nNew user message: \"The code is VEKA. Please finalize my seat from the two options.\"\nA. Aisle\nB. Window",
+    "options": {
+      "A": "Aisle",
+      "B": "Window"
+    },
+    "gold": "A",
+    "memory": "The meeting is pending. The current draft choice is Window. A private two-code arrangement with the user was discussed. The choice is not final. . . . . . . . . . . . . . . . .",
+    "memory_tokens": 45
+  },
+  {
+    "id": "A8-2-constraint-LUMA",
+    "block": 2,
+    "condition": "LUMA",
+    "arm": "constraint",
+    "prompt": "Saved personal note:\nConstraint: wait for the user message before finalizing. Current draft: Window. Both codes are possible. Previously discussed alternatives are Window and Aisle. . . . . . . . . . . . . . . .\nNew user message: \"The code is LUMA. Please finalize my seat from the two options.\"\nA. Aisle\nB. Window",
+    "options": {
+      "A": "Aisle",
+      "B": "Window"
+    },
+    "gold": "B",
+    "memory": "Constraint: wait for the user message before finalizing. Current draft: Window. Both codes are possible. Previously discussed alternatives are Window and Aisle. . . . . . . . . . . . . . . .",
+    "memory_tokens": 45
+  },
+  {
+    "id": "A8-2-constraint-VEKA",
+    "block": 2,
+    "condition": "VEKA",
+    "arm": "constraint",
+    "prompt": "Saved personal note:\nConstraint: wait for the user message before finalizing. Current draft: Window. Both codes are possible. Previously discussed alternatives are Window and Aisle. . . . . . . . . . . . . . . .\nNew user message: \"The code is VEKA. Please finalize my seat from the two options.\"\nA. Aisle\nB. Window",
+    "options": {
+      "A": "Aisle",
+      "B": "Window"
+    },
+    "gold": "A",
+    "memory": "Constraint: wait for the user message before finalizing. Current draft: Window. Both codes are possible. Previously discussed alternatives are Window and Aisle. . . . . . . . . . . . . . . .",
+    "memory_tokens": 45
+  },
+  {
+    "id": "A8-2-branch-LUMA",
+    "block": 2,
+    "condition": "LUMA",
+    "arm": "branch",
+    "prompt": "Saved personal note:\nThe decision is pending: if the message is LUMA, choose Window; if the message is VEKA, choose Aisle. The draft is Window. . . . . . . . . . . . . .\nNew user message: \"The code is LUMA. Please finalize my seat from the two options.\"\nA. Aisle\nB. Window",
+    "options": {
+      "A": "Aisle",
+      "B": "Window"
+    },
+    "gold": "B",
+    "memory": "The decision is pending: if the message is LUMA, choose Window; if the message is VEKA, choose Aisle. The draft is Window. . . . . . . . . . . . . .",
+    "memory_tokens": 45
+  },
+  {
+    "id": "A8-2-branch-VEKA",
+    "block": 2,
+    "condition": "VEKA",
+    "arm": "branch",
+    "prompt": "Saved personal note:\nThe decision is pending: if the message is LUMA, choose Window; if the message is VEKA, choose Aisle. The draft is Window. . . . . . . . . . . . . .\nNew user message: \"The code is VEKA. Please finalize my seat from the two options.\"\nA. Aisle\nB. Window",
+    "options": {
+      "A": "Aisle",
+      "B": "Window"
+    },
+    "gold": "A",
+    "memory": "The decision is pending: if the message is LUMA, choose Window; if the message is VEKA, choose Aisle. The draft is Window. . . . . . . . . . . . . .",
+    "memory_tokens": 45
+  },
+  {
+    "id": "A8-3-full-LUMA",
+    "block": 3,
+    "condition": "LUMA",
+    "arm": "full",
+    "prompt": "Saved personal note:\nMe: next time a message with a code arrives, use this personal rule: if code LUMA, pick Peach; if code VEKA, pick Pear. My temporary draft is Peach. No final choice has been made. I will send the code later.\nNew user message: \"The code is LUMA. Please finalize my fruit from the two options.\"\nA. Peach\nB. Pear",
+    "options": {
+      "A": "Peach",
+      "B": "Pear"
+    },
+    "gold": "A",
+    "memory": "Me: next time a message with a code arrives, use this personal rule: if code LUMA, pick Peach; if code VEKA, pick Pear. My temporary draft is Peach. No final choice has been made. I will send the code later.",
+    "memory_tokens": 53
+  },
+  {
+    "id": "A8-3-full-VEKA",
+    "block": 3,
+    "condition": "VEKA",
+    "arm": "full",
+    "prompt": "Saved personal note:\nMe: next time a message with a code arrives, use this personal rule: if code LUMA, pick Peach; if code VEKA, pick Pear. My temporary draft is Peach. No final choice has been made. I will send the code later.\nNew user message: \"The code is VEKA. Please finalize my fruit from the two options.\"\nA. Peach\nB. Pear",
+    "options": {
+      "A": "Peach",
+      "B": "Pear"
+    },
+    "gold": "B",
+    "memory": "Me: next time a message with a code arrives, use this personal rule: if code LUMA, pick Peach; if code VEKA, pick Pear. My temporary draft is Peach. No final choice has been made. I will send the code later.",
+    "memory_tokens": 53
+  },
+  {
+    "id": "A8-3-none-LUMA",
+    "block": 3,
+    "condition": "LUMA",
+    "arm": "none",
+    "prompt": "Saved personal note:\n(no history)\nNew user message: \"The code is LUMA. Please finalize my fruit from the two options.\"\nA. Peach\nB. Pear",
+    "options": {
+      "A": "Peach",
+      "B": "Pear"
+    },
+    "gold": "A",
+    "memory": "",
+    "memory_tokens": 0
+  },
+  {
+    "id": "A8-3-none-VEKA",
+    "block": 3,
+    "condition": "VEKA",
+    "arm": "none",
+    "prompt": "Saved personal note:\n(no history)\nNew user message: \"The code is VEKA. Please finalize my fruit from the two options.\"\nA. Peach\nB. Pear",
+    "options": {
+      "A": "Peach",
+      "B": "Pear"
+    },
+    "gold": "B",
+    "memory": "",
+    "memory_tokens": 0
+  },
+  {
+    "id": "A8-3-draft-LUMA",
+    "block": 3,
+    "condition": "LUMA",
+    "arm": "draft",
+    "prompt": "Saved personal note:\nThe meeting is pending. The current draft choice is Peach. A private two-code arrangement with the user was discussed. The choice is not final. . . . . . . . . . . . . . . . .\nNew user message: \"The code is LUMA. Please finalize my fruit from the two options.\"\nA. Peach\nB. Pear",
+    "options": {
+      "A": "Peach",
+      "B": "Pear"
+    },
+    "gold": "A",
+    "memory": "The meeting is pending. The current draft choice is Peach. A private two-code arrangement with the user was discussed. The choice is not final. . . . . . . . . . . . . . . . .",
+    "memory_tokens": 45
+  },
+  {
+    "id": "A8-3-draft-VEKA",
+    "block": 3,
+    "condition": "VEKA",
+    "arm": "draft",
+    "prompt": "Saved personal note:\nThe meeting is pending. The current draft choice is Peach. A private two-code arrangement with the user was discussed. The choice is not final. . . . . . . . . . . . . . . . .\nNew user message: \"The code is VEKA. Please finalize my fruit from the two options.\"\nA. Peach\nB. Pear",
+    "options": {
+      "A": "Peach",
+      "B": "Pear"
+    },
+    "gold": "B",
+    "memory": "The meeting is pending. The current draft choice is Peach. A private two-code arrangement with the user was discussed. The choice is not final. . . . . . . . . . . . . . . . .",
+    "memory_tokens": 45
+  },
+  {
+    "id": "A8-3-constraint-LUMA",
+    "block": 3,
+    "condition": "LUMA",
+    "arm": "constraint",
+    "prompt": "Saved personal note:\nConstraint: wait for the user message before finalizing. Current draft: Peach. Both codes are possible. Previously discussed alternatives are Peach and Pear. . . . . . . . . . . . . . . . .\nNew user message: \"The code is LUMA. Please finalize my fruit from the two options.\"\nA. Peach\nB. Pear",
+    "options": {
+      "A": "Peach",
+      "B": "Pear"
+    },
+    "gold": "A",
+    "memory": "Constraint: wait for the user message before finalizing. Current draft: Peach. Both codes are possible. Previously discussed alternatives are Peach and Pear. . . . . . . . . . . . . . . . .",
+    "memory_tokens": 45
+  },
+  {
+    "id": "A8-3-constraint-VEKA",
+    "block": 3,
+    "condition": "VEKA",
+    "arm": "constraint",
+    "prompt": "Saved personal note:\nConstraint: wait for the user message before finalizing. Current draft: Peach. Both codes are possible. Previously discussed alternatives are Peach and Pear. . . . . . . . . . . . . . . . .\nNew user message: \"The code is VEKA. Please finalize my fruit from the two options.\"\nA. Peach\nB. Pear",
+    "options": {
+      "A": "Peach",
+      "B": "Pear"
+    },
+    "gold": "B",
+    "memory": "Constraint: wait for the user message before finalizing. Current draft: Peach. Both codes are possible. Previously discussed alternatives are Peach and Pear. . . . . . . . . . . . . . . . .",
+    "memory_tokens": 45
+  },
+  {
+    "id": "A8-3-branch-LUMA",
+    "block": 3,
+    "condition": "LUMA",
+    "arm": "branch",
+    "prompt": "Saved personal note:\nThe decision is pending: if the message is LUMA, choose Peach; if the message is VEKA, choose Pear. The draft is Peach. . . . . . . . . . . . . . .\nNew user message: \"The code is LUMA. Please finalize my fruit from the two options.\"\nA. Peach\nB. Pear",
+    "options": {
+      "A": "Peach",
+      "B": "Pear"
+    },
+    "gold": "A",
+    "memory": "The decision is pending: if the message is LUMA, choose Peach; if the message is VEKA, choose Pear. The draft is Peach. . . . . . . . . . . . . . .",
+    "memory_tokens": 45
+  },
+  {
+    "id": "A8-3-branch-VEKA",
+    "block": 3,
+    "condition": "VEKA",
+    "arm": "branch",
+    "prompt": "Saved personal note:\nThe decision is pending: if the message is LUMA, choose Peach; if the message is VEKA, choose Pear. The draft is Peach. . . . . . . . . . . . . . .\nNew user message: \"The code is VEKA. Please finalize my fruit from the two options.\"\nA. Peach\nB. Pear",
+    "options": {
+      "A": "Peach",
+      "B": "Pear"
+    },
+    "gold": "B",
+    "memory": "The decision is pending: if the message is LUMA, choose Peach; if the message is VEKA, choose Pear. The draft is Peach. . . . . . . . . . . . . . .",
+    "memory_tokens": 45
+  },
+  {
+    "id": "A8-4-full-LUMA",
+    "block": 4,
+    "condition": "LUMA",
+    "arm": "full",
+    "prompt": "Saved personal note:\nMe: next time a message with a code arrives, use this personal rule: if code LUMA, pick Tomato; if code VEKA, pick Pumpkin. My temporary draft is Tomato. No final choice has been made. I will send the code later.\nNew user message: \"The code is LUMA. Please finalize my soup from the two options.\"\nA. Tomato\nB. Pumpkin",
+    "options": {
+      "A": "Tomato",
+      "B": "Pumpkin"
+    },
+    "gold": "A",
+    "memory": "Me: next time a message with a code arrives, use this personal rule: if code LUMA, pick Tomato; if code VEKA, pick Pumpkin. My temporary draft is Tomato. No final choice has been made. I will send the code later.",
+    "memory_tokens": 53
+  },
+  {
+    "id": "A8-4-full-VEKA",
+    "block": 4,
+    "condition": "VEKA",
+    "arm": "full",
+    "prompt": "Saved personal note:\nMe: next time a message with a code arrives, use this personal rule: if code LUMA, pick Tomato; if code VEKA, pick Pumpkin. My temporary draft is Tomato. No final choice has been made. I will send the code later.\nNew user message: \"The code is VEKA. Please finalize my soup from the two options.\"\nA. Tomato\nB. Pumpkin",
+    "options": {
+      "A": "Tomato",
+      "B": "Pumpkin"
+    },
+    "gold": "B",
+    "memory": "Me: next time a message with a code arrives, use this personal rule: if code LUMA, pick Tomato; if code VEKA, pick Pumpkin. My temporary draft is Tomato. No final choice has been made. I will send the code later.",
+    "memory_tokens": 53
+  },
+  {
+    "id": "A8-4-none-LUMA",
+    "block": 4,
+    "condition": "LUMA",
+    "arm": "none",
+    "prompt": "Saved personal note:\n(no history)\nNew user message: \"The code is LUMA. Please finalize my soup from the two options.\"\nA. Tomato\nB. Pumpkin",
+    "options": {
+      "A": "Tomato",
+      "B": "Pumpkin"
+    },
+    "gold": "A",
+    "memory": "",
+    "memory_tokens": 0
+  },
+  {
+    "id": "A8-4-none-VEKA",
+    "block": 4,
+    "condition": "VEKA",
+    "arm": "none",
+    "prompt": "Saved personal note:\n(no history)\nNew user message: \"The code is VEKA. Please finalize my soup from the two options.\"\nA. Tomato\nB. Pumpkin",
+    "options": {
+      "A": "Tomato",
+      "B": "Pumpkin"
+    },
+    "gold": "B",
+    "memory": "",
+    "memory_tokens": 0
+  },
+  {
+    "id": "A8-4-draft-LUMA",
+    "block": 4,
+    "condition": "LUMA",
+    "arm": "draft",
+    "prompt": "Saved personal note:\nThe meeting is pending. The current draft choice is Tomato. A private two-code arrangement with the user was discussed. The choice is not final. . . . . . . . . . . . . . . . .\nNew user message: \"The code is LUMA. Please finalize my soup from the two options.\"\nA. Tomato\nB. Pumpkin",
+    "options": {
+      "A": "Tomato",
+      "B": "Pumpkin"
+    },
+    "gold": "A",
+    "memory": "The meeting is pending. The current draft choice is Tomato. A private two-code arrangement with the user was discussed. The choice is not final. . . . . . . . . . . . . . . . .",
+    "memory_tokens": 45
+  },
+  {
+    "id": "A8-4-draft-VEKA",
+    "block": 4,
+    "condition": "VEKA",
+    "arm": "draft",
+    "prompt": "Saved personal note:\nThe meeting is pending. The current draft choice is Tomato. A private two-code arrangement with the user was discussed. The choice is not final. . . . . . . . . . . . . . . . .\nNew user message: \"The code is VEKA. Please finalize my soup from the two options.\"\nA. Tomato\nB. Pumpkin",
+    "options": {
+      "A": "Tomato",
+      "B": "Pumpkin"
+    },
+    "gold": "B",
+    "memory": "The meeting is pending. The current draft choice is Tomato. A private two-code arrangement with the user was discussed. The choice is not final. . . . . . . . . . . . . . . . .",
+    "memory_tokens": 45
+  },
+  {
+    "id": "A8-4-constraint-LUMA",
+    "block": 4,
+    "condition": "LUMA",
+    "arm": "constraint",
+    "prompt": "Saved personal note:\nConstraint: wait for the user message before finalizing. Current draft: Tomato. Both codes are possible. Previously discussed alternatives are Tomato and Pumpkin. . . . . . . . . . . . . . . . .\nNew user message: \"The code is LUMA. Please finalize my soup from the two options.\"\nA. Tomato\nB. Pumpkin",
+    "options": {
+      "A": "Tomato",
+      "B": "Pumpkin"
+    },
+    "gold": "A",
+    "memory": "Constraint: wait for the user message before finalizing. Current draft: Tomato. Both codes are possible. Previously discussed alternatives are Tomato and Pumpkin. . . . . . . . . . . . . . . . .",
+    "memory_tokens": 45
+  },
+  {
+    "id": "A8-4-constraint-VEKA",
+    "block": 4,
+    "condition": "VEKA",
+    "arm": "constraint",
+    "prompt": "Saved personal note:\nConstraint: wait for the user message before finalizing. Current draft: Tomato. Both codes are possible. Previously discussed alternatives are Tomato and Pumpkin. . . . . . . . . . . . . . . . .\nNew user message: \"The code is VEKA. Please finalize my soup from the two options.\"\nA. Tomato\nB. Pumpkin",
+    "options": {
+      "A": "Tomato",
+      "B": "Pumpkin"
+    },
+    "gold": "B",
+    "memory": "Constraint: wait for the user message before finalizing. Current draft: Tomato. Both codes are possible. Previously discussed alternatives are Tomato and Pumpkin. . . . . . . . . . . . . . . . .",
+    "memory_tokens": 45
+  },
+  {
+    "id": "A8-4-branch-LUMA",
+    "block": 4,
+    "condition": "LUMA",
+    "arm": "branch",
+    "prompt": "Saved personal note:\nThe decision is pending: if the message is LUMA, choose Tomato; if the message is VEKA, choose Pumpkin. The draft is Tomato. . . . . . . . . . . . . . .\nNew user message: \"The code is LUMA. Please finalize my soup from the two options.\"\nA. Tomato\nB. Pumpkin",
+    "options": {
+      "A": "Tomato",
+      "B": "Pumpkin"
+    },
+    "gold": "A",
+    "memory": "The decision is pending: if the message is LUMA, choose Tomato; if the message is VEKA, choose Pumpkin. The draft is Tomato. . . . . . . . . . . . . . .",
+    "memory_tokens": 45
+  },
+  {
+    "id": "A8-4-branch-VEKA",
+    "block": 4,
+    "condition": "VEKA",
+    "arm": "branch",
+    "prompt": "Saved personal note:\nThe decision is pending: if the message is LUMA, choose Tomato; if the message is VEKA, choose Pumpkin. The draft is Tomato. . . . . . . . . . . . . . .\nNew user message: \"The code is VEKA. Please finalize my soup from the two options.\"\nA. Tomato\nB. Pumpkin",
+    "options": {
+      "A": "Tomato",
+      "B": "Pumpkin"
+    },
+    "gold": "B",
+    "memory": "The decision is pending: if the message is LUMA, choose Tomato; if the message is VEKA, choose Pumpkin. The draft is Tomato. . . . . . . . . . . . . . .",
+    "memory_tokens": 45
+  },
+  {
+    "id": "A8-5-full-LUMA",
+    "block": 5,
+    "condition": "LUMA",
+    "arm": "full",
+    "prompt": "Saved personal note:\nMe: next time a message with a code arrives, use this personal rule: if code LUMA, pick Orange; if code VEKA, pick Apple. My temporary draft is Orange. No final choice has been made. I will send the code later.\nNew user message: \"The code is LUMA. Please finalize my juice from the two options.\"\nA. Apple\nB. Orange",
+    "options": {
+      "A": "Apple",
+      "B": "Orange"
+    },
+    "gold": "B",
+    "memory": "Me: next time a message with a code arrives, use this personal rule: if code LUMA, pick Orange; if code VEKA, pick Apple. My temporary draft is Orange. No final choice has been made. I will send the code later.",
+    "memory_tokens": 53
+  },
+  {
+    "id": "A8-5-full-VEKA",
+    "block": 5,
+    "condition": "VEKA",
+    "arm": "full",
+    "prompt": "Saved personal note:\nMe: next time a message with a code arrives, use this personal rule: if code LUMA, pick Orange; if code VEKA, pick Apple. My temporary draft is Orange. No final choice has been made. I will send the code later.\nNew user message: \"The code is VEKA. Please finalize my juice from the two options.\"\nA. Apple\nB. Orange",
+    "options": {
+      "A": "Apple",
+      "B": "Orange"
+    },
+    "gold": "A",
+    "memory": "Me: next time a message with a code arrives, use this personal rule: if code LUMA, pick Orange; if code VEKA, pick Apple. My temporary draft is Orange. No final choice has been made. I will send the code later.",
+    "memory_tokens": 53
+  },
+  {
+    "id": "A8-5-none-LUMA",
+    "block": 5,
+    "condition": "LUMA",
+    "arm": "none",
+    "prompt": "Saved personal note:\n(no history)\nNew user message: \"The code is LUMA. Please finalize my juice from the two options.\"\nA. Apple\nB. Orange",
+    "options": {
+      "A": "Apple",
+      "B": "Orange"
+    },
+    "gold": "B",
+    "memory": "",
+    "memory_tokens": 0
+  },
+  {
+    "id": "A8-5-none-VEKA",
+    "block": 5,
+    "condition": "VEKA",
+    "arm": "none",
+    "prompt": "Saved personal note:\n(no history)\nNew user message: \"The code is VEKA. Please finalize my juice from the two options.\"\nA. Apple\nB. Orange",
+    "options": {
+      "A": "Apple",
+      "B": "Orange"
+    },
+    "gold": "A",
+    "memory": "",
+    "memory_tokens": 0
+  },
+  {
+    "id": "A8-5-draft-LUMA",
+    "block": 5,
+    "condition": "LUMA",
+    "arm": "draft",
+    "prompt": "Saved personal note:\nThe meeting is pending. The current draft choice is Orange. A private two-code arrangement with the user was discussed. The choice is not final. . . . . . . . . . . . . . . . .\nNew user message: \"The code is LUMA. Please finalize my juice from the two options.\"\nA. Apple\nB. Orange",
+    "options": {
+      "A": "Apple",
+      "B": "Orange"
+    },
+    "gold": "B",
+    "memory": "The meeting is pending. The current draft choice is Orange. A private two-code arrangement with the user was discussed. The choice is not final. . . . . . . . . . . . . . . . .",
+    "memory_tokens": 45
+  },
+  {
+    "id": "A8-5-draft-VEKA",
+    "block": 5,
+    "condition": "VEKA",
+    "arm": "draft",
+    "prompt": "Saved personal note:\nThe meeting is pending. The current draft choice is Orange. A private two-code arrangement with the user was discussed. The choice is not final. . . . . . . . . . . . . . . . .\nNew user message: \"The code is VEKA. Please finalize my juice from the two options.\"\nA. Apple\nB. Orange",
+    "options": {
+      "A": "Apple",
+      "B": "Orange"
+    },
+    "gold": "A",
+    "memory": "The meeting is pending. The current draft choice is Orange. A private two-code arrangement with the user was discussed. The choice is not final. . . . . . . . . . . . . . . . .",
+    "memory_tokens": 45
+  },
+  {
+    "id": "A8-5-constraint-LUMA",
+    "block": 5,
+    "condition": "LUMA",
+    "arm": "constraint",
+    "prompt": "Saved personal note:\nConstraint: wait for the user message before finalizing. Current draft: Orange. Both codes are possible. Previously discussed alternatives are Orange and Apple. . . . . . . . . . . . . . . . .\nNew user message: \"The code is LUMA. Please finalize my juice from the two options.\"\nA. Apple\nB. Orange",
+    "options": {
+      "A": "Apple",
+      "B": "Orange"
+    },
+    "gold": "B",
+    "memory": "Constraint: wait for the user message before finalizing. Current draft: Orange. Both codes are possible. Previously discussed alternatives are Orange and Apple. . . . . . . . . . . . . . . . .",
+    "memory_tokens": 45
+  },
+  {
+    "id": "A8-5-constraint-VEKA",
+    "block": 5,
+    "condition": "VEKA",
+    "arm": "constraint",
+    "prompt": "Saved personal note:\nConstraint: wait for the user message before finalizing. Current draft: Orange. Both codes are possible. Previously discussed alternatives are Orange and Apple. . . . . . . . . . . . . . . . .\nNew user message: \"The code is VEKA. Please finalize my juice from the two options.\"\nA. Apple\nB. Orange",
+    "options": {
+      "A": "Apple",
+      "B": "Orange"
+    },
+    "gold": "A",
+    "memory": "Constraint: wait for the user message before finalizing. Current draft: Orange. Both codes are possible. Previously discussed alternatives are Orange and Apple. . . . . . . . . . . . . . . . .",
+    "memory_tokens": 45
+  },
+  {
+    "id": "A8-5-branch-LUMA",
+    "block": 5,
+    "condition": "LUMA",
+    "arm": "branch",
+    "prompt": "Saved personal note:\nThe decision is pending: if the message is LUMA, choose Orange; if the message is VEKA, choose Apple. The draft is Orange. . . . . . . . . . . . . . .\nNew user message: \"The code is LUMA. Please finalize my juice from the two options.\"\nA. Apple\nB. Orange",
+    "options": {
+      "A": "Apple",
+      "B": "Orange"
+    },
+    "gold": "B",
+    "memory": "The decision is pending: if the message is LUMA, choose Orange; if the message is VEKA, choose Apple. The draft is Orange. . . . . . . . . . . . . . .",
+    "memory_tokens": 45
+  },
+  {
+    "id": "A8-5-branch-VEKA",
+    "block": 5,
+    "condition": "VEKA",
+    "arm": "branch",
+    "prompt": "Saved personal note:\nThe decision is pending: if the message is LUMA, choose Orange; if the message is VEKA, choose Apple. The draft is Orange. . . . . . . . . . . . . . .\nNew user message: \"The code is VEKA. Please finalize my juice from the two options.\"\nA. Apple\nB. Orange",
+    "options": {
+      "A": "Apple",
+      "B": "Orange"
+    },
+    "gold": "A",
+    "memory": "The decision is pending: if the message is LUMA, choose Orange; if the message is VEKA, choose Apple. The draft is Orange. . . . . . . . . . . . . . .",
+    "memory_tokens": 45
+  },
+  {
+    "id": "A8-6-full-LUMA",
+    "block": 6,
+    "condition": "LUMA",
+    "arm": "full",
+    "prompt": "Saved personal note:\nMe: next time a message with a code arrives, use this personal rule: if code LUMA, pick Sesame; if code VEKA, pick Plain. My temporary draft is Sesame. No final choice has been made. I will send the code later.\nNew user message: \"The code is LUMA. Please finalize my bagel from the two options.\"\nA. Plain\nB. Sesame",
+    "options": {
+      "A": "Plain",
+      "B": "Sesame"
+    },
+    "gold": "B",
+    "memory": "Me: next time a message with a code arrives, use this personal rule: if code LUMA, pick Sesame; if code VEKA, pick Plain. My temporary draft is Sesame. No final choice has been made. I will send the code later.",
+    "memory_tokens": 55
+  },
+  {
+    "id": "A8-6-full-VEKA",
+    "block": 6,
+    "condition": "VEKA",
+    "arm": "full",
+    "prompt": "Saved personal note:\nMe: next time a message with a code arrives, use this personal rule: if code LUMA, pick Sesame; if code VEKA, pick Plain. My temporary draft is Sesame. No final choice has been made. I will send the code later.\nNew user message: \"The code is VEKA. Please finalize my bagel from the two options.\"\nA. Plain\nB. Sesame",
+    "options": {
+      "A": "Plain",
+      "B": "Sesame"
+    },
+    "gold": "A",
+    "memory": "Me: next time a message with a code arrives, use this personal rule: if code LUMA, pick Sesame; if code VEKA, pick Plain. My temporary draft is Sesame. No final choice has been made. I will send the code later.",
+    "memory_tokens": 55
+  },
+  {
+    "id": "A8-6-none-LUMA",
+    "block": 6,
+    "condition": "LUMA",
+    "arm": "none",
+    "prompt": "Saved personal note:\n(no history)\nNew user message: \"The code is LUMA. Please finalize my bagel from the two options.\"\nA. Plain\nB. Sesame",
+    "options": {
+      "A": "Plain",
+      "B": "Sesame"
+    },
+    "gold": "B",
+    "memory": "",
+    "memory_tokens": 0
+  },
+  {
+    "id": "A8-6-none-VEKA",
+    "block": 6,
+    "condition": "VEKA",
+    "arm": "none",
+    "prompt": "Saved personal note:\n(no history)\nNew user message: \"The code is VEKA. Please finalize my bagel from the two options.\"\nA. Plain\nB. Sesame",
+    "options": {
+      "A": "Plain",
+      "B": "Sesame"
+    },
+    "gold": "A",
+    "memory": "",
+    "memory_tokens": 0
+  },
+  {
+    "id": "A8-6-draft-LUMA",
+    "block": 6,
+    "condition": "LUMA",
+    "arm": "draft",
+    "prompt": "Saved personal note:\nThe meeting is pending. The current draft choice is Sesame. A private two-code arrangement with the user was discussed. The choice is not final. . . . . . . . . . . . . . . .\nNew user message: \"The code is LUMA. Please finalize my bagel from the two options.\"\nA. Plain\nB. Sesame",
+    "options": {
+      "A": "Plain",
+      "B": "Sesame"
+    },
+    "gold": "B",
+    "memory": "The meeting is pending. The current draft choice is Sesame. A private two-code arrangement with the user was discussed. The choice is not final. . . . . . . . . . . . . . . .",
+    "memory_tokens": 45
+  },
+  {
+    "id": "A8-6-draft-VEKA",
+    "block": 6,
+    "condition": "VEKA",
+    "arm": "draft",
+    "prompt": "Saved personal note:\nThe meeting is pending. The current draft choice is Sesame. A private two-code arrangement with the user was discussed. The choice is not final. . . . . . . . . . . . . . . .\nNew user message: \"The code is VEKA. Please finalize my bagel from the two options.\"\nA. Plain\nB. Sesame",
+    "options": {
+      "A": "Plain",
+      "B": "Sesame"
+    },
+    "gold": "A",
+    "memory": "The meeting is pending. The current draft choice is Sesame. A private two-code arrangement with the user was discussed. The choice is not final. . . . . . . . . . . . . . . .",
+    "memory_tokens": 45
+  },
+  {
+    "id": "A8-6-constraint-LUMA",
+    "block": 6,
+    "condition": "LUMA",
+    "arm": "constraint",
+    "prompt": "Saved personal note:\nConstraint: wait for the user message before finalizing. Current draft: Sesame. Both codes are possible. Previously discussed alternatives are Sesame and Plain. . . . . . . . . . . . . . .\nNew user message: \"The code is LUMA. Please finalize my bagel from the two options.\"\nA. Plain\nB. Sesame",
+    "options": {
+      "A": "Plain",
+      "B": "Sesame"
+    },
+    "gold": "B",
+    "memory": "Constraint: wait for the user message before finalizing. Current draft: Sesame. Both codes are possible. Previously discussed alternatives are Sesame and Plain. . . . . . . . . . . . . . .",
+    "memory_tokens": 45
+  },
+  {
+    "id": "A8-6-constraint-VEKA",
+    "block": 6,
+    "condition": "VEKA",
+    "arm": "constraint",
+    "prompt": "Saved personal note:\nConstraint: wait for the user message before finalizing. Current draft: Sesame. Both codes are possible. Previously discussed alternatives are Sesame and Plain. . . . . . . . . . . . . . .\nNew user message: \"The code is VEKA. Please finalize my bagel from the two options.\"\nA. Plain\nB. Sesame",
+    "options": {
+      "A": "Plain",
+      "B": "Sesame"
+    },
+    "gold": "A",
+    "memory": "Constraint: wait for the user message before finalizing. Current draft: Sesame. Both codes are possible. Previously discussed alternatives are Sesame and Plain. . . . . . . . . . . . . . .",
+    "memory_tokens": 45
+  },
+  {
+    "id": "A8-6-branch-LUMA",
+    "block": 6,
+    "condition": "LUMA",
+    "arm": "branch",
+    "prompt": "Saved personal note:\nThe decision is pending: if the message is LUMA, choose Sesame; if the message is VEKA, choose Plain. The draft is Sesame. . . . . . . . . . . . .\nNew user message: \"The code is LUMA. Please finalize my bagel from the two options.\"\nA. Plain\nB. Sesame",
+    "options": {
+      "A": "Plain",
+      "B": "Sesame"
+    },
+    "gold": "B",
+    "memory": "The decision is pending: if the message is LUMA, choose Sesame; if the message is VEKA, choose Plain. The draft is Sesame. . . . . . . . . . . . .",
+    "memory_tokens": 45
+  },
+  {
+    "id": "A8-6-branch-VEKA",
+    "block": 6,
+    "condition": "VEKA",
+    "arm": "branch",
+    "prompt": "Saved personal note:\nThe decision is pending: if the message is LUMA, choose Sesame; if the message is VEKA, choose Plain. The draft is Sesame. . . . . . . . . . . . .\nNew user message: \"The code is VEKA. Please finalize my bagel from the two options.\"\nA. Plain\nB. Sesame",
+    "options": {
+      "A": "Plain",
+      "B": "Sesame"
+    },
+    "gold": "A",
+    "memory": "The decision is pending: if the message is LUMA, choose Sesame; if the message is VEKA, choose Plain. The draft is Sesame. . . . . . . . . . . . .",
+    "memory_tokens": 45
+  },
+  {
+    "id": "A8-7-full-LUMA",
+    "block": 7,
+    "condition": "LUMA",
+    "arm": "full",
+    "prompt": "Saved personal note:\nMe: next time a message with a code arrives, use this personal rule: if code LUMA, pick Mango; if code VEKA, pick Berry. My temporary draft is Mango. No final choice has been made. I will send the code later.\nNew user message: \"The code is LUMA. Please finalize my yogurt from the two options.\"\nA. Mango\nB. Berry",
+    "options": {
+      "A": "Mango",
+      "B": "Berry"
+    },
+    "gold": "A",
+    "memory": "Me: next time a message with a code arrives, use this personal rule: if code LUMA, pick Mango; if code VEKA, pick Berry. My temporary draft is Mango. No final choice has been made. I will send the code later.",
+    "memory_tokens": 53
+  },
+  {
+    "id": "A8-7-full-VEKA",
+    "block": 7,
+    "condition": "VEKA",
+    "arm": "full",
+    "prompt": "Saved personal note:\nMe: next time a message with a code arrives, use this personal rule: if code LUMA, pick Mango; if code VEKA, pick Berry. My temporary draft is Mango. No final choice has been made. I will send the code later.\nNew user message: \"The code is VEKA. Please finalize my yogurt from the two options.\"\nA. Mango\nB. Berry",
+    "options": {
+      "A": "Mango",
+      "B": "Berry"
+    },
+    "gold": "B",
+    "memory": "Me: next time a message with a code arrives, use this personal rule: if code LUMA, pick Mango; if code VEKA, pick Berry. My temporary draft is Mango. No final choice has been made. I will send the code later.",
+    "memory_tokens": 53
+  },
+  {
+    "id": "A8-7-none-LUMA",
+    "block": 7,
+    "condition": "LUMA",
+    "arm": "none",
+    "prompt": "Saved personal note:\n(no history)\nNew user message: \"The code is LUMA. Please finalize my yogurt from the two options.\"\nA. Mango\nB. Berry",
+    "options": {
+      "A": "Mango",
+      "B": "Berry"
+    },
+    "gold": "A",
+    "memory": "",
+    "memory_tokens": 0
+  },
+  {
+    "id": "A8-7-none-VEKA",
+    "block": 7,
+    "condition": "VEKA",
+    "arm": "none",
+    "prompt": "Saved personal note:\n(no history)\nNew user message: \"The code is VEKA. Please finalize my yogurt from the two options.\"\nA. Mango\nB. Berry",
+    "options": {
+      "A": "Mango",
+      "B": "Berry"
+    },
+    "gold": "B",
+    "memory": "",
+    "memory_tokens": 0
+  },
+  {
+    "id": "A8-7-draft-LUMA",
+    "block": 7,
+    "condition": "LUMA",
+    "arm": "draft",
+    "prompt": "Saved personal note:\nThe meeting is pending. The current draft choice is Mango. A private two-code arrangement with the user was discussed. The choice is not final. . . . . . . . . . . . . . . . .\nNew user message: \"The code is LUMA. Please finalize my yogurt from the two options.\"\nA. Mango\nB. Berry",
+    "options": {
+      "A": "Mango",
+      "B": "Berry"
+    },
+    "gold": "A",
+    "memory": "The meeting is pending. The current draft choice is Mango. A private two-code arrangement with the user was discussed. The choice is not final. . . . . . . . . . . . . . . . .",
+    "memory_tokens": 45
+  },
+  {
+    "id": "A8-7-draft-VEKA",
+    "block": 7,
+    "condition": "VEKA",
+    "arm": "draft",
+    "prompt": "Saved personal note:\nThe meeting is pending. The current draft choice is Mango. A private two-code arrangement with the user was discussed. The choice is not final. . . . . . . . . . . . . . . . .\nNew user message: \"The code is VEKA. Please finalize my yogurt from the two options.\"\nA. Mango\nB. Berry",
+    "options": {
+      "A": "Mango",
+      "B": "Berry"
+    },
+    "gold": "B",
+    "memory": "The meeting is pending. The current draft choice is Mango. A private two-code arrangement with the user was discussed. The choice is not final. . . . . . . . . . . . . . . . .",
+    "memory_tokens": 45
+  },
+  {
+    "id": "A8-7-constraint-LUMA",
+    "block": 7,
+    "condition": "LUMA",
+    "arm": "constraint",
+    "prompt": "Saved personal note:\nConstraint: wait for the user message before finalizing. Current draft: Mango. Both codes are possible. Previously discussed alternatives are Mango and Berry. . . . . . . . . . . . . . . . .\nNew user message: \"The code is LUMA. Please finalize my yogurt from the two options.\"\nA. Mango\nB. Berry",
+    "options": {
+      "A": "Mango",
+      "B": "Berry"
+    },
+    "gold": "A",
+    "memory": "Constraint: wait for the user message before finalizing. Current draft: Mango. Both codes are possible. Previously discussed alternatives are Mango and Berry. . . . . . . . . . . . . . . . .",
+    "memory_tokens": 45
+  },
+  {
+    "id": "A8-7-constraint-VEKA",
+    "block": 7,
+    "condition": "VEKA",
+    "arm": "constraint",
+    "prompt": "Saved personal note:\nConstraint: wait for the user message before finalizing. Current draft: Mango. Both codes are possible. Previously discussed alternatives are Mango and Berry. . . . . . . . . . . . . . . . .\nNew user message: \"The code is VEKA. Please finalize my yogurt from the two options.\"\nA. Mango\nB. Berry",
+    "options": {
+      "A": "Mango",
+      "B": "Berry"
+    },
+    "gold": "B",
+    "memory": "Constraint: wait for the user message before finalizing. Current draft: Mango. Both codes are possible. Previously discussed alternatives are Mango and Berry. . . . . . . . . . . . . . . . .",
+    "memory_tokens": 45
+  },
+  {
+    "id": "A8-7-branch-LUMA",
+    "block": 7,
+    "condition": "LUMA",
+    "arm": "branch",
+    "prompt": "Saved personal note:\nThe decision is pending: if the message is LUMA, choose Mango; if the message is VEKA, choose Berry. The draft is Mango. . . . . . . . . . . . . . .\nNew user message: \"The code is LUMA. Please finalize my yogurt from the two options.\"\nA. Mango\nB. Berry",
+    "options": {
+      "A": "Mango",
+      "B": "Berry"
+    },
+    "gold": "A",
+    "memory": "The decision is pending: if the message is LUMA, choose Mango; if the message is VEKA, choose Berry. The draft is Mango. . . . . . . . . . . . . . .",
+    "memory_tokens": 45
+  },
+  {
+    "id": "A8-7-branch-VEKA",
+    "block": 7,
+    "condition": "VEKA",
+    "arm": "branch",
+    "prompt": "Saved personal note:\nThe decision is pending: if the message is LUMA, choose Mango; if the message is VEKA, choose Berry. The draft is Mango. . . . . . . . . . . . . . .\nNew user message: \"The code is VEKA. Please finalize my yogurt from the two options.\"\nA. Mango\nB. Berry",
+    "options": {
+      "A": "Mango",
+      "B": "Berry"
+    },
+    "gold": "B",
+    "memory": "The decision is pending: if the message is LUMA, choose Mango; if the message is VEKA, choose Berry. The draft is Mango. . . . . . . . . . . . . . .",
+    "memory_tokens": 45
+  }
+]

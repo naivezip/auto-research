@@ -1,0 +1,30 @@
+{
+  "shard_id": "shard-02",
+  "abstract_field": "Executor paraphrase of the linked primary-source abstract; source_excerpt is a quotation or explicitly identified table excerpt.",
+  "papers": [
+    {
+      "paper_id": "arxiv:2503.09516", "title": "Search-R1: Training LLMs to Reason and Leverage Search Engines with Reinforcement Learning", "citation": "Jin et al., COLM 2025",
+      "verification_status": "Primary arXiv record, COLM OpenReview metadata and downloaded camera-ready paper matched", "source_url": "https://arxiv.org/abs/2503.09516", "venue_url": "https://openreview.net/forum?id=Rwhi91ideu",
+      "abstract": "Search-R1 learns when and how to query a search engine during reasoning by optimizing multi-turn trajectories for the final answer and masking retrieved tokens during training. The experiments use seven QA datasets. The arXiv landing-page abstract and the downloaded paper's introduction report a 41% gain at 7B; the PDF abstract and results section say 24%. Table 2 provides an unambiguous comparison and should be used instead of an unqualified relative headline.",
+      "source_excerpt": "Table 2, Qwen2.5-7B average column across seven QA sets (transcribed): RAG 0.304; Rejection Sampling 0.348; Search-R1-base 0.431.", "source_locator": "PDF p. 8, Table 2; pp. 1, 2 and 7 for the conflicting percentages", "local_pdf_path": "D:/research/papers/2503.09516.pdf", "local_note_paths": [], "evidence_status": "READABLE"
+    },
+    {
+      "paper_id": "arxiv:2503.13657", "title": "Why Do Multi-Agent LLM Systems Fail?", "citation": "Cemri et al., NeurIPS 2025",
+      "verification_status": "Primary arXiv record and conference index matched", "source_url": "https://arxiv.org/abs/2503.13657", "venue_url": "https://neurips.cc/virtual/2025/poster/121528",
+      "abstract": "MAST-Data collects over 1,600 annotated multi-agent traces across seven frameworks. The authors derive a taxonomy from 150 expert-guided traces: 14 failure modes in three groups (system design, inter-agent misalignment, task verification). They report inter-annotator kappa of 0.88. This diagnoses recurring failures; the taxonomy alone does not demonstrate a repair.",
+      "source_excerpt": "14 unique modes, clustered into 3 categories", "source_locator": "arXiv and conference abstracts", "local_pdf_path": null, "local_note_paths": [], "evidence_status": "READABLE"
+    },
+    {
+      "paper_id": "arxiv:2506.07982", "title": "τ²-Bench: Evaluating Conversational Agents in a Dual-Control Environment", "citation": "Barres et al., ICML 2026 (v1: 2025)",
+      "verification_status": "Primary arXiv record and ICML conference index matched", "source_url": "https://arxiv.org/abs/2506.07982", "venue_url": "https://icml.cc/virtual/2026/poster/64377",
+      "abstract": "In τ²-Bench's telecom domain, the service agent and a simulated user can both change a shared state. The authors generate tasks compositionally, constrain the simulated user by tools and observations, and compare giving the agent all tools with requiring it to guide the user. Both tested models did worse in dual control. Do not turn the authors' prose about percent drops into percentage-point differences without the figure data. There is no live-human validation of this comparison in the cited passage.",
+      "source_excerpt": "18% drop for gpt-4.1 and 25% drop for o4-mini", "source_locator": "https://arxiv.org/html/2506.07982#S4.SS2 (Telecom ablation, Fig. 4)", "local_pdf_path": null, "local_note_paths": [], "evidence_status": "READABLE"
+    },
+    {
+      "paper_id": "arxiv:2512.08296", "title": "Towards a Science of Scaling Agent Systems", "citation": "Kim et al., arXiv 2025; v3 April 2026 (preprint)",
+      "verification_status": "Primary arXiv record, v3 history and downloaded paper matched; no peer-reviewed venue confirmed", "source_url": "https://arxiv.org/abs/2512.08296v3", "venue_url": null,
+      "abstract": "The authors compare single agents with four coordination architectures under standardized tools, prompts, and compute: 260 configurations, six benchmarks, three model families. Relative to a single-agent baseline, results range from +80.8% on decomposable financial reasoning to −70.0% on sequential planning. A cross-validated predictive model has R²=0.373 across the six benchmarks. The range is neither a mean effect nor a claim about all task types.",
+      "source_excerpt": "Relative performance change compared to single-agent baseline ranges from +80.8% on decomposable financial reasoning to -70.0% on sequential planning", "source_locator": "arXiv v3 and PDF p. 1", "local_pdf_path": "D:/research/papers/2512.08296.pdf", "local_note_paths": [], "evidence_status": "READABLE"
+    }
+  ]
+}

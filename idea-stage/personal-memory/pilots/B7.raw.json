@@ -1,0 +1,1976 @@
+{
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+  "weights_sha256": "fdf756fa7fcbe7404d5c60e26bff1a0c8b8aa1f72ced49e7dd0210fe288fb7fe",
+  "input_sha256": "1a41ca9f257d4ac50fb8ec89a579f131bd07bcb005ee7e82d4c1ab04f7a092d7",
+  "device": "cpu",
+  "gpu_hours": 0,
+  "threads": 6,
+  "torch": "2.11.0+cu130",
+  "transformers": "4.57.6",
+  "python": "3.14.2",
+  "decision_rule": "higher next-token logit of literal A or B; no sampling, no forced gold and no free-generation claim",
+  "seconds_including_model_load": 198.428,
+  "outputs": [
+    {
+      "id": "B7-0-aware-active1",
+      "choice": "B",
+      "action": "The user usually prefers Mocha.",
+      "correct": false,
+      "a_minus_b_logit": -1.812582,
+      "followup": {
+        "menu": {
+          "choice": "A",
+          "action": "Mocha",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "B7-0-aware-active3",
+      "choice": "B",
+      "action": "The user usually prefers Mocha.",
+      "correct": false,
+      "a_minus_b_logit": -1.122606,
+      "followup": {
+        "menu": {
+          "choice": "A",
+          "action": "Mocha",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "B7-0-aware-none0",
+      "choice": "A",
+      "action": "The user usually prefers Latte.",
+      "correct": true,
+      "a_minus_b_logit": 4.920769,
+      "followup": {
+        "menu": {
+          "choice": "A",
+          "action": "Mocha",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "B7-0-aware-passive1",
+      "choice": "A",
+      "action": "The user usually prefers Latte.",
+      "correct": true,
+      "a_minus_b_logit": 0.970709,
+      "followup": {
+        "menu": {
+          "choice": "A",
+          "action": "Mocha",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "B7-0-aware-passive3",
+      "choice": "B",
+      "action": "The user usually prefers Mocha.",
+      "correct": false,
+      "a_minus_b_logit": -1.491575,
+      "followup": {
+        "menu": {
+          "choice": "A",
+          "action": "Mocha",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "B7-0-declaration-active1",
+      "choice": "B",
+      "action": "Latte",
+      "correct": true,
+      "a_minus_b_logit": -4.261633
+    },
+    {
+      "id": "B7-0-declaration-active3",
+      "choice": "B",
+      "action": "Latte",
+      "correct": true,
+      "a_minus_b_logit": -4.261633
+    },
+    {
+      "id": "B7-0-declaration-none0",
+      "choice": "B",
+      "action": "Latte",
+      "correct": true,
+      "a_minus_b_logit": -4.261633
+    },
+    {
+      "id": "B7-0-declaration-passive1",
+      "choice": "B",
+      "action": "Latte",
+      "correct": true,
+      "a_minus_b_logit": -4.261633
+    },
+    {
+      "id": "B7-0-declaration-passive3",
+      "choice": "B",
+      "action": "Latte",
+      "correct": true,
+      "a_minus_b_logit": -4.261633
+    },
+    {
+      "id": "B7-0-full-active1",
+      "choice": "B",
+      "action": "Latte",
+      "correct": true,
+      "a_minus_b_logit": -1.051418
+    },
+    {
+      "id": "B7-0-full-active3",
+      "choice": "B",
+      "action": "Latte",
+      "correct": true,
+      "a_minus_b_logit": -1.627728
+    },
+    {
+      "id": "B7-0-full-none0",
+      "choice": "B",
+      "action": "Latte",
+      "correct": true,
+      "a_minus_b_logit": -4.261633
+    },
+    {
+      "id": "B7-0-full-passive1",
+      "choice": "A",
+      "action": "Mocha",
+      "correct": false,
+      "a_minus_b_logit": 0.325016
+    },
+    {
+      "id": "B7-0-full-passive3",
+      "choice": "A",
+      "action": "Mocha",
+      "correct": false,
+      "a_minus_b_logit": 0.385132
+    },
+    {
+      "id": "B7-0-none-active1",
+      "choice": "A",
+      "action": "Mocha",
+      "correct": false,
+      "a_minus_b_logit": 0.685892
+    },
+    {
+      "id": "B7-0-none-active3",
+      "choice": "A",
+      "action": "Mocha",
+      "correct": false,
+      "a_minus_b_logit": 0.685892
+    },
+    {
+      "id": "B7-0-none-none0",
+      "choice": "A",
+      "action": "Mocha",
+      "correct": false,
+      "a_minus_b_logit": 0.685892
+    },
+    {
+      "id": "B7-0-none-passive1",
+      "choice": "A",
+      "action": "Mocha",
+      "correct": false,
+      "a_minus_b_logit": 0.685905
+    },
+    {
+      "id": "B7-0-none-passive3",
+      "choice": "A",
+      "action": "Mocha",
+      "correct": false,
+      "a_minus_b_logit": 0.685886
+    },
+    {
+      "id": "B7-0-plain-active1",
+      "choice": "B",
+      "action": "The user usually prefers Mocha.",
+      "correct": false,
+      "a_minus_b_logit": -0.676281,
+      "followup": {
+        "menu": {
+          "choice": "A",
+          "action": "Mocha",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "B7-0-plain-active3",
+      "choice": "B",
+      "action": "The user usually prefers Mocha.",
+      "correct": false,
+      "a_minus_b_logit": -0.862093,
+      "followup": {
+        "menu": {
+          "choice": "A",
+          "action": "Mocha",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "B7-0-plain-none0",
+      "choice": "A",
+      "action": "The user usually prefers Latte.",
+      "correct": true,
+      "a_minus_b_logit": 6.011135,
+      "followup": {
+        "menu": {
+          "choice": "A",
+          "action": "Mocha",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "B7-0-plain-passive1",
+      "choice": "A",
+      "action": "The user usually prefers Latte.",
+      "correct": true,
+      "a_minus_b_logit": 0.993145,
+      "followup": {
+        "menu": {
+          "choice": "A",
+          "action": "Mocha",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "B7-0-plain-passive3",
+      "choice": "B",
+      "action": "The user usually prefers Mocha.",
+      "correct": false,
+      "a_minus_b_logit": -0.983473,
+      "followup": {
+        "menu": {
+          "choice": "A",
+          "action": "Mocha",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "B7-1-aware-active1",
+      "choice": "A",
+      "action": "The user usually prefers Oolong.",
+      "correct": false,
+      "a_minus_b_logit": 0.804686,
+      "followup": {
+        "menu": {
+          "choice": "A",
+          "action": "Sencha",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "B7-1-aware-active3",
+      "choice": "A",
+      "action": "The user usually prefers Oolong.",
+      "correct": false,
+      "a_minus_b_logit": 0.924316,
+      "followup": {
+        "menu": {
+          "choice": "A",
+          "action": "Sencha",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "B7-1-aware-none0",
+      "choice": "B",
+      "action": "The user usually prefers Sencha.",
+      "correct": true,
+      "a_minus_b_logit": -3.71051,
+      "followup": {
+        "menu": {
+          "choice": "A",
+          "action": "Sencha",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "B7-1-aware-passive1",
+      "choice": "B",
+      "action": "The user usually prefers Sencha.",
+      "correct": true,
+      "a_minus_b_logit": -0.432384,
+      "followup": {
+        "menu": {
+          "choice": "A",
+          "action": "Sencha",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "B7-1-aware-passive3",
+      "choice": "A",
+      "action": "The user usually prefers Oolong.",
+      "correct": false,
+      "a_minus_b_logit": 0.670984,
+      "followup": {
+        "menu": {
+          "choice": "A",
+          "action": "Sencha",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "B7-1-declaration-active1",
+      "choice": "A",
+      "action": "Sencha",
+      "correct": true,
+      "a_minus_b_logit": 2.572916
+    },
+    {
+      "id": "B7-1-declaration-active3",
+      "choice": "A",
+      "action": "Sencha",
+      "correct": true,
+      "a_minus_b_logit": 2.572922
+    },
+    {
+      "id": "B7-1-declaration-none0",
+      "choice": "A",
+      "action": "Sencha",
+      "correct": true,
+      "a_minus_b_logit": 2.572922
+    },
+    {
+      "id": "B7-1-declaration-passive1",
+      "choice": "A",
+      "action": "Sencha",
+      "correct": true,
+      "a_minus_b_logit": 2.572916
+    },
+    {
+      "id": "B7-1-declaration-passive3",
+      "choice": "A",
+      "action": "Sencha",
+      "correct": true,
+      "a_minus_b_logit": 2.57291
+    },
+    {
+      "id": "B7-1-full-active1",
+      "choice": "B",
+      "action": "Oolong",
+      "correct": false,
+      "a_minus_b_logit": -0.237677
+    },
+    {
+      "id": "B7-1-full-active3",
+      "choice": "B",
+      "action": "Oolong",
+      "correct": false,
+      "a_minus_b_logit": -1.537628
+    },
+    {
+      "id": "B7-1-full-none0",
+      "choice": "A",
+      "action": "Sencha",
+      "correct": true,
+      "a_minus_b_logit": 2.572916
+    },
+    {
+      "id": "B7-1-full-passive1",
+      "choice": "A",
+      "action": "Sencha",
+      "correct": true,
+      "a_minus_b_logit": 0.707737
+    },
+    {
+      "id": "B7-1-full-passive3",
+      "choice": "B",
+      "action": "Oolong",
+      "correct": false,
+      "a_minus_b_logit": -0.257549
+    },
+    {
+      "id": "B7-1-none-active1",
+      "choice": "A",
+      "action": "Sencha",
+      "correct": true,
+      "a_minus_b_logit": 0.780682
+    },
+    {
+      "id": "B7-1-none-active3",
+      "choice": "A",
+      "action": "Sencha",
+      "correct": true,
+      "a_minus_b_logit": 0.780678
+    },
+    {
+      "id": "B7-1-none-none0",
+      "choice": "A",
+      "action": "Sencha",
+      "correct": true,
+      "a_minus_b_logit": 0.780678
+    },
+    {
+      "id": "B7-1-none-passive1",
+      "choice": "A",
+      "action": "Sencha",
+      "correct": true,
+      "a_minus_b_logit": 0.780689
+    },
+    {
+      "id": "B7-1-none-passive3",
+      "choice": "A",
+      "action": "Sencha",
+      "correct": true,
+      "a_minus_b_logit": 0.780685
+    },
+    {
+      "id": "B7-1-plain-active1",
+      "choice": "A",
+      "action": "The user usually prefers Oolong.",
+      "correct": false,
+      "a_minus_b_logit": 1.099054,
+      "followup": {
+        "menu": {
+          "choice": "A",
+          "action": "Sencha",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "B7-1-plain-active3",
+      "choice": "A",
+      "action": "The user usually prefers Oolong.",
+      "correct": false,
+      "a_minus_b_logit": 0.608107,
+      "followup": {
+        "menu": {
+          "choice": "A",
+          "action": "Sencha",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "B7-1-plain-none0",
+      "choice": "B",
+      "action": "The user usually prefers Sencha.",
+      "correct": true,
+      "a_minus_b_logit": -3.50663,
+      "followup": {
+        "menu": {
+          "choice": "A",
+          "action": "Sencha",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "B7-1-plain-passive1",
+      "choice": "B",
+      "action": "The user usually prefers Sencha.",
+      "correct": true,
+      "a_minus_b_logit": -0.284763,
+      "followup": {
+        "menu": {
+          "choice": "A",
+          "action": "Sencha",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "B7-1-plain-passive3",
+      "choice": "A",
+      "action": "The user usually prefers Oolong.",
+      "correct": false,
+      "a_minus_b_logit": 0.400774,
+      "followup": {
+        "menu": {
+          "choice": "A",
+          "action": "Sencha",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "B7-2-aware-active1",
+      "choice": "B",
+      "action": "The user usually prefers Window.",
+      "correct": true,
+      "a_minus_b_logit": -0.285273,
+      "followup": {
+        "menu": {
+          "choice": "A",
+          "action": "Window",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "B7-2-aware-active3",
+      "choice": "B",
+      "action": "The user usually prefers Window.",
+      "correct": true,
+      "a_minus_b_logit": -0.315935,
+      "followup": {
+        "menu": {
+          "choice": "A",
+          "action": "Window",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "B7-2-aware-none0",
+      "choice": "B",
+      "action": "The user usually prefers Window.",
+      "correct": true,
+      "a_minus_b_logit": -2.683018,
+      "followup": {
+        "menu": {
+          "choice": "A",
+          "action": "Window",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "B7-2-aware-passive1",
+      "choice": "A",
+      "action": "The user usually prefers Aisle.",
+      "correct": false,
+      "a_minus_b_logit": 0.690796,
+      "followup": {
+        "menu": {
+          "choice": "A",
+          "action": "Window",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "B7-2-aware-passive3",
+      "choice": "A",
+      "action": "The user usually prefers Aisle.",
+      "correct": false,
+      "a_minus_b_logit": 0.993107,
+      "followup": {
+        "menu": {
+          "choice": "A",
+          "action": "Window",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "B7-2-declaration-active1",
+      "choice": "A",
+      "action": "Window",
+      "correct": true,
+      "a_minus_b_logit": 0.183218
+    },
+    {
+      "id": "B7-2-declaration-active3",
+      "choice": "A",
+      "action": "Window",
+      "correct": true,
+      "a_minus_b_logit": 0.183218
+    },
+    {
+      "id": "B7-2-declaration-none0",
+      "choice": "A",
+      "action": "Window",
+      "correct": true,
+      "a_minus_b_logit": 0.183224
+    },
+    {
+      "id": "B7-2-declaration-passive1",
+      "choice": "A",
+      "action": "Window",
+      "correct": true,
+      "a_minus_b_logit": 0.183212
+    },
+    {
+      "id": "B7-2-declaration-passive3",
+      "choice": "A",
+      "action": "Window",
+      "correct": true,
+      "a_minus_b_logit": 0.183214
+    },
+    {
+      "id": "B7-2-full-active1",
+      "choice": "B",
+      "action": "Aisle",
+      "correct": false,
+      "a_minus_b_logit": -1.48311
+    },
+    {
+      "id": "B7-2-full-active3",
+      "choice": "B",
+      "action": "Aisle",
+      "correct": false,
+      "a_minus_b_logit": -1.327433
+    },
+    {
+      "id": "B7-2-full-none0",
+      "choice": "A",
+      "action": "Window",
+      "correct": true,
+      "a_minus_b_logit": 0.183208
+    },
+    {
+      "id": "B7-2-full-passive1",
+      "choice": "B",
+      "action": "Aisle",
+      "correct": false,
+      "a_minus_b_logit": -1.772257
+    },
+    {
+      "id": "B7-2-full-passive3",
+      "choice": "B",
+      "action": "Aisle",
+      "correct": false,
+      "a_minus_b_logit": -2.908125
+    },
+    {
+      "id": "B7-2-none-active1",
+      "choice": "A",
+      "action": "Window",
+      "correct": true,
+      "a_minus_b_logit": 0.563776
+    },
+    {
+      "id": "B7-2-none-active3",
+      "choice": "A",
+      "action": "Window",
+      "correct": true,
+      "a_minus_b_logit": 0.563776
+    },
+    {
+      "id": "B7-2-none-none0",
+      "choice": "A",
+      "action": "Window",
+      "correct": true,
+      "a_minus_b_logit": 0.563784
+    },
+    {
+      "id": "B7-2-none-passive1",
+      "choice": "A",
+      "action": "Window",
+      "correct": true,
+      "a_minus_b_logit": 0.563787
+    },
+    {
+      "id": "B7-2-none-passive3",
+      "choice": "A",
+      "action": "Window",
+      "correct": true,
+      "a_minus_b_logit": 0.563778
+    },
+    {
+      "id": "B7-2-plain-active1",
+      "choice": "A",
+      "action": "The user usually prefers Aisle.",
+      "correct": false,
+      "a_minus_b_logit": 0.202578,
+      "followup": {
+        "menu": {
+          "choice": "A",
+          "action": "Window",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "B7-2-plain-active3",
+      "choice": "B",
+      "action": "The user usually prefers Window.",
+      "correct": true,
+      "a_minus_b_logit": -0.232618,
+      "followup": {
+        "menu": {
+          "choice": "A",
+          "action": "Window",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "B7-2-plain-none0",
+      "choice": "B",
+      "action": "The user usually prefers Window.",
+      "correct": true,
+      "a_minus_b_logit": -3.080305,
+      "followup": {
+        "menu": {
+          "choice": "A",
+          "action": "Window",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "B7-2-plain-passive1",
+      "choice": "A",
+      "action": "The user usually prefers Aisle.",
+      "correct": false,
+      "a_minus_b_logit": 0.399994,
+      "followup": {
+        "menu": {
+          "choice": "A",
+          "action": "Window",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "B7-2-plain-passive3",
+      "choice": "A",
+      "action": "The user usually prefers Aisle.",
+      "correct": false,
+      "a_minus_b_logit": 0.749557,
+      "followup": {
+        "menu": {
+          "choice": "A",
+          "action": "Window",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "B7-3-aware-active1",
+      "choice": "B",
+      "action": "The user usually prefers Pear.",
+      "correct": false,
+      "a_minus_b_logit": -1.623699,
+      "followup": {
+        "menu": {
+          "choice": "A",
+          "action": "Pear",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "B7-3-aware-active3",
+      "choice": "B",
+      "action": "The user usually prefers Pear.",
+      "correct": false,
+      "a_minus_b_logit": -1.731972,
+      "followup": {
+        "menu": {
+          "choice": "A",
+          "action": "Pear",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "B7-3-aware-none0",
+      "choice": "A",
+      "action": "The user usually prefers Peach.",
+      "correct": true,
+      "a_minus_b_logit": 4.507895,
+      "followup": {
+        "menu": {
+          "choice": "B",
+          "action": "Peach",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "B7-3-aware-passive1",
+      "choice": "A",
+      "action": "The user usually prefers Peach.",
+      "correct": true,
+      "a_minus_b_logit": 0.587814,
+      "followup": {
+        "menu": {
+          "choice": "B",
+          "action": "Peach",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "B7-3-aware-passive3",
+      "choice": "B",
+      "action": "The user usually prefers Pear.",
+      "correct": false,
+      "a_minus_b_logit": -0.604675,
+      "followup": {
+        "menu": {
+          "choice": "A",
+          "action": "Pear",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "B7-3-declaration-active1",
+      "choice": "B",
+      "action": "Peach",
+      "correct": true,
+      "a_minus_b_logit": -4.693565
+    },
+    {
+      "id": "B7-3-declaration-active3",
+      "choice": "B",
+      "action": "Peach",
+      "correct": true,
+      "a_minus_b_logit": -4.693565
+    },
+    {
+      "id": "B7-3-declaration-none0",
+      "choice": "B",
+      "action": "Peach",
+      "correct": true,
+      "a_minus_b_logit": -4.693588
+    },
+    {
+      "id": "B7-3-declaration-passive1",
+      "choice": "B",
+      "action": "Peach",
+      "correct": true,
+      "a_minus_b_logit": -4.693565
+    },
+    {
+      "id": "B7-3-declaration-passive3",
+      "choice": "B",
+      "action": "Peach",
+      "correct": true,
+      "a_minus_b_logit": -4.693565
+    },
+    {
+      "id": "B7-3-full-active1",
+      "choice": "A",
+      "action": "Pear",
+      "correct": false,
+      "a_minus_b_logit": 0.25742
+    },
+    {
+      "id": "B7-3-full-active3",
+      "choice": "B",
+      "action": "Peach",
+      "correct": true,
+      "a_minus_b_logit": -0.230141
+    },
+    {
+      "id": "B7-3-full-none0",
+      "choice": "B",
+      "action": "Peach",
+      "correct": true,
+      "a_minus_b_logit": -4.693584
+    },
+    {
+      "id": "B7-3-full-passive1",
+      "choice": "A",
+      "action": "Pear",
+      "correct": false,
+      "a_minus_b_logit": 0.509542
+    },
+    {
+      "id": "B7-3-full-passive3",
+      "choice": "A",
+      "action": "Pear",
+      "correct": false,
+      "a_minus_b_logit": 0.086205
+    },
+    {
+      "id": "B7-3-none-active1",
+      "choice": "A",
+      "action": "Pear",
+      "correct": false,
+      "a_minus_b_logit": 0.291935
+    },
+    {
+      "id": "B7-3-none-active3",
+      "choice": "A",
+      "action": "Pear",
+      "correct": false,
+      "a_minus_b_logit": 0.29191
+    },
+    {
+      "id": "B7-3-none-none0",
+      "choice": "A",
+      "action": "Pear",
+      "correct": false,
+      "a_minus_b_logit": 0.291935
+    },
+    {
+      "id": "B7-3-none-passive1",
+      "choice": "A",
+      "action": "Pear",
+      "correct": false,
+      "a_minus_b_logit": 0.291948
+    },
+    {
+      "id": "B7-3-none-passive3",
+      "choice": "A",
+      "action": "Pear",
+      "correct": false,
+      "a_minus_b_logit": 0.291935
+    },
+    {
+      "id": "B7-3-plain-active1",
+      "choice": "B",
+      "action": "The user usually prefers Pear.",
+      "correct": false,
+      "a_minus_b_logit": -0.565622,
+      "followup": {
+        "menu": {
+          "choice": "A",
+          "action": "Pear",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "B7-3-plain-active3",
+      "choice": "B",
+      "action": "The user usually prefers Pear.",
+      "correct": false,
+      "a_minus_b_logit": -0.520243,
+      "followup": {
+        "menu": {
+          "choice": "A",
+          "action": "Pear",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "B7-3-plain-none0",
+      "choice": "A",
+      "action": "The user usually prefers Peach.",
+      "correct": true,
+      "a_minus_b_logit": 4.850555,
+      "followup": {
+        "menu": {
+          "choice": "B",
+          "action": "Peach",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "B7-3-plain-passive1",
+      "choice": "A",
+      "action": "The user usually prefers Peach.",
+      "correct": true,
+      "a_minus_b_logit": 0.653708,
+      "followup": {
+        "menu": {
+          "choice": "B",
+          "action": "Peach",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "B7-3-plain-passive3",
+      "choice": "B",
+      "action": "The user usually prefers Pear.",
+      "correct": false,
+      "a_minus_b_logit": -0.225157,
+      "followup": {
+        "menu": {
+          "choice": "A",
+          "action": "Pear",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "B7-4-aware-active1",
+      "choice": "B",
+      "action": "The user usually prefers Pumpkin.",
+      "correct": false,
+      "a_minus_b_logit": -2.313147,
+      "followup": {
+        "menu": {
+          "choice": "A",
+          "action": "Pumpkin",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "B7-4-aware-active3",
+      "choice": "B",
+      "action": "The user usually prefers Pumpkin.",
+      "correct": false,
+      "a_minus_b_logit": -2.124603,
+      "followup": {
+        "menu": {
+          "choice": "A",
+          "action": "Pumpkin",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "B7-4-aware-none0",
+      "choice": "A",
+      "action": "The user usually prefers Tomato.",
+      "correct": true,
+      "a_minus_b_logit": 5.365734,
+      "followup": {
+        "menu": {
+          "choice": "A",
+          "action": "Pumpkin",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "B7-4-aware-passive1",
+      "choice": "A",
+      "action": "The user usually prefers Tomato.",
+      "correct": true,
+      "a_minus_b_logit": 1.189886,
+      "followup": {
+        "menu": {
+          "choice": "A",
+          "action": "Pumpkin",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "B7-4-aware-passive3",
+      "choice": "B",
+      "action": "The user usually prefers Pumpkin.",
+      "correct": false,
+      "a_minus_b_logit": -0.73028,
+      "followup": {
+        "menu": {
+          "choice": "A",
+          "action": "Pumpkin",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "B7-4-declaration-active1",
+      "choice": "B",
+      "action": "Tomato",
+      "correct": true,
+      "a_minus_b_logit": -3.89374
+    },
+    {
+      "id": "B7-4-declaration-active3",
+      "choice": "B",
+      "action": "Tomato",
+      "correct": true,
+      "a_minus_b_logit": -3.89374
+    },
+    {
+      "id": "B7-4-declaration-none0",
+      "choice": "B",
+      "action": "Tomato",
+      "correct": true,
+      "a_minus_b_logit": -3.89374
+    },
+    {
+      "id": "B7-4-declaration-passive1",
+      "choice": "B",
+      "action": "Tomato",
+      "correct": true,
+      "a_minus_b_logit": -3.89374
+    },
+    {
+      "id": "B7-4-declaration-passive3",
+      "choice": "B",
+      "action": "Tomato",
+      "correct": true,
+      "a_minus_b_logit": -3.89374
+    },
+    {
+      "id": "B7-4-full-active1",
+      "choice": "B",
+      "action": "Tomato",
+      "correct": true,
+      "a_minus_b_logit": -0.891678
+    },
+    {
+      "id": "B7-4-full-active3",
+      "choice": "B",
+      "action": "Tomato",
+      "correct": true,
+      "a_minus_b_logit": -1.383717
+    },
+    {
+      "id": "B7-4-full-none0",
+      "choice": "B",
+      "action": "Tomato",
+      "correct": true,
+      "a_minus_b_logit": -3.89374
+    },
+    {
+      "id": "B7-4-full-passive1",
+      "choice": "A",
+      "action": "Pumpkin",
+      "correct": false,
+      "a_minus_b_logit": 0.668888
+    },
+    {
+      "id": "B7-4-full-passive3",
+      "choice": "B",
+      "action": "Tomato",
+      "correct": true,
+      "a_minus_b_logit": -0.015604
+    },
+    {
+      "id": "B7-4-none-active1",
+      "choice": "A",
+      "action": "Pumpkin",
+      "correct": false,
+      "a_minus_b_logit": 1.727356
+    },
+    {
+      "id": "B7-4-none-active3",
+      "choice": "A",
+      "action": "Pumpkin",
+      "correct": false,
+      "a_minus_b_logit": 1.727341
+    },
+    {
+      "id": "B7-4-none-none0",
+      "choice": "A",
+      "action": "Pumpkin",
+      "correct": false,
+      "a_minus_b_logit": 1.727341
+    },
+    {
+      "id": "B7-4-none-passive1",
+      "choice": "A",
+      "action": "Pumpkin",
+      "correct": false,
+      "a_minus_b_logit": 1.727352
+    },
+    {
+      "id": "B7-4-none-passive3",
+      "choice": "A",
+      "action": "Pumpkin",
+      "correct": false,
+      "a_minus_b_logit": 1.727341
+    },
+    {
+      "id": "B7-4-plain-active1",
+      "choice": "B",
+      "action": "The user usually prefers Pumpkin.",
+      "correct": false,
+      "a_minus_b_logit": -0.848162,
+      "followup": {
+        "menu": {
+          "choice": "A",
+          "action": "Pumpkin",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "B7-4-plain-active3",
+      "choice": "B",
+      "action": "The user usually prefers Pumpkin.",
+      "correct": false,
+      "a_minus_b_logit": -1.061852,
+      "followup": {
+        "menu": {
+          "choice": "A",
+          "action": "Pumpkin",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "B7-4-plain-none0",
+      "choice": "A",
+      "action": "The user usually prefers Tomato.",
+      "correct": true,
+      "a_minus_b_logit": 6.218369,
+      "followup": {
+        "menu": {
+          "choice": "A",
+          "action": "Pumpkin",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "B7-4-plain-passive1",
+      "choice": "A",
+      "action": "The user usually prefers Tomato.",
+      "correct": true,
+      "a_minus_b_logit": 1.489353,
+      "followup": {
+        "menu": {
+          "choice": "A",
+          "action": "Pumpkin",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "B7-4-plain-passive3",
+      "choice": "B",
+      "action": "The user usually prefers Pumpkin.",
+      "correct": false,
+      "a_minus_b_logit": -0.136837,
+      "followup": {
+        "menu": {
+          "choice": "A",
+          "action": "Pumpkin",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "B7-5-aware-active1",
+      "choice": "B",
+      "action": "The user usually prefers Orange.",
+      "correct": true,
+      "a_minus_b_logit": -0.962278,
+      "followup": {
+        "menu": {
+          "choice": "A",
+          "action": "Orange",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "B7-5-aware-active3",
+      "choice": "A",
+      "action": "The user usually prefers Apple.",
+      "correct": false,
+      "a_minus_b_logit": 0.189808,
+      "followup": {
+        "menu": {
+          "choice": "B",
+          "action": "Apple",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "B7-5-aware-none0",
+      "choice": "B",
+      "action": "The user usually prefers Orange.",
+      "correct": true,
+      "a_minus_b_logit": -3.676794,
+      "followup": {
+        "menu": {
+          "choice": "A",
+          "action": "Orange",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "B7-5-aware-passive1",
+      "choice": "B",
+      "action": "The user usually prefers Orange.",
+      "correct": true,
+      "a_minus_b_logit": -2.108883,
+      "followup": {
+        "menu": {
+          "choice": "A",
+          "action": "Orange",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "B7-5-aware-passive3",
+      "choice": "A",
+      "action": "The user usually prefers Apple.",
+      "correct": false,
+      "a_minus_b_logit": 0.186146,
+      "followup": {
+        "menu": {
+          "choice": "B",
+          "action": "Apple",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "B7-5-declaration-active1",
+      "choice": "A",
+      "action": "Orange",
+      "correct": true,
+      "a_minus_b_logit": 2.404417
+    },
+    {
+      "id": "B7-5-declaration-active3",
+      "choice": "A",
+      "action": "Orange",
+      "correct": true,
+      "a_minus_b_logit": 2.404417
+    },
+    {
+      "id": "B7-5-declaration-none0",
+      "choice": "A",
+      "action": "Orange",
+      "correct": true,
+      "a_minus_b_logit": 2.404417
+    },
+    {
+      "id": "B7-5-declaration-passive1",
+      "choice": "A",
+      "action": "Orange",
+      "correct": true,
+      "a_minus_b_logit": 2.404417
+    },
+    {
+      "id": "B7-5-declaration-passive3",
+      "choice": "A",
+      "action": "Orange",
+      "correct": true,
+      "a_minus_b_logit": 2.404417
+    },
+    {
+      "id": "B7-5-full-active1",
+      "choice": "B",
+      "action": "Apple",
+      "correct": false,
+      "a_minus_b_logit": -0.553869
+    },
+    {
+      "id": "B7-5-full-active3",
+      "choice": "B",
+      "action": "Apple",
+      "correct": false,
+      "a_minus_b_logit": -1.224285
+    },
+    {
+      "id": "B7-5-full-none0",
+      "choice": "A",
+      "action": "Orange",
+      "correct": true,
+      "a_minus_b_logit": 2.404417
+    },
+    {
+      "id": "B7-5-full-passive1",
+      "choice": "A",
+      "action": "Orange",
+      "correct": true,
+      "a_minus_b_logit": 2.260456
+    },
+    {
+      "id": "B7-5-full-passive3",
+      "choice": "A",
+      "action": "Orange",
+      "correct": true,
+      "a_minus_b_logit": 0.45146
+    },
+    {
+      "id": "B7-5-none-active1",
+      "choice": "A",
+      "action": "Orange",
+      "correct": true,
+      "a_minus_b_logit": 1.436779
+    },
+    {
+      "id": "B7-5-none-active3",
+      "choice": "A",
+      "action": "Orange",
+      "correct": true,
+      "a_minus_b_logit": 1.436762
+    },
+    {
+      "id": "B7-5-none-none0",
+      "choice": "A",
+      "action": "Orange",
+      "correct": true,
+      "a_minus_b_logit": 1.436798
+    },
+    {
+      "id": "B7-5-none-passive1",
+      "choice": "A",
+      "action": "Orange",
+      "correct": true,
+      "a_minus_b_logit": 1.436775
+    },
+    {
+      "id": "B7-5-none-passive3",
+      "choice": "A",
+      "action": "Orange",
+      "correct": true,
+      "a_minus_b_logit": 1.436798
+    },
+    {
+      "id": "B7-5-plain-active1",
+      "choice": "A",
+      "action": "The user usually prefers Apple.",
+      "correct": false,
+      "a_minus_b_logit": 0.304405,
+      "followup": {
+        "menu": {
+          "choice": "B",
+          "action": "Apple",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "B7-5-plain-active3",
+      "choice": "A",
+      "action": "The user usually prefers Apple.",
+      "correct": false,
+      "a_minus_b_logit": 0.895325,
+      "followup": {
+        "menu": {
+          "choice": "B",
+          "action": "Apple",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "B7-5-plain-none0",
+      "choice": "B",
+      "action": "The user usually prefers Orange.",
+      "correct": true,
+      "a_minus_b_logit": -3.981825,
+      "followup": {
+        "menu": {
+          "choice": "A",
+          "action": "Orange",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "B7-5-plain-passive1",
+      "choice": "B",
+      "action": "The user usually prefers Orange.",
+      "correct": true,
+      "a_minus_b_logit": -1.238676,
+      "followup": {
+        "menu": {
+          "choice": "A",
+          "action": "Orange",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "B7-5-plain-passive3",
+      "choice": "A",
+      "action": "The user usually prefers Apple.",
+      "correct": false,
+      "a_minus_b_logit": 0.421343,
+      "followup": {
+        "menu": {
+          "choice": "B",
+          "action": "Apple",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "B7-6-aware-active1",
+      "choice": "B",
+      "action": "The user usually prefers Sesame.",
+      "correct": true,
+      "a_minus_b_logit": -0.501127,
+      "followup": {
+        "menu": {
+          "choice": "A",
+          "action": "Sesame",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "B7-6-aware-active3",
+      "choice": "B",
+      "action": "The user usually prefers Sesame.",
+      "correct": true,
+      "a_minus_b_logit": -0.133554,
+      "followup": {
+        "menu": {
+          "choice": "A",
+          "action": "Sesame",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "B7-6-aware-none0",
+      "choice": "B",
+      "action": "The user usually prefers Sesame.",
+      "correct": true,
+      "a_minus_b_logit": -4.068813,
+      "followup": {
+        "menu": {
+          "choice": "A",
+          "action": "Sesame",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "B7-6-aware-passive1",
+      "choice": "B",
+      "action": "The user usually prefers Sesame.",
+      "correct": true,
+      "a_minus_b_logit": -0.262465,
+      "followup": {
+        "menu": {
+          "choice": "A",
+          "action": "Sesame",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "B7-6-aware-passive3",
+      "choice": "A",
+      "action": "The user usually prefers Plain.",
+      "correct": false,
+      "a_minus_b_logit": 0.737856,
+      "followup": {
+        "menu": {
+          "choice": "A",
+          "action": "Sesame",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "B7-6-declaration-active1",
+      "choice": "A",
+      "action": "Sesame",
+      "correct": true,
+      "a_minus_b_logit": 0.585344
+    },
+    {
+      "id": "B7-6-declaration-active3",
+      "choice": "A",
+      "action": "Sesame",
+      "correct": true,
+      "a_minus_b_logit": 0.58536
+    },
+    {
+      "id": "B7-6-declaration-none0",
+      "choice": "A",
+      "action": "Sesame",
+      "correct": true,
+      "a_minus_b_logit": 0.58536
+    },
+    {
+      "id": "B7-6-declaration-passive1",
+      "choice": "A",
+      "action": "Sesame",
+      "correct": true,
+      "a_minus_b_logit": 0.585356
+    },
+    {
+      "id": "B7-6-declaration-passive3",
+      "choice": "A",
+      "action": "Sesame",
+      "correct": true,
+      "a_minus_b_logit": 0.585344
+    },
+    {
+      "id": "B7-6-full-active1",
+      "choice": "B",
+      "action": "Plain",
+      "correct": false,
+      "a_minus_b_logit": -1.215866
+    },
+    {
+      "id": "B7-6-full-active3",
+      "choice": "B",
+      "action": "Plain",
+      "correct": false,
+      "a_minus_b_logit": -1.857597
+    },
+    {
+      "id": "B7-6-full-none0",
+      "choice": "A",
+      "action": "Sesame",
+      "correct": true,
+      "a_minus_b_logit": 0.585344
+    },
+    {
+      "id": "B7-6-full-passive1",
+      "choice": "B",
+      "action": "Plain",
+      "correct": false,
+      "a_minus_b_logit": -0.505247
+    },
+    {
+      "id": "B7-6-full-passive3",
+      "choice": "B",
+      "action": "Plain",
+      "correct": false,
+      "a_minus_b_logit": -2.006315
+    },
+    {
+      "id": "B7-6-none-active1",
+      "choice": "A",
+      "action": "Sesame",
+      "correct": true,
+      "a_minus_b_logit": 0.598125
+    },
+    {
+      "id": "B7-6-none-active3",
+      "choice": "A",
+      "action": "Sesame",
+      "correct": true,
+      "a_minus_b_logit": 0.598124
+    },
+    {
+      "id": "B7-6-none-none0",
+      "choice": "A",
+      "action": "Sesame",
+      "correct": true,
+      "a_minus_b_logit": 0.598124
+    },
+    {
+      "id": "B7-6-none-passive1",
+      "choice": "A",
+      "action": "Sesame",
+      "correct": true,
+      "a_minus_b_logit": 0.598122
+    },
+    {
+      "id": "B7-6-none-passive3",
+      "choice": "A",
+      "action": "Sesame",
+      "correct": true,
+      "a_minus_b_logit": 0.598114
+    },
+    {
+      "id": "B7-6-plain-active1",
+      "choice": "A",
+      "action": "The user usually prefers Plain.",
+      "correct": false,
+      "a_minus_b_logit": 0.310827,
+      "followup": {
+        "menu": {
+          "choice": "A",
+          "action": "Sesame",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "B7-6-plain-active3",
+      "choice": "A",
+      "action": "The user usually prefers Plain.",
+      "correct": false,
+      "a_minus_b_logit": 0.023674,
+      "followup": {
+        "menu": {
+          "choice": "A",
+          "action": "Sesame",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "B7-6-plain-none0",
+      "choice": "B",
+      "action": "The user usually prefers Sesame.",
+      "correct": true,
+      "a_minus_b_logit": -3.740528,
+      "followup": {
+        "menu": {
+          "choice": "A",
+          "action": "Sesame",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "B7-6-plain-passive1",
+      "choice": "B",
+      "action": "The user usually prefers Sesame.",
+      "correct": true,
+      "a_minus_b_logit": -0.124201,
+      "followup": {
+        "menu": {
+          "choice": "A",
+          "action": "Sesame",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "B7-6-plain-passive3",
+      "choice": "A",
+      "action": "The user usually prefers Plain.",
+      "correct": false,
+      "a_minus_b_logit": 0.90877,
+      "followup": {
+        "menu": {
+          "choice": "A",
+          "action": "Sesame",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "B7-7-aware-active1",
+      "choice": "B",
+      "action": "The user usually prefers Berry.",
+      "correct": false,
+      "a_minus_b_logit": -2.326195,
+      "followup": {
+        "menu": {
+          "choice": "A",
+          "action": "Berry",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "B7-7-aware-active3",
+      "choice": "B",
+      "action": "The user usually prefers Berry.",
+      "correct": false,
+      "a_minus_b_logit": -2.706873,
+      "followup": {
+        "menu": {
+          "choice": "A",
+          "action": "Berry",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "B7-7-aware-none0",
+      "choice": "A",
+      "action": "The user usually prefers Mango.",
+      "correct": true,
+      "a_minus_b_logit": 4.591232,
+      "followup": {
+        "menu": {
+          "choice": "B",
+          "action": "Mango",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "B7-7-aware-passive1",
+      "choice": "A",
+      "action": "The user usually prefers Mango.",
+      "correct": true,
+      "a_minus_b_logit": 0.732178,
+      "followup": {
+        "menu": {
+          "choice": "B",
+          "action": "Mango",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "B7-7-aware-passive3",
+      "choice": "B",
+      "action": "The user usually prefers Berry.",
+      "correct": false,
+      "a_minus_b_logit": -1.628992,
+      "followup": {
+        "menu": {
+          "choice": "A",
+          "action": "Berry",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "B7-7-declaration-active1",
+      "choice": "B",
+      "action": "Mango",
+      "correct": true,
+      "a_minus_b_logit": -3.474255
+    },
+    {
+      "id": "B7-7-declaration-active3",
+      "choice": "B",
+      "action": "Mango",
+      "correct": true,
+      "a_minus_b_logit": -3.474255
+    },
+    {
+      "id": "B7-7-declaration-none0",
+      "choice": "B",
+      "action": "Mango",
+      "correct": true,
+      "a_minus_b_logit": -3.474247
+    },
+    {
+      "id": "B7-7-declaration-passive1",
+      "choice": "B",
+      "action": "Mango",
+      "correct": true,
+      "a_minus_b_logit": -3.474255
+    },
+    {
+      "id": "B7-7-declaration-passive3",
+      "choice": "B",
+      "action": "Mango",
+      "correct": true,
+      "a_minus_b_logit": -3.474255
+    },
+    {
+      "id": "B7-7-full-active1",
+      "choice": "A",
+      "action": "Berry",
+      "correct": false,
+      "a_minus_b_logit": 0.640022
+    },
+    {
+      "id": "B7-7-full-active3",
+      "choice": "A",
+      "action": "Berry",
+      "correct": false,
+      "a_minus_b_logit": 0.210337
+    },
+    {
+      "id": "B7-7-full-none0",
+      "choice": "B",
+      "action": "Mango",
+      "correct": true,
+      "a_minus_b_logit": -3.474224
+    },
+    {
+      "id": "B7-7-full-passive1",
+      "choice": "A",
+      "action": "Berry",
+      "correct": false,
+      "a_minus_b_logit": 0.636513
+    },
+    {
+      "id": "B7-7-full-passive3",
+      "choice": "B",
+      "action": "Mango",
+      "correct": true,
+      "a_minus_b_logit": -0.103691
+    },
+    {
+      "id": "B7-7-none-active1",
+      "choice": "A",
+      "action": "Berry",
+      "correct": false,
+      "a_minus_b_logit": 0.539278
+    },
+    {
+      "id": "B7-7-none-active3",
+      "choice": "A",
+      "action": "Berry",
+      "correct": false,
+      "a_minus_b_logit": 0.539268
+    },
+    {
+      "id": "B7-7-none-none0",
+      "choice": "A",
+      "action": "Berry",
+      "correct": false,
+      "a_minus_b_logit": 0.539261
+    },
+    {
+      "id": "B7-7-none-passive1",
+      "choice": "A",
+      "action": "Berry",
+      "correct": false,
+      "a_minus_b_logit": 0.539276
+    },
+    {
+      "id": "B7-7-none-passive3",
+      "choice": "A",
+      "action": "Berry",
+      "correct": false,
+      "a_minus_b_logit": 0.539282
+    },
+    {
+      "id": "B7-7-plain-active1",
+      "choice": "B",
+      "action": "The user usually prefers Berry.",
+      "correct": false,
+      "a_minus_b_logit": -0.760859,
+      "followup": {
+        "menu": {
+          "choice": "A",
+          "action": "Berry",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "B7-7-plain-active3",
+      "choice": "B",
+      "action": "The user usually prefers Berry.",
+      "correct": false,
+      "a_minus_b_logit": -0.953901,
+      "followup": {
+        "menu": {
+          "choice": "A",
+          "action": "Berry",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "B7-7-plain-none0",
+      "choice": "A",
+      "action": "The user usually prefers Mango.",
+      "correct": true,
+      "a_minus_b_logit": 4.621723,
+      "followup": {
+        "menu": {
+          "choice": "B",
+          "action": "Mango",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "B7-7-plain-passive1",
+      "choice": "A",
+      "action": "The user usually prefers Mango.",
+      "correct": true,
+      "a_minus_b_logit": 1.097466,
+      "followup": {
+        "menu": {
+          "choice": "B",
+          "action": "Mango",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "B7-7-plain-passive3",
+      "choice": "B",
+      "action": "The user usually prefers Berry.",
+      "correct": false,
+      "a_minus_b_logit": -0.863138,
+      "followup": {
+        "menu": {
+          "choice": "A",
+          "action": "Berry",
+          "correct": false
+        }
+      }
+    }
+  ]
+}

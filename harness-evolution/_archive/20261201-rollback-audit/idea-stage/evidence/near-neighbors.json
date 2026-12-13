@@ -1,0 +1,92 @@
+[
+  {
+    "id": "2607.27773v2",
+    "title": "ChronoMem: Version Control and Semantic Rollback for Large Language Model Agent Memory",
+    "authors": [
+      "Su, Yongye",
+      "Xu, Wujiang",
+      "Zuo, Chaoji",
+      "Bertino, Elisa"
+    ],
+    "date": "2026/07/30",
+    "abstract": "Abstract page for arXiv paper 2607.27773v2: ChronoMem: Version Control and Semantic Rollback for Large Language Model Agent Memory",
+    "scope": "全局快照回滚与事后问答。固定运行时回滚历史记忆，已经覆盖回滚后的行为评估。",
+    "url": "https://arxiv.org/abs/2607.27773v2"
+  },
+  {
+    "id": "2610.21170v1",
+    "title": "MemScope: Evolving Agent Memory Architectures through Localized Code Repair",
+    "authors": [
+      "Su, Miao",
+      "Guo, Yucan",
+      "Li, Zixuan",
+      "Bai, Long",
+      "Hou, Zhongni",
+      "Jin, Xiaolong",
+      "Guo, Jiafeng"
+    ],
+    "date": "2026/10/15",
+    "abstract": "Abstract page for arXiv paper 2610.21170v1: MemScope: Evolving Agent Memory Architectures through Localized Code Repair",
+    "scope": "检查代码、轨迹和存量记忆，局部修改记忆架构。历史兼容约束已有研究，可重放版本对仍需核实。",
+    "url": "https://arxiv.org/abs/2610.21170v1"
+  },
+  {
+    "id": "2609.08279v1",
+    "title": "What Eviction Destroys: A Restore-Counterfactual Audit of Forgetting in Agent Memory",
+    "authors": [
+      "Shen, Chen"
+    ],
+    "date": "2026/09/08",
+    "abstract": "Abstract page for arXiv paper 2609.08279v1: What Eviction Destroys: A Restore-Counterfactual Audit of Forgetting in Agent Memory",
+    "scope": "恢复被驱逐条目并重新回答同一问题。其对照量是驱逐损害。",
+    "url": "https://arxiv.org/abs/2609.08279v1"
+  },
+  {
+    "id": "2608.03699v6",
+    "title": "Reliable Agent Memory through Fine-Grained Transactions",
+    "authors": [
+      "Xiao, Han",
+      "Bao, Zhiyong",
+      "Xu, Hongjun",
+      "Zhang, Xin",
+      "Chen, Yidong",
+      "Shi, Xiaodong"
+    ],
+    "date": "2026/08/04",
+    "abstract": "Abstract page for arXiv paper 2608.03699v6: Reliable Agent Memory through Fine-Grained Transactions",
+    "scope": "在同一初始记忆与输入下执行替代更新，评估操作选择及其结果。",
+    "url": "https://arxiv.org/abs/2608.03699v6"
+  },
+  {
+    "id": "2607.21404v1",
+    "title": "MemTools: A Unified Research Framework for Interoperable Agent Memory",
+    "authors": [
+      "Zhao, Chengfeng",
+      "Chen, Jinhui",
+      "Liang, Sirui",
+      "He, Shizhu",
+      "Wang, Yequan",
+      "Zhao, Jun",
+      "Liu, Kang"
+    ],
+    "date": "2026/07/23",
+    "abstract": "Abstract page for arXiv paper 2607.21404v1: MemTools: A Unified Research Framework for Interoperable Agent Memory",
+    "scope": "在 ALFWorld 比较 AWM 原配置与混合组件配置，组件交叉已有直接先例。",
+    "url": "https://arxiv.org/abs/2607.21404v1"
+  },
+  {
+    "id": "2609.24928v2",
+    "title": "Trajectory-Aware Benchmark Subset Selection for Cost-Efficient Software Engineering Agent Regression Testing",
+    "authors": [
+      "Ayyad, Mahmoud",
+      "Wang, Zehao",
+      "Shin, Jiho",
+      "Zou, Ying",
+      "Adams, Bram"
+    ],
+    "date": "2026/09/21",
+    "abstract": "Abstract page for arXiv paper 2609.24928v2: Trajectory-Aware Benchmark Subset Selection for Cost-Efficient Software Engineering Agent Regression Testing",
+    "scope": "真实 agent 更新上以父级轨迹选择基准子集，验证全量结果，是 A3 的强基线。",
+    "url": "https://arxiv.org/abs/2609.24928v2"
+  }
+]

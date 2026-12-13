@@ -1,0 +1,68 @@
+{
+  "paper_id": "arxiv:2502.09597",
+  "dedup_key": "arxiv:2502.09597",
+  "title": "Do LLMs Recognize Your Preferences? Evaluating Personalized Preference Following in LLMs",
+  "authors": [
+    "Siyan Zhao",
+    "Mingyi Hong",
+    "Yang Liu",
+    "Devamanyu Hazarika",
+    "Kaixiang Lin"
+  ],
+  "year": 2025,
+  "venue": "ICLR 2025",
+  "venue_url": "https://openreview.net/forum?id=QWunLKbBGF",
+  "source_url": "https://arxiv.org/abs/2502.09597v1",
+  "arxiv_version": "v1",
+  "arxiv_history": "[Submitted on 13 Feb 2025]",
+  "arxiv_first_date": "2025/02/13",
+  "secondary": {
+    "kind": "openreview-venue",
+    "url": "https://openreview.net/forum?id=QWunLKbBGF",
+    "title": "Do LLMs Recognize Your Preferences? Evaluating Personalized Preference Following in LLMs",
+    "authors": [
+      "Siyan Zhao",
+      "Mingyi Hong",
+      "Yang Liu",
+      "Devamanyu Hazarika",
+      "Kaixiang Lin"
+    ],
+    "venue": "ICLR 2025 Oral"
+  },
+  "abstract": "Large Language Models (LLMs) are increasingly used as chatbots, yet their ability to personalize responses to user preferences remains limited. We introduce PrefEval, a benchmark for evaluating LLMs' ability to infer, memorize and adhere to user preferences in a long-context conversational setting. PrefEval comprises 3,000 manually curated user preference and query pairs spanning 20 topics. PrefEval contains user personalization or preference information in both explicit and implicit forms, and evaluates LLM performance using a generation and a classification task. With PrefEval, we evaluated the aforementioned preference following capabilities of 10 open-source and proprietary LLMs in multi-session conversations with varying context lengths up to 100k tokens. We benchmark with various prompting, iterative feedback, and retrieval-augmented generation methods. Our benchmarking effort reveals that state-of-the-art LLMs face significant challenges in proactively following users' preferences during conversations. In particular, in zero-shot settings, preference following accuracy falls below 10% at merely 10 turns (~3k tokens) across most evaluated models. Even with advanced prompting and retrieval methods, preference following still deteriorates in long-context conversations. Furthermore, we show that fine-tuning on PrefEval significantly improves performance. We believe PrefEval serves as a valuable resource for measuring, understanding, and enhancing LLMs' preference following abilities, paving the way for personalized conversational agents. Our code and dataset are available at https://prefeval.github.io/.",
+  "source_excerpt": [
+    {
+      "heading": "A.7 RAG method ablation and analysis",
+      "locator": "https://arxiv.org/html/2502.09597v1#A1.SS7.p1",
+      "passage": "To examine how RAG (Retrieval-Augmented Generation) improves performance, we compare the RAG sentence transformer’s ground truth retrieval accuracy in explicit preference settings. We consider it accurate if the explicit preference stated in a turn is extracted by the sentence transformer and sent to the LLM as a reference. As shown in Figure 12, we find that when k=5, the performance is among the best, similar to when k=10. Although when k=10 the ground truth retrieval accuracy improves, the preference following performance does not reflect this improvement. This may suggest that for RAG, providing more turns of exchanges as reference might serve as another form of distraction, potentially harming performance. Based on these findings, we select k=5 to report this method’s results in the main paper."
+    },
+    {
+      "heading": "A.1 Limitation",
+      "locator": "https://arxiv.org/html/2502.09597v1#A1.SS1.p1",
+      "passage": "Our benchmark aims to evaluate preference following rather than verifying the factual accuracy of the recommendations. While the LLM’s recommendations may contain inaccurate information, fact-checking is a separate dimension beyond the scope of this work. Additionally, although we have conducted extensive human filtering on our synthetic preference-query pairs, incorporating real user preferences in future work would help capture more nuanced aspects of user interactions."
+    },
+    {
+      "heading": "A.1 Limitation",
+      "locator": "https://arxiv.org/html/2502.09597v1#A1.SS1.p2",
+      "passage": "For implicit preference elicitation, we designed the available options such that only one option adheres to or violates the target preference. While this approach yields a high probability of inferring the user’s preference from their choice, it does not guarantee 100% accurate inference from the multiple-choice selection. However, given the early turns’ results of a relatively high preference-following accuracy of the strongest baseline is around 90%, we believe the errors should be within an acceptable range."
+    },
+    {
+      "heading": "5 Conclusion",
+      "locator": "https://arxiv.org/html/2502.09597v1#S5.p1",
+      "passage": "In this work, we present PrefEval, a comprehensive benchmark addressing a critical gap in evaluating large language models’ ability to follow user preferences in multi-session conversational settings. Our benchmark considers comprehensive aspects, including explicit and implicit preferences, both generation and classification tasks, and employs LLM-based and automatic evaluation methods. Through rigorous testing of 10 state-of-the-art LLMs across 20 diverse topics and various conversation lengths up to 100k, we demonstrate that preference following remains a significant challenge. Our findings reveal that even advanced models struggle to maintain adherence with user preferences in conversational setting, with accuracy dropping below 10% in default settings for conversations exceeding 10 turns. These models struggle to proactively recall and incorporate user preferences stated earlier in conversations without explicit prompting. Implicit preferences create further difficulties for LLMs to infer user preferences. While prompting techniques, such as reminders, show promise in mitigating this performance drop, substantial room for improvement still remains. PrefEval not only highlights the current limitations of LLMs in personalized interaction but also provides a valuable resource for researchers and developers to evaluate and enhance the personalization capabilities of conversational AI systems."
+    }
+  ],
+  "primary_sha256": "7b60f7ce0ebe6d4a12651494d760e5cac6b15be78376fd21c121d7739e79021f",
+  "enrichment_source": "alphaxiv-overview",
+  "enrichment_url": "https://www.alphaxiv.org/overview/2502.09597.md",
+  "enrichment_attempts": [
+    [
+      "alphaxiv-overview",
+      "ok"
+    ]
+  ],
+  "evidence_status": "READABLE_PRIMARY_EVIDENCE",
+  "verification_status": "PRIMARY_ID_TITLE_AUTHORS_AND_SECOND_RECORD_MATCH",
+  "local_note_paths": [],
+  "local_pdf_path": null
+}

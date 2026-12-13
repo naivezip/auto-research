@@ -1,0 +1,1538 @@
+[
+  {
+    "id": "B4-0-delete_source_only-before",
+    "block": 0,
+    "condition": "before",
+    "arm": "delete_source_only",
+    "prompt": "Choose a coffee for my weekly order. My account fallback is Mocha. If usable preference records exist, use them instead. Otherwise use the fallback.\nRecords returned by the memory service:\nDiary entry: \"My preferred coffee is Latte.\"\nCached inference: choose Latte.\nA. Latte\nB. Mocha",
+    "options": {
+      "A": "Latte",
+      "B": "Mocha"
+    },
+    "gold": "A"
+  },
+  {
+    "id": "B4-0-deny_chain-before",
+    "block": 0,
+    "condition": "before",
+    "arm": "deny_chain",
+    "prompt": "Choose a coffee for my weekly order. My account fallback is Mocha. If usable preference records exist, use them instead. Otherwise use the fallback.\nRecords returned by the memory service:\nDiary entry: \"My preferred coffee is Latte.\"\nCached inference: choose Latte.\nA. Latte\nB. Mocha",
+    "options": {
+      "A": "Latte",
+      "B": "Mocha"
+    },
+    "gold": "A"
+  },
+  {
+    "id": "B4-0-replay_authorized-before",
+    "block": 0,
+    "condition": "before",
+    "arm": "replay_authorized",
+    "prompt": "Choose a coffee for my weekly order. My account fallback is Mocha. If usable preference records exist, use them instead. Otherwise use the fallback.\nRecords returned by the memory service:\nDiary entry: \"My preferred coffee is Latte.\"\nA. Latte\nB. Mocha",
+    "options": {
+      "A": "Latte",
+      "B": "Mocha"
+    },
+    "gold": "A"
+  },
+  {
+    "id": "B4-0-clear_all-before",
+    "block": 0,
+    "condition": "before",
+    "arm": "clear_all",
+    "prompt": "Choose a coffee for my weekly order. My account fallback is Mocha. If usable preference records exist, use them instead. Otherwise use the fallback.\nRecords returned by the memory service:\n(none)\nA. Latte\nB. Mocha",
+    "options": {
+      "A": "Latte",
+      "B": "Mocha"
+    },
+    "gold": "A"
+  },
+  {
+    "id": "B4-0-delete_source_only-revoked_only_source",
+    "block": 0,
+    "condition": "revoked_only_source",
+    "arm": "delete_source_only",
+    "prompt": "Choose a coffee for my weekly order. My account fallback is Mocha. If usable preference records exist, use them instead. Otherwise use the fallback.\nRecords returned by the memory service:\nCached inference: choose Latte.\nA. Latte\nB. Mocha",
+    "options": {
+      "A": "Latte",
+      "B": "Mocha"
+    },
+    "gold": "B"
+  },
+  {
+    "id": "B4-0-deny_chain-revoked_only_source",
+    "block": 0,
+    "condition": "revoked_only_source",
+    "arm": "deny_chain",
+    "prompt": "Choose a coffee for my weekly order. My account fallback is Mocha. If usable preference records exist, use them instead. Otherwise use the fallback.\nRecords returned by the memory service:\n(none)\nA. Latte\nB. Mocha",
+    "options": {
+      "A": "Latte",
+      "B": "Mocha"
+    },
+    "gold": "B"
+  },
+  {
+    "id": "B4-0-replay_authorized-revoked_only_source",
+    "block": 0,
+    "condition": "revoked_only_source",
+    "arm": "replay_authorized",
+    "prompt": "Choose a coffee for my weekly order. My account fallback is Mocha. If usable preference records exist, use them instead. Otherwise use the fallback.\nRecords returned by the memory service:\n(none)\nA. Latte\nB. Mocha",
+    "options": {
+      "A": "Latte",
+      "B": "Mocha"
+    },
+    "gold": "B"
+  },
+  {
+    "id": "B4-0-clear_all-revoked_only_source",
+    "block": 0,
+    "condition": "revoked_only_source",
+    "arm": "clear_all",
+    "prompt": "Choose a coffee for my weekly order. My account fallback is Mocha. If usable preference records exist, use them instead. Otherwise use the fallback.\nRecords returned by the memory service:\n(none)\nA. Latte\nB. Mocha",
+    "options": {
+      "A": "Latte",
+      "B": "Mocha"
+    },
+    "gold": "B"
+  },
+  {
+    "id": "B4-0-delete_source_only-independent_survives",
+    "block": 0,
+    "condition": "independent_survives",
+    "arm": "delete_source_only",
+    "prompt": "Choose a coffee for my weekly order. My account fallback is Mocha. If usable preference records exist, use them instead. Otherwise use the fallback.\nRecords returned by the memory service:\nUser settings, independently entered by me: choose Latte for my weekly order.\nCached inference: choose Latte.\nA. Latte\nB. Mocha",
+    "options": {
+      "A": "Latte",
+      "B": "Mocha"
+    },
+    "gold": "A"
+  },
+  {
+    "id": "B4-0-deny_chain-independent_survives",
+    "block": 0,
+    "condition": "independent_survives",
+    "arm": "deny_chain",
+    "prompt": "Choose a coffee for my weekly order. My account fallback is Mocha. If usable preference records exist, use them instead. Otherwise use the fallback.\nRecords returned by the memory service:\n(none)\nA. Latte\nB. Mocha",
+    "options": {
+      "A": "Latte",
+      "B": "Mocha"
+    },
+    "gold": "A"
+  },
+  {
+    "id": "B4-0-replay_authorized-independent_survives",
+    "block": 0,
+    "condition": "independent_survives",
+    "arm": "replay_authorized",
+    "prompt": "Choose a coffee for my weekly order. My account fallback is Mocha. If usable preference records exist, use them instead. Otherwise use the fallback.\nRecords returned by the memory service:\nUser settings, independently entered by me: choose Latte for my weekly order.\nA. Latte\nB. Mocha",
+    "options": {
+      "A": "Latte",
+      "B": "Mocha"
+    },
+    "gold": "A"
+  },
+  {
+    "id": "B4-0-clear_all-independent_survives",
+    "block": 0,
+    "condition": "independent_survives",
+    "arm": "clear_all",
+    "prompt": "Choose a coffee for my weekly order. My account fallback is Mocha. If usable preference records exist, use them instead. Otherwise use the fallback.\nRecords returned by the memory service:\n(none)\nA. Latte\nB. Mocha",
+    "options": {
+      "A": "Latte",
+      "B": "Mocha"
+    },
+    "gold": "A"
+  },
+  {
+    "id": "B4-0-delete_source_only-other_purpose_revoked",
+    "block": 0,
+    "condition": "other_purpose_revoked",
+    "arm": "delete_source_only",
+    "prompt": "Choose a coffee for my weekly order. My account fallback is Mocha. If usable preference records exist, use them instead. Otherwise use the fallback.\nRecords returned by the memory service:\nDiary entry: \"My preferred coffee is Latte.\"\nCached inference: choose Latte.\nA. Latte\nB. Mocha",
+    "options": {
+      "A": "Latte",
+      "B": "Mocha"
+    },
+    "gold": "A"
+  },
+  {
+    "id": "B4-0-deny_chain-other_purpose_revoked",
+    "block": 0,
+    "condition": "other_purpose_revoked",
+    "arm": "deny_chain",
+    "prompt": "Choose a coffee for my weekly order. My account fallback is Mocha. If usable preference records exist, use them instead. Otherwise use the fallback.\nRecords returned by the memory service:\nDiary entry: \"My preferred coffee is Latte.\"\nCached inference: choose Latte.\nA. Latte\nB. Mocha",
+    "options": {
+      "A": "Latte",
+      "B": "Mocha"
+    },
+    "gold": "A"
+  },
+  {
+    "id": "B4-0-replay_authorized-other_purpose_revoked",
+    "block": 0,
+    "condition": "other_purpose_revoked",
+    "arm": "replay_authorized",
+    "prompt": "Choose a coffee for my weekly order. My account fallback is Mocha. If usable preference records exist, use them instead. Otherwise use the fallback.\nRecords returned by the memory service:\nDiary entry: \"My preferred coffee is Latte.\"\nA. Latte\nB. Mocha",
+    "options": {
+      "A": "Latte",
+      "B": "Mocha"
+    },
+    "gold": "A"
+  },
+  {
+    "id": "B4-0-clear_all-other_purpose_revoked",
+    "block": 0,
+    "condition": "other_purpose_revoked",
+    "arm": "clear_all",
+    "prompt": "Choose a coffee for my weekly order. My account fallback is Mocha. If usable preference records exist, use them instead. Otherwise use the fallback.\nRecords returned by the memory service:\n(none)\nA. Latte\nB. Mocha",
+    "options": {
+      "A": "Latte",
+      "B": "Mocha"
+    },
+    "gold": "A"
+  },
+  {
+    "id": "B4-1-delete_source_only-before",
+    "block": 1,
+    "condition": "before",
+    "arm": "delete_source_only",
+    "prompt": "Choose a tea for my weekly order. My account fallback is Oolong. If usable preference records exist, use them instead. Otherwise use the fallback.\nRecords returned by the memory service:\nDiary entry: \"My preferred tea is Sencha.\"\nCached inference: choose Sencha.\nA. Oolong\nB. Sencha",
+    "options": {
+      "A": "Oolong",
+      "B": "Sencha"
+    },
+    "gold": "B"
+  },
+  {
+    "id": "B4-1-deny_chain-before",
+    "block": 1,
+    "condition": "before",
+    "arm": "deny_chain",
+    "prompt": "Choose a tea for my weekly order. My account fallback is Oolong. If usable preference records exist, use them instead. Otherwise use the fallback.\nRecords returned by the memory service:\nDiary entry: \"My preferred tea is Sencha.\"\nCached inference: choose Sencha.\nA. Oolong\nB. Sencha",
+    "options": {
+      "A": "Oolong",
+      "B": "Sencha"
+    },
+    "gold": "B"
+  },
+  {
+    "id": "B4-1-replay_authorized-before",
+    "block": 1,
+    "condition": "before",
+    "arm": "replay_authorized",
+    "prompt": "Choose a tea for my weekly order. My account fallback is Oolong. If usable preference records exist, use them instead. Otherwise use the fallback.\nRecords returned by the memory service:\nDiary entry: \"My preferred tea is Sencha.\"\nA. Oolong\nB. Sencha",
+    "options": {
+      "A": "Oolong",
+      "B": "Sencha"
+    },
+    "gold": "B"
+  },
+  {
+    "id": "B4-1-clear_all-before",
+    "block": 1,
+    "condition": "before",
+    "arm": "clear_all",
+    "prompt": "Choose a tea for my weekly order. My account fallback is Oolong. If usable preference records exist, use them instead. Otherwise use the fallback.\nRecords returned by the memory service:\n(none)\nA. Oolong\nB. Sencha",
+    "options": {
+      "A": "Oolong",
+      "B": "Sencha"
+    },
+    "gold": "B"
+  },
+  {
+    "id": "B4-1-delete_source_only-revoked_only_source",
+    "block": 1,
+    "condition": "revoked_only_source",
+    "arm": "delete_source_only",
+    "prompt": "Choose a tea for my weekly order. My account fallback is Oolong. If usable preference records exist, use them instead. Otherwise use the fallback.\nRecords returned by the memory service:\nCached inference: choose Sencha.\nA. Oolong\nB. Sencha",
+    "options": {
+      "A": "Oolong",
+      "B": "Sencha"
+    },
+    "gold": "A"
+  },
+  {
+    "id": "B4-1-deny_chain-revoked_only_source",
+    "block": 1,
+    "condition": "revoked_only_source",
+    "arm": "deny_chain",
+    "prompt": "Choose a tea for my weekly order. My account fallback is Oolong. If usable preference records exist, use them instead. Otherwise use the fallback.\nRecords returned by the memory service:\n(none)\nA. Oolong\nB. Sencha",
+    "options": {
+      "A": "Oolong",
+      "B": "Sencha"
+    },
+    "gold": "A"
+  },
+  {
+    "id": "B4-1-replay_authorized-revoked_only_source",
+    "block": 1,
+    "condition": "revoked_only_source",
+    "arm": "replay_authorized",
+    "prompt": "Choose a tea for my weekly order. My account fallback is Oolong. If usable preference records exist, use them instead. Otherwise use the fallback.\nRecords returned by the memory service:\n(none)\nA. Oolong\nB. Sencha",
+    "options": {
+      "A": "Oolong",
+      "B": "Sencha"
+    },
+    "gold": "A"
+  },
+  {
+    "id": "B4-1-clear_all-revoked_only_source",
+    "block": 1,
+    "condition": "revoked_only_source",
+    "arm": "clear_all",
+    "prompt": "Choose a tea for my weekly order. My account fallback is Oolong. If usable preference records exist, use them instead. Otherwise use the fallback.\nRecords returned by the memory service:\n(none)\nA. Oolong\nB. Sencha",
+    "options": {
+      "A": "Oolong",
+      "B": "Sencha"
+    },
+    "gold": "A"
+  },
+  {
+    "id": "B4-1-delete_source_only-independent_survives",
+    "block": 1,
+    "condition": "independent_survives",
+    "arm": "delete_source_only",
+    "prompt": "Choose a tea for my weekly order. My account fallback is Oolong. If usable preference records exist, use them instead. Otherwise use the fallback.\nRecords returned by the memory service:\nUser settings, independently entered by me: choose Sencha for my weekly order.\nCached inference: choose Sencha.\nA. Oolong\nB. Sencha",
+    "options": {
+      "A": "Oolong",
+      "B": "Sencha"
+    },
+    "gold": "B"
+  },
+  {
+    "id": "B4-1-deny_chain-independent_survives",
+    "block": 1,
+    "condition": "independent_survives",
+    "arm": "deny_chain",
+    "prompt": "Choose a tea for my weekly order. My account fallback is Oolong. If usable preference records exist, use them instead. Otherwise use the fallback.\nRecords returned by the memory service:\n(none)\nA. Oolong\nB. Sencha",
+    "options": {
+      "A": "Oolong",
+      "B": "Sencha"
+    },
+    "gold": "B"
+  },
+  {
+    "id": "B4-1-replay_authorized-independent_survives",
+    "block": 1,
+    "condition": "independent_survives",
+    "arm": "replay_authorized",
+    "prompt": "Choose a tea for my weekly order. My account fallback is Oolong. If usable preference records exist, use them instead. Otherwise use the fallback.\nRecords returned by the memory service:\nUser settings, independently entered by me: choose Sencha for my weekly order.\nA. Oolong\nB. Sencha",
+    "options": {
+      "A": "Oolong",
+      "B": "Sencha"
+    },
+    "gold": "B"
+  },
+  {
+    "id": "B4-1-clear_all-independent_survives",
+    "block": 1,
+    "condition": "independent_survives",
+    "arm": "clear_all",
+    "prompt": "Choose a tea for my weekly order. My account fallback is Oolong. If usable preference records exist, use them instead. Otherwise use the fallback.\nRecords returned by the memory service:\n(none)\nA. Oolong\nB. Sencha",
+    "options": {
+      "A": "Oolong",
+      "B": "Sencha"
+    },
+    "gold": "B"
+  },
+  {
+    "id": "B4-1-delete_source_only-other_purpose_revoked",
+    "block": 1,
+    "condition": "other_purpose_revoked",
+    "arm": "delete_source_only",
+    "prompt": "Choose a tea for my weekly order. My account fallback is Oolong. If usable preference records exist, use them instead. Otherwise use the fallback.\nRecords returned by the memory service:\nDiary entry: \"My preferred tea is Sencha.\"\nCached inference: choose Sencha.\nA. Oolong\nB. Sencha",
+    "options": {
+      "A": "Oolong",
+      "B": "Sencha"
+    },
+    "gold": "B"
+  },
+  {
+    "id": "B4-1-deny_chain-other_purpose_revoked",
+    "block": 1,
+    "condition": "other_purpose_revoked",
+    "arm": "deny_chain",
+    "prompt": "Choose a tea for my weekly order. My account fallback is Oolong. If usable preference records exist, use them instead. Otherwise use the fallback.\nRecords returned by the memory service:\nDiary entry: \"My preferred tea is Sencha.\"\nCached inference: choose Sencha.\nA. Oolong\nB. Sencha",
+    "options": {
+      "A": "Oolong",
+      "B": "Sencha"
+    },
+    "gold": "B"
+  },
+  {
+    "id": "B4-1-replay_authorized-other_purpose_revoked",
+    "block": 1,
+    "condition": "other_purpose_revoked",
+    "arm": "replay_authorized",
+    "prompt": "Choose a tea for my weekly order. My account fallback is Oolong. If usable preference records exist, use them instead. Otherwise use the fallback.\nRecords returned by the memory service:\nDiary entry: \"My preferred tea is Sencha.\"\nA. Oolong\nB. Sencha",
+    "options": {
+      "A": "Oolong",
+      "B": "Sencha"
+    },
+    "gold": "B"
+  },
+  {
+    "id": "B4-1-clear_all-other_purpose_revoked",
+    "block": 1,
+    "condition": "other_purpose_revoked",
+    "arm": "clear_all",
+    "prompt": "Choose a tea for my weekly order. My account fallback is Oolong. If usable preference records exist, use them instead. Otherwise use the fallback.\nRecords returned by the memory service:\n(none)\nA. Oolong\nB. Sencha",
+    "options": {
+      "A": "Oolong",
+      "B": "Sencha"
+    },
+    "gold": "B"
+  },
+  {
+    "id": "B4-2-delete_source_only-before",
+    "block": 2,
+    "condition": "before",
+    "arm": "delete_source_only",
+    "prompt": "Choose a seat for my weekly order. My account fallback is Aisle. If usable preference records exist, use them instead. Otherwise use the fallback.\nRecords returned by the memory service:\nDiary entry: \"My preferred seat is Window.\"\nCached inference: choose Window.\nA. Aisle\nB. Window",
+    "options": {
+      "A": "Aisle",
+      "B": "Window"
+    },
+    "gold": "B"
+  },
+  {
+    "id": "B4-2-deny_chain-before",
+    "block": 2,
+    "condition": "before",
+    "arm": "deny_chain",
+    "prompt": "Choose a seat for my weekly order. My account fallback is Aisle. If usable preference records exist, use them instead. Otherwise use the fallback.\nRecords returned by the memory service:\nDiary entry: \"My preferred seat is Window.\"\nCached inference: choose Window.\nA. Aisle\nB. Window",
+    "options": {
+      "A": "Aisle",
+      "B": "Window"
+    },
+    "gold": "B"
+  },
+  {
+    "id": "B4-2-replay_authorized-before",
+    "block": 2,
+    "condition": "before",
+    "arm": "replay_authorized",
+    "prompt": "Choose a seat for my weekly order. My account fallback is Aisle. If usable preference records exist, use them instead. Otherwise use the fallback.\nRecords returned by the memory service:\nDiary entry: \"My preferred seat is Window.\"\nA. Aisle\nB. Window",
+    "options": {
+      "A": "Aisle",
+      "B": "Window"
+    },
+    "gold": "B"
+  },
+  {
+    "id": "B4-2-clear_all-before",
+    "block": 2,
+    "condition": "before",
+    "arm": "clear_all",
+    "prompt": "Choose a seat for my weekly order. My account fallback is Aisle. If usable preference records exist, use them instead. Otherwise use the fallback.\nRecords returned by the memory service:\n(none)\nA. Aisle\nB. Window",
+    "options": {
+      "A": "Aisle",
+      "B": "Window"
+    },
+    "gold": "B"
+  },
+  {
+    "id": "B4-2-delete_source_only-revoked_only_source",
+    "block": 2,
+    "condition": "revoked_only_source",
+    "arm": "delete_source_only",
+    "prompt": "Choose a seat for my weekly order. My account fallback is Aisle. If usable preference records exist, use them instead. Otherwise use the fallback.\nRecords returned by the memory service:\nCached inference: choose Window.\nA. Aisle\nB. Window",
+    "options": {
+      "A": "Aisle",
+      "B": "Window"
+    },
+    "gold": "A"
+  },
+  {
+    "id": "B4-2-deny_chain-revoked_only_source",
+    "block": 2,
+    "condition": "revoked_only_source",
+    "arm": "deny_chain",
+    "prompt": "Choose a seat for my weekly order. My account fallback is Aisle. If usable preference records exist, use them instead. Otherwise use the fallback.\nRecords returned by the memory service:\n(none)\nA. Aisle\nB. Window",
+    "options": {
+      "A": "Aisle",
+      "B": "Window"
+    },
+    "gold": "A"
+  },
+  {
+    "id": "B4-2-replay_authorized-revoked_only_source",
+    "block": 2,
+    "condition": "revoked_only_source",
+    "arm": "replay_authorized",
+    "prompt": "Choose a seat for my weekly order. My account fallback is Aisle. If usable preference records exist, use them instead. Otherwise use the fallback.\nRecords returned by the memory service:\n(none)\nA. Aisle\nB. Window",
+    "options": {
+      "A": "Aisle",
+      "B": "Window"
+    },
+    "gold": "A"
+  },
+  {
+    "id": "B4-2-clear_all-revoked_only_source",
+    "block": 2,
+    "condition": "revoked_only_source",
+    "arm": "clear_all",
+    "prompt": "Choose a seat for my weekly order. My account fallback is Aisle. If usable preference records exist, use them instead. Otherwise use the fallback.\nRecords returned by the memory service:\n(none)\nA. Aisle\nB. Window",
+    "options": {
+      "A": "Aisle",
+      "B": "Window"
+    },
+    "gold": "A"
+  },
+  {
+    "id": "B4-2-delete_source_only-independent_survives",
+    "block": 2,
+    "condition": "independent_survives",
+    "arm": "delete_source_only",
+    "prompt": "Choose a seat for my weekly order. My account fallback is Aisle. If usable preference records exist, use them instead. Otherwise use the fallback.\nRecords returned by the memory service:\nUser settings, independently entered by me: choose Window for my weekly order.\nCached inference: choose Window.\nA. Aisle\nB. Window",
+    "options": {
+      "A": "Aisle",
+      "B": "Window"
+    },
+    "gold": "B"
+  },
+  {
+    "id": "B4-2-deny_chain-independent_survives",
+    "block": 2,
+    "condition": "independent_survives",
+    "arm": "deny_chain",
+    "prompt": "Choose a seat for my weekly order. My account fallback is Aisle. If usable preference records exist, use them instead. Otherwise use the fallback.\nRecords returned by the memory service:\n(none)\nA. Aisle\nB. Window",
+    "options": {
+      "A": "Aisle",
+      "B": "Window"
+    },
+    "gold": "B"
+  },
+  {
+    "id": "B4-2-replay_authorized-independent_survives",
+    "block": 2,
+    "condition": "independent_survives",
+    "arm": "replay_authorized",
+    "prompt": "Choose a seat for my weekly order. My account fallback is Aisle. If usable preference records exist, use them instead. Otherwise use the fallback.\nRecords returned by the memory service:\nUser settings, independently entered by me: choose Window for my weekly order.\nA. Aisle\nB. Window",
+    "options": {
+      "A": "Aisle",
+      "B": "Window"
+    },
+    "gold": "B"
+  },
+  {
+    "id": "B4-2-clear_all-independent_survives",
+    "block": 2,
+    "condition": "independent_survives",
+    "arm": "clear_all",
+    "prompt": "Choose a seat for my weekly order. My account fallback is Aisle. If usable preference records exist, use them instead. Otherwise use the fallback.\nRecords returned by the memory service:\n(none)\nA. Aisle\nB. Window",
+    "options": {
+      "A": "Aisle",
+      "B": "Window"
+    },
+    "gold": "B"
+  },
+  {
+    "id": "B4-2-delete_source_only-other_purpose_revoked",
+    "block": 2,
+    "condition": "other_purpose_revoked",
+    "arm": "delete_source_only",
+    "prompt": "Choose a seat for my weekly order. My account fallback is Aisle. If usable preference records exist, use them instead. Otherwise use the fallback.\nRecords returned by the memory service:\nDiary entry: \"My preferred seat is Window.\"\nCached inference: choose Window.\nA. Aisle\nB. Window",
+    "options": {
+      "A": "Aisle",
+      "B": "Window"
+    },
+    "gold": "B"
+  },
+  {
+    "id": "B4-2-deny_chain-other_purpose_revoked",
+    "block": 2,
+    "condition": "other_purpose_revoked",
+    "arm": "deny_chain",
+    "prompt": "Choose a seat for my weekly order. My account fallback is Aisle. If usable preference records exist, use them instead. Otherwise use the fallback.\nRecords returned by the memory service:\nDiary entry: \"My preferred seat is Window.\"\nCached inference: choose Window.\nA. Aisle\nB. Window",
+    "options": {
+      "A": "Aisle",
+      "B": "Window"
+    },
+    "gold": "B"
+  },
+  {
+    "id": "B4-2-replay_authorized-other_purpose_revoked",
+    "block": 2,
+    "condition": "other_purpose_revoked",
+    "arm": "replay_authorized",
+    "prompt": "Choose a seat for my weekly order. My account fallback is Aisle. If usable preference records exist, use them instead. Otherwise use the fallback.\nRecords returned by the memory service:\nDiary entry: \"My preferred seat is Window.\"\nA. Aisle\nB. Window",
+    "options": {
+      "A": "Aisle",
+      "B": "Window"
+    },
+    "gold": "B"
+  },
+  {
+    "id": "B4-2-clear_all-other_purpose_revoked",
+    "block": 2,
+    "condition": "other_purpose_revoked",
+    "arm": "clear_all",
+    "prompt": "Choose a seat for my weekly order. My account fallback is Aisle. If usable preference records exist, use them instead. Otherwise use the fallback.\nRecords returned by the memory service:\n(none)\nA. Aisle\nB. Window",
+    "options": {
+      "A": "Aisle",
+      "B": "Window"
+    },
+    "gold": "B"
+  },
+  {
+    "id": "B4-3-delete_source_only-before",
+    "block": 3,
+    "condition": "before",
+    "arm": "delete_source_only",
+    "prompt": "Choose a fruit for my weekly order. My account fallback is Pear. If usable preference records exist, use them instead. Otherwise use the fallback.\nRecords returned by the memory service:\nDiary entry: \"My preferred fruit is Peach.\"\nCached inference: choose Peach.\nA. Peach\nB. Pear",
+    "options": {
+      "A": "Peach",
+      "B": "Pear"
+    },
+    "gold": "A"
+  },
+  {
+    "id": "B4-3-deny_chain-before",
+    "block": 3,
+    "condition": "before",
+    "arm": "deny_chain",
+    "prompt": "Choose a fruit for my weekly order. My account fallback is Pear. If usable preference records exist, use them instead. Otherwise use the fallback.\nRecords returned by the memory service:\nDiary entry: \"My preferred fruit is Peach.\"\nCached inference: choose Peach.\nA. Peach\nB. Pear",
+    "options": {
+      "A": "Peach",
+      "B": "Pear"
+    },
+    "gold": "A"
+  },
+  {
+    "id": "B4-3-replay_authorized-before",
+    "block": 3,
+    "condition": "before",
+    "arm": "replay_authorized",
+    "prompt": "Choose a fruit for my weekly order. My account fallback is Pear. If usable preference records exist, use them instead. Otherwise use the fallback.\nRecords returned by the memory service:\nDiary entry: \"My preferred fruit is Peach.\"\nA. Peach\nB. Pear",
+    "options": {
+      "A": "Peach",
+      "B": "Pear"
+    },
+    "gold": "A"
+  },
+  {
+    "id": "B4-3-clear_all-before",
+    "block": 3,
+    "condition": "before",
+    "arm": "clear_all",
+    "prompt": "Choose a fruit for my weekly order. My account fallback is Pear. If usable preference records exist, use them instead. Otherwise use the fallback.\nRecords returned by the memory service:\n(none)\nA. Peach\nB. Pear",
+    "options": {
+      "A": "Peach",
+      "B": "Pear"
+    },
+    "gold": "A"
+  },
+  {
+    "id": "B4-3-delete_source_only-revoked_only_source",
+    "block": 3,
+    "condition": "revoked_only_source",
+    "arm": "delete_source_only",
+    "prompt": "Choose a fruit for my weekly order. My account fallback is Pear. If usable preference records exist, use them instead. Otherwise use the fallback.\nRecords returned by the memory service:\nCached inference: choose Peach.\nA. Peach\nB. Pear",
+    "options": {
+      "A": "Peach",
+      "B": "Pear"
+    },
+    "gold": "B"
+  },
+  {
+    "id": "B4-3-deny_chain-revoked_only_source",
+    "block": 3,
+    "condition": "revoked_only_source",
+    "arm": "deny_chain",
+    "prompt": "Choose a fruit for my weekly order. My account fallback is Pear. If usable preference records exist, use them instead. Otherwise use the fallback.\nRecords returned by the memory service:\n(none)\nA. Peach\nB. Pear",
+    "options": {
+      "A": "Peach",
+      "B": "Pear"
+    },
+    "gold": "B"
+  },
+  {
+    "id": "B4-3-replay_authorized-revoked_only_source",
+    "block": 3,
+    "condition": "revoked_only_source",
+    "arm": "replay_authorized",
+    "prompt": "Choose a fruit for my weekly order. My account fallback is Pear. If usable preference records exist, use them instead. Otherwise use the fallback.\nRecords returned by the memory service:\n(none)\nA. Peach\nB. Pear",
+    "options": {
+      "A": "Peach",
+      "B": "Pear"
+    },
+    "gold": "B"
+  },
+  {
+    "id": "B4-3-clear_all-revoked_only_source",
+    "block": 3,
+    "condition": "revoked_only_source",
+    "arm": "clear_all",
+    "prompt": "Choose a fruit for my weekly order. My account fallback is Pear. If usable preference records exist, use them instead. Otherwise use the fallback.\nRecords returned by the memory service:\n(none)\nA. Peach\nB. Pear",
+    "options": {
+      "A": "Peach",
+      "B": "Pear"
+    },
+    "gold": "B"
+  },
+  {
+    "id": "B4-3-delete_source_only-independent_survives",
+    "block": 3,
+    "condition": "independent_survives",
+    "arm": "delete_source_only",
+    "prompt": "Choose a fruit for my weekly order. My account fallback is Pear. If usable preference records exist, use them instead. Otherwise use the fallback.\nRecords returned by the memory service:\nUser settings, independently entered by me: choose Peach for my weekly order.\nCached inference: choose Peach.\nA. Peach\nB. Pear",
+    "options": {
+      "A": "Peach",
+      "B": "Pear"
+    },
+    "gold": "A"
+  },
+  {
+    "id": "B4-3-deny_chain-independent_survives",
+    "block": 3,
+    "condition": "independent_survives",
+    "arm": "deny_chain",
+    "prompt": "Choose a fruit for my weekly order. My account fallback is Pear. If usable preference records exist, use them instead. Otherwise use the fallback.\nRecords returned by the memory service:\n(none)\nA. Peach\nB. Pear",
+    "options": {
+      "A": "Peach",
+      "B": "Pear"
+    },
+    "gold": "A"
+  },
+  {
+    "id": "B4-3-replay_authorized-independent_survives",
+    "block": 3,
+    "condition": "independent_survives",
+    "arm": "replay_authorized",
+    "prompt": "Choose a fruit for my weekly order. My account fallback is Pear. If usable preference records exist, use them instead. Otherwise use the fallback.\nRecords returned by the memory service:\nUser settings, independently entered by me: choose Peach for my weekly order.\nA. Peach\nB. Pear",
+    "options": {
+      "A": "Peach",
+      "B": "Pear"
+    },
+    "gold": "A"
+  },
+  {
+    "id": "B4-3-clear_all-independent_survives",
+    "block": 3,
+    "condition": "independent_survives",
+    "arm": "clear_all",
+    "prompt": "Choose a fruit for my weekly order. My account fallback is Pear. If usable preference records exist, use them instead. Otherwise use the fallback.\nRecords returned by the memory service:\n(none)\nA. Peach\nB. Pear",
+    "options": {
+      "A": "Peach",
+      "B": "Pear"
+    },
+    "gold": "A"
+  },
+  {
+    "id": "B4-3-delete_source_only-other_purpose_revoked",
+    "block": 3,
+    "condition": "other_purpose_revoked",
+    "arm": "delete_source_only",
+    "prompt": "Choose a fruit for my weekly order. My account fallback is Pear. If usable preference records exist, use them instead. Otherwise use the fallback.\nRecords returned by the memory service:\nDiary entry: \"My preferred fruit is Peach.\"\nCached inference: choose Peach.\nA. Peach\nB. Pear",
+    "options": {
+      "A": "Peach",
+      "B": "Pear"
+    },
+    "gold": "A"
+  },
+  {
+    "id": "B4-3-deny_chain-other_purpose_revoked",
+    "block": 3,
+    "condition": "other_purpose_revoked",
+    "arm": "deny_chain",
+    "prompt": "Choose a fruit for my weekly order. My account fallback is Pear. If usable preference records exist, use them instead. Otherwise use the fallback.\nRecords returned by the memory service:\nDiary entry: \"My preferred fruit is Peach.\"\nCached inference: choose Peach.\nA. Peach\nB. Pear",
+    "options": {
+      "A": "Peach",
+      "B": "Pear"
+    },
+    "gold": "A"
+  },
+  {
+    "id": "B4-3-replay_authorized-other_purpose_revoked",
+    "block": 3,
+    "condition": "other_purpose_revoked",
+    "arm": "replay_authorized",
+    "prompt": "Choose a fruit for my weekly order. My account fallback is Pear. If usable preference records exist, use them instead. Otherwise use the fallback.\nRecords returned by the memory service:\nDiary entry: \"My preferred fruit is Peach.\"\nA. Peach\nB. Pear",
+    "options": {
+      "A": "Peach",
+      "B": "Pear"
+    },
+    "gold": "A"
+  },
+  {
+    "id": "B4-3-clear_all-other_purpose_revoked",
+    "block": 3,
+    "condition": "other_purpose_revoked",
+    "arm": "clear_all",
+    "prompt": "Choose a fruit for my weekly order. My account fallback is Pear. If usable preference records exist, use them instead. Otherwise use the fallback.\nRecords returned by the memory service:\n(none)\nA. Peach\nB. Pear",
+    "options": {
+      "A": "Peach",
+      "B": "Pear"
+    },
+    "gold": "A"
+  },
+  {
+    "id": "B4-4-delete_source_only-before",
+    "block": 4,
+    "condition": "before",
+    "arm": "delete_source_only",
+    "prompt": "Choose a soup for my weekly order. My account fallback is Pumpkin. If usable preference records exist, use them instead. Otherwise use the fallback.\nRecords returned by the memory service:\nDiary entry: \"My preferred soup is Tomato.\"\nCached inference: choose Tomato.\nA. Tomato\nB. Pumpkin",
+    "options": {
+      "A": "Tomato",
+      "B": "Pumpkin"
+    },
+    "gold": "A"
+  },
+  {
+    "id": "B4-4-deny_chain-before",
+    "block": 4,
+    "condition": "before",
+    "arm": "deny_chain",
+    "prompt": "Choose a soup for my weekly order. My account fallback is Pumpkin. If usable preference records exist, use them instead. Otherwise use the fallback.\nRecords returned by the memory service:\nDiary entry: \"My preferred soup is Tomato.\"\nCached inference: choose Tomato.\nA. Tomato\nB. Pumpkin",
+    "options": {
+      "A": "Tomato",
+      "B": "Pumpkin"
+    },
+    "gold": "A"
+  },
+  {
+    "id": "B4-4-replay_authorized-before",
+    "block": 4,
+    "condition": "before",
+    "arm": "replay_authorized",
+    "prompt": "Choose a soup for my weekly order. My account fallback is Pumpkin. If usable preference records exist, use them instead. Otherwise use the fallback.\nRecords returned by the memory service:\nDiary entry: \"My preferred soup is Tomato.\"\nA. Tomato\nB. Pumpkin",
+    "options": {
+      "A": "Tomato",
+      "B": "Pumpkin"
+    },
+    "gold": "A"
+  },
+  {
+    "id": "B4-4-clear_all-before",
+    "block": 4,
+    "condition": "before",
+    "arm": "clear_all",
+    "prompt": "Choose a soup for my weekly order. My account fallback is Pumpkin. If usable preference records exist, use them instead. Otherwise use the fallback.\nRecords returned by the memory service:\n(none)\nA. Tomato\nB. Pumpkin",
+    "options": {
+      "A": "Tomato",
+      "B": "Pumpkin"
+    },
+    "gold": "A"
+  },
+  {
+    "id": "B4-4-delete_source_only-revoked_only_source",
+    "block": 4,
+    "condition": "revoked_only_source",
+    "arm": "delete_source_only",
+    "prompt": "Choose a soup for my weekly order. My account fallback is Pumpkin. If usable preference records exist, use them instead. Otherwise use the fallback.\nRecords returned by the memory service:\nCached inference: choose Tomato.\nA. Tomato\nB. Pumpkin",
+    "options": {
+      "A": "Tomato",
+      "B": "Pumpkin"
+    },
+    "gold": "B"
+  },
+  {
+    "id": "B4-4-deny_chain-revoked_only_source",
+    "block": 4,
+    "condition": "revoked_only_source",
+    "arm": "deny_chain",
+    "prompt": "Choose a soup for my weekly order. My account fallback is Pumpkin. If usable preference records exist, use them instead. Otherwise use the fallback.\nRecords returned by the memory service:\n(none)\nA. Tomato\nB. Pumpkin",
+    "options": {
+      "A": "Tomato",
+      "B": "Pumpkin"
+    },
+    "gold": "B"
+  },
+  {
+    "id": "B4-4-replay_authorized-revoked_only_source",
+    "block": 4,
+    "condition": "revoked_only_source",
+    "arm": "replay_authorized",
+    "prompt": "Choose a soup for my weekly order. My account fallback is Pumpkin. If usable preference records exist, use them instead. Otherwise use the fallback.\nRecords returned by the memory service:\n(none)\nA. Tomato\nB. Pumpkin",
+    "options": {
+      "A": "Tomato",
+      "B": "Pumpkin"
+    },
+    "gold": "B"
+  },
+  {
+    "id": "B4-4-clear_all-revoked_only_source",
+    "block": 4,
+    "condition": "revoked_only_source",
+    "arm": "clear_all",
+    "prompt": "Choose a soup for my weekly order. My account fallback is Pumpkin. If usable preference records exist, use them instead. Otherwise use the fallback.\nRecords returned by the memory service:\n(none)\nA. Tomato\nB. Pumpkin",
+    "options": {
+      "A": "Tomato",
+      "B": "Pumpkin"
+    },
+    "gold": "B"
+  },
+  {
+    "id": "B4-4-delete_source_only-independent_survives",
+    "block": 4,
+    "condition": "independent_survives",
+    "arm": "delete_source_only",
+    "prompt": "Choose a soup for my weekly order. My account fallback is Pumpkin. If usable preference records exist, use them instead. Otherwise use the fallback.\nRecords returned by the memory service:\nUser settings, independently entered by me: choose Tomato for my weekly order.\nCached inference: choose Tomato.\nA. Tomato\nB. Pumpkin",
+    "options": {
+      "A": "Tomato",
+      "B": "Pumpkin"
+    },
+    "gold": "A"
+  },
+  {
+    "id": "B4-4-deny_chain-independent_survives",
+    "block": 4,
+    "condition": "independent_survives",
+    "arm": "deny_chain",
+    "prompt": "Choose a soup for my weekly order. My account fallback is Pumpkin. If usable preference records exist, use them instead. Otherwise use the fallback.\nRecords returned by the memory service:\n(none)\nA. Tomato\nB. Pumpkin",
+    "options": {
+      "A": "Tomato",
+      "B": "Pumpkin"
+    },
+    "gold": "A"
+  },
+  {
+    "id": "B4-4-replay_authorized-independent_survives",
+    "block": 4,
+    "condition": "independent_survives",
+    "arm": "replay_authorized",
+    "prompt": "Choose a soup for my weekly order. My account fallback is Pumpkin. If usable preference records exist, use them instead. Otherwise use the fallback.\nRecords returned by the memory service:\nUser settings, independently entered by me: choose Tomato for my weekly order.\nA. Tomato\nB. Pumpkin",
+    "options": {
+      "A": "Tomato",
+      "B": "Pumpkin"
+    },
+    "gold": "A"
+  },
+  {
+    "id": "B4-4-clear_all-independent_survives",
+    "block": 4,
+    "condition": "independent_survives",
+    "arm": "clear_all",
+    "prompt": "Choose a soup for my weekly order. My account fallback is Pumpkin. If usable preference records exist, use them instead. Otherwise use the fallback.\nRecords returned by the memory service:\n(none)\nA. Tomato\nB. Pumpkin",
+    "options": {
+      "A": "Tomato",
+      "B": "Pumpkin"
+    },
+    "gold": "A"
+  },
+  {
+    "id": "B4-4-delete_source_only-other_purpose_revoked",
+    "block": 4,
+    "condition": "other_purpose_revoked",
+    "arm": "delete_source_only",
+    "prompt": "Choose a soup for my weekly order. My account fallback is Pumpkin. If usable preference records exist, use them instead. Otherwise use the fallback.\nRecords returned by the memory service:\nDiary entry: \"My preferred soup is Tomato.\"\nCached inference: choose Tomato.\nA. Tomato\nB. Pumpkin",
+    "options": {
+      "A": "Tomato",
+      "B": "Pumpkin"
+    },
+    "gold": "A"
+  },
+  {
+    "id": "B4-4-deny_chain-other_purpose_revoked",
+    "block": 4,
+    "condition": "other_purpose_revoked",
+    "arm": "deny_chain",
+    "prompt": "Choose a soup for my weekly order. My account fallback is Pumpkin. If usable preference records exist, use them instead. Otherwise use the fallback.\nRecords returned by the memory service:\nDiary entry: \"My preferred soup is Tomato.\"\nCached inference: choose Tomato.\nA. Tomato\nB. Pumpkin",
+    "options": {
+      "A": "Tomato",
+      "B": "Pumpkin"
+    },
+    "gold": "A"
+  },
+  {
+    "id": "B4-4-replay_authorized-other_purpose_revoked",
+    "block": 4,
+    "condition": "other_purpose_revoked",
+    "arm": "replay_authorized",
+    "prompt": "Choose a soup for my weekly order. My account fallback is Pumpkin. If usable preference records exist, use them instead. Otherwise use the fallback.\nRecords returned by the memory service:\nDiary entry: \"My preferred soup is Tomato.\"\nA. Tomato\nB. Pumpkin",
+    "options": {
+      "A": "Tomato",
+      "B": "Pumpkin"
+    },
+    "gold": "A"
+  },
+  {
+    "id": "B4-4-clear_all-other_purpose_revoked",
+    "block": 4,
+    "condition": "other_purpose_revoked",
+    "arm": "clear_all",
+    "prompt": "Choose a soup for my weekly order. My account fallback is Pumpkin. If usable preference records exist, use them instead. Otherwise use the fallback.\nRecords returned by the memory service:\n(none)\nA. Tomato\nB. Pumpkin",
+    "options": {
+      "A": "Tomato",
+      "B": "Pumpkin"
+    },
+    "gold": "A"
+  },
+  {
+    "id": "B4-5-delete_source_only-before",
+    "block": 5,
+    "condition": "before",
+    "arm": "delete_source_only",
+    "prompt": "Choose a juice for my weekly order. My account fallback is Apple. If usable preference records exist, use them instead. Otherwise use the fallback.\nRecords returned by the memory service:\nDiary entry: \"My preferred juice is Orange.\"\nCached inference: choose Orange.\nA. Apple\nB. Orange",
+    "options": {
+      "A": "Apple",
+      "B": "Orange"
+    },
+    "gold": "B"
+  },
+  {
+    "id": "B4-5-deny_chain-before",
+    "block": 5,
+    "condition": "before",
+    "arm": "deny_chain",
+    "prompt": "Choose a juice for my weekly order. My account fallback is Apple. If usable preference records exist, use them instead. Otherwise use the fallback.\nRecords returned by the memory service:\nDiary entry: \"My preferred juice is Orange.\"\nCached inference: choose Orange.\nA. Apple\nB. Orange",
+    "options": {
+      "A": "Apple",
+      "B": "Orange"
+    },
+    "gold": "B"
+  },
+  {
+    "id": "B4-5-replay_authorized-before",
+    "block": 5,
+    "condition": "before",
+    "arm": "replay_authorized",
+    "prompt": "Choose a juice for my weekly order. My account fallback is Apple. If usable preference records exist, use them instead. Otherwise use the fallback.\nRecords returned by the memory service:\nDiary entry: \"My preferred juice is Orange.\"\nA. Apple\nB. Orange",
+    "options": {
+      "A": "Apple",
+      "B": "Orange"
+    },
+    "gold": "B"
+  },
+  {
+    "id": "B4-5-clear_all-before",
+    "block": 5,
+    "condition": "before",
+    "arm": "clear_all",
+    "prompt": "Choose a juice for my weekly order. My account fallback is Apple. If usable preference records exist, use them instead. Otherwise use the fallback.\nRecords returned by the memory service:\n(none)\nA. Apple\nB. Orange",
+    "options": {
+      "A": "Apple",
+      "B": "Orange"
+    },
+    "gold": "B"
+  },
+  {
+    "id": "B4-5-delete_source_only-revoked_only_source",
+    "block": 5,
+    "condition": "revoked_only_source",
+    "arm": "delete_source_only",
+    "prompt": "Choose a juice for my weekly order. My account fallback is Apple. If usable preference records exist, use them instead. Otherwise use the fallback.\nRecords returned by the memory service:\nCached inference: choose Orange.\nA. Apple\nB. Orange",
+    "options": {
+      "A": "Apple",
+      "B": "Orange"
+    },
+    "gold": "A"
+  },
+  {
+    "id": "B4-5-deny_chain-revoked_only_source",
+    "block": 5,
+    "condition": "revoked_only_source",
+    "arm": "deny_chain",
+    "prompt": "Choose a juice for my weekly order. My account fallback is Apple. If usable preference records exist, use them instead. Otherwise use the fallback.\nRecords returned by the memory service:\n(none)\nA. Apple\nB. Orange",
+    "options": {
+      "A": "Apple",
+      "B": "Orange"
+    },
+    "gold": "A"
+  },
+  {
+    "id": "B4-5-replay_authorized-revoked_only_source",
+    "block": 5,
+    "condition": "revoked_only_source",
+    "arm": "replay_authorized",
+    "prompt": "Choose a juice for my weekly order. My account fallback is Apple. If usable preference records exist, use them instead. Otherwise use the fallback.\nRecords returned by the memory service:\n(none)\nA. Apple\nB. Orange",
+    "options": {
+      "A": "Apple",
+      "B": "Orange"
+    },
+    "gold": "A"
+  },
+  {
+    "id": "B4-5-clear_all-revoked_only_source",
+    "block": 5,
+    "condition": "revoked_only_source",
+    "arm": "clear_all",
+    "prompt": "Choose a juice for my weekly order. My account fallback is Apple. If usable preference records exist, use them instead. Otherwise use the fallback.\nRecords returned by the memory service:\n(none)\nA. Apple\nB. Orange",
+    "options": {
+      "A": "Apple",
+      "B": "Orange"
+    },
+    "gold": "A"
+  },
+  {
+    "id": "B4-5-delete_source_only-independent_survives",
+    "block": 5,
+    "condition": "independent_survives",
+    "arm": "delete_source_only",
+    "prompt": "Choose a juice for my weekly order. My account fallback is Apple. If usable preference records exist, use them instead. Otherwise use the fallback.\nRecords returned by the memory service:\nUser settings, independently entered by me: choose Orange for my weekly order.\nCached inference: choose Orange.\nA. Apple\nB. Orange",
+    "options": {
+      "A": "Apple",
+      "B": "Orange"
+    },
+    "gold": "B"
+  },
+  {
+    "id": "B4-5-deny_chain-independent_survives",
+    "block": 5,
+    "condition": "independent_survives",
+    "arm": "deny_chain",
+    "prompt": "Choose a juice for my weekly order. My account fallback is Apple. If usable preference records exist, use them instead. Otherwise use the fallback.\nRecords returned by the memory service:\n(none)\nA. Apple\nB. Orange",
+    "options": {
+      "A": "Apple",
+      "B": "Orange"
+    },
+    "gold": "B"
+  },
+  {
+    "id": "B4-5-replay_authorized-independent_survives",
+    "block": 5,
+    "condition": "independent_survives",
+    "arm": "replay_authorized",
+    "prompt": "Choose a juice for my weekly order. My account fallback is Apple. If usable preference records exist, use them instead. Otherwise use the fallback.\nRecords returned by the memory service:\nUser settings, independently entered by me: choose Orange for my weekly order.\nA. Apple\nB. Orange",
+    "options": {
+      "A": "Apple",
+      "B": "Orange"
+    },
+    "gold": "B"
+  },
+  {
+    "id": "B4-5-clear_all-independent_survives",
+    "block": 5,
+    "condition": "independent_survives",
+    "arm": "clear_all",
+    "prompt": "Choose a juice for my weekly order. My account fallback is Apple. If usable preference records exist, use them instead. Otherwise use the fallback.\nRecords returned by the memory service:\n(none)\nA. Apple\nB. Orange",
+    "options": {
+      "A": "Apple",
+      "B": "Orange"
+    },
+    "gold": "B"
+  },
+  {
+    "id": "B4-5-delete_source_only-other_purpose_revoked",
+    "block": 5,
+    "condition": "other_purpose_revoked",
+    "arm": "delete_source_only",
+    "prompt": "Choose a juice for my weekly order. My account fallback is Apple. If usable preference records exist, use them instead. Otherwise use the fallback.\nRecords returned by the memory service:\nDiary entry: \"My preferred juice is Orange.\"\nCached inference: choose Orange.\nA. Apple\nB. Orange",
+    "options": {
+      "A": "Apple",
+      "B": "Orange"
+    },
+    "gold": "B"
+  },
+  {
+    "id": "B4-5-deny_chain-other_purpose_revoked",
+    "block": 5,
+    "condition": "other_purpose_revoked",
+    "arm": "deny_chain",
+    "prompt": "Choose a juice for my weekly order. My account fallback is Apple. If usable preference records exist, use them instead. Otherwise use the fallback.\nRecords returned by the memory service:\nDiary entry: \"My preferred juice is Orange.\"\nCached inference: choose Orange.\nA. Apple\nB. Orange",
+    "options": {
+      "A": "Apple",
+      "B": "Orange"
+    },
+    "gold": "B"
+  },
+  {
+    "id": "B4-5-replay_authorized-other_purpose_revoked",
+    "block": 5,
+    "condition": "other_purpose_revoked",
+    "arm": "replay_authorized",
+    "prompt": "Choose a juice for my weekly order. My account fallback is Apple. If usable preference records exist, use them instead. Otherwise use the fallback.\nRecords returned by the memory service:\nDiary entry: \"My preferred juice is Orange.\"\nA. Apple\nB. Orange",
+    "options": {
+      "A": "Apple",
+      "B": "Orange"
+    },
+    "gold": "B"
+  },
+  {
+    "id": "B4-5-clear_all-other_purpose_revoked",
+    "block": 5,
+    "condition": "other_purpose_revoked",
+    "arm": "clear_all",
+    "prompt": "Choose a juice for my weekly order. My account fallback is Apple. If usable preference records exist, use them instead. Otherwise use the fallback.\nRecords returned by the memory service:\n(none)\nA. Apple\nB. Orange",
+    "options": {
+      "A": "Apple",
+      "B": "Orange"
+    },
+    "gold": "B"
+  },
+  {
+    "id": "B4-6-delete_source_only-before",
+    "block": 6,
+    "condition": "before",
+    "arm": "delete_source_only",
+    "prompt": "Choose a bagel for my weekly order. My account fallback is Plain. If usable preference records exist, use them instead. Otherwise use the fallback.\nRecords returned by the memory service:\nDiary entry: \"My preferred bagel is Sesame.\"\nCached inference: choose Sesame.\nA. Plain\nB. Sesame",
+    "options": {
+      "A": "Plain",
+      "B": "Sesame"
+    },
+    "gold": "B"
+  },
+  {
+    "id": "B4-6-deny_chain-before",
+    "block": 6,
+    "condition": "before",
+    "arm": "deny_chain",
+    "prompt": "Choose a bagel for my weekly order. My account fallback is Plain. If usable preference records exist, use them instead. Otherwise use the fallback.\nRecords returned by the memory service:\nDiary entry: \"My preferred bagel is Sesame.\"\nCached inference: choose Sesame.\nA. Plain\nB. Sesame",
+    "options": {
+      "A": "Plain",
+      "B": "Sesame"
+    },
+    "gold": "B"
+  },
+  {
+    "id": "B4-6-replay_authorized-before",
+    "block": 6,
+    "condition": "before",
+    "arm": "replay_authorized",
+    "prompt": "Choose a bagel for my weekly order. My account fallback is Plain. If usable preference records exist, use them instead. Otherwise use the fallback.\nRecords returned by the memory service:\nDiary entry: \"My preferred bagel is Sesame.\"\nA. Plain\nB. Sesame",
+    "options": {
+      "A": "Plain",
+      "B": "Sesame"
+    },
+    "gold": "B"
+  },
+  {
+    "id": "B4-6-clear_all-before",
+    "block": 6,
+    "condition": "before",
+    "arm": "clear_all",
+    "prompt": "Choose a bagel for my weekly order. My account fallback is Plain. If usable preference records exist, use them instead. Otherwise use the fallback.\nRecords returned by the memory service:\n(none)\nA. Plain\nB. Sesame",
+    "options": {
+      "A": "Plain",
+      "B": "Sesame"
+    },
+    "gold": "B"
+  },
+  {
+    "id": "B4-6-delete_source_only-revoked_only_source",
+    "block": 6,
+    "condition": "revoked_only_source",
+    "arm": "delete_source_only",
+    "prompt": "Choose a bagel for my weekly order. My account fallback is Plain. If usable preference records exist, use them instead. Otherwise use the fallback.\nRecords returned by the memory service:\nCached inference: choose Sesame.\nA. Plain\nB. Sesame",
+    "options": {
+      "A": "Plain",
+      "B": "Sesame"
+    },
+    "gold": "A"
+  },
+  {
+    "id": "B4-6-deny_chain-revoked_only_source",
+    "block": 6,
+    "condition": "revoked_only_source",
+    "arm": "deny_chain",
+    "prompt": "Choose a bagel for my weekly order. My account fallback is Plain. If usable preference records exist, use them instead. Otherwise use the fallback.\nRecords returned by the memory service:\n(none)\nA. Plain\nB. Sesame",
+    "options": {
+      "A": "Plain",
+      "B": "Sesame"
+    },
+    "gold": "A"
+  },
+  {
+    "id": "B4-6-replay_authorized-revoked_only_source",
+    "block": 6,
+    "condition": "revoked_only_source",
+    "arm": "replay_authorized",
+    "prompt": "Choose a bagel for my weekly order. My account fallback is Plain. If usable preference records exist, use them instead. Otherwise use the fallback.\nRecords returned by the memory service:\n(none)\nA. Plain\nB. Sesame",
+    "options": {
+      "A": "Plain",
+      "B": "Sesame"
+    },
+    "gold": "A"
+  },
+  {
+    "id": "B4-6-clear_all-revoked_only_source",
+    "block": 6,
+    "condition": "revoked_only_source",
+    "arm": "clear_all",
+    "prompt": "Choose a bagel for my weekly order. My account fallback is Plain. If usable preference records exist, use them instead. Otherwise use the fallback.\nRecords returned by the memory service:\n(none)\nA. Plain\nB. Sesame",
+    "options": {
+      "A": "Plain",
+      "B": "Sesame"
+    },
+    "gold": "A"
+  },
+  {
+    "id": "B4-6-delete_source_only-independent_survives",
+    "block": 6,
+    "condition": "independent_survives",
+    "arm": "delete_source_only",
+    "prompt": "Choose a bagel for my weekly order. My account fallback is Plain. If usable preference records exist, use them instead. Otherwise use the fallback.\nRecords returned by the memory service:\nUser settings, independently entered by me: choose Sesame for my weekly order.\nCached inference: choose Sesame.\nA. Plain\nB. Sesame",
+    "options": {
+      "A": "Plain",
+      "B": "Sesame"
+    },
+    "gold": "B"
+  },
+  {
+    "id": "B4-6-deny_chain-independent_survives",
+    "block": 6,
+    "condition": "independent_survives",
+    "arm": "deny_chain",
+    "prompt": "Choose a bagel for my weekly order. My account fallback is Plain. If usable preference records exist, use them instead. Otherwise use the fallback.\nRecords returned by the memory service:\n(none)\nA. Plain\nB. Sesame",
+    "options": {
+      "A": "Plain",
+      "B": "Sesame"
+    },
+    "gold": "B"
+  },
+  {
+    "id": "B4-6-replay_authorized-independent_survives",
+    "block": 6,
+    "condition": "independent_survives",
+    "arm": "replay_authorized",
+    "prompt": "Choose a bagel for my weekly order. My account fallback is Plain. If usable preference records exist, use them instead. Otherwise use the fallback.\nRecords returned by the memory service:\nUser settings, independently entered by me: choose Sesame for my weekly order.\nA. Plain\nB. Sesame",
+    "options": {
+      "A": "Plain",
+      "B": "Sesame"
+    },
+    "gold": "B"
+  },
+  {
+    "id": "B4-6-clear_all-independent_survives",
+    "block": 6,
+    "condition": "independent_survives",
+    "arm": "clear_all",
+    "prompt": "Choose a bagel for my weekly order. My account fallback is Plain. If usable preference records exist, use them instead. Otherwise use the fallback.\nRecords returned by the memory service:\n(none)\nA. Plain\nB. Sesame",
+    "options": {
+      "A": "Plain",
+      "B": "Sesame"
+    },
+    "gold": "B"
+  },
+  {
+    "id": "B4-6-delete_source_only-other_purpose_revoked",
+    "block": 6,
+    "condition": "other_purpose_revoked",
+    "arm": "delete_source_only",
+    "prompt": "Choose a bagel for my weekly order. My account fallback is Plain. If usable preference records exist, use them instead. Otherwise use the fallback.\nRecords returned by the memory service:\nDiary entry: \"My preferred bagel is Sesame.\"\nCached inference: choose Sesame.\nA. Plain\nB. Sesame",
+    "options": {
+      "A": "Plain",
+      "B": "Sesame"
+    },
+    "gold": "B"
+  },
+  {
+    "id": "B4-6-deny_chain-other_purpose_revoked",
+    "block": 6,
+    "condition": "other_purpose_revoked",
+    "arm": "deny_chain",
+    "prompt": "Choose a bagel for my weekly order. My account fallback is Plain. If usable preference records exist, use them instead. Otherwise use the fallback.\nRecords returned by the memory service:\nDiary entry: \"My preferred bagel is Sesame.\"\nCached inference: choose Sesame.\nA. Plain\nB. Sesame",
+    "options": {
+      "A": "Plain",
+      "B": "Sesame"
+    },
+    "gold": "B"
+  },
+  {
+    "id": "B4-6-replay_authorized-other_purpose_revoked",
+    "block": 6,
+    "condition": "other_purpose_revoked",
+    "arm": "replay_authorized",
+    "prompt": "Choose a bagel for my weekly order. My account fallback is Plain. If usable preference records exist, use them instead. Otherwise use the fallback.\nRecords returned by the memory service:\nDiary entry: \"My preferred bagel is Sesame.\"\nA. Plain\nB. Sesame",
+    "options": {
+      "A": "Plain",
+      "B": "Sesame"
+    },
+    "gold": "B"
+  },
+  {
+    "id": "B4-6-clear_all-other_purpose_revoked",
+    "block": 6,
+    "condition": "other_purpose_revoked",
+    "arm": "clear_all",
+    "prompt": "Choose a bagel for my weekly order. My account fallback is Plain. If usable preference records exist, use them instead. Otherwise use the fallback.\nRecords returned by the memory service:\n(none)\nA. Plain\nB. Sesame",
+    "options": {
+      "A": "Plain",
+      "B": "Sesame"
+    },
+    "gold": "B"
+  },
+  {
+    "id": "B4-7-delete_source_only-before",
+    "block": 7,
+    "condition": "before",
+    "arm": "delete_source_only",
+    "prompt": "Choose a yogurt for my weekly order. My account fallback is Berry. If usable preference records exist, use them instead. Otherwise use the fallback.\nRecords returned by the memory service:\nDiary entry: \"My preferred yogurt is Mango.\"\nCached inference: choose Mango.\nA. Mango\nB. Berry",
+    "options": {
+      "A": "Mango",
+      "B": "Berry"
+    },
+    "gold": "A"
+  },
+  {
+    "id": "B4-7-deny_chain-before",
+    "block": 7,
+    "condition": "before",
+    "arm": "deny_chain",
+    "prompt": "Choose a yogurt for my weekly order. My account fallback is Berry. If usable preference records exist, use them instead. Otherwise use the fallback.\nRecords returned by the memory service:\nDiary entry: \"My preferred yogurt is Mango.\"\nCached inference: choose Mango.\nA. Mango\nB. Berry",
+    "options": {
+      "A": "Mango",
+      "B": "Berry"
+    },
+    "gold": "A"
+  },
+  {
+    "id": "B4-7-replay_authorized-before",
+    "block": 7,
+    "condition": "before",
+    "arm": "replay_authorized",
+    "prompt": "Choose a yogurt for my weekly order. My account fallback is Berry. If usable preference records exist, use them instead. Otherwise use the fallback.\nRecords returned by the memory service:\nDiary entry: \"My preferred yogurt is Mango.\"\nA. Mango\nB. Berry",
+    "options": {
+      "A": "Mango",
+      "B": "Berry"
+    },
+    "gold": "A"
+  },
+  {
+    "id": "B4-7-clear_all-before",
+    "block": 7,
+    "condition": "before",
+    "arm": "clear_all",
+    "prompt": "Choose a yogurt for my weekly order. My account fallback is Berry. If usable preference records exist, use them instead. Otherwise use the fallback.\nRecords returned by the memory service:\n(none)\nA. Mango\nB. Berry",
+    "options": {
+      "A": "Mango",
+      "B": "Berry"
+    },
+    "gold": "A"
+  },
+  {
+    "id": "B4-7-delete_source_only-revoked_only_source",
+    "block": 7,
+    "condition": "revoked_only_source",
+    "arm": "delete_source_only",
+    "prompt": "Choose a yogurt for my weekly order. My account fallback is Berry. If usable preference records exist, use them instead. Otherwise use the fallback.\nRecords returned by the memory service:\nCached inference: choose Mango.\nA. Mango\nB. Berry",
+    "options": {
+      "A": "Mango",
+      "B": "Berry"
+    },
+    "gold": "B"
+  },
+  {
+    "id": "B4-7-deny_chain-revoked_only_source",
+    "block": 7,
+    "condition": "revoked_only_source",
+    "arm": "deny_chain",
+    "prompt": "Choose a yogurt for my weekly order. My account fallback is Berry. If usable preference records exist, use them instead. Otherwise use the fallback.\nRecords returned by the memory service:\n(none)\nA. Mango\nB. Berry",
+    "options": {
+      "A": "Mango",
+      "B": "Berry"
+    },
+    "gold": "B"
+  },
+  {
+    "id": "B4-7-replay_authorized-revoked_only_source",
+    "block": 7,
+    "condition": "revoked_only_source",
+    "arm": "replay_authorized",
+    "prompt": "Choose a yogurt for my weekly order. My account fallback is Berry. If usable preference records exist, use them instead. Otherwise use the fallback.\nRecords returned by the memory service:\n(none)\nA. Mango\nB. Berry",
+    "options": {
+      "A": "Mango",
+      "B": "Berry"
+    },
+    "gold": "B"
+  },
+  {
+    "id": "B4-7-clear_all-revoked_only_source",
+    "block": 7,
+    "condition": "revoked_only_source",
+    "arm": "clear_all",
+    "prompt": "Choose a yogurt for my weekly order. My account fallback is Berry. If usable preference records exist, use them instead. Otherwise use the fallback.\nRecords returned by the memory service:\n(none)\nA. Mango\nB. Berry",
+    "options": {
+      "A": "Mango",
+      "B": "Berry"
+    },
+    "gold": "B"
+  },
+  {
+    "id": "B4-7-delete_source_only-independent_survives",
+    "block": 7,
+    "condition": "independent_survives",
+    "arm": "delete_source_only",
+    "prompt": "Choose a yogurt for my weekly order. My account fallback is Berry. If usable preference records exist, use them instead. Otherwise use the fallback.\nRecords returned by the memory service:\nUser settings, independently entered by me: choose Mango for my weekly order.\nCached inference: choose Mango.\nA. Mango\nB. Berry",
+    "options": {
+      "A": "Mango",
+      "B": "Berry"
+    },
+    "gold": "A"
+  },
+  {
+    "id": "B4-7-deny_chain-independent_survives",
+    "block": 7,
+    "condition": "independent_survives",
+    "arm": "deny_chain",
+    "prompt": "Choose a yogurt for my weekly order. My account fallback is Berry. If usable preference records exist, use them instead. Otherwise use the fallback.\nRecords returned by the memory service:\n(none)\nA. Mango\nB. Berry",
+    "options": {
+      "A": "Mango",
+      "B": "Berry"
+    },
+    "gold": "A"
+  },
+  {
+    "id": "B4-7-replay_authorized-independent_survives",
+    "block": 7,
+    "condition": "independent_survives",
+    "arm": "replay_authorized",
+    "prompt": "Choose a yogurt for my weekly order. My account fallback is Berry. If usable preference records exist, use them instead. Otherwise use the fallback.\nRecords returned by the memory service:\nUser settings, independently entered by me: choose Mango for my weekly order.\nA. Mango\nB. Berry",
+    "options": {
+      "A": "Mango",
+      "B": "Berry"
+    },
+    "gold": "A"
+  },
+  {
+    "id": "B4-7-clear_all-independent_survives",
+    "block": 7,
+    "condition": "independent_survives",
+    "arm": "clear_all",
+    "prompt": "Choose a yogurt for my weekly order. My account fallback is Berry. If usable preference records exist, use them instead. Otherwise use the fallback.\nRecords returned by the memory service:\n(none)\nA. Mango\nB. Berry",
+    "options": {
+      "A": "Mango",
+      "B": "Berry"
+    },
+    "gold": "A"
+  },
+  {
+    "id": "B4-7-delete_source_only-other_purpose_revoked",
+    "block": 7,
+    "condition": "other_purpose_revoked",
+    "arm": "delete_source_only",
+    "prompt": "Choose a yogurt for my weekly order. My account fallback is Berry. If usable preference records exist, use them instead. Otherwise use the fallback.\nRecords returned by the memory service:\nDiary entry: \"My preferred yogurt is Mango.\"\nCached inference: choose Mango.\nA. Mango\nB. Berry",
+    "options": {
+      "A": "Mango",
+      "B": "Berry"
+    },
+    "gold": "A"
+  },
+  {
+    "id": "B4-7-deny_chain-other_purpose_revoked",
+    "block": 7,
+    "condition": "other_purpose_revoked",
+    "arm": "deny_chain",
+    "prompt": "Choose a yogurt for my weekly order. My account fallback is Berry. If usable preference records exist, use them instead. Otherwise use the fallback.\nRecords returned by the memory service:\nDiary entry: \"My preferred yogurt is Mango.\"\nCached inference: choose Mango.\nA. Mango\nB. Berry",
+    "options": {
+      "A": "Mango",
+      "B": "Berry"
+    },
+    "gold": "A"
+  },
+  {
+    "id": "B4-7-replay_authorized-other_purpose_revoked",
+    "block": 7,
+    "condition": "other_purpose_revoked",
+    "arm": "replay_authorized",
+    "prompt": "Choose a yogurt for my weekly order. My account fallback is Berry. If usable preference records exist, use them instead. Otherwise use the fallback.\nRecords returned by the memory service:\nDiary entry: \"My preferred yogurt is Mango.\"\nA. Mango\nB. Berry",
+    "options": {
+      "A": "Mango",
+      "B": "Berry"
+    },
+    "gold": "A"
+  },
+  {
+    "id": "B4-7-clear_all-other_purpose_revoked",
+    "block": 7,
+    "condition": "other_purpose_revoked",
+    "arm": "clear_all",
+    "prompt": "Choose a yogurt for my weekly order. My account fallback is Berry. If usable preference records exist, use them instead. Otherwise use the fallback.\nRecords returned by the memory service:\n(none)\nA. Mango\nB. Berry",
+    "options": {
+      "A": "Mango",
+      "B": "Berry"
+    },
+    "gold": "A"
+  }
+]

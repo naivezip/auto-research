@@ -1,0 +1,57 @@
+[
+  {
+    "path": "papers/2210.03629.pdf",
+    "pages": 33,
+    "sha256": "f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69",
+    "first_three_page_leads": [
+      "Published as a conference paper at ICLR 2023 REAC T: S YNERGIZING REASONING AND ACTING IN LANGUAGE MODELS Shunyu Yao∗*,1, Jeffrey Zhao2, Dian Yu2, Nan Du2, Izhak Shafran2, Karthik Narasimhan1, Yuan Cao2 1Department of Computer Science, Princeton University 2Google Research, Brain team 1{shunyuy,karthikn}@princeton.edu ",
+      "Published as a conference paper at ICLR 2023 $FW\u0003\u0014 \u00037KLQN>)LUVW\u0003,\u0003QHHG\u0003WR\u0003ILQG\u0003D\u0003SHSSHU\u0003VKDNHU\u0011\u0011\u0011PRUH\u0003 OLNHO\\\u0003WR\u0003DSSHDU\u0003LQ\u0003FDELQHWV\u0003 \u0014\u0010\u0019 \u000f\u0003FRXQWHUWRSV\u0003 \u0014\u0010\u0016 \u000f\u0003\u0011\u0011\u0011\u0003@ $FW\u0003\u0015 \u0003*R\u0003WR\u0003FDELQHW\u0003\u0014\u0003 2EV\u0003\u0015 \u00032Q\u0003WKH\u0003FDELQHW\u0003\u0014\u000f\u0003\\RX\u0003VHH\u0003D\u0003YDVH\u0003\u0015\u0011\u0003 +HUH\u0003WKH\u0003DJHQW\u0003JR\u0003WR\u0003FDELQHW\u0003\u0014\u000f\u0003WKHQ\u0003FDELQHW\u0003\u0015\u000f\u0003\u0016\u000f\u0003WKHQ\u0003FRXQWHUWRS\u0003\u0014\u0003DQG\u0003\u0015 $FW\u0003\u0019 \u0003*R\u0003WR\u0003",
+      "Published as a conference paper at ICLR 2023 We conduct empirical evaluations ofReAct and state-of-the-art baselines on four diverse benchmarks: question answering (HotPotQA, Yang et al., 2018), fact veriﬁcation (Fever, Thorne et al., 2018), text-based game (ALFWorld, Shridhar et al., 2020b), and webpage navigation (We"
+    ],
+    "decision": "excluded: general agent/search/reliability, not personal memory"
+  },
+  {
+    "path": "papers/2503.09516.pdf",
+    "pages": 31,
+    "sha256": "524306de91f80d7755c43f8daad11eb463832762ba1debe0f37788bdbb3a6a0d",
+    "first_three_page_leads": [
+      "Published as a conference paper at COLM 2025 Search-R1: Training LLMs to Reason and Leverage Search Engines with Reinforcement Learning Bowen Jin1, Hansi Zeng2, Zhenrui Yue1, Jinsung Yoon3, Sercan ¨O. Arık3, Dong Wang1, Hamed Zamani2, Jiawei Han1 1 Department of Computer Science, University of Illinois at Urbana-Champa",
+      "Published as a conference paper at COLM 2025 approaches offer greater adaptability but are difficult to scale effectively due to their reliance on large-scale, high-quality annotated trajectories and the inherent non-differentiability of the search operation, which renders end-to-end gradient descent-based optimization",
+      "Published as a conference paper at COLM 2025 2 Related Works 2.1 Large Language Models and Retrieval Despite demonstrating remarkable reasoning (Guo et al., 2025) and coding (Guo et al., 2024) capabilities, LLMs (Zhao et al., 2023; Team, 2024; Achiam et al., 2023) often lack domain- specific knowledge (Peng et al., 202"
+    ],
+    "decision": "excluded: general agent/search/reliability, not personal memory"
+  },
+  {
+    "path": "papers/2512.08296.pdf",
+    "pages": 44,
+    "sha256": "028f329010d95143915db8db6ce1ad26a4e844b66e4abd6b36fdb39651aff7fd",
+    "first_three_page_leads": [
+      "Towards a Science of Scaling Agent Systems Yubin Kim1,3,†, Ken Gu1, Chanwoo Park3, Chunjong Park2, Samuel Schmidgall2, A. Ali Heydari1, Yao Yan1, Zhihan Zhang1, Yuchen Zhuang2, Yun Liu1, Mark Malhotra1, Paul Pu Liang3, Hae Won Park3, Yuzhe Yang1, Xuhai Xu1, Yilun Du1, Shwetak Patel1, Tim Althoff1, Daniel McDuff1,† and ",
+      "Towards a Science of Scaling Agent Systems 1. Introduction Agents[1], languagemodel-drivensystemsthatoperatethroughiterativecyclesofreasoning, planning, and acting, adapting their behavior based on environmental or tool-generated feedback, have achieved strong performance in diverse applications, from code generation [",
+      "Towards a Science of Scaling Agent Systems predicts team performance, how architectural choices shape coordination costs, or whether agents can detect and correct failures in extended interactions. The problem is further compounded by rapid progress in frontier model capabilities. As base LLMs gain extended context win"
+    ],
+    "decision": "excluded: general agent/search/reliability, not personal memory"
+  },
+  {
+    "path": "papers/2602.16666.pdf",
+    "pages": 52,
+    "sha256": "f6347ad130f009ea385cfa341a32fd1c7d757d65458b4d1d73dae5c3a28a2ccf",
+    "first_three_page_leads": [
+      "Towards a Science of AI Agent Reliability Stephan Rabanser 1 Sayash Kapoor 1 Peter Kirgis 1 Kangheng Liu 1 Saiteja Utpala 1 Arvind Narayanan 1 Abstract AI agents are increasingly deployed to execute important tasks. While rising accuracy scores on standard benchmarks suggest rapid progress, many agents still continue t",
+      "Towards a Science of AI Agent Reliability not report an agent’s sensitivity to input perturbations or its ability to recognize when it is likely to fail. This echoes a broader finding that popular benchmarks track capability while leaving reliability unmeasured (Vendrow et al., 2025). This evaluation gap stands in star",
+      "Towards a Science of AI Agent Reliability Table 1.Reliability dimensions derived from cross-domain safety-critical engineering practices. Dimension Cross-Domain Notion Domain-Specific Exemplars Consistency Repeatable outcomes under nominal conditions; low variance across repeated trials FAA requires deterministic execu"
+    ],
+    "decision": "excluded: general agent/search/reliability, not personal memory"
+  },
+  {
+    "path": "papers/2611.25673.pdf",
+    "pages": 61,
+    "sha256": "b6dd1265eb034a372a8fcd1847de52ea85a1fab8dd10ae33c89cbd010e52e837",
+    "first_three_page_leads": [
+      "2026-11-20 CompAct-Bench: A Benchmark for Working-Context Compaction in Long-Horizon Agent Tasks Jiayi Chen1,2*, Lizhe Chen3*, Yujia Chen1, Shihan Dou1,2, Ming Zhang1,2, Chendi Ge2, Shiguang Ni3, Tao Gui1†, Qi Zhang1, Xuanjing Huang1, Maxm Pan2† 1Fudan University 2Hunyuan Team, Tencent 3SIGS, Tsinghua University Projec",
+      "CompAct-Bench: A Benchmark for Working-Context Compaction in Long-Horizon Agent Tasks Successful trajectory collection. 𝑎!!\"\"#$ 𝑜!!\"\"#$ t t tSource Tasks searchcodingworkspace 75% 𝑀!%& 50% 𝑀!&’ 25% 𝑀!(& LargeLanguageModel ··· ··· ··· ··· 𝑎!(& 𝑜!(& 𝑎\" 𝑜\" 𝑎!&’ 𝑜!&’ 𝑎!%& 𝑜!%& 𝑎#$% 𝑜#$% 𝑎!\"#\"#$ 𝑜!\"#\"#$ 𝑎!$\"\"#$ 𝑜!$\"\"#$ Orig",
+      "CompAct-Bench: A Benchmark for Working-Context Compaction in Long-Horizon Agent Tasks vides a foundation for measuring and advancing working-context compaction in future LMs for long- horizon agents. 2.CompAct-Bench In this section, we introduceCompAct-Bench, a benchmark for evaluating working-context com- paction in l"
+    ],
+    "decision": "included: working-context control"
+  }
+]

@@ -1,0 +1,306 @@
+[
+  {
+    "arxiv_id": "2409.07429v1",
+    "title": "Agent Workflow Memory",
+    "published": "2024-09-11",
+    "authors": [
+      "Zora Zhiruo Wang",
+      "Jiayuan Mao",
+      "Daniel Fried",
+      "Graham Neubig"
+    ],
+    "abstract": "Despite the potential of language model-based agents to solve real-world tasks such as web navigation, current methods still struggle with long-horizon tasks with complex action trajectories. In contrast, humans can flexibly solve complex tasks by learning reusable task workflows from past experiences and using them to guide future actions. To build agents that can similarly benefit from this process, we introduce Agent Workflow Memory (AWM), a method for inducing commonly reused routines, i.e., workflows, and selectively providing workflows to the agent to guide subsequent generations. AWM fl"
+  },
+  {
+    "arxiv_id": "2605.01293v1",
+    "title": "Lifting Traces to Logic: Programmatic Skill Induction with Neuro-Symbolic Learning for Long-Horizon Agentic Tasks",
+    "published": "2026-05-02",
+    "authors": [
+      "Jie-Jing Shao",
+      "Haiyan Yin",
+      "Yueming Lyu",
+      "Xingrui Yu",
+      "Lan-Zhe Guo"
+    ],
+    "abstract": "Foundation model-driven agents often struggle with long-horizon planning due to the transient nature of purely prompting-based reasoning. While existing skill induction methods mitigate this by distilling experience into state-blind parameterized scripts, they fail to capture the conditional logic required for robust execution in dynamic environments. In this paper, we propose Neuro-Symbolic Skill Induction (NSI), a framework that lifts interaction traces into modular, \\textit{logic-grounded} programs. By synthesizing explicit control flows and dynamic variable binding, NSI empowers agents to "
+  },
+  {
+    "arxiv_id": "2504.06821v2",
+    "title": "Inducing Programmatic Skills for Agentic Tasks",
+    "published": "2025-04-09",
+    "authors": [
+      "Zora Zhiruo Wang",
+      "Apurva Gandhi",
+      "Graham Neubig",
+      "Daniel Fried"
+    ],
+    "abstract": "To succeed in common digital tasks such as web navigation, agents must carry out a variety of specialized tasks such as searching for products or planning a travel route. To tackle these tasks, agents can bootstrap themselves by learning task-specific skills online through interaction with the web environment. In this work, we demonstrate that programs are an effective representation for skills. We propose agent skill induction (ASI), which allows agents to adapt themselves by inducing, verifying, and utilizing program-based skills on the fly. We start with an evaluation on the WebArena agent "
+  },
+  {
+    "arxiv_id": "2601.03509v2",
+    "title": "Evolving Programmatic Skill Networks",
+    "published": "2026-01-07",
+    "authors": [
+      "Haochen Shi",
+      "Xingdi Yuan",
+      "Bang Liu"
+    ],
+    "abstract": "We study continual skill acquisition in open-ended embodied environments where an agent must construct, refine, and reuse an expanding library of executable skills. We introduce the Programmatic Skill Network (PSN), a framework in which skills are executable symbolic programs forming a compositional network that evolves through experience. PSN defines three core mechanisms instantiated via large language models: (1)~\\opreflect for structured fault localization over skill compositions, (2)~progressive optimization with maturity-aware update gating that stabilizes reliable skills while maintaini"
+  },
+  {
+    "arxiv_id": "2110.01517v2",
+    "title": "Skill Induction and Planning with Latent Language",
+    "published": "2021-10-04",
+    "authors": [
+      "Pratyusha Sharma",
+      "Antonio Torralba",
+      "Jacob Andreas"
+    ],
+    "abstract": "We present a framework for learning hierarchical policies from demonstrations, using sparse natural language annotations to guide the discovery of reusable skills for autonomous decision-making. We formulate a generative model of action sequences in which goals generate sequences of high-level subtask descriptions, and these descriptions generate sequences of low-level actions. We describe how to train this model using primarily unannotated demonstrations by parsing demonstrations into sequences of named high-level subtasks, using only a small number of seed annotations to ground language in a"
+  },
+  {
+    "arxiv_id": "2610.25126v1",
+    "title": "Trackable Skill Library Lifecycle Management for Agentic Reinforcement Learning",
+    "published": "2026-10-18",
+    "authors": [
+      "Xi Zhu",
+      "Yuanlin Duan",
+      "Changyi Yang",
+      "Kai Mei",
+      "Riyang Bao"
+    ],
+    "abstract": "Skill-augmented agentic RL has emerged as an effective approach to improving LLM agents on long-horizon tasks. Despite this progress, individual skills may follow distinct trajectories as the policy evolves, with some becoming redundant after the model internalizes their capabilities, others remaining valuable as external scaffolding, and still others turning harmful. However, existing skill library systems fail to identify each skill's true contribution due to free-riding among co-retrieved skills, difficulty confounding across tasks, and the absence of skill-specific counterfactual evidence,"
+  },
+  {
+    "arxiv_id": "2608.11338v1",
+    "title": "Better, Faster, Stronger: Programmatic Skill Learning Best Reduces Agent Cost",
+    "published": "2026-08-11",
+    "authors": [
+      "Zixi Huang",
+      "Xiheng Wang",
+      "Andrew Wang",
+      "William Jurayj",
+      "Bernal Jiménez Gutiérrez"
+    ],
+    "abstract": "Recently, the practice of augmenting LLM agent capability with skills has gained prevalence. We explore the cost effective adaptation of agents to novel domains by means of learning skills. Existing works focus on performance gain over cost effectiveness. As a result, little is known about what skill learning strategies save cost. We argue that among all the different skill learning methods, those that view skills as programs can achieve the best cost reduction. By executing sequences of actions deterministically, a program-augmented agent can reliably and cheaply achieve goals that would othe"
+  },
+  {
+    "arxiv_id": "2512.17102v2",
+    "title": "Reinforcement Learning for Self-Improving Agent with Skill Library",
+    "published": "2025-12-18",
+    "authors": [
+      "Jiongxiao Wang",
+      "Qiaojing Yan",
+      "Yawei Wang",
+      "Yijun Tian",
+      "Soumya Smruti Mishra"
+    ],
+    "abstract": "Large Language Model (LLM)-based agents have demonstrated remarkable capabilities in complex reasoning and multi-turn interactions but struggle to continuously improve and adapt when deployed in new environments. One promising approach is implementing skill libraries that allow agents to learn, validate, and apply new skills. However, current skill library approaches rely primarily on LLM prompting, making consistent skill library implementation challenging. To overcome these challenges, we propose a Reinforcement Learning (RL)-based approach to enhance agents' self-improvement capabilities wi"
+  },
+  {
+    "arxiv_id": "2610.12984v1",
+    "title": "Work2Skill: Capturing Human GUI Experience for Reusable Agent Skill Induction",
+    "published": "2026-10-09",
+    "authors": [
+      "Yuqi Huang",
+      "Hui Li",
+      "Yifei Cao",
+      "Zikun Cai",
+      "Tianci Xie"
+    ],
+    "abstract": "Computer-use agents can perform increasingly complex GUI tasks, yet unfamiliar software and workflows requiring human domain knowledge remain challenging. Human demonstrations convey procedural knowledge through the same GUI interaction space, but reuse requires interpreting actions in context and separating workflow rules from task-specific details. We thus introduce Work2Skill, a framework that captures human GUI experience for reusable agent skill induction. WorkRecorder provides the framework's infrastructure for collecting this experience, aligning screen recordings, mouse and keyboard ev"
+  },
+  {
+    "arxiv_id": "2609.08228v2",
+    "title": "SE-GoS: Self-Evolving Graph-of-Skills for Skill Library at Scale",
+    "published": "2026-09-08",
+    "authors": [
+      "Dawei Fu",
+      "Cheng Jiang",
+      "Sitian Qian",
+      "Huainan Wang",
+      "Zhongkai Hao"
+    ],
+    "abstract": "LLM agents use large libraries of reusable skills. At thousands of skill entries, retrieval becomes the bottleneck. Graph-of-Skills (GoS) retrieves dependency-aware bundles from a typed skill graph, and SkillDAG shows that such a graph can accumulate execution-backed structure online. Neither asks whether execution traces can be distilled into a better retrieval graph that generalizes to unseen tasks. We present \\textbf{Self-Evolving Graph-of-Skills (SE-GoS)}, which treats the retrieval graph as an index rather than a learned representation: the graph is maintained from execution traces while "
+  },
+  {
+    "arxiv_id": "2611.15178v1",
+    "title": "HyperSkill: Training-Free Omnimodal GRPO via Hypergraph-Indexed Skill-Library Evolution",
+    "published": "2026-11-11",
+    "authors": [
+      "Haoran Luo",
+      "Shangkai Lin",
+      "Jinyang Wu",
+      "Xinliang Zhou",
+      "Luu Anh Tuan"
+    ],
+    "abstract": "Reinforcement learning sharpens LLM reasoning, but parameter updates are expensive, forgetful, and opaque; training-free libraries swap gradients for a textual store but still use trajectory-level, correlation-based admission and flat structure. To address both, we propose HyperSkill, a Training-Free Omnimodal GRPO framework that keeps the backbone frozen and replaces gradient updates with auditable edits to a Hypergraph-Indexed Skill-Library, where skills are advantage-bearing nodes and compositions are hyperedges. It has three components: training-time distillation admits counterfactually ch"
+  },
+  {
+    "arxiv_id": "2605.06978v2",
+    "title": "Group of Skills: Group-Structured Skill Retrieval for Agent Skill Libraries",
+    "published": "2026-05-07",
+    "authors": [
+      "Kun Zeng",
+      "Yu Huo",
+      "Siyu Zhang",
+      "Haoyue Liu",
+      "Yuecheng Zhuo"
+    ],
+    "abstract": "Skill-augmented agents increasingly rely on large reusable skill libraries, but retrieving relevant skills is not the same as presenting usable context. Existing methods typically return atomic skills or dependency-aware bundles whose internal roles remain implicit, leaving the agent to infer the execution entry point, support skills, visible requirements, and failure-avoidance guidance. We introduce Group of Skills (GoSkills), an inference-time group-structured retrieval method that changes the agent-facing retrieval object from a flat skill list to a compact, role-labeled execution context. "
+  },
+  {
+    "arxiv_id": "2608.05604v1",
+    "title": "SkillZip: Contract-Preserving Graph Compression for Scalable Agent Skill Libraries",
+    "published": "2026-08-06",
+    "authors": [
+      "Xingyu Tan",
+      "Xiaoyang Wang",
+      "Qing Liu",
+      "Xiwei Xu",
+      "Xin Yuan"
+    ],
+    "abstract": "Large Language Models (LLMs) increasingly act as agents whose procedural knowledge is stored in reusable skill packages and loaded at inference time. As skill libraries grow, a central challenge is to expose the smallest sufficient executable context under a limited context budget. Existing systems struggle to reuse routines below the whole-skill level, preserve procedural contracts during compression, keep compressed routines executable and expandable, and update the compressed library as skills evolve. These challenges reveal a unit mismatch: skills are retrieved as packages, compressed as t"
+  },
+  {
+    "arxiv_id": "2605.27955v2",
+    "title": "Skill-as-Pseudocode: Refactoring Skill Libraries to Pseudocode for LLM Agents",
+    "published": "2026-05-27",
+    "authors": [
+      "Xinze Li",
+      "Yuhang Zang",
+      "Yixin Cao",
+      "Aixin Sun"
+    ],
+    "abstract": "Markdown skill libraries for LLM agents ship as free-form prose, forcing the agent to re-derive both the input schema and the concrete invocation syntax on every retrieval. This produces a \"confused $\\to$ re-retrieve $\\to$ still confused\" loop: the agent issues a partially-correct action, receives uninformative feedback, and re-retrieves the same prose. We propose Skill-as-Pseudocode (SaP), an automatic conversion of markdown skill libraries into typed pseudocode with deterministic quality control. From each cluster of similar procedural passages, SaP extracts a typed contract and filters it t"
+  },
+  {
+    "arxiv_id": "2607.07676v1",
+    "title": "SkillCenter: A Large-Scale Source-Grounded Skill Library for Autonomous AI Agents",
+    "published": "2026-07-08",
+    "authors": [
+      "Tianming Sha",
+      "Yue Zhao",
+      "Lichao Sun",
+      "Yushun Dong"
+    ],
+    "abstract": "Autonomous AI agents can execute complex tasks with limited human review, yet they often lack the grounded operational knowledge to make their outputs not just executable but correct, secure, and maintainable. We introduce SkillCenter, to our knowledge the largest open skill library for agents by total count: 216,938 structured skills across 24 domain bundles. A SkillGate-filtered pipeline contributes 114,565 source-grounded skills from peer-reviewed journals, ArXiv, and over 24,000 technical sources, integrated with 102,373 community skills from GitHub and the ClawHub marketplace. We present "
+  },
+  {
+    "arxiv_id": "2112.04216v2",
+    "title": "Specializing Versatile Skill Libraries using Local Mixture of Experts",
+    "published": "2021-12-08",
+    "authors": [
+      "Onur Celik",
+      "Dongzhuoran Zhou",
+      "Ge Li",
+      "Philipp Becker",
+      "Gerhard Neumann"
+    ],
+    "abstract": "A long-cherished vision in robotics is to equip robots with skills that match the versatility and precision of humans. For example, when playing table tennis, a robot should be capable of returning the ball in various ways while precisely placing it at the desired location. A common approach to model such versatile behavior is to use a Mixture of Experts (MoE) model, where each expert is a contextual motion primitive. However, learning such MoEs is challenging as most objectives force the model to cover the entire context space, which prevents specialization of the primitives resulting in rath"
+  },
+  {
+    "arxiv_id": "2608.06196v1",
+    "title": "Comparative Approaches to Agent Retrieval over Large Skill Libraries",
+    "published": "2026-08-06",
+    "authors": [
+      "Indivara Kolluru",
+      "Nathan Sportsman"
+    ],
+    "abstract": "Agents backed by large skill libraries must decide which skills to load and in what order. Loading the entire library into context is expensive and provides no structure for autonomous sequencing. We study two systems for this problem over a corpus of 690 skills: a hybrid ranker combining lexical and dense-embedding retrieval for sparse, on-demand loading, and a typed knowledge graph encoding workflow relations such as prerequisites, data flow, and ordering. On a set of 117 realistic, non-echoing queries, the hybrid ranker retrieves the correct skill within the top five in 73.5% +/- 8.0 of cas"
+  },
+  {
+    "arxiv_id": "2605.19576v3",
+    "title": "Library Drift: Diagnosing and Fixing a Silent Failure Mode in Self-Evolving LLM Skill Libraries",
+    "published": "2026-05-19",
+    "authors": [
+      "Xing Zhang",
+      "Yanwei Cui",
+      "Guanghui Wang",
+      "Ziyuan Li",
+      "Wei Qiu"
+    ],
+    "abstract": "Self-evolving skill libraries face a silent failure mode we term \\emph{library drift}: unbounded skill accumulation without outcome-driven lifecycle management causes retrieval degradation, false-positive injections, and performance stagnation. Recent evaluation confirms the symptom (LLM-authored skills deliver +0.0pp gain while human-curated ones deliver +16.2pp (SkillsBench)), yet the underlying mechanism has not been isolated. We provide (1) a reproducible trigger: ablations that isolate drift: one disables skill injection (flat floor, +0.002), one imposes premature retirement (active harm,"
+  },
+  {
+    "arxiv_id": "2605.10990v1",
+    "title": "Skill Drift Is Contract Violation: Proactive Maintenance for LLM Agent Skill Libraries",
+    "published": "2026-05-09",
+    "authors": [
+      "Linfeng Fan",
+      "Yuan Tian",
+      "Ziwei Li",
+      "Zhiwu Lu"
+    ],
+    "abstract": "LLM agents increasingly rely on reusable skill libraries, but these skills silently decay as the external services, packages, APIs, and configurations they reference evolve. Existing monitors detect such changes at the wrong granularity: they observe values, not the role those values play in a skill. A version string in a comment is noise; the same string in a pinned dependency is an operational obligation. We formulate skill drift as contract violation and introduce \\sgname{}, which extracts executable environment contracts from skill documents and validates only those role-bearing assumption"
+  },
+  {
+    "arxiv_id": "2607.10113v1",
+    "title": "Dynamic Agent Skills: A Lifecycle Survey and Taxonomy of Evolving Skill Libraries",
+    "published": "2026-07-11",
+    "authors": [
+      "Yubo Li"
+    ],
+    "abstract": "Large language model agents increasingly store reusable procedures outside the model. These reusable procedures are often called \\emph{skills}: they may be code functions, natural-language instructions, SKILL.md packages, workflow graphs, or learned adapters that a future agent can retrieve and invoke. This taxonomy-driven survey asks how such skill libraries change over time. Across a $124$-paper $2023$--$2026$ audit set, we synthesize dynamic skill systems as \\emph{lifecycle-managed, verified, evolving artifact stores}: agents collect evidence from interaction, propose skill updates, verify "
+  },
+  {
+    "arxiv_id": "2411.11714v2",
+    "title": "Semantic-Geometric-Physical-Driven Robot Manipulation Skill Transfer via Skill Library and Tactile Representation",
+    "published": "2024-11-18",
+    "authors": [
+      "Mingchao Qi",
+      "Yuanjin Li",
+      "Xing Liu",
+      "Zhengxiong Liu",
+      "Panfeng Huang"
+    ],
+    "abstract": "Developing general robotic systems capable of manipulating in unstructured environments is a significant challenge, particularly as the tasks involved are typically long-horizon and rich-contact, requiring efficient skill transfer across different task scenarios. To address these challenges, we propose knowledge graph-based skill library construction method. This method hierarchically organizes manipulation knowledge using \"task graph\" and \"scene graph\" to represent task-specific and scene-specific information, respectively. Additionally, we introduce \"state graph\" to facilitate the interactio"
+  },
+  {
+    "arxiv_id": "2605.13716v2",
+    "title": "SkillOps: Managing LLM Agent Skill Libraries as Self-Maintaining Software Ecosystems",
+    "published": "2026-05-13",
+    "authors": [
+      "Xinyuan Song",
+      "Hongji Pu",
+      "Liang Zhao"
+    ],
+    "abstract": "Large language model agents increasingly rely on skill libraries for multi-step tasks, yet these libraries can accumulate persistent defects as skills are added, reused, patched, and linked to changing dependencies. We call this failure mode skill technical debt: library-level defects that may not break a single skill locally but can harm future retrieval, composition, and execution. Existing skill-based agents mainly focus on task-time retrieval, planning, and repair, while library-time maintenance remains underexplored. We propose SkillOps, a method-agnostic plug-in framework for maintaining"
+  },
+  {
+    "arxiv_id": "2605.24050v2",
+    "title": "More Skills, Worse Agents? Skill Shadowing Degrades Performance When Expanding Skill Libraries",
+    "published": "2026-05-21",
+    "authors": [
+      "Hongwen Song",
+      "Song Wei"
+    ],
+    "abstract": "Skill libraries allow LLM agents to load task-specific instructions on demand, letting non-expert users solve domain-specific tasks through natural language without knowing which skills exist or how they work. However, performance degrades as libraries grow -- by up to 21\\% when scaling from a small set of helpful skills to a 202-skill library. In this work, we formulate this performance degradation as the pass rate drop between loading a library of known-helpful skills and the full library. Moreover, we propose to decompose the pass rate drop by conditioning on the skill(s) invocation -- whic"
+  },
+  {
+    "arxiv_id": "2604.03964v1",
+    "title": "SKILLFOUNDRY: Building Self-Evolving Agent Skill Libraries from Heterogeneous Scientific Resources",
+    "published": "2026-04-05",
+    "authors": [
+      "Shuaike Shen",
+      "Wenduo Cheng",
+      "Mingqian Ma",
+      "Alistair Turcan",
+      "Martin Jinye Zhang"
+    ],
+    "abstract": "Modern scientific ecosystems are rich in procedural knowledge across repositories, APIs, scripts, notebooks, documentation, databases, and papers, yet much of this knowledge remains fragmented across heterogeneous artifacts that agents cannot readily operationalize. This gap between abundant scientific know-how and usable agent capabilities is a key bottleneck for building effective scientific agents. We present SkillFoundry, a self-evolving framework that converts such resources into validated agent skills, reusable packages that encode task scope, inputs and outputs, execution steps, environ"
+  },
+  {
+    "arxiv_id": "2612.13341v1",
+    "title": "EvoSkillQA: Failure-Driven, Regression-Gated Evolution of Web Question Answering Skill Libraries",
+    "published": "2026-12-08",
+    "authors": [
+      "Wei Yuan",
+      "Luoxuan Weng",
+      "Qianghuai Jia",
+      "Feng Gu",
+      "Longyue Wang"
+    ],
+    "abstract": "Skill libraries let web question-answering agents reuse routing, retrieval, and answer behavior, but an accepted edit becomes shared state, risking historical regression and cross-skill interference. We therefore formulate persistent skill evolution as failure-to-change control: a failure may trigger a change proposal but cannot authorize admission. We introduce EvoSkillQA, a failure-driven, regression-gated framework with three stages: failure observation, candidate construction, and change admission. For localized repairs, EvoSkillQA induces typed prescriptive and prohibitive constraints; ac"
+  }
+]

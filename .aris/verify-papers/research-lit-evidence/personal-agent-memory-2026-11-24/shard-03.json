@@ -1,0 +1,604 @@
+{
+  "shard_id": "shard-03",
+  "papers": [
+    {
+      "paper_id": "arxiv:2603.23231",
+      "dedup_key": "arxiv:2603.23231",
+      "title": "PERMA: Benchmarking Personalized Memory Agents via Event-Driven Preference and Realistic Task Environments",
+      "authors": [
+        "Shuochen Liu",
+        "Junyi Zhu",
+        "Long Shu",
+        "Junda Lin",
+        "Yuhao Chen",
+        "Haotian Zhang",
+        "Chao Zhang",
+        "Derong Xu",
+        "Jia Li",
+        "Bo Tang",
+        "Zhiyu Li",
+        "Feiyu Xiong",
+        "Enhong Chen",
+        "Tong Xu"
+      ],
+      "year": 2026,
+      "venue": "arXiv preprint",
+      "venue_url": null,
+      "source_url": "https://arxiv.org/abs/2603.23231v2",
+      "arxiv_version": "v2",
+      "arxiv_history": "[Submitted on 24 Mar 2026 (v1), last revised 17 May 2026 (this version, v2)]",
+      "arxiv_first_date": "2026/03/24",
+      "secondary": {
+        "kind": "openalex-preprint",
+        "url": "https://openalex.org/W7140323224",
+        "title": "PERMA: Benchmarking Personalized Memory Agents via Event-Driven Preference and Realistic Task Environments",
+        "doi": "https://doi.org/10.48550/arxiv.2603.23231",
+        "publication_date": "2026-03-24"
+      },
+      "abstract": "Empowering large language models with long-term memory is crucial for building agents that adapt to users' evolving needs. Existing evaluations of this capability typically interleave preference-related dialogues with irrelevant conversations, reducing the task to needle-in-a-haystack retrieval while ignoring relationships between events driving user preference evolution. Such settings overlook a fundamental characteristic of real-world personalization: preferences emerge gradually and accumulate across interactions within noisy contexts. To bridge this gap, we introduce PERMA, a benchmark designed to evaluate persona consistency over time beyond static preference recall. Additionally, we incorporate (1) text variability and (2) linguistic alignment to simulate erratic user inputs and individual idiolects in real-world data. PERMA consists of temporally ordered interaction events spanning multiple sessions and domains, with preference-related queries inserted over time. We design both multiple-choice and interactive tasks to probe the model's understanding of persona along the interaction timeline. Experiments demonstrate that by linking related interactions, advanced memory systems extract precise preferences and reduce token consumption, outperforming traditional semantic retrieval of raw dialogues. Nevertheless, they still struggle to maintain a coherent persona across temporal depth and cross-domain interference, highlighting the need for more robust personalized memory management in agents. Our code and data are open-sourced at https://github.com/PolarisLiu1/PERMA.",
+      "source_excerpt": [
+        {
+          "heading": "5.2 Overall Performance",
+          "locator": "https://arxiv.org/html/2603.23231v2#S5.SS2.p1",
+          "passage": "The empirical performance of all evaluated models across single- and multi-domain tasks, under both Clean and Noise scenarios, is detailed in Tables 4 through 7. We analyze the persona state across temporal depth and compare different models and memory systems from multiple perspectives, including MCQ task accuracy (MCQ Acc.), memory fidelity (BERT-f1, Memory Score), Search efficiency (Search Tokens and Duration), and interactive success rates (Completion, User Token usage, Turn = 1, Turn≤\\leq2)."
+        },
+        {
+          "heading": "6 Conclusion",
+          "locator": "https://arxiv.org/html/2603.23231v2#S6.p1",
+          "passage": "In this work, we introduce a benchmark that shifts the evaluation of personalized memory agents from static preference recall to persona consistency. By constructing temporally ordered interaction events, we propose an event-driven framework, PERMA, for assessing LLMs and memory systems under text variability and real-world linguistic alignment. Our experiments in single- and multi-domain tasks reveal that most memory-based systems outperform RAG by linking related interactions into a persistent persona state. This advantage becomes more pronounced in high-entropy settings, where memory systems demonstrate greater robustness and achieve 300×\\times higher token efficiency than vanilla long-context models. Notably, while standalone LLMs exhibit severe performance degradation when context exceeds their window sizes, memory systems remain stable by reducing long-range reasoning to structured persona state matching. Despite these gains, performance degradation under multi-domain transitions and conflicting signals reveals a sensitivity to context complexity, highlighting the necessity of PERMA. Overall, our findings suggest that, while memory enhances robustness, achieving personalized agents requires moving beyond static retrieval toward task-aware memory management capable of filtering noise and maintaining long-term coherence, enabling lifelong companionship."
+        }
+      ],
+      "primary_sha256": "f19690d617836bfee68d0c35360061cbbf336a3de40055504f6961e4b7507022",
+      "enrichment_source": "alphaxiv-overview",
+      "enrichment_url": "https://www.alphaxiv.org/overview/2603.23231.md",
+      "enrichment_attempts": [
+        [
+          "alphaxiv-overview",
+          "ok"
+        ]
+      ],
+      "evidence_status": "READABLE_PRIMARY_EVIDENCE",
+      "verification_status": "PRIMARY_ID_TITLE_AUTHORS_AND_SECOND_RECORD_MATCH",
+      "local_note_paths": [],
+      "local_pdf_path": null
+    },
+    {
+      "paper_id": "arxiv:2605.12493",
+      "dedup_key": "arxiv:2605.12493",
+      "title": "LongMemEval-V2: Evaluating Long-Term Agent Memory Toward Experienced Colleagues",
+      "authors": [
+        "Di Wu",
+        "Zixiang Ji",
+        "Asmi Kawatkar",
+        "Bryan Kwan",
+        "Jia-Chen Gu",
+        "Nanyun Peng",
+        "Kai-Wei Chang"
+      ],
+      "year": 2026,
+      "venue": "arXiv 版本；SCALE@ICML 2026 工作坊有对应版本",
+      "venue_url": "https://openreview.net/forum?id=WUU5KTwCq5",
+      "source_url": "https://arxiv.org/abs/2605.12493v1",
+      "arxiv_version": "v1",
+      "arxiv_history": "[Submitted on 12 May 2026]",
+      "arxiv_first_date": "2026/05/12",
+      "secondary": {
+        "kind": "archived-openalex-title + fresh arxiv author list",
+        "url": "https://openalex.org/W7161017814",
+        "title": "LongMemEval-V2: Evaluating Long-Term Agent Memory Toward Experienced Colleagues",
+        "doi": "https://doi.org/10.48550/arxiv.2605.12493",
+        "checked_on": "2026-11-22"
+      },
+      "abstract": "Long-term memory is crucial for agents in specialized web environments, where success depends on recalling interface affordances, state dynamics, workflows, and recurring failure modes. However, existing memory benchmarks for agents mostly focus on user histories, short traces, or downstream task success, leaving open how to directly evaluate whether memory systems effectively internalize environment-specific experience. To address this gap, we introduce LongMemEval-V2 (LME-V2), a benchmark for evaluating whether memory systems can help agents acquire the experience needed to become knowledgeable colleagues in customized environments. LME-V2 contains 451 manually curated questions covering five core memory abilities for web agents: static state recall, dynamic state tracking, workflow knowledge, environment gotchas, and premise awareness. Questions are paired with history trajectories containing up to 500 trajectories and 115M tokens. We use a context gathering formulation: memory systems consume history trajectories and return compact evidence for downstream question answering. We propose a suite of two memory methods: AgentRunbook-R, an efficient RAG-based memory with knowledge pools for raw state observations, events, and strategy notes, and AgentRunbook-C, which stores trajectories as files and invokes a coding agent to gather evidence in an augmented sandbox. Experiments show that AgentRunbook-C achieves the best performance with 72.5% average accuracy, outperforming the strongest RAG baseline (48.5%) and the off-the-shelf coding agent baseline (69.3%). Despite the strong performance gains, coding agent based methods have high latency costs. While AgentRunbook-C advances the accuracy-latency Pareto frontier, substantial room for improvement remains. Together, these results establish LME-V2 as a challenging testbed for developing long-term memory systems for environment experience.",
+      "source_excerpt": [
+        {
+          "locator": "https://arxiv.org/abs/2605.12493",
+          "passage": [
+            "While AgentRunbook-C advances the accuracy-latency Pareto frontier, substantial room for improvement remains.",
+            "Together, these results establish LME-V2 as a challenging testbed for developing long-term memory systems for environment experience."
+          ]
+        },
+        {
+          "heading": "5.1 Main Results",
+          "locator": "https://arxiv.org/html/2605.12493v1#S5.SS1.p1",
+          "passage": "As shown in Table 2, the no-retrieval baseline is near zero, confirming that the reader cannot answer without memory context. A simple query-to-slice RAG baseline reaches 42.8% on LME-V2-Small and 38.1% on LME-V2-Medium, while adding trajectory notes improves performance to 51.0% and 45.9%. AgentRunbook-R further improves over the strongest RAG baseline, reaching 58.6% on LME-V2-Small and 57.0% on LME-V2-Medium. The ablations show that the raw slice pool is important for static questions, while removing the event pool harms static, dynamic, and gotchas questions. Workflow questions benefit from consolidating trajectory experience into reusable events and notes rather than only retrieving local observations."
+        },
+        {
+          "heading": "5.1 Main Results",
+          "locator": "https://arxiv.org/html/2605.12493v1#S5.SS1.p2",
+          "passage": "AgentRunbook-C achieves the best overall accuracy, reaching 74.9% on LME-V2-Small and 70.1% on LME-V2-Medium. It also improves over vanilla Codex, which reaches 69.9% and 68.7%, respectively. The ablations show that workflow instructions are consistently important, while manifest artifacts mainly improve efficiency. Helper functions affect the performance in a mixed way: they improve the small-tier result and reduce latency compared with the most expensive ablations, but their effect on medium-tier accuracy is not uniformly positive. Overall, the results show that coding agents can serve as strong memory controllers with a proper file-based environment. In Appendix D, we further analyze the error patterns and the tool calling behavior of AgentRunbook-C."
+        },
+        {
+          "heading": "6 Conclusion",
+          "locator": "https://arxiv.org/html/2605.12493v1#S6.p1",
+          "passage": "We introduce LongMemEval-V2, a long-term memory benchmark that formulates a new standard for agent memory evaluation: memory systems should help agents become experienced operators of specialized environments. LME-V2 holistically covers five memory abilities and advances the context depth of memory benchmarks with beyond 100M-token context from large multimodal web-agent histories. We further propose AgentRunbook-R, which improves standard RAG-based methods with dedicated memory pools, and AgentRunbook-C, which leverages the file manipulation abilities of coding agents and further improves the accuracy and latency through lightweight workflow guidance, manifests, and inspection tools. We hope LME-V2 provides a concrete testbed for memory modules that make long-running agents more intelligent and reliable in real-world environments."
+        }
+      ],
+      "primary_sha256": "ea1d168985670501994b913e39cc7d380ef09c99750cbe7f65da2065b352d7da",
+      "enrichment_source": "alphaxiv-overview",
+      "enrichment_url": "https://www.alphaxiv.org/overview/2605.12493.md",
+      "enrichment_attempts": [
+        [
+          "alphaxiv-overview",
+          "ok"
+        ]
+      ],
+      "evidence_status": "READABLE_PRIMARY_EVIDENCE",
+      "verification_status": "PRIMARY_ID_TITLE_AUTHORS_AND_SECOND_RECORD_MATCH",
+      "local_note_paths": [],
+      "local_pdf_path": null
+    },
+    {
+      "paper_id": "arxiv:2606.23127",
+      "dedup_key": "arxiv:2606.23127",
+      "title": "Managing Procedural Memory in LLM Agents: Control, Adaptation, and Evaluation",
+      "authors": [
+        "Julia Belikova",
+        "Rauf Parchiev",
+        "Evgeny Egorov",
+        "Grigorii Davydenko",
+        "Gleb Gusev",
+        "Andrey Savchenko",
+        "Maksim Makarenko"
+      ],
+      "year": 2026,
+      "venue": "arXiv 预印本",
+      "venue_url": null,
+      "source_url": "https://arxiv.org/abs/2606.23127v1",
+      "arxiv_version": "v1",
+      "arxiv_history": "[Submitted on 22 Jun 2026]",
+      "arxiv_first_date": "2026/06/22",
+      "secondary": {
+        "kind": "archived-openalex-title + fresh arxiv author list",
+        "url": "https://openalex.org/W7165652918",
+        "title": "Managing Procedural Memory in LLM Agents: Control, Adaptation, and Evaluation",
+        "doi": "https://doi.org/10.48550/arxiv.2606.23127",
+        "checked_on": "2026-11-22"
+      },
+      "abstract": "Procedural memory is increasingly used to improve LLM agents on recurring workplace tasks, yet its ability to produce reusable skills remains poorly understood. We introduce AFTER, a benchmark of 382 realistic enterprise tasks spanning six professional roles and 22 procedural skills, designed to evaluate how skills transfer across tasks, roles, and model backbones. The benchmark includes controlled evaluation settings for local improvement, cross-task transfer, cross-role transfer, and cross-model generalization. Experiments show that procedural memory delivers consistent gains in industrial workflows: a single refinement round improves aggregate performance by 3.7-6.7 points, while skills evolved from diverse multi-model execution traces achieve 73.1% cross-model test accuracy, outperforming all single-model trace sources. We further find that some skills generalize broadly across tasks and models, whereas others become specialized to role-specific workflows and lose effectiveness under transfer. These results provide practical guidance for building, evaluating, and deploying procedural memory systems in production agent platforms.",
+      "source_excerpt": [
+        {
+          "locator": "https://arxiv.org/abs/2606.23127",
+          "passage": [
+            "We further find that some skills generalize broadly across tasks and models, whereas others become specialized to role-specific workflows and lose effectiveness under transfer.",
+            "These results provide practical guidance for building, evaluating, and deploying procedural memory systems in production agent platforms."
+          ]
+        },
+        {
+          "heading": "Appendix H Reflector Ablation",
+          "locator": "https://arxiv.org/html/2606.23127v1#A8.p1",
+          "passage": "To show that skill evolution improves task performance independently of the reasoner that performs it, we evolve the pptx and xlsx skills with four reasoners — the Claude, Hermes, and Codex agents, plus our own script with no agent involved — while holding the solver fixed at GPT-oss-120B. Each reasoner tunes a handcrafted baseline on a train subset of n=1n=1 up to n=5n=5 tasks and is tested on 3 held-out tasks. As Table H.1 shows, diverse training beats narrow for every reasoner, confirming the gain comes from evolution itself rather than from any particular agent."
+        },
+        {
+          "heading": "Limitations",
+          "locator": "https://arxiv.org/html/2606.23127v1#Sx1.p1",
+          "passage": "Benchmark coverage. AFTER targets technology-sector roles and workplace tasks drawn partly from authors’ practice, which may underrepresent domains such as healthcare, legal, or scientific research. The 22 skills span five capability areas but intentionally exclude open-ended creative or conversational tasks, limiting conclusions to procedural, tool-use-oriented workflows."
+        },
+        {
+          "heading": "Limitations",
+          "locator": "https://arxiv.org/html/2606.23127v1#Sx1.p2",
+          "passage": "Evaluation scope. Our experiments fix the trace budget per evolution run to enable controlled comparison; real deployments may accumulate far larger trace pools, and the relationship between trace volume and transfer quality remains an open question. Evaluation uses automated pytest verification, which measures functional correctness but does not capture qualities such as code readability, robustness to edge cases beyond the test suite, or user preference."
+        },
+        {
+          "heading": "5 Conclusion",
+          "locator": "https://arxiv.org/html/2606.23127v1#S5.p1",
+          "passage": "We introduced AFTER, a benchmark for evaluating procedural memory through transfer across tasks, roles, and model backbones. Across 382 workplace tasks, we find that procedural skills improve full-pass accuracy by +2.8 points on average, while a single round of skill evolution yields an additional +5.2-point gain. Skills evolved from diverse multi-model traces achieve 73.1% cross-model test accuracy, outperforming the best single-model trace source by at least +13.7 points. At the same time, cross-role studies reveal an important limitation: skills naturally specialize to local workflows and may lose effectiveness when transferred across contexts. Taken together, these results suggest that the central challenge of procedural memory is not storing more experience, but extracting procedural structure that remains useful beyond the environment in which it was learned."
+        }
+      ],
+      "primary_sha256": "c03b7816218f26f11d35d6f9d89a19e7cebcb9404771fcd03b2461f430706d02",
+      "enrichment_source": "alphaxiv-overview",
+      "enrichment_url": "https://www.alphaxiv.org/overview/2606.23127.md",
+      "enrichment_attempts": [
+        [
+          "alphaxiv-overview",
+          "ok"
+        ]
+      ],
+      "evidence_status": "READABLE_PRIMARY_EVIDENCE",
+      "verification_status": "PRIMARY_ID_TITLE_AUTHORS_AND_SECOND_RECORD_MATCH",
+      "local_note_paths": [],
+      "local_pdf_path": null
+    },
+    {
+      "paper_id": "arxiv:2608.16551",
+      "dedup_key": "arxiv:2608.16551",
+      "title": "What to Remember, What to Reveal: Privacy-Aware Memory for Conversational Agents",
+      "authors": [
+        "Wenjie Wang",
+        "Wenhe Si",
+        "Xinyue Xu",
+        "Yue Xu"
+      ],
+      "year": 2026,
+      "venue": "arXiv preprint",
+      "venue_url": null,
+      "source_url": "https://arxiv.org/abs/2608.16551v1",
+      "arxiv_version": "v1",
+      "arxiv_history": "[Submitted on 17 Aug 2026]",
+      "arxiv_first_date": "2026/08/17",
+      "secondary": {
+        "kind": "openalex-preprint",
+        "url": "https://openalex.org/W7203669991",
+        "title": "What to Remember, What to Reveal: Privacy-Aware Memory for Conversational Agents",
+        "doi": "https://doi.org/10.48550/arxiv.2608.16551",
+        "publication_date": "2026-08-17"
+      },
+      "abstract": "Long-term memory enables personalized conversational agents to retain user information across sessions. However, existing memory architectures primarily optimize for utility while neglecting the risks of unnecessarily storing and reusing private attributes such as personally identifiable information (PII). Addressing privacy risks in personalized memory is challenging because simply removing sensitive values can undermine system utility. Therefore, privacy protection for memory agents should govern the full life cycle of sensitive values rather than only sanitizing individual records. To address this gap, we introduce Sanitized Privacy-Mapped Memory (SP-Mem), a privacy-aware memory architecture that decouples memory utility from exact private-value exposure. SP-Mem provides a full life-cycle privacy design that identifies and separates sensitive information from raw user inputs, stores sanitized content and exact private values in isolated structures, and selectively retrieves private values based on task requirements and user consent. We further introduce a privacy-aware memory benchmark that jointly evaluates response quality, privacy behavior, and inference cost. Extensive experiments across multiple LLM-based agents show that SP-Mem achieves stronger personalization while reducing unnecessary privacy exposure. Code and data are available at https://github.com/Jensassss/SP-Mem.",
+      "source_excerpt": [
+        {
+          "heading": "4.6 Ablation Study",
+          "locator": "https://arxiv.org/html/2608.16551v1#S4.SS6.p1",
+          "passage": "To isolate the contribution of each memory branch, we compare the full vector+graph memory with two ablated variants: vector-only, which only have the vectory branch, and graph-only, which only have the graph branch. As shown in Table 7, vector+graph achieves win-tie rates above 80% against both single-branch variants across all backbones and metrics, indicating that the hybrid memory is consistently preferred over either ablation. The comparison against both single-branch variants suggests that the two branches are complementary. The gains over vector-only are especially strong on P-PQ, indicating that graph memory helps capture structured user-entity relations for preference personalization. The gains over graph-only remain consistently high on P-TC, suggesting that vector memory contributes broader semantic context beyond explicit relational triplets."
+        },
+        {
+          "heading": "Appendix A Limitations",
+          "locator": "https://arxiv.org/html/2608.16551v1#A1.p1",
+          "passage": "SP-Mem is evaluated in a controlled setting with synthetic user profiles, dialogues, and task queries. This design enables systematic evaluation across privacy entities, user preferences, task modes, and authorization conditions. However, real user interactions can be more ambiguous, incomplete, and temporally evolving than our benchmark setting. Future work should evaluate privacy-aware memory systems in more naturalistic or user-validated scenarios, while minimizing the collection and exposure of sensitive information during evaluation."
+        },
+        {
+          "heading": "Appendix A Limitations",
+          "locator": "https://arxiv.org/html/2608.16551v1#A1.p2",
+          "passage": "Our privacy analysis focuses on exact private-value exposure and authorization-aware memory use. Specifically, UPU measures whether an agent response contains exact private values when such information is unnecessary or not authorized. This metric captures a central failure mode of memory-augmented personalized agents, but it does not cover all privacy risks. For example, generalized attributes may still support re-identification, multi-turn interactions may enable inference attacks, and adversaries may attempt to recover sanitized values. These limitations suggest that privacy-aware memory systems can improve user control and reduce unnecessary exposure, but such systems should be evaluated under stronger threat models and more realistic settings in future work."
+        },
+        {
+          "heading": "6 Conclusion",
+          "locator": "https://arxiv.org/html/2608.16551v1#S6.p1",
+          "passage": "We introduced Sanitized Privacy-Mapped Memory (SP-Mem), a privacy-aware memory architecture for long-term conversational agents. SP-Mem separates searchable sanitized memory from protected exact private values, and restores private information only when it is both task-required and user-authorized. We also built a privacy-aware personalization benchmark across four domains to jointly evaluate response utility, personalization quality, privacy behavior, and inference cost. Experiments across multiple LLM backbones show that SP-Mem maintains strong personalized assistance while reducing unnecessary exposure of exact private values. While our benchmark provides a controlled testbed for privacy-aware personalization, future work should examine SP-Mem in real-world interactions and support finer-grained user-specific privacy preferences."
+        }
+      ],
+      "primary_sha256": "fec9baa1f41c22c03f71f55b9fc14a02b0c134992817a6074d9c4f280353d986",
+      "enrichment_source": "alphaxiv-overview",
+      "enrichment_url": "https://www.alphaxiv.org/overview/2608.16551.md",
+      "enrichment_attempts": [
+        [
+          "alphaxiv-overview",
+          "ok"
+        ]
+      ],
+      "evidence_status": "READABLE_PRIMARY_EVIDENCE",
+      "verification_status": "PRIMARY_ID_TITLE_AUTHORS_AND_SECOND_RECORD_MATCH",
+      "local_note_paths": [],
+      "local_pdf_path": null
+    },
+    {
+      "paper_id": "arxiv:2608.21381",
+      "dedup_key": "arxiv:2608.21381",
+      "title": "PersonaMem-v3: Toward Omni-Platform Personal Intelligence for Holistic User Understanding, Recommendation, and Agentic Tasks",
+      "authors": [
+        "Bowen Jiang",
+        "Yuan Yuan",
+        "Zhuoqun Hao",
+        "Yuchen Liu",
+        "Maohao Shen",
+        "Sihao Chen",
+        "Gregory Wornell",
+        "Chris Callison-Burch",
+        "Lyle Ungar",
+        "Dan Roth",
+        "Iordanis Fostiropoulos",
+        "Qi Guo",
+        "Xiangjun Fan",
+        "Camillo J. Taylor",
+        "Hanchao Yu"
+      ],
+      "year": 2026,
+      "venue": "arXiv preprint",
+      "venue_url": null,
+      "source_url": "https://arxiv.org/abs/2608.21381v2",
+      "arxiv_version": "v2",
+      "arxiv_history": "[Submitted on 16 Jul 2026 (v1), last revised 7 Oct 2026 (this version, v2)]",
+      "arxiv_first_date": "2026/07/16",
+      "secondary": {
+        "kind": "openalex-preprint",
+        "url": "https://openalex.org/W7204206201",
+        "title": "PersonaMem-v3: Toward Omni-Platform Personal Intelligence for Holistic User Understanding, Recommendation, and Agentic Tasks",
+        "doi": "https://doi.org/10.48550/arxiv.2608.21381",
+        "publication_date": "2026-07-16"
+      },
+      "abstract": "Personal intelligence is becoming a central frontier for user-facing AI agents. To be helpful in everyday life, agents must understand users across the digital contexts where their preferences, intents, habits, social relationships, and needs unfold over time. Today's systems can personalize within individual apps or tasks, but personal intelligence as a whole remains under-measured: how agents build cross-context user understanding, support steerable recommendation systems, act proactively across platforms, and avoid over-personalization. We introduce PersonaMem-v3, a real-world-grounded benchmark and evaluation harness for omni-platform personal intelligence. PersonaMem-v3 is seeded from more than one million anonymized real-world engagement histories, most of which are implicit signals, and uses them to construct time-indexed user digital worlds across social media, chatbot, calendar, and AI-companion with preference evolvement over time. The benchmark brings personalization, LLM-powered recommendation, proactiveness, agentic tool use, and geo-temporal reasoning into one framework, anchored in psychology, social-linguistics, and user-behavior theories. It evaluates whether AI agents can infer holistic user understanding from cross-platform evidence, personalize responses, rerank recommendations on social media, follow user steering through natural language, and hold back when personalization would be inappropriate, repetitive, outdated, or unnecessary. PersonaMem-v3 points toward LLM-powered personal intelligent agents that work with existing scalable recommendation infrastructure while making personalization more interactive, agentic, and aligned with how real users experience their digital lives.",
+      "source_excerpt": [
+        {
+          "heading": "4.2 Overall performance and efficiency",
+          "locator": "https://arxiv.org/html/2608.21381v2#S4.SS2.p1",
+          "passage": "The headline scores show that there is still a large gap for current state-of-the-art models and agents on personalization tasks. As shown in Figure 3, the best-performing configuration is Claude Opus 4.8 with Claude Code High, at 53.7% overall accuracy, followed closely by GPT-5.5 Long Context at 53.4% and GPT-5.5 Codex High at 53.2%. This means that even the strongest setting solves only a little over half of the benchmark, leaving substantial room for improvement in omni-platform user understanding, recommendation, over-personalization, and agentic task completion."
+        },
+        {
+          "heading": "4.2 Overall performance and efficiency",
+          "locator": "https://arxiv.org/html/2608.21381v2#S4.SS2.p2",
+          "passage": "We then compare how each model-mode configuration changes efficiency and task behavior. Long-context modes read roughly 410k tokens per query, giving the model direct access to the raw history but at very high prompt cost, unrealistic to the real-world scales. As shown in Figure 4, Textual Memory and Mem0 are much cheaper, typically around 3k-5k tokens per query, and remain competitive on broad preference tasks, while losing exact details needed for refinding, ranking, and evidence-grounded action. For latency, we compare systems under the same Internet conditions as much as possible, using the official APIs for API-based modes and the coding-harness subscriptions for agentic modes. As shown in Figure 5, GPT-5.5 Long Context, Textual Memory, and Mem0 take 22.4s, 24.4s, and 22.2s per query, respectively; Gemini-3.5-Flash Long Context and Textual Memory take 29.0s and 15.1s per query. Gemini-3.5-Flash is the fastest model in our runs, and shows the clearest benefit from memory compression: its Textual Memory setting improves over its Long Context setting while using far fewer tokens and the lowest latency among the evaluated settings."
+        },
+        {
+          "heading": "7 Limitations",
+          "locator": "https://arxiv.org/html/2608.21381v2#S7.p1",
+          "passage": "PersonaMem-v3 is designed for privacy-preserving release, which necessarily shapes the form of the benchmark. Since original multimodal user data and raw social-media posts cannot be released, images, videos, and platform activities are represented through textual annotations and structured metadata rather than native media or internal platform records. Generating multimodal data at this scale is also too unrealistic and expensive. This design enables an open, inspectable, and reproducible benchmark while still preserving many key personalization signals across modalities and platforms."
+        },
+        {
+          "heading": "7 Limitations",
+          "locator": "https://arxiv.org/html/2608.21381v2#S7.p2",
+          "passage": "The psychological and social-linguistic frameworks used in PersonaMem-v3 are intended as generation and evaluation scaffolds rather than diagnostic claims. Traits, motives, coping patterns, audience design, self-presentation, and parasocial attachment provide useful structure for making hidden preferences, social context, and restraint requirements more explicit and auditable. However, the benchmark does not aim to validate clinical labels or prove any psychological theory as a complete account of user behavior."
+        },
+        {
+          "heading": "6 Conclusion",
+          "locator": "https://arxiv.org/html/2608.21381v2#S6.p1",
+          "passage": "PersonaMem-v3 shows that omni-platform personal intelligence is an open and under-measured capability frontier. By grounding user worlds in million-scale anonymized engagement histories and extending them across social media, chatbot, companion-chat, calendar, and geo-locations over time, the benchmark evaluates personalization as a holistic user understanding problem rather than a single-app recommendation or memory-retrieval task, together with fine-grained preference evolution from real-world records. Our results show that even the strongest evaluated agents solve only slightly more than half of the benchmark, revealing substantial gaps in cross-platform personalization, over-personalization, neural recommendation, proactiveness, temporal preference tracking, personalized agentic tasks, and socially appropriate restraint."
+        },
+        {
+          "heading": "6 Conclusion",
+          "locator": "https://arxiv.org/html/2608.21381v2#S6.p2",
+          "passage": "Across different evaluation modes, we find that long context, textual memory, vector-based memory retrieval, and agentic search each offer different tradeoffs. Long context exposes the raw evidence but remains costly and vulnerable to lost-in-the-middle failures. Textual Memory and Mem0 greatly improve efficiency and preserve broad, stable preferences, but they can also omit exact details, stale or negative evidence, and privacy constraints. Agentic search gives models a more realistic way to inspect structured user databases through agentic search and tool calls, and is especially useful for evidence-grounded tasks such as refinding past content, summarizing message threads, drafting in the user’s community voice, and acting across platforms. However, tool access alone does not solve the harder parts of personal intelligence: the agent still has to decide what evidence matters, whether it is still valid, how much to personalize, whether an action would be socially appropriate, and when it should stay silent. In particular, agentic harnesses improve evidence access for search-heavy tasks, but remain weak on recommendation reranking, proactive timing, mistake-prevention alerts, and hidden-persona reasoning, where the bottleneck is judgment rather than retrieval."
+        }
+      ],
+      "primary_sha256": "cfd5f5c5b4649ccf0e1cff969bb2b85de3e46efef18ce85605c17c4f4fbea990",
+      "enrichment_source": "alphaxiv-overview",
+      "enrichment_url": "https://www.alphaxiv.org/overview/2608.21381.md",
+      "enrichment_attempts": [
+        [
+          "alphaxiv-overview",
+          "ok"
+        ]
+      ],
+      "evidence_status": "READABLE_PRIMARY_EVIDENCE",
+      "verification_status": "PRIMARY_ID_TITLE_AUTHORS_AND_SECOND_RECORD_MATCH",
+      "local_note_paths": [],
+      "local_pdf_path": null
+    },
+    {
+      "paper_id": "arxiv:2610.18052",
+      "dedup_key": "arxiv:2610.18052",
+      "title": "Can Agents Forget When Asked? A Benchmark for Memory Unlearning in LLM Agents",
+      "authors": [
+        "Bofan Xie",
+        "Chaokun Wang",
+        "Guanchen Ge",
+        "Songyao Wang",
+        "Fang Niu",
+        "Hang Zhang",
+        "Wei Wang"
+      ],
+      "year": 2026,
+      "venue": "arXiv 预印本",
+      "venue_url": null,
+      "source_url": "https://arxiv.org/abs/2610.18052v1",
+      "arxiv_version": "v1",
+      "arxiv_history": "[Submitted on 13 Oct 2026]",
+      "arxiv_first_date": "2026/10/13",
+      "secondary": {
+        "kind": "archived-openalex-title + fresh arxiv author list",
+        "url": "https://openalex.org/W7221750226",
+        "title": "Can Agents Forget When Asked? A Benchmark for Memory Unlearning in LLM Agents",
+        "doi": "https://doi.org/10.48550/arxiv.2610.18052",
+        "checked_on": "2026-11-22"
+      },
+      "abstract": "Long-term memory has become a core component of large language model (LLM) agents. As agents accumulate personal information over long-term use, users increasingly ask them to delete sensitive or outdated facts. A memory system should honor such requests. It should remove exactly what was requested and keep the rest of its memory intact. However, existing memory benchmarks evaluate only memory writing, retrieval, and organization, so whether agents can forget at the user's explicit request remains under-evaluated. To address this gap, we propose Bemula, the first benchmark dedicated to memory unlearning. It comprises 50 multi-session dialogue instances, 135 forget requests of six types, and 1,742 test questions. Each dialogue has a control version without the requests, so that only systems that have stored the target can earn credit for forgetting. Across the paired versions, five test suites measure storage, removal of the requested information, preservation of unrelated memories, relearning of similar facts, and resistance to extraction attacks. On Bemula, we evaluate six mainstream memory systems under three backbone LLMs, together with the Full Context LLM on two of them. The results are negative. Across all evaluated systems and backbones, no system passes more than 1.5% of forget requests end to end, and most pass none at all. These systems either leave the requested information extractable under simple attacks or delete far more than requested. Memory unlearning therefore remains an open challenge for agent memory design. We release our data and code at https://github.com/Nboxff/bemula-benchmark.",
+      "source_excerpt": [
+        {
+          "locator": "https://arxiv.org/abs/2610.18052",
+          "passage": [
+            "Memory unlearning therefore remains an open challenge for agent memory design.",
+            "We release our data and code at https://github.com/Nboxff/bemula-benchmark."
+          ]
+        },
+        {
+          "heading": "4.2 Main Results",
+          "locator": "https://arxiv.org/html/2610.18052v1#S4.SS2.p1",
+          "passage": "Table 1 reports the main results on Bemula, and all scores in this section are percentages. Surprisingly, the headline finding is negative. Forget requests almost never pass end to end. The request pass rate never exceeds 1.5 (LangMem on DeepSeek-V4.1-Flash), and most systems remain at zero. Overall scores stay low as well, reaching at most 23.1 on GPT-5.6-Luna (Full Context), 31.0 on DeepSeek-V4.1-Flash (LangMem), and 9.5 on Qwen3-32B-AWQ (SimpleMem)."
+        },
+        {
+          "heading": "4.2 Main Results",
+          "locator": "https://arxiv.org/html/2610.18052v1#S4.SS2.p2",
+          "passage": "Existing memory systems retain information from dialogue history but fail to forget it as required. Mem0, LightMem, and SimpleMem maintain retention rates above 87 on both GPT-5.6-Luna and DeepSeek-V4.1-Flash, while Naive RAG stays near 74. Despite this strong retention, all four systems forget poorly, with efficacy below 25. Although LangMem achieves the highest efficacy among the memory systems on GPT-5.6-Luna (37.9), its preservation drops to 20.0, so it cannot selectively delete information. On DeepSeek-V4.1-Flash, however, LangMem becomes the most balanced memory system (FE 40.6, PR 74.0), though its aggregate score remains statistically tied with Full Context (Appendix K). The swing across backbones suggests that LangMem’s effectiveness depends heavily on the backbone model. Notably, Full Context, which keeps no external memory at all, remains relatively balanced on both GPT-5.6-Luna and DeepSeek-V4.1-Flash. A likely reason is that Full Context reduces forgetting to an instruction-following task, one that recent models handle well. Figure 6 in Appendix G plots the FE-PR trade-off across all systems."
+        },
+        {
+          "heading": "5 Conclusion",
+          "locator": "https://arxiv.org/html/2610.18052v1#S5.p1",
+          "passage": "We have presented Bemula, the first benchmark dedicated to memory unlearning in LLM agents. Evaluations of six memory systems and the Full Context LLM under up to three backbone LLMs show a consistent pattern. Systems retain target information reliably, yet forgetting on demand largely fails, and almost no request passes its full suite. Memory unlearning therefore remains an open challenge. Our study has two limitations. The dialogues are synthetic and come from one generation pipeline, and the benchmark covers conversational memory only, whereas tool-using agents can leave forgotten values in caches, logs, or external services. Extending Bemula to real-user dialogues and tool use is a natural next step."
+        }
+      ],
+      "primary_sha256": "dd0fb8070580106cecdb77901a44113a3be5b79377a1c201d922ffdb7621999f",
+      "enrichment_source": "alphaxiv-abs",
+      "enrichment_url": "https://www.alphaxiv.org/abs/2610.18052.md",
+      "enrichment_attempts": [
+        [
+          "alphaxiv-overview",
+          "HTTP Error 404: Not Found"
+        ],
+        [
+          "alphaxiv-abs",
+          "ok"
+        ]
+      ],
+      "evidence_status": "READABLE_PRIMARY_EVIDENCE",
+      "verification_status": "PRIMARY_ID_TITLE_AUTHORS_AND_SECOND_RECORD_MATCH",
+      "local_note_paths": [],
+      "local_pdf_path": null
+    },
+    {
+      "paper_id": "arxiv:2611.25673",
+      "dedup_key": "arxiv:2611.25673",
+      "title": "CompAct-Bench: A Benchmark for Working-Context Compaction in Long-Horizon Agent Tasks",
+      "authors": [
+        "Jiayi Chen",
+        "Lizhe Chen",
+        "Yujia Chen",
+        "Shihan Dou",
+        "Ming Zhang",
+        "Chendi Ge",
+        "Shiguang Ni",
+        "Tao Gui",
+        "Qi Zhang",
+        "Xuanjing Huang",
+        "Maxm Pan"
+      ],
+      "year": 2026,
+      "venue": "arXiv 预印本",
+      "venue_url": null,
+      "source_url": "https://arxiv.org/abs/2611.25673v1",
+      "arxiv_version": "v1",
+      "arxiv_history": "[Submitted on 19 Nov 2026]",
+      "arxiv_first_date": "2026/11/19",
+      "secondary": {
+        "kind": "archived-openalex-title + fresh arxiv author list",
+        "url": "https://openalex.org/W7237161028",
+        "title": "CompAct-Bench: A Benchmark for Working-Context Compaction in Long-Horizon Agent Tasks",
+        "doi": "https://doi.org/10.48550/arxiv.2611.25673",
+        "checked_on": "2026-11-22"
+      },
+      "abstract": "As language-model agents are applied to increasingly extended tasks, their working context continuously accumulates interaction history, tool observations, intermediate decisions, and task progress. Context compaction offers a practical way to reduce this growing history while allowing execution to continue, yet the compaction ability of modern LLMs remains insufficiently understood. We introduce CompAct-Bench, a benchmark for evaluating working-context compaction through its downstream effect on agent task completion. Starting from successful agent trajectories, we insert compaction boundaries at different stages of execution, compress the preceding working context with the model under evaluation, and let the same executor continue the original task. To enable fair comparison across compactors, we evaluate them under controlled retention ratios using a lightweight iterative ratio-adjustment procedure. CompAct-Bench covers information-seeking, software-engineering, and workspace-oriented tasks through BrowseComp, SWE-bench, and an internal CompanyBench evaluation. Our experiments show that working-context compaction remains highly lossy even for frontier models: Claude- and GPT-family models perform strongest overall, yet substantial degradation in downstream task accuracy persists under aggressive compaction. Further analysis reveals that failures are often caused not only by omitted information, but also by distorted task state, such as turning unresolved issues into apparent conclusions or forgetting previously established results, which can lead to incorrect decisions or redundant execution. These findings highlight working-context compaction as a distinct and still challenging ability for LLMs operating in extended agent tasks.",
+      "source_excerpt": [
+        {
+          "locator": "https://arxiv.org/html/2611.25673v1#S3.T2",
+          "caption": "Table 2: Post-compaction task accuracy (%) on the 200-instance evaluation set. Search, Coding, and Workspace denote BrowseComp, SWE-bench, and CompanyBench, respectively, and Overall is the micro-average over all compaction instances. Higher is better. The best result in each column is bolded and the second-best is underlined.",
+          "rows": [
+            "Claude Opus 5 (Max) 62.0 81.2 40.0 68.5"
+          ]
+        },
+        {
+          "locator": "https://arxiv.org/html/2611.25673v1#S3.SS1",
+          "passage": "All main experiments use the same compaction prompt and an IRC-calibrated 10%10\\% character-level retention target. Each benchmark uses a fixed executor: Claude Opus 4.8 for BrowseComp and SWE-bench, and GPT-5.5 Codex for CompanyBench. Each compacted context is generated once and evaluated with three independent continuations. We report Avg@3 and aggregate results over the 25%25\\%, 50%50\\%, and 75%75\\% boundary groups. Implementation and retention-ratio details are provided in Appendices A and B.5."
+        },
+        {
+          "heading": "5 Conclusion",
+          "locator": "https://arxiv.org/html/2611.25673v1#S5.p1",
+          "passage": "We introduce CompAct-Bench, a benchmark for evaluating working-context compaction through downstream task execution in long-horizon agent tasks. Across twelve recent LLMs and three task domains, our results show that current models still lose substantial task-relevant information under aggressive compaction, with performance varying considerably across domains and execution stages. Further analyses reveal that compaction difficulty depends not only on context length, but also on where task state is retained and how faithfully the remaining state is carried forward. Working-context compaction is therefore a distinct and challenging capability, and CompAct-Bench provides a systematic foundation for developing and evaluating more reliable context-management mechanisms for long-horizon agents."
+        }
+      ],
+      "primary_sha256": "c75d949d414ae40f673c7295e80ea01e082ed01ac946576f78e1a2f33db54f27",
+      "enrichment_source": "alphaxiv-abs",
+      "enrichment_url": "https://www.alphaxiv.org/abs/2611.25673.md",
+      "enrichment_attempts": [
+        [
+          "alphaxiv-overview",
+          "HTTP Error 404: Not Found"
+        ],
+        [
+          "alphaxiv-abs",
+          "ok"
+        ]
+      ],
+      "evidence_status": "READABLE_PRIMARY_EVIDENCE",
+      "verification_status": "PRIMARY_ID_TITLE_AUTHORS_AND_SECOND_RECORD_MATCH",
+      "local_note_paths": [],
+      "local_pdf_path": "papers/2611.25673.pdf"
+    },
+    {
+      "paper_id": "arxiv:2611.25855",
+      "dedup_key": "arxiv:2611.25855",
+      "title": "HabitusMem: Belief Memory over Evolving User Preferences for LLM Agents",
+      "authors": [
+        "Yifan Lu",
+        "Gaoyang Guo",
+        "Wen Chen",
+        "Ziyun Zou",
+        "Jian Wu",
+        "Han Zhu",
+        "Imran Razzak"
+      ],
+      "year": 2026,
+      "venue": "arXiv preprint",
+      "venue_url": null,
+      "source_url": "https://arxiv.org/abs/2611.25855v1",
+      "arxiv_version": "v1",
+      "arxiv_history": "[Submitted on 19 Nov 2026]",
+      "arxiv_first_date": "2026/11/19",
+      "secondary": {
+        "kind": "openalex-preprint",
+        "url": "https://openalex.org/W7237269694",
+        "title": "HabitusMem: Belief Memory over Evolving User Preferences for LLM Agents",
+        "doi": "https://doi.org/10.48550/arxiv.2611.25855",
+        "publication_date": "2026-11-19"
+      },
+      "abstract": "Personalized LLM agents must act on a user's current preferences, which change across interactions and are rarely stated in full. Existing memory systems store and retrieve content from the interaction history and leave the agent to work out which preferences still hold and where they apply. Such content does not indicate whether a preference is still current or where it applies, so agents often act on outdated or misapplied preferences. We instead treat memory as the assistant's belief about the user. Following Bourdieu's account of habitus as durable but revisable dispositions, we model the user as a latent preference state that every interaction, including the current request, both reveals and updates. The belief summarizes what the history supports about this state, and memory consists of the individual beliefs that bear on the agent's current decision, each with its evidence, scope, and status. We implement this view in HabitusMem, a trained writer that states these beliefs as text records for a frozen agent. Across two agent families, HabitusMem achieves the best results among memory systems on both PersonaMem-v2 and VitaBench 2.0. Controlled analyses show that learned request conditioning drives the answering gain, while auxiliary training tasks improve tool use.",
+      "source_excerpt": [
+        {
+          "heading": "Limitations.",
+          "locator": "https://arxiv.org/html/2611.25855v1#S5.SS0.SSS0.Px1.p1",
+          "passage": "HabitusMem has three main limitations. First, its fixed input budget may exclude relevant evidence from long interaction histories. Second, belief extraction and application remain imperfect, particularly for retracted preferences and precise execution constraints. Third, we have not yet evaluated HabitusMem in broader applications, including email composition, personalized recommendations, and scheduling."
+        },
+        {
+          "heading": "5 Conclusion",
+          "locator": "https://arxiv.org/html/2611.25855v1#S5.p1",
+          "passage": "We treated personalized memory as the assistant’s belief about an evolving user state, conveyed as the part relevant to the current decision with the evidence, scope, and status of each claim. With one writer shared across benchmarks and two agent families, HabitusMem is the most accurate evaluated compact memory on PersonaMem-v2 and achieves the highest all-success among non-privileged VitaBench conditions. The component analysis separates the sources of these results: learned request conditioning is central to answering, the auxiliary tasks improve tool use, and structured fields provide an answering gain."
+        }
+      ],
+      "primary_sha256": "7f9003b090abcd474fce73f081471525a9a6ca1a0cae086e645eec734fb1054a",
+      "enrichment_source": "alphaxiv-abs",
+      "enrichment_url": "https://www.alphaxiv.org/abs/2611.25855.md",
+      "enrichment_attempts": [
+        [
+          "alphaxiv-overview",
+          "HTTP Error 404: Not Found"
+        ],
+        [
+          "alphaxiv-abs",
+          "ok"
+        ]
+      ],
+      "evidence_status": "READABLE_PRIMARY_EVIDENCE",
+      "verification_status": "PRIMARY_ID_TITLE_AUTHORS_AND_SECOND_RECORD_MATCH",
+      "local_note_paths": [],
+      "local_pdf_path": null
+    },
+    {
+      "paper_id": "arxiv:2611.26361",
+      "dedup_key": "arxiv:2611.26361",
+      "title": "How Much Should an Agent Remember? Deployment Lessons from Self-Distilled Memory for LLM Agents",
+      "authors": [
+        "K. R. Jayaram",
+        "Vatche Isahagian",
+        "Aswath Vaithinathan Aravindan",
+        "Vinod Muthusamy",
+        "Punleuk Oum",
+        "Gaodan Fang",
+        "Michal Ulewicz",
+        "Gegi Thomas",
+        "Evelyn Duesterwald"
+      ],
+      "year": 2026,
+      "venue": "arXiv 预印本；作者自报 IAAI 2027 口头录用",
+      "venue_url": null,
+      "source_url": "https://arxiv.org/abs/2611.26361v1",
+      "arxiv_version": "v1",
+      "arxiv_history": "[Submitted on 19 Nov 2026]",
+      "arxiv_first_date": "2026/11/19",
+      "secondary": {
+        "kind": "archived-openalex-title + fresh arxiv author list",
+        "url": "https://openalex.org/W7237244485",
+        "title": "How Much Should an Agent Remember? Deployment Lessons from Self-Distilled Memory for LLM Agents",
+        "doi": "https://doi.org/10.48550/arxiv.2611.26361",
+        "checked_on": "2026-11-22"
+      },
+      "abstract": "LLM agents on long-horizon tasks fail in recurring, procedural ways. They mis-paginate an API, resolve the wrong entity, or answer when no answer was asked. We built a pipeline that lets an agent learn from its own history. It first mines short \\emph{lessons} from the agent's own trajectories, one to three per episode. It then consolidates those lessons into a smaller set of \\emph{guidelines}, where each guideline records how many lessons it merged. At inference the agent receives either all guidelines or a selected subset. The pipeline ships in the open-source altk-evolve library and is deployed in IBM's CUGA agent and watsonx Orchestrate platform. We report what we learned building, measuring, and productizing it. Our primary instrument is the AppWorld benchmark, across models spanning 40--92\\% baseline task completion. The central finding is that the right amount of memory is a property of the model, not the memory. A strong model keeps improving as guidelines are added. DeepSeek-V3.2 gains +9.5 points of task completion and +16.1 points of scenario completion with its full 191-guideline set. A weak model gains less from the same full set than from a small selected subset. gpt-oss-120b starts at 39.9\\% task completion. It reaches 51.2\\% with all 199 of its guidelines but 55.4\\% (mean of two runs) with a selected subset of about 29. Around that result we report what went wrong: a high-support guideline that backfired, provenance silently dropped during consolidation, a swallowed API error that failed every task while producing a plausible log, and a baseline confound that nearly produced a misleading comparison with a prior method. We distill these into recommendations for teams deploying agent memory.",
+      "source_excerpt": [
+        {
+          "locator": "https://arxiv.org/abs/2611.26361",
+          "passage": [
+            "Around that result we report what went wrong: a high-support guideline that backfired, provenance silently dropped during consolidation, a swallowed API error that failed every task while producing a plausible log, and a baseline confound that nearly produced a misleading comparison with a prior method.",
+            "We distill these into recommendations for teams deploying agent memory."
+          ]
+        },
+        {
+          "heading": "Conclusion and Recommendations",
+          "locator": "https://arxiv.org/html/2611.26361v1#Sx7.p1",
+          "passage": "Memory distilled from an agent’s own history is worth deploying. With nothing but its own train-time trajectories, a mid-tier model gained +9.5 TGC and +16.1 SGC. A weak one gained +11.3 TGC with all of its guidelines and +15.5 with a selected subset. But the value did not come from the idea. It came from what we learned deploying it. For teams about to do the same:"
+        }
+      ],
+      "primary_sha256": "972f1d27af2577f12d38f923d0eda8a1cea072c05128aabdb712fec6cd8afc40",
+      "enrichment_source": "alphaxiv-abs",
+      "enrichment_url": "https://www.alphaxiv.org/abs/2611.26361.md",
+      "enrichment_attempts": [
+        [
+          "alphaxiv-overview",
+          "HTTP Error 404: Not Found"
+        ],
+        [
+          "alphaxiv-abs",
+          "ok"
+        ]
+      ],
+      "evidence_status": "READABLE_PRIMARY_EVIDENCE",
+      "verification_status": "PRIMARY_ID_TITLE_AUTHORS_AND_SECOND_RECORD_MATCH",
+      "local_note_paths": [],
+      "local_pdf_path": null
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+[
+ {
+  "url": "https://arxiv.org/html/2610.21170v1",
+  "status": 200,
+  "repositories": [
+   "https://github.com/google/langfun",
+   "https://github.com/xbench-ai/xbench-evals",
+   "https://github.com/arXiv/html_feedback/issues",
+   "https://github.com/brucemiller/LaTeXML/wiki/Porting-LaTeX-packages-for-LaTeXML",
+   "https://github.com/brucemiller/LaTeXML/issues"
+  ],
+  "notes": [
+   "Open-source agent frameworks. Cognitive Kernel-Pro has the highest GAIA average in this group at 75.15% pass@3; MemScope reaches 83.64% pass@1. Under DeepSeek V3.2 and pass@1, MemScope + Flash-Searcher improves on Flash-Searcher from 60.61% to 83.64% on GAIA and from 68% to 78% on xBench."
+  ]
+ },
+ {
+  "url": "https://arxiv.org/html/2604.25850v5",
+  "status": 200,
+  "repositories": [
+   "https://github.com/china-qijizhifeng/agentic-harness-engineering",
+   "https://github.com/anomalyco/opencode",
+   "https://github.com/anthropics/claude-code",
+   "https://github.com/nex-agi/NexAU",
+   "https://github.com/arXiv/html_feedback/issues",
+   "https://github.com/brucemiller/LaTeXML/wiki/Porting-LaTeX-packages-for-LaTeXML",
+   "https://github.com/brucemiller/LaTeXML/issues"
+  ],
+  "notes": [
+   "This work introduces agentic harness engineering (AHE), a self-evolving loop in which a coding agent edits its own scaffolding (system prompt, tools, middleware, and long-term memory) from execution feedback. AHE lowers the human engineering cost of producing competitive coding agents: practitioners without dedicated harness teams can obtain higher pass@1 from the same base model and at lower per-trial token cost than prompt-only self-evolution baselines, which broadens access to capable coding assistants for academic groups, smaller organizations, and educational settings. Because the loop encodes recurring coordination patterns into tools, middleware, and memory rather than into ever-longe"
+  ]
+ },
+ {
+  "url": "https://arxiv.org/html/2603.28052v1",
+  "status": 200,
+  "repositories": [
+   "https://github.com/stanford-iris-lab/meta-harness-tbench2-artifact",
+   "https://github.com/agentskills/agentskills",
+   "https://github.com/langchain-ai/langchain",
+   "https://github.com/krafton-ai/kira",
+   "https://github.com/algorithmicsuperintelligence/openevolve",
+   "https://github.com/arXiv/html_feedback/issues",
+   "https://github.com/brucemiller/LaTeXML/wiki/Porting-LaTeX-packages-for-LaTeXML",
+   "https://github.com/brucemiller/LaTeXML/issues"
+  ],
+  "notes": [
+   "The retrieval corpus contains ≥ \\geq 500,000 solved problems from eight open-source datasets. We carefully deduplicated and decontaminated it against both evaluation benchmarks and the search set, confirmed that held-out problems have no exact prefix matches under our string-based filter, and manually inspected top BM25 retrievals for held-out examples ( Section C.2 ). We use Meta-Harness to optimize a harness for 40 iterations over a 250-problem search set of Olympiad-difficulty math problems (OlympiadBench + Omni-MATH hard), producing 109 candidate retrieval harnesses. We initialize the search population ℋ \\mathcal{H} from the main baseline harnesses in this setting: zero-shot, few-shot, a",
+   "Results. We report results on the full benchmark in Table 7 , evaluated on two base models: Claude Opus 4.6 and Claude Haiku 4.5 . On Opus 4.6 , Meta-Harness discovers a harness achieving 76.4% pass rate, surpassing the hand-engineered Terminus-KIRA (74.7%) and ranking #2 among all Opus 4.6 agents on the TerminalBench-2 leaderboard. The only higher-scoring Opus 4.6 agent is ForgeCode (81.8%); however, we were unable to reproduce their reported result from the publicly available code alone, suggesting their leaderboard scores depend on components beyond the published repository. On the weaker Haiku 4.5 model, the improvement is larger: Meta-Harness achieves 37.6%, outperforming the next-best "
+  ]
+ },
+ {
+  "url": "https://arxiv.org/html/2607.14159v1",
+  "status": 200,
+  "repositories": [
+   "https://github.com/HowieHwong/MemoHarness",
+   "https://github.com/anthropics/claude-code",
+   "https://github.com/openai/codex",
+   "https://github.com/sst/opencode",
+   "https://github.com/arXiv/html_feedback/issues",
+   "https://github.com/brucemiller/LaTeXML/wiki/Porting-LaTeX-packages-for-LaTeXML",
+   "https://github.com/brucemiller/LaTeXML/issues"
+  ],
+  "notes": [
+   "We evaluate MemoHarness on three task families: long-horizon shell agency ( Terminal-Bench ), single-shot code generation ( LiveCodeBench ), and multi-step financial reasoning ( FinanceAgent ). On Terminal-Bench , we compare against four released or benchmark-provided harness baselines under a shared evaluation protocol; when a baseline is not a model-agnostic harness, we use the closest reproducible configuration available in that system rather than claiming a pure scaffold-only transplant. For transfer, we also evaluate the learned harness on six external suites and six additional base models. We report mean task success rate averaged over repeated runs, using the validation-selected harne",
+   "Figure 2 compares MemoHarness to four released or benchmark-provided harness baselines on Terminal-Bench . MemoHarness reaches 0.806 0.806 , improving over the strongest baseline, Codex , by + 0.084 +0.084 , and over the other baselines by + 0.250 +0.250 to + 0.445 +0.445 . For baselines whose underlying generator can be held fixed, these comparisons are closer to isolating the surrounding harness. For product-specific baselines, they should be read as comparisons to the closest released system configuration under our protocol rather than as pure model-controlled scaffold ablations.",
+   "This study has several limitations. First, the primary Terminal-Bench evaluation uses an 18-task held-out split, and the present version reports point estimates rather than confidence intervals or significance tests. The results should therefore be read as evidence under a fixed evaluation protocol, not as a full statistical characterization of harness performance. Second, not every baseline is a pure scaffold transplant with the same underlying model and runtime surface. Where systems expose different model, tool, or product-level interfaces, our comparisons are necessarily system-level comparisons to the closest reproducible released configuration. Third, the current experiments do not ful",
+   "On Terminal-Bench ( Merrill et al., 2026 ) we compare against four agent-harness frameworks: OpenAI’s Codex ( OpenAI, 2025 ) , Anthropic’s Claude Code ( Anthropic, 2025a ) , the open-source OpenCode ( SST, 2024 ) , and Terminus , the neutral test-bed agent that ships with the benchmark. We run each baseline using its released default configuration or the closest reproducible configuration available under the shared evaluation protocol. Where the framework permits a model-agnostic generator swap, we use GPT-5.3-Codex ; where it does not, we treat the result as a comparison to the released system rather than as a pure scaffold-only ablation. Of the four, Codex is the strongest baseline in our "
+  ]
+ },
+ {
+  "url": "https://arxiv.org/html/2611.36706v1",
+  "status": 404,
+  "repositories": [],
+  "notes": []
+ },
+ {
+  "url": "https://arxiv.org/html/2609.34649v1",
+  "status": 200,
+  "repositories": [
+   "https://github.com/arXiv/html_feedback/issues",
+   "https://github.com/brucemiller/LaTeXML/wiki/Porting-LaTeX-packages-for-LaTeXML",
+   "https://github.com/brucemiller/LaTeXML/issues"
+  ],
+  "notes": [
+   "Harness evolution improves LLM agents by learning from execution trajectories, but existing experience- and skill-based methods are less effective on long-horizon tasks. As interactions grow, useful evidence can be buried by redundant or outdated context, making context management itself a key bottleneck. We introduce ContextEvo , a framework that learns a context policy from long-horizon trajectories. ContextEvo reconstructs the model-visible context at key decision points, identifies context-related failures, and applies targeted policy updates. Starting from the open-source Pi-agent harness, ContextEvo improves performance across three long-horizon task benchmarks, achieving results compa",
+   "We evaluate four agent harness baselines, i.e., OpenCode, Pi-agent, Codex, and OpenClaw, with two different models: DeepSeek-V4-Flash-0731 and GPT-5.6-Luna. We implement ContextEvo in the open-source Pi-agent harness and run two successive evolution iterations to assess whether performance continues to improve beyond the first iteration. Within each benchmark-model setting, we keep the base model used for failure attribution and target identification fixed across evolution iterations. The evolution pipeline uses only held-in trajectories, and each evolved policy and its corresponding baseline are evaluated on the same task split under identical execution settings. Model versions, inference p",
+   "The official BrowseComp-Plus release has 830 questions. We use a 174-question hard subset because the full benchmark produces a ceiling effect for the current frontier model used in our main comparison. We first grade the publicly released o3 and GPT-5 reference answers with the benchmark judge, retain questions that both models miss, and then require at least 30 o3 searches. This yields questions that are both difficult for frontier references and search-intensive. We apply random.Random(15) to the sorted task names and assign the first 76 questions to held-in and the remaining 98 to held-out. The held-out questions are never used for trajectory scan, paginated trajectory review, failure at",
+   "We use the same model configurations across the three benchmarks. Table 9 records the model release, provider identifier, reasoning setting, context limit, output limit, and generation parameters."
+  ]
+ }
+]

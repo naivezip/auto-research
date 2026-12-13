@@ -1,0 +1,27 @@
+{
+  "topic": "LLM-based software agents",
+  "search_date": "2026-11-22",
+  "planned_shard_ids": ["shard-01", "shard-02", "shard-03"],
+  "completed_shard_ids": ["shard-01", "shard-02", "shard-03"],
+  "failed_shard_ids": [],
+  "planned_unit_ids": ["arxiv:2210.03629", "arxiv:2309.02427", "arxiv:2404.07972", "arxiv:2411.02337", "arxiv:2503.09516", "arxiv:2503.13657", "arxiv:2506.07982", "arxiv:2512.08296", "arxiv:2602.16666", "arxiv:2606.09863", "arxiv:2611.25673", "arxiv:2611.26361"],
+  "covered_unit_ids": ["arxiv:2210.03629", "arxiv:2309.02427", "arxiv:2404.07972", "arxiv:2411.02337", "arxiv:2503.09516", "arxiv:2503.13657", "arxiv:2506.07982", "arxiv:2512.08296", "arxiv:2602.16666", "arxiv:2606.09863", "arxiv:2611.25673", "arxiv:2611.26361"],
+  "uncovered_unit_ids": [],
+  "coverage_complete": true,
+  "scope": "Coverage of the selected, frozen set, not an exhaustive search or independent reproduction of paper results.",
+  "verification": {
+    "primary_arxiv_id_title_abstract_matches": 12,
+    "primary_page_check": "Each unversioned arXiv record returned the exact expected citation_arxiv_id, normalized title, a nonempty author, and an abstract longer than 100 characters.",
+    "arxiv_topic_api": "Timed out; direct arXiv listings, public web discovery and individual primary records used instead. The arxiv_fetch.py exact-ID lookup for ReAct also succeeded.",
+    "batch_verify_papers": "Stopped after repeated export.arxiv.org delays (more than seven minutes); no batch API verdict. Primary HTML checks above completed separately.",
+    "prior_library": "No papers/, literature/, configured alternative, Zotero/Obsidian connector, or active research wiki was found before retrieval.",
+    "sequential_fallbacks": 0
+  },
+  "downloads": [
+    {"paper_id": "arxiv:2210.03629", "path": "papers/2210.03629.pdf", "bytes": 633805, "pages": 33, "sha256": "f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69"},
+    {"paper_id": "arxiv:2503.09516", "path": "papers/2503.09516.pdf", "bytes": 645723, "pages": 31, "sha256": "524306de91f80d7755c43f8daad11eb463832762ba1debe0f37788bdbb3a6a0d"},
+    {"paper_id": "arxiv:2512.08296", "path": "papers/2512.08296.pdf", "bytes": 3441951, "pages": 44, "sha256": "028f329010d95143915db8db6ce1ad26a4e844b66e4abd6b36fdb39651aff7fd"},
+    {"paper_id": "arxiv:2602.16666", "path": "papers/2602.16666.pdf", "bytes": 1901122, "pages": 52, "sha256": "f6347ad130f009ea385cfa341a32fd1c7d757d65458b4d1d73dae5c3a28a2ccf"},
+    {"paper_id": "arxiv:2611.25673", "path": "papers/2611.25673.pdf", "bytes": 1671738, "pages": 61, "sha256": "b6dd1265eb034a372a8fcd1847de52ea85a1fab8dd10ae33c89cbd010e52e837"}
+  ]
+}

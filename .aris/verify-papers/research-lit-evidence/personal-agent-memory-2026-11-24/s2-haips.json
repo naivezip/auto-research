@@ -1,0 +1,53 @@
+{
+  "paperId": "5eb9ba4290170ee18759b6747a879f764cb96b4f",
+  "title": "Understanding Users' Privacy Perceptions Towards LLM's RAG-based Memory",
+  "abstract": null,
+  "year": 2025,
+  "venue": "Proceedings of the 2025 Workshop on Human-Centered AI Privacy and Security",
+  "publicationVenue": null,
+  "publicationTypes": null,
+  "publicationDate": null,
+  "url": "https://www.semanticscholar.org/paper/5eb9ba4290170ee18759b6747a879f764cb96b4f",
+  "openAccessPdf": null,
+  "authors": [
+    {
+      "authorId": "2214812586",
+      "name": "Shu-Ning Zhang"
+    },
+    {
+      "authorId": "2375964775",
+      "name": "Rongjun Ma"
+    },
+    {
+      "authorId": "2375284403",
+      "name": "Ying Ma"
+    },
+    {
+      "authorId": "2326974121",
+      "name": "Shixuan Li"
+    },
+    {
+      "authorId": "2374422207",
+      "name": "Yiqun Xu"
+    },
+    {
+      "authorId": "2303802245",
+      "name": "Xin Yi"
+    },
+    {
+      "authorId": "2304266882",
+      "name": "He-Wu Li"
+    }
+  ],
+  "externalIds": {
+    "ArXiv": "2508.07664",
+    "DBLP": "journals/corr/abs-2508-07664",
+    "DOI": "10.1145/3733816.3760750",
+    "CorpusId": 280567015
+  },
+  "citationCount": null,
+  "referenceCount": null,
+  "fieldsOfStudy": null,
+  "s2FieldsOfStudy": null,
+  "tldr": null
+}

@@ -1,0 +1,792 @@
+{
+  "utc_finished": "2026-11-24T08:38:14+00:00",
+  "policy": "bounded official conference PROGRAM title-screen (not abstracts; poster indexes may include parallel tracks; verify exact track and status on the specific paper). OpenReview notes are restricted to top-level forums; submissions are not evidence of acceptance. Scholar probe is availability only.",
+  "title_rules": {
+    "N01": [
+      "(preference|personali[sz]|agent memory).{0,70}(agentic|actions?|execution|tools?|updates?)",
+      "(self.condition|error propagation|anchoring).{0,70}(reasoning|language models?|agents?)",
+      "(knowledge.action gap|reasoning.action gap|stale memory|memoryarena|memoryagentbench|longmemeval)"
+    ],
+    "N02": [
+      "(agent|context|memory).{0,70}(compaction|transaction recover|idempotenc|exactly.once|uncertain execution)",
+      "(compaction|recover|failure|replay).{0,50}(tool calls?|agentic workflows|agent transactions)",
+      "conpact|compact.bench"
+    ],
+    "N03": [
+      "(unlearning|forgetting).{0,64}(canar|behavior|behaviour|indirect|indistinguish|latent knowledge|residu|privacy audit|verification)",
+      "(behavior|behaviour|indistinguish|canar|residu|latent|black.box).{0,55}(unlearning|forgetting)",
+      "can agents forget|relearn.{0,35}unlearn"
+    ],
+    "N04": [
+      "(multi.party|multi.user|group|multi.speaker|entity.centric).{0,42}(personaliz|recommen|conversat|agent memory|dialogue memory)",
+      "(personalized|memory|attribution).{0,48}(multi.user|multi.party|beneficiar|preference owner)",
+      "preference attribution|recipient preferences"
+    ],
+    "N05": [
+      "(hard and soft constraints|lexicographic|over.personaliz|preference conflict|conflicting preferences|task.preference conflict)",
+      "(preference|personalization).{0,42}(instruction hierarch|constraint priorit|tie.break)",
+      "(personaliz|preference following).{0,32}(constraint|instruction conflict)"
+    ],
+    "N06": [
+      "prefix cach|prompt cach|request schedul.{0,37}(LLM|language model)|cache.augmented generation",
+      "(long.context|retrieval).{0,64}(break.even|amortiz|prefix cach|economic|cost.effective)",
+      "(cache|caching).{0,45}(agentic|rag serv|long.context llm|rag system|retrieval.augmented|llm serving)"
+    ],
+    "N07": [
+      "(individual|human behavior|human preferences).{0,39}(persona|simulat|generative agent)",
+      "(simulat|predict|replicat).{0,32}(individual human|human behavior|human behaviour|individuals|individual preferences|individual people)",
+      "(faithful|fidelity|validat).{0,32}(user simulat|generative agent|persona simulat)"
+    ],
+    "N08": [
+      "(preference|recommend).{0,52}(critiqu|natural language feedback|rationale|user corrections|personal explanations|interactive preference elicitation)",
+      "(critiqu|natural language feedback|reasoned feedback|rationales).{0,48}(preference|recommen|personaliz|generaliz)",
+      "learning from (human explanations|language feedback)|why feedback"
+    ]
+  },
+  "official_sites": [
+    {
+      "conference_site": "iclr",
+      "year": 2025,
+      "receipt": {
+        "url": "https://iclr.cc/virtual/2025/papers.html",
+        "utc": "2026-11-24T08:37:49+00:00",
+        "status": "ok",
+        "http": 200,
+        "final_url": "https://iclr.cc/virtual/2025/papers.html",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 524772,
+        "sha256": "9cada399a0d0095421539763fe17720080e1a3b42e3ce58fe5d1bd8dd2606a9b"
+      },
+      "unique_title_links_screened": 3827,
+      "matches_by_candidate": {
+        "N01": [
+          {
+            "title": "LongMemEval: Benchmarking Chat Assistants on Long-Term Interactive Memory",
+            "url": "https://iclr.cc/virtual/2025/poster/28290"
+          }
+        ],
+        "N02": [],
+        "N03": [],
+        "N04": [
+          {
+            "title": "Bridging Jensen Gap for Max-Min Group Fairness Optimization in Recommendation",
+            "url": "https://iclr.cc/virtual/2025/poster/31203"
+          }
+        ],
+        "N05": [],
+        "N06": [],
+        "N07": [],
+        "N08": []
+      }
+    },
+    {
+      "conference_site": "iclr",
+      "year": 2026,
+      "receipt": {
+        "url": "https://iclr.cc/virtual/2026/papers.html",
+        "utc": "2026-11-24T08:37:49+00:00",
+        "status": "ok",
+        "http": 200,
+        "final_url": "https://iclr.cc/virtual/2026/papers.html",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 758167,
+        "sha256": "27f937280b668c98f7915dc708e8cb454ceecc6d5d7491d1e8361a98814efad9"
+      },
+      "unique_title_links_screened": 5468,
+      "matches_by_candidate": {
+        "N01": [
+          {
+            "title": "SinkTrack: Attention Sink based Context Anchoring for Large Language Models",
+            "url": "https://iclr.cc/virtual/2026/poster/10010470"
+          }
+        ],
+        "N02": [],
+        "N03": [],
+        "N04": [],
+        "N05": [],
+        "N06": [
+          {
+            "title": "vCache: Verified Semantic Prompt Caching",
+            "url": "https://iclr.cc/virtual/2026/poster/10006471"
+          },
+          {
+            "title": "AdaCache: Adaptive Caching and Context Augmentation for Efficient LLM Serving",
+            "url": "https://iclr.cc/virtual/2026/poster/10010915"
+          },
+          {
+            "title": "DualMap: Enabling Both Cache Affinity and Load Balancing for Distributed LLM Serving",
+            "url": "https://iclr.cc/virtual/2026/poster/10006475"
+          }
+        ],
+        "N07": [
+          {
+            "title": "SimBench: Benchmarking the Ability of Large Language Models to Simulate Human Behaviors",
+            "url": "https://iclr.cc/virtual/2026/poster/10009688"
+          },
+          {
+            "title": "Shop-R1: Rewarding LLMs to Simulate Human Behavior in Online Shopping via Reinforcement Learning",
+            "url": "https://iclr.cc/virtual/2026/poster/10008210"
+          }
+        ],
+        "N08": []
+      }
+    },
+    {
+      "conference_site": "neurips",
+      "year": 2025,
+      "receipt": {
+        "url": "https://neurips.cc/virtual/2025/papers.html",
+        "utc": "2026-11-24T08:37:53+00:00",
+        "status": "ok",
+        "http": 200,
+        "final_url": "https://neurips.cc/virtual/2025/loc/san-diego/papers.html",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 805778,
+        "sha256": "686efa650bd03f4aeceae798619764deeb5ddf3d8f639cecd05255efd7d3581b"
+      },
+      "unique_title_links_screened": 5858,
+      "matches_by_candidate": {
+        "N01": [
+          {
+            "title": "Learning Preferences without Interaction for Cooperative AI: A Hybrid Offline-Online Approach",
+            "url": "https://neurips.cc/virtual/2025/poster/118125"
+          }
+        ],
+        "N02": [],
+        "N03": [
+          {
+            "title": "The Unseen Threat: Residual Knowledge in Machine Unlearning under Perturbed Samples",
+            "url": "https://neurips.cc/virtual/2025/poster/120184"
+          }
+        ],
+        "N04": [],
+        "N05": [
+          {
+            "title": "Beyond Scalar Rewards: An Axiomatic Framework for Lexicographic MDPs",
+            "url": "https://neurips.cc/virtual/2025/poster/117089"
+          },
+          {
+            "title": "LeMiCa: Lexicographic Minimax Path Caching for Efficient Diffusion-Based Video Generation",
+            "url": "https://neurips.cc/virtual/2025/poster/118151"
+          }
+        ],
+        "N06": [
+          {
+            "title": "Learned Prefix Caching for Efficient LLM Inference",
+            "url": "https://neurips.cc/virtual/2025/poster/117662"
+          },
+          {
+            "title": "KeyDiff: Key Similarity-Based KV Cache Eviction for Long-Context LLM Inference in Resource-Constrained Environments",
+            "url": "https://neurips.cc/virtual/2025/poster/115521"
+          },
+          {
+            "title": "KVFlow: Efficient Prefix Caching for Accelerating LLM-Based Multi-Agent Workflows",
+            "url": "https://neurips.cc/virtual/2025/poster/119883"
+          },
+          {
+            "title": "Homogeneous Keys, Heterogeneous Values: Exploiting Local KV Cache Asymmetry for Long-Context LLMs",
+            "url": "https://neurips.cc/virtual/2025/poster/117046"
+          },
+          {
+            "title": "ChunkKV: Semantic-Preserving KV Cache Compression for Efficient Long-Context LLM Inference",
+            "url": "https://neurips.cc/virtual/2025/poster/120181"
+          }
+        ],
+        "N07": [],
+        "N08": []
+      }
+    },
+    {
+      "conference_site": "icml",
+      "year": 2025,
+      "receipt": {
+        "url": "https://icml.cc/virtual/2025/papers.html",
+        "utc": "2026-11-24T08:37:54+00:00",
+        "status": "ok",
+        "http": 200,
+        "final_url": "https://icml.cc/virtual/2025/papers.html",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 471225,
+        "sha256": "bbd91f1e3fd33551d832de5cc4a00c509df15ff9fc6f8e1894d438aa035664d1"
+      },
+      "unique_title_links_screened": 3339,
+      "matches_by_candidate": {
+        "N01": [],
+        "N02": [],
+        "N03": [],
+        "N04": [
+          {
+            "title": "Beyond Self-Interest: How Group Strategies Reshape Content Creation in Recommendation Platforms?",
+            "url": "https://icml.cc/virtual/2025/poster/43971"
+          }
+        ],
+        "N05": [
+          {
+            "title": "Multi-objective Linear Reinforcement Learning with Lexicographic Rewards",
+            "url": "https://icml.cc/virtual/2025/poster/45277"
+          }
+        ],
+        "N06": [
+          {
+            "title": "ShadowKV: KV Cache in Shadows for High-Throughput Long-Context LLM Inference",
+            "url": "https://icml.cc/virtual/2025/poster/44053"
+          },
+          {
+            "title": "Auditing Prompt Caching in Language Model APIs",
+            "url": "https://icml.cc/virtual/2025/poster/44473"
+          }
+        ],
+        "N07": [],
+        "N08": []
+      }
+    },
+    {
+      "conference_site": "icml",
+      "year": 2026,
+      "receipt": {
+        "url": "https://icml.cc/virtual/2026/papers.html",
+        "utc": "2026-11-24T08:37:57+00:00",
+        "status": "ok",
+        "http": 200,
+        "final_url": "https://icml.cc/virtual/2026/papers.html",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 904094,
+        "sha256": "253a389492e69211f67bf67565c72edfbf3f4552fae862e607bb070c45354f4b"
+      },
+      "unique_title_links_screened": 6628,
+      "matches_by_candidate": {
+        "N01": [
+          {
+            "title": "Benchmarking Agent Memory in Interdependent Multi-Session Agentic Tasks",
+            "url": "https://icml.cc/virtual/2026/poster/64842"
+          },
+          {
+            "title": "Bring My Cup! Personalizing Vision-Language-Action Models with Visual Attentive Prompting",
+            "url": "https://icml.cc/virtual/2026/poster/62528"
+          }
+        ],
+        "N02": [],
+        "N03": [],
+        "N04": [],
+        "N05": [],
+        "N06": [
+          {
+            "title": "AugServe: Adaptive Request Scheduling for Augmented Large Language Model Inference Serving",
+            "url": "https://icml.cc/virtual/2026/poster/62735"
+          },
+          {
+            "title": "IndexMem: Learned KV-Cache Eviction with Latent Memory for Long-Context LLM Inference",
+            "url": "https://icml.cc/virtual/2026/poster/63943"
+          },
+          {
+            "title": "RaBitQCache: Rotated Binary Quantization for KVCache in Long Context LLM Inference",
+            "url": "https://icml.cc/virtual/2026/poster/60504"
+          },
+          {
+            "title": "ParisKV: Fast and Drift-Robust KV-Cache Retrieval for Long-Context LLMs",
+            "url": "https://icml.cc/virtual/2026/poster/60751"
+          },
+          {
+            "title": "ProphetKV: User-Query-Driven Selective Recomputation for Efficient KV Cache Reuse in Retrieval-Augmented Generation",
+            "url": "https://icml.cc/virtual/2026/poster/63876"
+          },
+          {
+            "title": "OBCache: Optimal Brain KV Cache Pruning for Efficient Long-Context LLM Inference",
+            "url": "https://icml.cc/virtual/2026/poster/62607"
+          }
+        ],
+        "N07": [],
+        "N08": [
+          {
+            "title": "Formalizing Learning from Language Feedback with Provable Guarantees",
+            "url": "https://icml.cc/virtual/2026/poster/64607"
+          }
+        ]
+      }
+    }
+  ],
+  "scholar_probe": {
+    "receipt": {
+      "url": "https://scholar.google.com/scholar?q=LongMemEval&as_ylo=2024&as_yhi=2026",
+      "utc": "2026-11-24T08:37:49+00:00",
+      "status": "ok",
+      "http": 200,
+      "final_url": "https://www.google.com/sgsync?url=https%3A%2F%2Fscholar.google.com%2Fscholar%3Fq%3DLongMemEval%26as_ylo%3D2024%26as_yhi%3D2026%26ntpr%3D&sig=1795509468_AUjE6Y4pvbCnkvBE-0JpOcwl3s9RBd-j9LDDptYTZ1g7kNmJXw&sg_fe=scife",
+      "content_type": "text/html; charset=ISO-8859-1",
+      "bytes": 82115,
+      "sha256": "0aa317d988ccb2a35c339761d8804c29aa84e170a3e2059694345ecb7fa87307"
+    },
+    "page_title": [
+      "Verifying..."
+    ],
+    "contains_scholar_result_markup": false,
+    "interpretation": "no usable results; do not treat challenge, redirect or empty document as paper evidence"
+  },
+  "openreview": [
+    {
+      "candidate": "N01",
+      "term": "preference updates agentic tasks",
+      "receipt": {
+        "url": "https://api2.openreview.net/notes/search?term=preference+updates+agentic+tasks&content=title&limit=6",
+        "utc": "2026-11-24T08:37:52+00:00",
+        "status": "ok",
+        "http": 200,
+        "final_url": "https://api2.openreview.net/notes/search?term=preference+updates+agentic+tasks&content=title&limit=6",
+        "content_type": "application/json; charset=utf-8",
+        "bytes": 19013,
+        "sha256": "93a749f1a9baf9a3de960610dcf8b2fe1405d5d772fac957587a688217feb992"
+      },
+      "hits": [
+        {
+          "url": "https://openreview.net/forum?id=5Pdu5tpUuu",
+          "title": "Skill or Skip? Learning Selective Skill Invocation in Agentic Tasks via Dual-Granularity Preference Learning",
+          "venue_as_listed": "CoRR 2026",
+          "venue_id": "OpenReview.net/Public_Article",
+          "cdate_ms": 1780272000000
+        },
+        {
+          "url": "https://openreview.net/forum?id=6Km9ctMoXj",
+          "title": "TaskCraft: Automated Generation of Agentic Tasks",
+          "venue_as_listed": "ICLR 2026",
+          "venue_id": "OpenReview.net/Public_Article",
+          "cdate_ms": 1767225600000
+        },
+        {
+          "url": "https://openreview.net/forum?id=cb7jNXVfJX",
+          "title": "Running the Gauntlet: Hard Agentic Tasks",
+          "venue_as_listed": "ICLR 2027 Conference Submission",
+          "venue_id": "ICLR.cc/2027/Conference/Submission",
+          "cdate_ms": 1787317232868
+        },
+        {
+          "url": "https://openreview.net/forum?id=UJFCyrYM1V",
+          "title": "TaskCraft: Automated Generation of Agentic Tasks",
+          "venue_as_listed": "ICLR 2026 Poster",
+          "venue_id": "ICLR.cc/2026/Conference",
+          "cdate_ms": 1757925567971
+        },
+        {
+          "url": "https://openreview.net/forum?id=kV3m5KVXUW",
+          "title": "TaskCraft: Automated Generation of Agentic Tasks",
+          "venue_as_listed": "CoRR 2025",
+          "venue_id": "dblp.org/journals/CORR/2025",
+          "cdate_ms": 1748736000000
+        },
+        {
+          "url": "https://openreview.net/forum?id=F7pOYuWl5a",
+          "title": "Inducing Programmatic Skills for Agentic Tasks",
+          "venue_as_listed": "CoRR 2025",
+          "venue_id": "dblp.org/journals/CORR/2025",
+          "cdate_ms": 1743465600000
+        }
+      ],
+      "index_count_including_nonpapers": 10000
+    },
+    {
+      "candidate": "N02",
+      "term": "working-context compaction",
+      "receipt": {
+        "url": "https://api2.openreview.net/notes/search?term=working-context+compaction&content=title&limit=6",
+        "utc": "2026-11-24T08:37:54+00:00",
+        "status": "ok",
+        "http": 200,
+        "final_url": "https://api2.openreview.net/notes/search?term=working-context+compaction&content=title&limit=6",
+        "content_type": "application/json; charset=utf-8",
+        "bytes": 19725,
+        "sha256": "b8e89c1f2ee01357672cef8cce94e8921b3407ad940e9a287b4f4a0a8e2e2adb"
+      },
+      "hits": [
+        {
+          "url": "https://openreview.net/forum?id=wWuf7GAd1t",
+          "title": "CompAct-Bench: A Benchmark for Working-Context Compaction in Long-Horizon Agent Tasks",
+          "venue_as_listed": "ICLR 2027 Conference Submission",
+          "venue_id": "ICLR.cc/2027/Conference/Submission",
+          "cdate_ms": 1789636727365
+        },
+        {
+          "url": "https://openreview.net/forum?id=GMVC8t7gDf",
+          "title": "Compaction Regret: A Hindsight-Oracle Benchmark for LLM Agent Context Compaction",
+          "venue_as_listed": "ACL ARR 2026 October Submission",
+          "venue_id": "aclweb.org/ACL/ARR/2026/October/Submission",
+          "cdate_ms": 1791701893233
+        },
+        {
+          "url": "https://openreview.net/forum?id=PMg3P1U8ob",
+          "title": "Progressive Hierarchical Context Compaction for LLM Agents",
+          "venue_as_listed": "ICLR 2027 Conference Submission",
+          "venue_id": "ICLR.cc/2027/Conference/Submission",
+          "cdate_ms": 1789800865234
+        },
+        {
+          "url": "https://openreview.net/forum?id=Ff2xeBxOgB",
+          "title": "MMPact: Autonomous Multimodal Context Compaction for LLM Agents",
+          "venue_as_listed": "ACL ARR 2026 October Submission",
+          "venue_id": "aclweb.org/ACL/ARR/2026/October/Submission",
+          "cdate_ms": 1791880063298
+        },
+        {
+          "url": "https://openreview.net/forum?id=Yobw6uIVRy",
+          "title": "TaskAnchor: Evaluating Context Compaction in Long-Horizon Coding Agents",
+          "venue_as_listed": "ICLR 2027 Conference Desk Rejected Submission",
+          "venue_id": "ICLR.cc/2027/Conference/Desk_Rejected_Submission",
+          "cdate_ms": 1789723435346
+        },
+        {
+          "url": "https://openreview.net/forum?id=NWYYYlWJhJ",
+          "title": "Characterizing and Optimizing Context Compaction in Production Coding Agents",
+          "venue_as_listed": "ICLR 2027 Conference Submission",
+          "venue_id": "ICLR.cc/2027/Conference/Submission",
+          "cdate_ms": 1789508205338
+        }
+      ],
+      "index_count_including_nonpapers": 10000
+    },
+    {
+      "candidate": "N03",
+      "term": "machine unlearning verification",
+      "receipt": {
+        "url": "https://api2.openreview.net/notes/search?term=machine+unlearning+verification&content=title&limit=6",
+        "utc": "2026-11-24T08:37:57+00:00",
+        "status": "ok",
+        "http": 200,
+        "final_url": "https://api2.openreview.net/notes/search?term=machine+unlearning+verification&content=title&limit=6",
+        "content_type": "application/json; charset=utf-8",
+        "bytes": 16750,
+        "sha256": "dc15e908c43a24caf492fe3d735d5179046cee8480093d4e92dca399ba5bedc1"
+      },
+      "hits": [
+        {
+          "url": "https://openreview.net/forum?id=KmPvrs2Xvv",
+          "title": "Rethinking the Verification of Machine Unlearning",
+          "venue_as_listed": "ICLR 2027 Conference Submission",
+          "venue_id": "ICLR.cc/2027/Conference/Submission",
+          "cdate_ms": 1789005417997
+        },
+        {
+          "url": "https://openreview.net/forum?id=qPimwTG74V",
+          "title": "Verification of Machine Unlearning is Fragile",
+          "venue_as_listed": "ICML 2024",
+          "venue_id": "dblp.org/conf/ICML/2024",
+          "cdate_ms": 1704067200000
+        },
+        {
+          "url": "https://openreview.net/forum?id=EtVzpTJdIz",
+          "title": "Verification of Machine Unlearning is Fragile",
+          "venue_as_listed": "CoRR 2024",
+          "venue_id": "dblp.org/journals/CORR/2024",
+          "cdate_ms": 1704067200000
+        },
+        {
+          "url": "https://openreview.net/forum?id=OkChMnjF6s",
+          "title": "Verification of Machine Unlearning is Fragile",
+          "venue_as_listed": "ICML 2024 Poster",
+          "venue_id": "ICML.cc/2024/Conference",
+          "cdate_ms": 1706306183214
+        },
+        {
+          "url": "https://openreview.net/forum?id=k58FYh460D",
+          "title": "TruVRF: Toward Triple-Granularity Verification on Machine Unlearning",
+          "venue_as_listed": "IEEE Trans. Inf. Forensics Secur. 2025",
+          "venue_id": "dblp.org/journals/TIFS/2025",
+          "cdate_ms": 1735689600000
+        },
+        {
+          "url": "https://openreview.net/forum?id=S8PqDsjb9b",
+          "title": "TruVRF: Towards Triple-Granularity Verification on Machine Unlearning",
+          "venue_as_listed": "CoRR 2024",
+          "venue_id": "dblp.org/journals/CORR/2024",
+          "cdate_ms": 1704067200000
+        }
+      ],
+      "index_count_including_nonpapers": 10000
+    },
+    {
+      "candidate": "N04",
+      "term": "multi-user conversational memory",
+      "receipt": {
+        "url": "https://api2.openreview.net/notes/search?term=multi-user+conversational+memory&content=title&limit=6",
+        "utc": "2026-11-24T08:38:01+00:00",
+        "status": "ok",
+        "http": 200,
+        "final_url": "https://api2.openreview.net/notes/search?term=multi-user+conversational+memory&content=title&limit=6",
+        "content_type": "application/json; charset=utf-8",
+        "bytes": 16903,
+        "sha256": "02d41493182f6859f04338762336821b4d2ad30c25bcd07f16d6c0ef83fe63b4"
+      },
+      "hits": [
+        {
+          "url": "https://openreview.net/forum?id=wKTwm7ZzDK",
+          "title": "Adaptive Friend Agent: Personalized Multi-User Memory for Conversational AI",
+          "venue_as_listed": "Submitted to ICLR 2026",
+          "venue_id": "ICLR.cc/2026/Conference/Rejected_Submission",
+          "cdate_ms": 1758313650361
+        },
+        {
+          "url": "https://openreview.net/forum?id=K95ROh009D",
+          "title": "TraceMem: Weaving Narrative Memory Schemata from User Conversational Traces",
+          "venue_as_listed": "CoRR 2026",
+          "venue_id": "OpenReview.net/Public_Article",
+          "cdate_ms": 1769904000000
+        },
+        {
+          "url": "https://openreview.net/forum?id=4qSFJFpGCC",
+          "title": "User Multi-preferences Fusion for Conversational Recommender Systems",
+          "venue_as_listed": "ICONIP (10) 2023",
+          "venue_id": "dblp.org/conf/ICONIP/2023",
+          "cdate_ms": 1672531200000
+        },
+        {
+          "url": "https://openreview.net/forum?id=BMpNl9Bfyg",
+          "title": "User Multi-preferences Fusion for Conversational Recommender Systems",
+          "venue_as_listed": "ICONIP (10) 2023",
+          "venue_id": "dblp.org/conf/ICONIP/2023",
+          "cdate_ms": 1672531200000
+        },
+        {
+          "url": "https://openreview.net/forum?id=n5jdLBKdng",
+          "title": "Ethics of Conversational User Interfaces",
+          "venue_as_listed": "CHI Extended Abstracts 2022",
+          "venue_id": "dblp.org/conf/CHI/2022",
+          "cdate_ms": 1640995200000
+        },
+        {
+          "url": "https://openreview.net/forum?id=HJ9YijQSlB",
+          "title": "Conversational User Interfaces and Interactions",
+          "venue_as_listed": "IEEE Pervasive Comput. 2019",
+          "venue_id": "dblp.org/journals/PERVASIVE/2019",
+          "cdate_ms": 1546300800000
+        }
+      ],
+      "index_count_including_nonpapers": 10000
+    },
+    {
+      "candidate": "N05",
+      "term": "over-personalization",
+      "receipt": {
+        "url": "https://api2.openreview.net/notes/search?term=over-personalization&content=title&limit=6",
+        "utc": "2026-11-24T08:38:03+00:00",
+        "status": "ok",
+        "http": 200,
+        "final_url": "https://api2.openreview.net/notes/search?term=over-personalization&content=title&limit=6",
+        "content_type": "application/json; charset=utf-8",
+        "bytes": 23105,
+        "sha256": "cf85fa2134d9d9b86c84a75e6cfcc050c181f9b79531e9b2664dc8a9da0b36d2"
+      },
+      "hits": [
+        {
+          "url": "https://openreview.net/forum?id=HBwOqEim0A",
+          "title": "Mitigating Over-Personalization in LLMs via Structured Memory",
+          "venue_as_listed": "ACL ARR 2026 May Submission",
+          "venue_id": "aclweb.org/ACL/ARR/2026/May/Submission",
+          "cdate_ms": 1779749324592
+        },
+        {
+          "url": "https://openreview.net/forum?id=UXZ59mtY7c",
+          "title": "Mitigating Over-Personalization in Language Models via Structured Memory",
+          "venue_as_listed": "ICML 2026 AIWILD",
+          "venue_id": "ICML.cc/2026/Workshop/AIWILD",
+          "cdate_ms": 1778302631198
+        },
+        {
+          "url": "https://openreview.net/forum?id=MBtPTZHtvN",
+          "title": "Mitigating Over-Personalization in Language Models via Structured Memory",
+          "venue_as_listed": "CompLearn 2026 Poster",
+          "venue_id": "ICML.cc/2026/Workshop/CompLearn",
+          "cdate_ms": 1778190130711
+        },
+        {
+          "url": "https://openreview.net/forum?id=Q7jMdNLXFb",
+          "title": "OP-Bench: Benchmarking Over-Personalization for Memory-Augmented Personalized Conversational Agents",
+          "venue_as_listed": "CoRR 2026",
+          "venue_id": "OpenReview.net/Public_Article",
+          "cdate_ms": 1767225600000
+        },
+        {
+          "url": "https://openreview.net/forum?id=qRtPIkjN7P",
+          "title": "OP-Bench: Benchmarking Over-Personalization for Memory-Augmented Personalized Conversational Agents",
+          "venue_as_listed": "ACL ARR 2026 March Submission",
+          "venue_id": "aclweb.org/ACL/ARR/2026/March/Submission",
+          "cdate_ms": 1773743524627
+        },
+        {
+          "url": "https://openreview.net/forum?id=Cgqb9cQ6Fc",
+          "title": "Over-Personalization Is a Decision Failure: Generation-Induced Apply Bias in LLMs",
+          "venue_as_listed": "ICLR 2027 Conference Submission",
+          "venue_id": "ICLR.cc/2027/Conference/Submission",
+          "cdate_ms": 1789818347817
+        }
+      ],
+      "index_count_including_nonpapers": 6
+    },
+    {
+      "candidate": "N06",
+      "term": "prefix caching",
+      "receipt": {
+        "url": "https://api2.openreview.net/notes/search?term=prefix+caching&content=title&limit=6",
+        "utc": "2026-11-24T08:38:06+00:00",
+        "status": "ok",
+        "http": 200,
+        "final_url": "https://api2.openreview.net/notes/search?term=prefix+caching&content=title&limit=6",
+        "content_type": "application/json; charset=utf-8",
+        "bytes": 23806,
+        "sha256": "728991f73a24af6445f89448439cc672feb8cda31b085e6d2593079f515c2dfa"
+      },
+      "hits": [
+        {
+          "url": "https://openreview.net/forum?id=Vj48eXaQDM",
+          "title": "Learned Prefix Caching for Efficient LLM Inference",
+          "venue_as_listed": "NeurIPS 2025 poster",
+          "venue_id": "NeurIPS.cc/2025/Conference",
+          "cdate_ms": 1746601948431
+        },
+        {
+          "url": "https://openreview.net/forum?id=ByZKXmIAKy",
+          "title": "HiServe: Low-Rank Prefix Caching for Hybrid LLMs",
+          "venue_as_listed": "ICLR 2027 Conference Submission",
+          "venue_id": "ICLR.cc/2027/Conference/Submission",
+          "cdate_ms": 1789769408133
+        },
+        {
+          "url": "https://openreview.net/forum?id=ZlPah7doRw",
+          "title": "HybridCache: Enhancing Prefix Caching for Linear–Softmax Language Models",
+          "venue_as_listed": "NeurIPS 2026 poster",
+          "venue_id": "NeurIPS.cc/2026/Conference",
+          "cdate_ms": 1777809834058
+        },
+        {
+          "url": "https://openreview.net/forum?id=fGIVJ6C0rG",
+          "title": "Marconi: Prefix Caching for the Era of Hybrid LLMs",
+          "venue_as_listed": "CoRR 2024",
+          "venue_id": "dblp.org/journals/CORR/2024",
+          "cdate_ms": 1704067200000
+        },
+        {
+          "url": "https://openreview.net/forum?id=RUaMUu7vMX",
+          "title": "Marconi: Prefix Caching for the Era of Hybrid LLMs",
+          "venue_as_listed": "MLSys 2025",
+          "venue_id": "MLSys.org/2025/Conference",
+          "cdate_ms": 1728592458342
+        }
+      ],
+      "index_count_including_nonpapers": 3264
+    },
+    {
+      "candidate": "N07",
+      "term": "predict individual human behavior",
+      "receipt": {
+        "url": "https://api2.openreview.net/notes/search?term=predict+individual+human+behavior&content=title&limit=6",
+        "utc": "2026-11-24T08:38:09+00:00",
+        "status": "ok",
+        "http": 200,
+        "final_url": "https://api2.openreview.net/notes/search?term=predict+individual+human+behavior&content=title&limit=6",
+        "content_type": "application/json; charset=utf-8",
+        "bytes": 16597,
+        "sha256": "478c381b9f9bc9ba6e8f0a09a6fcf87fa351887693cd58c05c72d7cef2ada22e"
+      },
+      "hits": [
+        {
+          "url": "https://openreview.net/forum?id=xqHPYeSgwl",
+          "title": "Modeling Individual Cyclic Variation in Human Behavior",
+          "venue_as_listed": "CoRR 2017",
+          "venue_id": "dblp.org/journals/CORR/2017",
+          "cdate_ms": 1483228800000
+        },
+        {
+          "url": "https://openreview.net/forum?id=uR8B4g2Mbj",
+          "title": "Using Graph-Theoretic Machine Learning to Predict Human Driver Behavior",
+          "venue_as_listed": "IEEE Transactions on Intelligent Transportation Systems",
+          "venue_id": "OpenReview.net/Public_Article",
+          "cdate_ms": 1639178190852
+        },
+        {
+          "url": "https://openreview.net/forum?id=GbAKAcaLu8",
+          "title": "Language Aligned Visual Representations Predict Human Behavior in Naturalistic Learning Tasks",
+          "venue_as_listed": "CoRR 2023",
+          "venue_id": "dblp.org/journals/CORR/2023",
+          "cdate_ms": 1672531200000
+        },
+        {
+          "url": "https://openreview.net/forum?id=HgdtJepe46",
+          "title": "Modeling Individual Human Motor Behavior Through Model Reference Iterative Learning Control",
+          "venue_as_listed": "IEEE Trans. Biomed. Eng. 2012",
+          "venue_id": "OpenReview.net/Public_Article",
+          "cdate_ms": 1325376000000
+        },
+        {
+          "url": "https://openreview.net/forum?id=727zrklCUE",
+          "title": "Using Models Based on Cognitive Theory to Predict Human Behavior in Traffic",
+          "venue_as_listed": "Proceedings of the IEEE 26th International Conference on Intelligent Transportation Systems, ITSC 2023",
+          "venue_id": "OpenReview.net/Public_Article",
+          "cdate_ms": 1792512763413
+        },
+        {
+          "url": "https://openreview.net/forum?id=95fpenemhv",
+          "title": "Do smartphone usage scales predict behavior?",
+          "venue_as_listed": "Int. J. Hum. Comput. Stud. 2019",
+          "venue_id": "dblp.org/journals/IJMMS/2019",
+          "cdate_ms": 1546300800000
+        }
+      ],
+      "index_count_including_nonpapers": 10000
+    },
+    {
+      "candidate": "N08",
+      "term": "preference learning from language feedback",
+      "receipt": {
+        "url": "https://api2.openreview.net/notes/search?term=preference+learning+from+language+feedback&content=title&limit=6",
+        "utc": "2026-11-24T08:38:12+00:00",
+        "status": "ok",
+        "http": 200,
+        "final_url": "https://api2.openreview.net/notes/search?term=preference+learning+from+language+feedback&content=title&limit=6",
+        "content_type": "application/json; charset=utf-8",
+        "bytes": 19237,
+        "sha256": "e4b54781d4b434746c797461a942920e571c82dc694f296f32182735d4a43459"
+      },
+      "hits": [
+        {
+          "url": "https://openreview.net/forum?id=BLyDBJkina",
+          "title": "Best Policy Learning From Trajectory Preference Feedback",
+          "venue_as_listed": "AISTATS 2026 Poster",
+          "venue_id": "aistats.org/AISTATS/2026/Conference",
+          "cdate_ms": 1758738951756
+        },
+        {
+          "url": "https://openreview.net/forum?id=c7vIc0y7lW",
+          "title": "Contrastive Preference Learning: Learning from Human Feedback without RL",
+          "venue_as_listed": "CoRR 2023",
+          "venue_id": "dblp.org/journals/CORR/2023",
+          "cdate_ms": 1672531200000
+        },
+        {
+          "url": "https://openreview.net/forum?id=tEP2G3oQdj",
+          "title": "Contrastive Preference Learning: Learning from Human Feedback without Reinforcement Learning",
+          "venue_as_listed": "ICLR 2024",
+          "venue_id": "dblp.org/conf/ICLR/2024",
+          "cdate_ms": 1704067200000
+        },
+        {
+          "url": "https://openreview.net/forum?id=iX1RjVQODj",
+          "title": "Contrastive Preference Learning: Learning from Human Feedback without Reinforcement Learning",
+          "venue_as_listed": "ICLR 2024 poster",
+          "venue_id": "ICLR.cc/2024/Conference",
+          "cdate_ms": 1695429580997
+        },
+        {
+          "url": "https://openreview.net/forum?id=yaVsz4fH7K",
+          "title": "Learning in Continuous Games from  Pairwise Preference Feedback",
+          "venue_as_listed": "ICLR 2027 Conference Submission",
+          "venue_id": "ICLR.cc/2027/Conference/Submission",
+          "cdate_ms": 1789155783199
+        },
+        {
+          "url": "https://openreview.net/forum?id=bQ33JvNwG8",
+          "title": "Multi-turn Reinforcement Learning from Preference Human Feedback",
+          "venue_as_listed": "CoRR 2024",
+          "venue_id": "dblp.org/journals/CORR/2024",
+          "cdate_ms": 1704067200000
+        }
+      ],
+      "index_count_including_nonpapers": 10000
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{"from": "idea:a1", "to": "paper:sah2026_evoundo_recoverabilityconstrained_selfevolution", "type": "inspired_by", "evidence": "idea a1 inspired by paper", "added": "2026-12-01T12:59:44Z"}
+{"from": "idea:a1", "to": "paper:hapuarachchi2026_exercised_rarely_recovered", "type": "inspired_by", "evidence": "idea a1 inspired by paper", "added": "2026-12-01T12:59:44Z"}
+{"from": "idea:a1", "to": "gap:G3", "type": "addresses_gap", "evidence": "idea a1 addresses gap", "added": "2026-12-01T12:59:44Z"}
+{"from": "idea:a2", "to": "paper:zhang2025_agentic_context_engineering", "type": "inspired_by", "evidence": "idea a2 inspired by paper", "added": "2026-12-01T12:59:44Z"}
+{"from": "idea:a2", "to": "paper:sah2026_evoundo_recoverabilityconstrained_selfevolution", "type": "inspired_by", "evidence": "idea a2 inspired by paper", "added": "2026-12-01T12:59:44Z"}
+{"from": "idea:a2", "to": "gap:G3", "type": "addresses_gap", "evidence": "idea a2 addresses gap", "added": "2026-12-01T12:59:44Z"}
+{"from": "idea:a3", "to": "paper:xu2026_verify_smarter_evolve", "type": "inspired_by", "evidence": "idea a3 inspired by paper", "added": "2026-12-01T12:59:44Z"}
+{"from": "idea:a3", "to": "gap:G2", "type": "addresses_gap", "evidence": "idea a3 addresses gap", "added": "2026-12-01T12:59:44Z"}
+{"from": "idea:a4", "to": "paper:wang2026_phantom_guardrails_when", "type": "inspired_by", "evidence": "idea a4 inspired by paper", "added": "2026-12-01T12:59:44Z"}
+{"from": "idea:a4", "to": "gap:G1", "type": "addresses_gap", "evidence": "idea a4 addresses gap", "added": "2026-12-01T12:59:44Z"}
+{"from": "idea:a5", "to": "paper:lin2026_harness_updating_not", "type": "inspired_by", "evidence": "idea a5 inspired by paper", "added": "2026-12-01T12:59:44Z"}
+{"from": "idea:a5", "to": "gap:G1", "type": "addresses_gap", "evidence": "idea a5 addresses gap", "added": "2026-12-01T12:59:44Z"}
+{"from": "idea:a6", "to": "paper:ding2026_harnessdelta_attribution_dissecting", "type": "inspired_by", "evidence": "idea a6 inspired by paper", "added": "2026-12-01T12:59:44Z"}
+{"from": "idea:a6", "to": "paper:wang2026_rethinking_evaluation_harness", "type": "inspired_by", "evidence": "idea a6 inspired by paper", "added": "2026-12-01T12:59:44Z"}
+{"from": "idea:a6", "to": "gap:G1", "type": "addresses_gap", "evidence": "idea a6 addresses gap", "added": "2026-12-01T12:59:44Z"}
+{"from": "idea:a7", "to": "paper:zhang2025_agentic_context_engineering", "type": "inspired_by", "evidence": "idea a7 inspired by paper", "added": "2026-12-01T12:59:44Z"}
+{"from": "idea:a7", "to": "paper:tam2026_demystifying_autoresearch_harness", "type": "inspired_by", "evidence": "idea a7 inspired by paper", "added": "2026-12-01T12:59:44Z"}
+{"from": "idea:a7", "to": "gap:G3", "type": "addresses_gap", "evidence": "idea a7 addresses gap", "added": "2026-12-01T12:59:44Z"}
+{"from": "idea:a8", "to": "paper:tam2026_demystifying_autoresearch_harness", "type": "inspired_by", "evidence": "idea a8 inspired by paper", "added": "2026-12-01T12:59:44Z"}
+{"from": "idea:a8", "to": "gap:G4", "type": "addresses_gap", "evidence": "idea a8 addresses gap", "added": "2026-12-01T12:59:44Z"}
+{"from": "idea:a1", "to": "paper:miao2026_memscope_evolving_agent", "type": "uses", "evidence": "Uses the published evaluation as a design comparator; no empirical result.", "added": "2026-12-01T13:06:59Z"}
+{"from": "idea:a1", "to": "paper:yongye2026_chronomem_version_control", "type": "uses", "evidence": "Uses the published evaluation as a design comparator; no empirical result.", "added": "2026-12-01T13:06:59Z"}
+{"from": "idea:a1", "to": "paper:chengfeng2026_memtools_unified_research", "type": "uses", "evidence": "Uses the published evaluation as a design comparator; no empirical result.", "added": "2026-12-01T13:06:59Z"}
+{"from": "idea:a3", "to": "paper:mahmoud2026_trajectoryaware_benchmark_subset", "type": "uses", "evidence": "Uses the published evaluation as a design comparator; no empirical result.", "added": "2026-12-01T13:06:59Z"}

@@ -1,0 +1,13 @@
+{
+  "skill": "novelty-check",
+  "run_id": "2026-11-24_run01",
+  "workflow_run_id": "pam-20261124-r01",
+  "started_at": "2026-11-24T08:41:27.172Z",
+  "executor": "codex",
+  "executor_model": "newapi/gpt-6.2-astra",
+  "executor_family": "openai",
+  "executor_model_source": "parent_turn_context",
+  "reviewer_backend": "codex",
+  "project_dir": "D:\\research",
+  "root_thread": "01a20ca9-b0e3-7dc3-9549-5a6a23036526"
+}

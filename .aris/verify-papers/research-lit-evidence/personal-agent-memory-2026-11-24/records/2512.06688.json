@@ -1,0 +1,63 @@
+{
+  "paper_id": "arxiv:2512.06688",
+  "dedup_key": "arxiv:2512.06688",
+  "title": "PersonaMem-v2: Towards Personalized Intelligence via Learning Implicit User Personas and Agentic Memory",
+  "authors": [
+    "Bowen Jiang",
+    "Yuan Yuan",
+    "Maohao Shen",
+    "Zhuoqun Hao",
+    "Zhangchen Xu",
+    "Zichen Chen",
+    "Ziyi Liu",
+    "Anvesh Rao Vijjini",
+    "Jiashu He",
+    "Hanchao Yu",
+    "Radha Poovendran",
+    "Gregory Wornell",
+    "Lyle Ungar",
+    "Dan Roth",
+    "Sihao Chen",
+    "Camillo Jose Taylor"
+  ],
+  "year": 2025,
+  "venue": "arXiv preprint",
+  "venue_url": null,
+  "source_url": "https://arxiv.org/abs/2512.06688v1",
+  "arxiv_version": "v1",
+  "arxiv_history": "[Submitted on 7 Dec 2025]",
+  "arxiv_first_date": "2025/12/07",
+  "secondary": {
+    "kind": "openalex-preprint",
+    "url": "https://openalex.org/W7111091985",
+    "title": "PersonaMem-v2: Towards Personalized Intelligence via Learning Implicit User Personas and Agentic Memory",
+    "doi": "https://doi.org/10.48550/arxiv.2512.06688",
+    "publication_date": "2025-12-07"
+  },
+  "abstract": "Personalization is one of the next milestones in advancing AI capability and alignment. We introduce PersonaMem-v2, the state-of-the-art dataset for LLM personalization that simulates 1,000 realistic user-chatbot interactions on 300+ scenarios, 20,000+ user preferences, and 128k-token context windows, where most user preferences are implicitly revealed to reflect real-world interactions. Using this data, we investigate how reinforcement fine-tuning enables a model to improve its long-context reasoning capabilities for user understanding and personalization. We also develop a framework for training an agentic memory system, which maintains a single, human-readable memory that grows with each user over time. In our experiments, frontier LLMs still struggle with implicit personalization, achieving only 37-48% accuracy. While they support long context windows, reasoning remains the bottleneck for implicit personalization tasks. Using reinforcement fine-tuning, we successfully train Qwen3-4B to outperforms GPT-5, reaching 53% accuracy in implicit personalization. Moreover, our agentic memory framework achieves state-of-the-art 55% accuracy while using 16x fewer input tokens, relying on a 2k-token memory instead of full 32k conversation histories. These results underscore the impact of our dataset and demonstrate agentic memory as a scalable path toward real-world personalized intelligence.",
+  "source_excerpt": [
+    {
+      "heading": "6 Conclusion and Future Work",
+      "locator": "https://arxiv.org/html/2512.06688v1#S6.p1",
+      "passage": "We introduce PersonaMem-v2: Implicit Personas, the state-of-the-art dataset designed for implicit personalization over long context, capturing 1,000 user personas and their realistic, dynamic, multimodal, multilingual, and multi-session user–chatbot interactions across 300+ conversation scenario. These conversations span 20,000+ cross-scenario user preferences from utility task–driven interactions like writing improvement and translation, reflecting how real-world users engage with AI systems in their everyday lives."
+    },
+    {
+      "heading": "6 Conclusion and Future Work",
+      "locator": "https://arxiv.org/html/2512.06688v1#S6.p2",
+      "passage": "Our results show that current frontier LLMs still struggle to interpret implicit user preferences. Besides, reasoning, not longer-context handling or memorization in frontier models, drives success in personalization. Existing personalization also varies systematically across preference types, suggesting reliance on population priors rather than individual behavior. With targeted reinforcement fine-tuning, a 4B reasoning model can outperform GPT-5, and our agentic memory framework further pushes performance to the state-of-the-art while remaining dramatically 16x more efficient, providing a scalable path toward real-world personalized intelligence."
+    }
+  ],
+  "primary_sha256": "9fe8e609076adc2ba25ca394afe109df2b8d230429a49f9500dd3bc208d4417d",
+  "enrichment_source": "alphaxiv-overview",
+  "enrichment_url": "https://www.alphaxiv.org/overview/2512.06688.md",
+  "enrichment_attempts": [
+    [
+      "alphaxiv-overview",
+      "ok"
+    ]
+  ],
+  "evidence_status": "READABLE_PRIMARY_EVIDENCE",
+  "verification_status": "PRIMARY_ID_TITLE_AUTHORS_AND_SECOND_RECORD_MATCH",
+  "local_note_paths": [],
+  "local_pdf_path": null
+}

@@ -1,0 +1,652 @@
+{
+  "shard_id": "shard-02",
+  "papers": [
+    {
+      "paper_id": "arxiv:2503.08026",
+      "dedup_key": "arxiv:2503.08026",
+      "title": "In Prospect and Retrospect: Reflective Memory Management for Long-term Personalized Dialogue Agents",
+      "authors": [
+        "Zhen Tan",
+        "Jun Yan",
+        "I-Hung Hsu",
+        "Rujun Han",
+        "Zifeng Wang",
+        "Long T. Le",
+        "Yiwen Song",
+        "Yanfei Chen",
+        "Hamid Palangi",
+        "George Lee",
+        "Anand Iyer",
+        "Tianlong Chen",
+        "Huan Liu",
+        "Chen-Yu Lee",
+        "Tomas Pfister"
+      ],
+      "year": 2025,
+      "venue": "ACL 2025",
+      "venue_url": "https://doi.org/10.18653/v1/2025.acl-long.413",
+      "source_url": "https://arxiv.org/abs/2503.08026v2",
+      "arxiv_version": "v2",
+      "arxiv_history": "[Submitted on 11 Mar 2025 (v1), last revised 28 Jul 2025 (this version, v2)]",
+      "arxiv_first_date": "2025/03/11",
+      "secondary": {
+        "kind": "crossref-publisher",
+        "url": "https://doi.org/10.18653/v1/2025.acl-long.413",
+        "doi": "10.18653/v1/2025.acl-long.413",
+        "title": "In Prospect and Retrospect: Reflective Memory Management for Long-term Personalized Dialogue Agents",
+        "authors": [
+          "Tan",
+          "Yan",
+          "Hsu",
+          "Han",
+          "Wang",
+          "Le",
+          "Song",
+          "Chen",
+          "Palangi",
+          "Lee",
+          "Iyer",
+          "Chen",
+          "Liu",
+          "Lee",
+          "Pfister"
+        ],
+        "venue": [
+          "Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)"
+        ],
+        "publication_date": {
+          "date-parts": [
+            [
+              2025
+            ]
+          ]
+        }
+      },
+      "abstract": "Large Language Models (LLMs) have made significant progress in open-ended dialogue, yet their inability to retain and retrieve relevant information from long-term interactions limits their effectiveness in applications requiring sustained personalization. External memory mechanisms have been proposed to address this limitation, enabling LLMs to maintain conversational continuity. However, existing approaches struggle with two key challenges. First, rigid memory granularity fails to capture the natural semantic structure of conversations, leading to fragmented and incomplete representations. Second, fixed retrieval mechanisms cannot adapt to diverse dialogue contexts and user interaction patterns. In this work, we propose Reflective Memory Management (RMM), a novel mechanism for long-term dialogue agents, integrating forward- and backward-looking reflections: (1) Prospective Reflection, which dynamically summarizes interactions across granularities-utterances, turns, and sessions-into a personalized memory bank for effective future retrieval, and (2) Retrospective Reflection, which iteratively refines the retrieval in an online reinforcement learning (RL) manner based on LLMs' cited evidence. Experiments show that RMM demonstrates consistent improvement across various metrics and benchmarks. For example, RMM shows more than 10% accuracy improvement over the baseline without memory management on the LongMemEval dataset.",
+      "source_excerpt": [
+        {
+          "heading": "8.1 Main Results",
+          "locator": "https://arxiv.org/html/2503.08026v2#S8.SS1.p2",
+          "passage": "History matters: Without any history, the LLM performs poorly, achieving a METEOR score of 5.2%\\% on MSC and 0.0%\\% accuracy on LongMemEval, showing the necessity of historical context."
+        },
+        {
+          "heading": "8.1 Main Results",
+          "locator": "https://arxiv.org/html/2503.08026v2#S8.SS1.p3",
+          "passage": "Long context is not enough: Long-context models struggle due to fixed context windows and the inclusion of noisy context. On MSC, scores remain low (e.g., METEOR below 20%\\%, BERT score under 40%\\%), and on LongMemEval, accuracy is lower than 58%\\%. This limitation highlights their inability to retain and utilize long-term knowledge."
+        },
+        {
+          "heading": "Limitations",
+          "locator": "https://arxiv.org/html/2503.08026v2#Sx1.p1",
+          "passage": "While the proposed RMM framework demonstrates significant improvements in retrieval relevance and response quality, it is not without limitations. First, RMM relies on reinforcement learning for memory reranking, which can be computationally expensive, especially for large-scale datasets or real-time applications. Second, the current framework primarily focuses on textual data, limiting its applicability to multi-modal dialogue systems that incorporate images, audio, or video. Additionally, the memory updating mechanism may require further optimization to handle dynamically evolving long-term user interactions efficiently."
+        },
+        {
+          "heading": "Limitations",
+          "locator": "https://arxiv.org/html/2503.08026v2#Sx1.p2",
+          "passage": "For future work, we plan to address these limitations by exploring more efficient reinforcement learning techniques and lightweight memory reranking strategies. We also aim to extend RMM to multi-modal dialogue systems to accommodate diverse user interactions. Furthermore, we will investigate privacy-preserving techniques to ensure safe deployment of RMM in real-world personalized dialogue applications where sensitive user data is involved."
+        },
+        {
+          "heading": "9 Conclusion",
+          "locator": "https://arxiv.org/html/2503.08026v2#S9.p1",
+          "passage": "We present RMM, a framework that integrates Prospective Reflection for structured, topic-based memory organization and Retrospective Reflection for dynamic memory reranking via reinforcement learning. Experimental results on benchmark datasets demonstrate that RMM outperforms state-of-the-art baselines in retrieval relevance and response quality for personalized dialogue tasks. By identifying limitations in existing memory management approaches—particularly those relying on fixed granularity and static retrievers, we highlight key challenges and avenues for future research in long-term dialogue memory modeling."
+        }
+      ],
+      "primary_sha256": "8f49a9357d77b9687fc2f48119f1a912598ae225e735cbeee58cc2c13dc62b9c",
+      "enrichment_source": "alphaxiv-overview",
+      "enrichment_url": "https://www.alphaxiv.org/overview/2503.08026.md",
+      "enrichment_attempts": [
+        [
+          "alphaxiv-overview",
+          "ok"
+        ]
+      ],
+      "evidence_status": "READABLE_PRIMARY_EVIDENCE",
+      "verification_status": "PRIMARY_ID_TITLE_AUTHORS_AND_SECOND_RECORD_MATCH",
+      "local_note_paths": [],
+      "local_pdf_path": null
+    },
+    {
+      "paper_id": "arxiv:2504.14225",
+      "dedup_key": "arxiv:2504.14225",
+      "title": "Know Me, Respond to Me: Benchmarking LLMs for Dynamic User Profiling and Personalized Responses at Scale",
+      "authors": [
+        "Bowen Jiang",
+        "Zhuoqun Hao",
+        "Young-Min Cho",
+        "Bryan Li",
+        "Yuan Yuan",
+        "Sihao Chen",
+        "Lyle Ungar",
+        "Camillo J. Taylor",
+        "Dan Roth"
+      ],
+      "year": 2025,
+      "venue": "COLM 2025",
+      "venue_url": "https://openreview.net/forum?id=6ox8XZGOqP",
+      "source_url": "https://arxiv.org/abs/2504.14225v2",
+      "arxiv_version": "v2",
+      "arxiv_history": "[Submitted on 19 Apr 2025 (v1), last revised 27 Oct 2025 (this version, v2)]",
+      "arxiv_first_date": "2025/04/19",
+      "secondary": {
+        "kind": "openreview-venue",
+        "url": "https://openreview.net/forum?id=6ox8XZGOqP",
+        "title": "Know Me, Respond to Me: Benchmarking LLMs for Dynamic User Profiling and Personalized Responses at Scale",
+        "authors": [
+          "Bowen Jiang",
+          "Zhuoqun Hao",
+          "Young Min Cho",
+          "Bryan Li",
+          "Yuan Yuan",
+          "Sihao Chen",
+          "Lyle Ungar",
+          "Camillo Jose Taylor",
+          "Dan Roth"
+        ],
+        "venue": "COLM 2025"
+      },
+      "abstract": "Large Language Models (LLMs) have emerged as personalized assistants for users across a wide range of tasks -- from offering writing support to delivering tailored recommendations or consultations. Over time, the interaction history between a user and an LLM can provide extensive information about an individual's traits and preferences. However, open questions remain on how well LLMs today can effectively leverage such history to (1) internalize the user's inherent traits and preferences, (2) track how the user profiling and preferences evolve over time, and (3) generate personalized responses accordingly in new scenarios. In this work, we introduce the PERSONAMEM benchmark. PERSONAMEM features curated user profiles with over 180 simulated user-LLM interaction histories, each containing up to 60 sessions of multi-turn conversations across 15 real-world tasks that require personalization. Given an in-situ user query, i.e. query issued by the user from the first-person perspective, we evaluate LLM chatbots' ability to identify the most suitable response according to the current state of the user's profile. We observe that current LLMs still struggle to recognize the dynamic evolution in users' profiles over time through direct prompting approaches. As a consequence, LLMs often fail to deliver responses that align with users' current situations and preferences, with frontier models such as GPT-4.1, o4-mini, GPT-4.5, o1, or Gemini-2.0 achieving only around 50% overall accuracy, suggesting room for improvement. We hope that PERSONAMEM, along with the user profile and conversation simulation pipeline, can facilitate future research in the development of truly user-aware chatbots. Code and data are available at github.com/bowen-upenn/PersonaMem.",
+      "source_excerpt": [
+        {
+          "heading": "6 Conclusion",
+          "locator": "https://arxiv.org/html/2504.14225v2#S6.p1",
+          "passage": "In this paper, we introduce the PersonaMem benchmark, featuring scalable and persona-oriented multi-session user-LLM interaction histories, as well as fine-grained in-situ user query types designed to evaluate LLM capabilities in memorizing, tracking, and incorporating users’ dynamic profiles into personalized responses. Through comprehensive assessments of 15 state-of-the-art LLM models and retrieval-based methods, we highlight current challenges in enabling LLMs to deliver truly personalized conversations with users, especially in novel scenarios and long contexts. We hope that our benchmark opens new avenues for future exploration and advancement in personalized LLM chatbot development."
+        }
+      ],
+      "primary_sha256": "cea2c6d23d5366af9c77340e16266a3ca173daa30ce179eb3144f20974793b89",
+      "enrichment_source": "alphaxiv-overview",
+      "enrichment_url": "https://www.alphaxiv.org/overview/2504.14225.md",
+      "enrichment_attempts": [
+        [
+          "alphaxiv-overview",
+          "ok"
+        ]
+      ],
+      "evidence_status": "READABLE_PRIMARY_EVIDENCE",
+      "verification_status": "PRIMARY_ID_TITLE_AUTHORS_AND_SECOND_RECORD_MATCH",
+      "local_note_paths": [],
+      "local_pdf_path": null
+    },
+    {
+      "paper_id": "arxiv:2504.19413",
+      "dedup_key": "arxiv:2504.19413",
+      "title": "Mem0: Building Production-Ready AI Agents with Scalable Long-Term Memory",
+      "authors": [
+        "Prateek Chhikara",
+        "Dev Khant",
+        "Saket Aryan",
+        "Taranjeet Singh",
+        "Deshraj Yadav"
+      ],
+      "year": 2025,
+      "venue": "ECAI 2025",
+      "venue_url": "https://doi.org/10.3233/FAIA251160",
+      "source_url": "https://arxiv.org/abs/2504.19413v1",
+      "arxiv_version": "v1",
+      "arxiv_history": "[Submitted on 28 Apr 2025]",
+      "arxiv_first_date": "2025/04/28",
+      "secondary": {
+        "kind": "archived-openalex-title + fresh arxiv author list",
+        "url": "https://openalex.org/W4415428439",
+        "title": "Mem0: Building Production-Ready AI Agents with Scalable Long-Term Memory",
+        "doi": "https://doi.org/10.3233/faia251160",
+        "checked_on": "2026-11-22"
+      },
+      "abstract": "Large Language Models (LLMs) have demonstrated remarkable prowess in generating contextually coherent responses, yet their fixed context windows pose fundamental challenges for maintaining consistency over prolonged multi-session dialogues. We introduce Mem0, a scalable memory-centric architecture that addresses this issue by dynamically extracting, consolidating, and retrieving salient information from ongoing conversations. Building on this foundation, we further propose an enhanced variant that leverages graph-based memory representations to capture complex relational structures among conversational elements. Through comprehensive evaluations on LOCOMO benchmark, we systematically compare our approaches against six baseline categories: (i) established memory-augmented systems, (ii) retrieval-augmented generation (RAG) with varying chunk sizes and k-values, (iii) a full-context approach that processes the entire conversation history, (iv) an open-source memory solution, (v) a proprietary model system, and (vi) a dedicated memory management platform. Empirical results show that our methods consistently outperform all existing memory systems across four question categories: single-hop, temporal, multi-hop, and open-domain. Notably, Mem0 achieves 26% relative improvements in the LLM-as-a-Judge metric over OpenAI, while Mem0 with graph memory achieves around 2% higher overall score than the base configuration. Beyond accuracy gains, we also markedly reduce computational overhead compared to full-context method. In particular, Mem0 attains a 91% lower p95 latency and saves more than 90% token cost, offering a compelling balance between advanced reasoning capabilities and practical deployment constraints. Our findings highlight critical role of structured, persistent memory mechanisms for long-term conversational coherence, paving the way for more reliable and efficient LLM-driven AI agents.",
+      "source_excerpt": [
+        {
+          "locator": "https://arxiv.org/html/2504.19413#S4.T2",
+          "caption": "Table 2: Performance comparison of various baselines with proposed methods. Latency measurements show p50 (median) and p95 (95th percentile) values in seconds for both search time (time taken to fetch memories/chunks) and total time (time to generate the complete response). Overall LLM-as-a-Judge score (J\\mathrm{J}) represents the quality metric of the generated responses on the entire LOCOMO dataset.",
+          "rows": [
+            "Full-context 26031 - - 9.870 17.117 72.90 ±\\pm 0.19%",
+            "OpenAI 4437 - - 0.466 0.889 52.90 ±\\pm 0.14%",
+            "Mem0 1764 0.148 0.200 0.708 1.440 66.88 ±\\pm 0.15%",
+            "Mem0g\\texttt{Mem0}^{\\tiny g} 3616 0.476 0.657 1.091 2.590 68.44 ±\\pm 0.17%"
+          ]
+        },
+        {
+          "heading": "5 Conclusion and Future Work",
+          "locator": "https://arxiv.org/html/2504.19413v1#S5.p1",
+          "passage": "We have introduced Mem0 and Mem0g\\texttt{Mem0}^{\\tiny g}, two complementary memory architectures that overcome the intrinsic limitations of fixed context windows in LLMs. By dynamically extracting, consolidating, and retrieving compact memory representations, Mem0 achieves state-of-the-art performance across single-hop and multi-hop reasoning, while Mem0g\\texttt{Mem0}^{\\tiny g}’s graph-based extensions unlock significant gains in temporal and open-domain tasks. On the LOCOMO benchmark, our methods deliver 5%, 11%, and 7% relative improvements in single-hop, temporal, and multi-hop reasoning question types over best performing methods in respective question type and reduce p95 latency by over 91% compared to full-context baselines—demonstrating a powerful balance between precision and responsiveness. Mem0’s dense memory pipeline excels at rapid retrieval for straightforward queries, minimizing token usage and computational overhead. In contrast, Mem0g\\texttt{Mem0}^{\\tiny g}’s structured graph representations provide nuanced relational clarity, enabling complex event sequencing and rich context integration without sacrificing practical efficiency. Together, they form a versatile memory toolkit that adapts to diverse conversational demands while remaining deployable at scale."
+        },
+        {
+          "heading": "5 Conclusion and Future Work",
+          "locator": "https://arxiv.org/html/2504.19413v1#S5.p2",
+          "passage": "Future research directions include optimizing graph operations to reduce the latency overhead in Mem0g\\texttt{Mem0}^{\\tiny g}, exploring hierarchical memory architectures that blend efficiency with relational representation, and developing more sophisticated memory consolidation mechanisms inspired by human cognitive processes. Additionally, extending our memory frameworks to domains beyond conversational scenarios, such as procedural reasoning and multimodal interactions, would further validate their broader applicability. By addressing the fundamental limitations of fixed context windows, our work represents a significant advancement toward conversational AI systems capable of maintaining coherent, contextually rich interactions over extended periods, much like their human counterparts."
+        }
+      ],
+      "primary_sha256": "6d78c210a38ee76f27f4972dbfdbf0209f7f2c526f4f47360eb4f32772a66d9e",
+      "enrichment_source": "alphaxiv-overview",
+      "enrichment_url": "https://www.alphaxiv.org/overview/2504.19413.md",
+      "enrichment_attempts": [
+        [
+          "alphaxiv-overview",
+          "ok"
+        ]
+      ],
+      "evidence_status": "READABLE_PRIMARY_EVIDENCE",
+      "verification_status": "PRIMARY_ID_TITLE_AUTHORS_AND_SECOND_RECORD_MATCH",
+      "local_note_paths": [],
+      "local_pdf_path": null
+    },
+    {
+      "paper_id": "arxiv:2507.05257",
+      "dedup_key": "arxiv:2507.05257",
+      "title": "Evaluating Memory in LLM Agents via Incremental Multi-Turn Interactions",
+      "authors": [
+        "Yuanzhe Hu",
+        "Yu Wang",
+        "Julian McAuley"
+      ],
+      "year": 2026,
+      "venue": "ICLR 2026",
+      "venue_url": "https://iclr.cc/virtual/2026/poster/10010781",
+      "source_url": "https://arxiv.org/abs/2507.05257v4",
+      "arxiv_version": "v4",
+      "arxiv_history": "[Submitted on 7 Jul 2025 (v1), last revised 28 Jun 2026 (this version, v4)]",
+      "arxiv_first_date": "2025/07/07",
+      "secondary": {
+        "kind": "archived-openalex-title + fresh arxiv author list",
+        "url": "https://openalex.org/W4415971869",
+        "title": "Evaluating Memory in LLM Agents via Incremental Multi-Turn Interactions",
+        "doi": "https://doi.org/10.48550/arxiv.2507.05257",
+        "checked_on": "2026-11-22"
+      },
+      "abstract": "Recent benchmarks for Large Language Model (LLM) agents primarily focus on evaluating reasoning, planning, and execution capabilities, while another critical component-memory, encompassing how agents memorize, update, and retrieve long-term information-is under-evaluated due to the lack of benchmarks. We term agents with memory mechanisms as memory agents. In this paper, based on classic theories from memory science and cognitive science, we identify four core competencies essential for memory agents: accurate retrieval, test-time learning, long-range understanding, and selective forgetting. Existing benchmarks either rely on limited context lengths or are tailored for static, long-context settings like book-based QA, which do not reflect the interactive, multi-turn nature of memory agents that incrementally accumulate information. Moreover, no existing benchmarks cover all four competencies. We introduce MemoryAgentBench, a new benchmark specifically designed for memory agents. Our benchmark transforms existing long-context datasets and incorporates newly constructed datasets into a multi-turn format, effectively simulating the incremental information processing characteristic of memory agents. By carefully selecting and curating datasets, our benchmark provides comprehensive coverage of the four core memory competencies outlined above, thereby offering a systematic and challenging testbed for assessing memory quality. We evaluate a diverse set of memory agents, ranging from simple context-based and retrieval-augmented generation (RAG) systems to advanced agents with external memory modules and tool integration. Empirical results reveal that current methods fall short of mastering all four competencies, underscoring the need for further research into comprehensive memory mechanisms for LLM agents.",
+      "source_excerpt": [
+        {
+          "locator": "https://arxiv.org/abs/2507.05257",
+          "passage": [
+            "We evaluate a diverse set of memory agents, ranging from simple context-based and retrieval-augmented generation (RAG) systems to advanced agents with external memory modules and tool integration.",
+            "Empirical results reveal that current methods fall short of mastering all four competencies, underscoring the need for further research into comprehensive memory mechanisms for LLM agents."
+          ]
+        },
+        {
+          "heading": "4.2 Overall Performance Comparison",
+          "locator": "https://arxiv.org/html/2507.05257v4#S4.SS2.p1",
+          "passage": "Table 3 presents the overall performance across different benchmarks. We summarize the key findings as follows: (1) Superiority of RAG methods in Accurate Retrieval Tasks. Most RAG Agents are better than the backbone model “GPT-4o-mini” in the tasks within the Accurate Retrieval Category. This matches our intuition where RAG agents typically excel at extracting a small snippet of text that is crucial for answering the question. (2) Superiority of Long-Context Models in Test-Time Learning and Long-Range Understanding. Long-context models achieve the best performance on TTL and LRU. This highlights a fundamental limitation of RAG methods and commercial memory agents, which still follow an agentic RAG paradigm. These systems retrieve only partial information from the past context, lacking the ability to capture a holistic understanding of the input—let alone perform learning across it. (3) Limitation of All Existing Methods on Selective Forgetting. Although being a well-discussed task in model-editing community (Mitchell et al., 2022; Fang et al., 2024), forgetting out-of-date memory poses a significant challenge on memory agents. We observe that all methods fail on the multi-hop situation (with achieving at most 28% accuracy). Only long context agents can achieve fairly reasonable results on single-hop scenarios. In Section 4.3.4, we show that current reasoning models can have much better performance, while it does not change the conclusion that Selective Forgetting still poses a significant challenge to all memory mechanisms."
+        },
+        {
+          "heading": "4.3 Analysis and Ablation Study",
+          "locator": "https://arxiv.org/html/2507.05257v4#S4.SS3.p1",
+          "passage": "In this section, we present experiments and analysis along five dimensions: input chunk size, retrieval top-kk, backbone model, and dataset validation. Additional results are provided in the appendix, including compuational latency (Appendix E.5), context length analysis (Appendix E.4), latency and GPU memory usage comparisons (Appendix E.5, E.6), further details on chunk size and top-kk ablations (Appendix E.2, E.3), as well as the Cost-Performance estimation (Appendix I)."
+        },
+        {
+          "heading": "5 Conclusion",
+          "locator": "https://arxiv.org/html/2507.05257v4#S5.p1",
+          "passage": "In this paper, we introduce MemoryAgentBench, a unified benchmark designed to evaluate memory agents across four essential competencies: accurate retrieval, test-time learning, long-range understanding, and selective forgetting. While prior benchmarks focus largely on skill execution or long-context question answering, MemoryAgentBench fills a critical gap by assessing how agents store, update, and utilize long-term information across multi-turn interactions. To build this benchmark, we restructure existing datasets and propose two new ones—EventQA and FactConsolidation—tailored to stress specific memory behaviors often overlooked in prior work. We evaluate a wide spectrum of agents, including long-context models, RAG-based systems, and commercial memory agents, under a consistent evaluation protocol. Our results reveal that, despite recent advances, current memory agents still exhibit substantial limitations when faced with tasks requiring dynamic memory updates and long-range consistency. One limitation of our work is that due to budget constraints, so we could only conduct experiments on some relatively representative Memory Agents. As future work, we aim to provide more evaluation results for more memory agents."
+        }
+      ],
+      "primary_sha256": "d2b14b766dda3ca9a95c97c87edd56c99040ee55b54fbcc8a0681142b81b0e91",
+      "enrichment_source": "alphaxiv-overview",
+      "enrichment_url": "https://www.alphaxiv.org/overview/2507.05257.md",
+      "enrichment_attempts": [
+        [
+          "alphaxiv-overview",
+          "ok"
+        ]
+      ],
+      "evidence_status": "READABLE_PRIMARY_EVIDENCE",
+      "verification_status": "PRIMARY_ID_TITLE_AUTHORS_AND_SECOND_RECORD_MATCH",
+      "local_note_paths": [],
+      "local_pdf_path": null
+    },
+    {
+      "paper_id": "arxiv:2508.07664",
+      "dedup_key": "arxiv:2508.07664",
+      "title": "Understanding Users' Privacy Perceptions Towards LLM's RAG-based Memory",
+      "authors": [
+        "Shuning Zhang",
+        "Rongjun Ma",
+        "Ying Ma",
+        "Shixuan Li",
+        "Yiqun Xu",
+        "Xin Yi",
+        "Hewu Li"
+      ],
+      "year": 2025,
+      "venue": "HAIPS 2025 (workshop)",
+      "venue_url": "https://doi.org/10.1145/3733816.3760750",
+      "source_url": "https://arxiv.org/abs/2508.07664v1",
+      "arxiv_version": "v1",
+      "arxiv_history": "[Submitted on 11 Aug 2025]",
+      "arxiv_first_date": "2025/08/11",
+      "secondary": {
+        "kind": "crossref-publisher",
+        "url": "https://doi.org/10.1145/3733816.3760750",
+        "doi": "10.1145/3733816.3760750",
+        "title": "Understanding Users' Privacy Perceptions Towards LLM's RAG-based Memory",
+        "authors": [
+          "Zhang",
+          "Ma",
+          "Ma",
+          "Li",
+          "Xu",
+          "Yi",
+          "Li"
+        ],
+        "venue": [
+          "Proceedings of the 2025 Workshop on Human-Centered AI Privacy and Security"
+        ],
+        "publication_date": {
+          "date-parts": [
+            [
+              2025,
+              10,
+              13
+            ]
+          ]
+        }
+      },
+      "abstract": "Large Language Models (LLMs) are increasingly integrating memory functionalities to provide personalized and context-aware interactions. However, user understanding, practices and expectations regarding these memory systems are not yet well understood. This paper presents a thematic analysis of semi-structured interviews with 18 users to explore their mental models of LLM's Retrieval Augmented Generation (RAG)-based memory, current usage practices, perceived benefits and drawbacks, privacy concerns and expectations for future memory systems. Our findings reveal diverse and often incomplete mental models of how memory operates. While users appreciate the potential for enhanced personalization and efficiency, significant concerns exist regarding privacy, control and the accuracy of remembered information. Users express a desire for granular control over memory generation, management, usage and updating, including clear mechanisms for reviewing, editing, deleting and categorizing memories, as well as transparent insight into how memories and inferred information are used. We discuss design implications for creating more user-centric, transparent, and trustworthy LLM memory systems.",
+      "source_excerpt": [
+        {
+          "heading": "5. Discussions and Future Work",
+          "locator": "https://arxiv.org/html/2508.07664v1#S5.p1",
+          "passage": "Our study reveals a significant disconnect between the functionality of emerging LLM memory systems and the mental models, expectations, and concerns of users. The findings highlight a critical need for more transparent, controllable, and user-centric memory designs. In this section, we discuss the core tensions emerging from our data, the discrepancy between user mental models and system reality, and the perennial challenge of balancing personalization with privacy, before outlining concrete design implications and directions for future work."
+        },
+        {
+          "heading": "5.4. Limitations",
+          "locator": "https://arxiv.org/html/2508.07664v1#S5.SS4.p1",
+          "passage": "We acknowledged that this paper has two limitaitons. As our study is certered on Chinese users under Chinese regulations, there may be regulatory nuances and difference (e.g., GDPR-applied regions or CCPA-related regions). Our participants are also biased towards young students, which possess higher education and literacy than the average. As we find they are subject ot privacy risks, we believe more efforts is needed to investigate and prevent the privacy risks associated with memories for the generic public. We acknowledged that different cultures has nuanced privacy preferences differences and regard the trade-offs’ examination in other cultures and regions as our future work. Besides, we primarily target ChatGPT, which is the product most participants has used which has memory features. There are other products like Gemini or open-sourced agent frameworks which may have different implementations of memory features. We regarded them as the future work."
+        }
+      ],
+      "primary_sha256": "b6a85a1abbdab21d614efc4fbb7377ec686a3843f1f7ed7fb15524c02b3ee08f",
+      "enrichment_source": "alphaxiv-abs",
+      "enrichment_url": "https://www.alphaxiv.org/abs/2508.07664.md",
+      "enrichment_attempts": [
+        [
+          "alphaxiv-overview",
+          "HTTP Error 404: Not Found"
+        ],
+        [
+          "alphaxiv-abs",
+          "ok"
+        ]
+      ],
+      "evidence_status": "READABLE_PRIMARY_EVIDENCE",
+      "verification_status": "PRIMARY_ID_TITLE_AUTHORS_AND_SECOND_RECORD_MATCH",
+      "local_note_paths": [],
+      "local_pdf_path": null
+    },
+    {
+      "paper_id": "arxiv:2512.06688",
+      "dedup_key": "arxiv:2512.06688",
+      "title": "PersonaMem-v2: Towards Personalized Intelligence via Learning Implicit User Personas and Agentic Memory",
+      "authors": [
+        "Bowen Jiang",
+        "Yuan Yuan",
+        "Maohao Shen",
+        "Zhuoqun Hao",
+        "Zhangchen Xu",
+        "Zichen Chen",
+        "Ziyi Liu",
+        "Anvesh Rao Vijjini",
+        "Jiashu He",
+        "Hanchao Yu",
+        "Radha Poovendran",
+        "Gregory Wornell",
+        "Lyle Ungar",
+        "Dan Roth",
+        "Sihao Chen",
+        "Camillo Jose Taylor"
+      ],
+      "year": 2025,
+      "venue": "arXiv preprint",
+      "venue_url": null,
+      "source_url": "https://arxiv.org/abs/2512.06688v1",
+      "arxiv_version": "v1",
+      "arxiv_history": "[Submitted on 7 Dec 2025]",
+      "arxiv_first_date": "2025/12/07",
+      "secondary": {
+        "kind": "openalex-preprint",
+        "url": "https://openalex.org/W7111091985",
+        "title": "PersonaMem-v2: Towards Personalized Intelligence via Learning Implicit User Personas and Agentic Memory",
+        "doi": "https://doi.org/10.48550/arxiv.2512.06688",
+        "publication_date": "2025-12-07"
+      },
+      "abstract": "Personalization is one of the next milestones in advancing AI capability and alignment. We introduce PersonaMem-v2, the state-of-the-art dataset for LLM personalization that simulates 1,000 realistic user-chatbot interactions on 300+ scenarios, 20,000+ user preferences, and 128k-token context windows, where most user preferences are implicitly revealed to reflect real-world interactions. Using this data, we investigate how reinforcement fine-tuning enables a model to improve its long-context reasoning capabilities for user understanding and personalization. We also develop a framework for training an agentic memory system, which maintains a single, human-readable memory that grows with each user over time. In our experiments, frontier LLMs still struggle with implicit personalization, achieving only 37-48% accuracy. While they support long context windows, reasoning remains the bottleneck for implicit personalization tasks. Using reinforcement fine-tuning, we successfully train Qwen3-4B to outperforms GPT-5, reaching 53% accuracy in implicit personalization. Moreover, our agentic memory framework achieves state-of-the-art 55% accuracy while using 16x fewer input tokens, relying on a 2k-token memory instead of full 32k conversation histories. These results underscore the impact of our dataset and demonstrate agentic memory as a scalable path toward real-world personalized intelligence.",
+      "source_excerpt": [
+        {
+          "heading": "6 Conclusion and Future Work",
+          "locator": "https://arxiv.org/html/2512.06688v1#S6.p1",
+          "passage": "We introduce PersonaMem-v2: Implicit Personas, the state-of-the-art dataset designed for implicit personalization over long context, capturing 1,000 user personas and their realistic, dynamic, multimodal, multilingual, and multi-session user–chatbot interactions across 300+ conversation scenario. These conversations span 20,000+ cross-scenario user preferences from utility task–driven interactions like writing improvement and translation, reflecting how real-world users engage with AI systems in their everyday lives."
+        },
+        {
+          "heading": "6 Conclusion and Future Work",
+          "locator": "https://arxiv.org/html/2512.06688v1#S6.p2",
+          "passage": "Our results show that current frontier LLMs still struggle to interpret implicit user preferences. Besides, reasoning, not longer-context handling or memorization in frontier models, drives success in personalization. Existing personalization also varies systematically across preference types, suggesting reliance on population priors rather than individual behavior. With targeted reinforcement fine-tuning, a 4B reasoning model can outperform GPT-5, and our agentic memory framework further pushes performance to the state-of-the-art while remaining dramatically 16x more efficient, providing a scalable path toward real-world personalized intelligence."
+        }
+      ],
+      "primary_sha256": "9fe8e609076adc2ba25ca394afe109df2b8d230429a49f9500dd3bc208d4417d",
+      "enrichment_source": "alphaxiv-overview",
+      "enrichment_url": "https://www.alphaxiv.org/overview/2512.06688.md",
+      "enrichment_attempts": [
+        [
+          "alphaxiv-overview",
+          "ok"
+        ]
+      ],
+      "evidence_status": "READABLE_PRIMARY_EVIDENCE",
+      "verification_status": "PRIMARY_ID_TITLE_AUTHORS_AND_SECOND_RECORD_MATCH",
+      "local_note_paths": [],
+      "local_pdf_path": null
+    },
+    {
+      "paper_id": "arxiv:2601.01885",
+      "dedup_key": "arxiv:2601.01885",
+      "title": "Agentic Memory: Learning Unified Long-Term and Short-Term Memory Management for Large Language Model Agents",
+      "authors": [
+        "Yi Yu",
+        "Liuyi Yao",
+        "Yuexiang Xie",
+        "Qingquan Tan",
+        "Jiaqi Feng",
+        "Yaliang Li",
+        "Libing Wu"
+      ],
+      "year": 2026,
+      "venue": "ACL 2026",
+      "venue_url": "https://aclanthology.org/2026.acl-long.981/",
+      "source_url": "https://arxiv.org/abs/2601.01885v3",
+      "arxiv_version": "v3",
+      "arxiv_history": "[Submitted on 5 Jan 2026 (v1), last revised 23 Jul 2026 (this version, v3)]",
+      "arxiv_first_date": "2026/01/05",
+      "secondary": {
+        "kind": "archived-openalex-title + fresh arxiv author list",
+        "url": "https://openalex.org/W7166825402",
+        "title": "Agentic Memory: Learning Unified Long-Term and Short-Term Memory Management for Large Language Model Agents",
+        "doi": "https://doi.org/10.18653/v1/2026.acl-long.981",
+        "checked_on": "2026-11-22"
+      },
+      "abstract": "Large language model (LLM) agents face fundamental limitations in long-horizon reasoning due to finite context windows, making effective memory management critical. Existing methods typically handle long-term memory (LTM) and short-term memory (STM) as separate components, relying on heuristics or auxiliary controllers, which limits adaptability and end-to-end optimization. In this paper, we propose Agentic Memory (AgeMem), a unified framework that integrates LTM and STM management directly into the agent's policy. AgeMem exposes memory operations as tool-based actions, enabling the LLM agent to autonomously decide what and when to store, retrieve, update, summarize, or discard information. To train such unified behaviors, we propose a three-stage progressive reinforcement learning strategy and design a step-wise GRPO to address sparse and discontinuous rewards induced by memory operations. Experiments on five long-horizon benchmarks demonstrate that AgeMem consistently outperforms strong memory-augmented baselines across multiple LLM backbones, achieving improved task performance, higher-quality long-term memory, and more efficient context usage.",
+      "source_excerpt": [
+        {
+          "locator": "https://arxiv.org/abs/2601.01885",
+          "passage": [
+            "To train such unified behaviors, we propose a three-stage progressive reinforcement learning strategy and design a step-wise GRPO to address sparse and discontinuous rewards induced by memory operations.",
+            "Experiments on five long-horizon benchmarks demonstrate that AgeMem consistently outperforms strong memory-augmented baselines across multiple LLM backbones, achieving improved task performance, higher-quality long-term memory, and more efficient context usage."
+          ]
+        },
+        {
+          "heading": "4.2 Main Results",
+          "locator": "https://arxiv.org/html/2601.01885v3#S4.SS2.p1",
+          "passage": "Comparison with counterparts. Table 2 shows that AgeMem achieves the highest average performance on both Qwen2.5-7B-Instruct (41.96%) and Qwen3-4B-Instruct (54.31%), outperforming all baselines across five datasets with relative gains of 49.59% and 23.52% over no-memory, respectively. Compared to the best baselines (Mem0 and A-Mem), AgeMem improves by 4.82 and 8.57 percentage points on average. RL training contributes 8.53 and 8.72 percentage points of improvement over AgeMem-noRL, validating the three-stage progressive RL strategy."
+        },
+        {
+          "heading": "4.2 Main Results",
+          "locator": "https://arxiv.org/html/2601.01885v3#S4.SS2.p2",
+          "passage": "Quality of stored long-term memories. To evaluate the quality of stored memories, we leverage the ground-truth facts provided in the HotpotQA dataset and assess the relevance between stored memories and these facts using an LLM-based evaluator. Figure 2 presents the Memory Quality (MQ) scores for different baselines. AgeMem achieves the highest memory quality on both model backbones, with MQ scores of 0.533 and 0.605, respectively. This indicates that the unified memory management framework not only improves task performance but also promotes the storage of high-quality, reusable knowledge. The comparison with baseline methods further validates that AgeMem’s tool-based memory operations lead to more selective and higher-quality memory construction. Effectiveness of STM management. We evaluate the effectiveness of STM management by measuring the prompt token count under different configurations on HotpotQA. Figure 3 shows that AgeMem successfully reduces prompt token usage compared to variants without STM tools (-RAG). On Qwen2.5-7B-Instruct, AgeMem uses 2,117 tokens on average, compared to 2,186 tokens for AgeMem-RAG, representing a reduction of 3.1%. On Qwen3-4B-Instruct, the reduction is even more pronounced: AgeMem uses 2,191 tokens versus 2,310 tokens for AgeMem-RAG, a reduction of 5.1%. These results demonstrate that the learned STM management tools effectively control context expansion, enabling more efficient token usage while maintaining task performance."
+        },
+        {
+          "heading": "Limitations",
+          "locator": "https://arxiv.org/html/2601.01885v3#Sx2.p1",
+          "passage": "While AgeMem demonstrates strong performance across multiple settings, there remain opportunities for further extension. The current implementation adopts a fixed set of memory management tools, which provides a clear and effective abstraction but could be extended to support more fine-grained control in future work."
+        },
+        {
+          "heading": "Limitations",
+          "locator": "https://arxiv.org/html/2601.01885v3#Sx2.p2",
+          "passage": "In addition, although we evaluate our approach on five representative long-horizon benchmarks and demonstrate zero-shot transfer across domains, these settings remain relatively controlled compared to open-ended real-world deployments. Evaluation in persistent, long-term dialogue or real-user interaction scenarios is an important next step, and we present our current study as establishing cross-domain transfer under controlled conditions as a foundation for such future work."
+        },
+        {
+          "heading": "5 Conclusion",
+          "locator": "https://arxiv.org/html/2601.01885v3#S5.p1",
+          "passage": "In this work, we propose Agentic Memory (AgeMem), a unified memory management framework that enables LLM-based agents to jointly control long-term and short-term memory through learnable, tool-based actions. By integrating memory operations directly into the agent’s policy and training them with a progressive reinforcement learning strategy, AgeMem replaces heuristic memory pipelines with an end-to-end optimized solution. Extensive experiments across diverse long-horizon benchmarks show that AgeMem improves both task performance and memory quality while maintaining efficient context usage. These results highlight the importance of unified, agent-centric memory policies and suggest a promising direction for building scalable and adaptive LLM agents capable of long-term reasoning."
+        }
+      ],
+      "primary_sha256": "98e03c01b2e2e9487ffaa61f5a65a28e5d913b2852016b6d8397d126e86f9d8d",
+      "enrichment_source": "alphaxiv-overview",
+      "enrichment_url": "https://www.alphaxiv.org/overview/2601.01885.md",
+      "enrichment_attempts": [
+        [
+          "alphaxiv-overview",
+          "ok"
+        ]
+      ],
+      "evidence_status": "READABLE_PRIMARY_EVIDENCE",
+      "verification_status": "PRIMARY_ID_TITLE_AUTHORS_AND_SECOND_RECORD_MATCH",
+      "local_note_paths": [],
+      "local_pdf_path": null
+    },
+    {
+      "paper_id": "arxiv:2601.13722",
+      "dedup_key": "arxiv:2601.13722",
+      "title": "OP-Bench: Benchmarking Over-Personalization for Memory-Augmented Personalized Conversational Agents",
+      "authors": [
+        "Yulin Hu",
+        "Zimo Long",
+        "Jiahe Guo",
+        "Xingyu Sui",
+        "Xing Fu",
+        "Weixiang Zhao",
+        "Yanyan Zhao",
+        "Bing Qin"
+      ],
+      "year": 2026,
+      "venue": "EMNLP 2026",
+      "venue_url": "https://doi.org/10.18653/2026.emnlp-main.1168",
+      "source_url": "https://arxiv.org/abs/2601.13722v2",
+      "arxiv_version": "v2",
+      "arxiv_history": "[Submitted on 20 Jan 2026 (v1), last revised 26 Sep 2026 (this version, v2)]",
+      "arxiv_first_date": "2026/01/20",
+      "secondary": {
+        "kind": "crossref-publisher",
+        "url": "https://doi.org/10.18653/2026.emnlp-main.1168",
+        "doi": "10.18653/2026.emnlp-main.1168",
+        "title": "OP-Bench: Benchmarking Over-Personalization for Memory-Augmented Personalized Conversational Agents",
+        "authors": [
+          "Hu",
+          "Long",
+          "Guo",
+          "Sui",
+          "Fu",
+          "Zhao",
+          "Zhao",
+          "Qin"
+        ],
+        "venue": [
+          "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing"
+        ],
+        "publication_date": {
+          "date-parts": [
+            [
+              2026
+            ]
+          ]
+        }
+      },
+      "abstract": "Memory-augmented conversational agents enable personalized interactions using long-term user memory and have gained substantial traction. However, existing benchmarks primarily focus on whether agents can recall and apply user information, while overlooking whether such personalization is used appropriately. In fact, agents may overuse personal information, producing responses that feel forced, intrusive, or socially inappropriate to users. We refer to this issue as \\emph{over-personalization}. In this work, we formalize over-personalization into three types: Irrelevance, Repetition, and Sycophancy, and introduce \\textbf{OP-Bench} a benchmark of 1,700 verified instances constructed from long-horizon dialogue histories. Using \\textbf{OP-Bench}, we evaluate multiple large language models and memory-augmentation methods, and find that over-personalization is widespread when memory is introduced. Further analysis reveals that agents tend to retrieve and over-attend to user memories even when unnecessary. To address this issue, we propose \\textbf{Self-ReCheck}, a lightweight, model-agnostic memory filtering mechanism that mitigates over-personalization while preserving personalization performance. Our work takes an initial step toward more controllable and appropriate personalization in memory-augmented dialogue systems.",
+      "source_excerpt": [
+        {
+          "heading": "Appendix C Additional Experimental Results",
+          "locator": "https://arxiv.org/html/2601.13722v2#A3.p1",
+          "passage": "This section reports additional experimental results and supporting analyses that complement the findings presented in the main paper."
+        },
+        {
+          "heading": "5 Conclusion",
+          "locator": "https://arxiv.org/html/2601.13722v2#S5.p1",
+          "passage": "We introduce OP-Bench, the first benchmark to quantify over-personalization in memory-augmented agents across Irrelevance, Sycophancy, and Repetition. Evaluating 30 configurations reveals that memory mechanisms trigger ’memory hijacking,’ where models attend to memories over 2x more than queries. This causes OP-Bench scores to drop by 26.2%–61.1% due to aggressive, irrelevant retrieval. We further evaluate existing post-processing strategies and find that they provide only limited improvement and often reduce personalization performance on LoCoMo. These findings highlight over-personalization as a challenging and largely unresolved problem in memory-augmented dialogue systems."
+        }
+      ],
+      "primary_sha256": "20c3de4d56e064107d05eb879563cc37856fc5e3a4e0d6300ff25cbd71dd3269",
+      "enrichment_source": "alphaxiv-abs",
+      "enrichment_url": "https://www.alphaxiv.org/abs/2601.13722.md",
+      "enrichment_attempts": [
+        [
+          "alphaxiv-overview",
+          "HTTP Error 404: Not Found"
+        ],
+        [
+          "alphaxiv-abs",
+          "ok"
+        ]
+      ],
+      "evidence_status": "READABLE_PRIMARY_EVIDENCE",
+      "verification_status": "PRIMARY_ID_TITLE_AUTHORS_AND_SECOND_RECORD_MATCH",
+      "local_note_paths": [],
+      "local_pdf_path": null
+    },
+    {
+      "paper_id": "arxiv:2602.16313",
+      "dedup_key": "arxiv:2602.16313",
+      "title": "MemoryArena: Benchmarking Agent Memory in Interdependent Multi-Session Agentic Tasks",
+      "authors": [
+        "Zexue He",
+        "Yu Wang",
+        "Churan Zhi",
+        "Yuanzhe Hu",
+        "Tzu-Ping Chen",
+        "Lang Yin",
+        "Ze Chen",
+        "Tong Arthur Wu",
+        "Siru Ouyang",
+        "Zihan Wang",
+        "Jiaxin Pei",
+        "Julian McAuley",
+        "Yejin Choi",
+        "Alex Pentland"
+      ],
+      "year": 2026,
+      "venue": "ICML 2026",
+      "venue_url": "https://icml.cc/virtual/2026/poster/64842",
+      "source_url": "https://arxiv.org/abs/2602.16313v2",
+      "arxiv_version": "v2",
+      "arxiv_history": "[Submitted on 18 Feb 2026 (v1), last revised 17 Sep 2026 (this version, v2)]",
+      "arxiv_first_date": "2026/02/18",
+      "secondary": {
+        "kind": "archived-openalex-title + fresh arxiv author list",
+        "url": "https://openalex.org/W7130567193",
+        "title": "MemoryArena: Benchmarking Agent Memory in Interdependent Multi-Session Agentic Tasks",
+        "doi": "https://doi.org/10.48550/arxiv.2602.16313",
+        "checked_on": "2026-11-22"
+      },
+      "abstract": "Existing evaluations of agents with memory typically assess memorization and action in isolation. One class of benchmarks evaluates memorization by testing recall of past conversations or text but fails to capture how memory is used to guide future decisions. Another class focuses on agents acting in single-session tasks without the need for long-term memory. However, in realistic settings, memorization and action are tightly coupled: agents acquire memory while interacting with the environment, and subsequently rely on that memory to solve future tasks. To capture this setting, we introduce MemoryArena, a unified evaluation gym for benchmarking agent memory in multi-session Memory-Agent-Environment loops. The benchmark consists of human-crafted agentic tasks with explicitly interdependent subtasks, where agents must learn from earlier actions and feedback by distilling experiences into memory, and subsequently use that memory to guide later actions to solve the overall task. MemoryArena supports evaluation across web navigation, preference-constrained planning, progressive information search, and sequential formal reasoning, and reveals that agents with near-saturated performance on existing long-context memory benchmarks like LoCoMo perform poorly in our agentic setting, exposing a gap in current evaluations for agents with memory. MemoryArena is now released at https://memoryarena.github.io/.",
+      "source_excerpt": [
+        {
+          "locator": "https://arxiv.org/html/2602.16313#S4.T3",
+          "caption": "Table 3: Main results on task agent (gpt-5.1-mini) with long-context memory, memory agent, and RAG agent over four agentic environments MemoryArena. We bold the global best methods and underline the group best ones within each category. 0D: raw context without any processing; 1D: flat memory, 2D: structured memory. SR: Success Rate. PS: Progress Score (defined in Section 4.2). sPS: soft Process Score (we provided sPS here for more informative compression as PS is all near-zero in Group Travel Planning. See Section 4.2 for more details.)",
+          "rows": [
+            "Mem0 1D 0.00 0.45 0.00 0.00 0.24 0.24 0.09 0.18 0.28 0.25 0.43 0.13",
+            "Text-Embedding-3-Small 0D 0.00 0.55 0.00 0.01 0.50 0.23 0.09 0.25 0.33 0.50 0.68 0.20"
+          ]
+        },
+        {
+          "heading": "5 Conclusions",
+          "locator": "https://arxiv.org/html/2602.16313v2#S5.p1",
+          "passage": "We introduce MemoryArena, an evaluation gym for agent memory with curated multi-session tasks featuring interdependent subtasks, designed to assess whether memory can effectively support agent decision-making within a memory–agent–environment execution loop. Moving beyond recall-based memory benchmarks and single-session agent evaluations, MemoryArena treats memory as a functional component of agentic tasks. Empirically, state-of-the-art agent memory methods achieve low success rates in MemoryArena, revealing persistent challenges in maintaining and reusing memory across interdependent sessions and underscoring the need for testbeds that evaluate memory as a functionally coherent component of LLM agents."
+        }
+      ],
+      "primary_sha256": "c08a18ec87619b60b7db4cca436f1b55f4fde9b81077ac142c634ff7e81296ba",
+      "enrichment_source": "alphaxiv-overview",
+      "enrichment_url": "https://www.alphaxiv.org/overview/2602.16313.md",
+      "enrichment_attempts": [
+        [
+          "alphaxiv-overview",
+          "ok"
+        ]
+      ],
+      "evidence_status": "READABLE_PRIMARY_EVIDENCE",
+      "verification_status": "PRIMARY_ID_TITLE_AUTHORS_AND_SECOND_RECORD_MATCH",
+      "local_note_paths": [],
+      "local_pdf_path": null
+    }
+  ]
+}

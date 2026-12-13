@@ -1,0 +1,84 @@
+{
+  "paper_id": "arxiv:2402.16288",
+  "dedup_key": "arxiv:2402.16288",
+  "title": "PerLTQA: A Personal Long-Term Memory Dataset for Memory Classification, Retrieval, and Synthesis in Question Answering",
+  "authors": [
+    "Yiming Du",
+    "Hongru Wang",
+    "Zhengyi Zhao",
+    "Bin Liang",
+    "Baojun Wang",
+    "Wanjun Zhong",
+    "Zezhong Wang",
+    "Kam-Fai Wong"
+  ],
+  "year": 2024,
+  "venue": "SIGHAN-10 @ ACL 2024 (workshop)",
+  "venue_url": "https://doi.org/10.18653/v1/2024.sighan-1.18",
+  "source_url": "https://arxiv.org/abs/2402.16288v1",
+  "arxiv_version": "v1",
+  "arxiv_history": "[Submitted on 26 Feb 2024]",
+  "arxiv_first_date": "2024/02/26",
+  "secondary": {
+    "kind": "crossref-publisher",
+    "url": "https://doi.org/10.18653/v1/2024.sighan-1.18",
+    "doi": "10.18653/v1/2024.sighan-1.18",
+    "title": "PerLTQA: A Personal Long-Term Memory Dataset for Memory Classification, Retrieval, and Fusion in Question Answering",
+    "authors": [
+      "Du",
+      "Wang",
+      "Zhao",
+      "Liang",
+      "Wang",
+      "Zhong",
+      "Wang",
+      "Wong"
+    ],
+    "venue": [
+      "Proceedings of the 10th SIGHAN Workshop on Chinese Language Processing (SIGHAN-10)"
+    ],
+    "publication_date": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    }
+  },
+  "abstract": "Long-term memory plays a critical role in personal interaction, considering long-term memory can better leverage world knowledge, historical information, and preferences in dialogues. Our research introduces PerLTQA, an innovative QA dataset that combines semantic and episodic memories, including world knowledge, profiles, social relationships, events, and dialogues. This dataset is collected to investigate the use of personalized memories, focusing on social interactions and events in the QA task. PerLTQA features two types of memory and a comprehensive benchmark of 8,593 questions for 30 characters, facilitating the exploration and application of personalized memories in Large Language Models (LLMs). Based on PerLTQA, we propose a novel framework for memory integration and generation, consisting of three main components: Memory Classification, Memory Retrieval, and Memory Synthesis. We evaluate this framework using five LLMs and three retrievers. Experimental results demonstrate that BERT-based classification models significantly outperform LLMs such as ChatGLM3 and ChatGPT in the memory classification task. Furthermore, our study highlights the importance of effective memory integration in the QA task.",
+  "source_excerpt": [
+    {
+      "heading": "5.1 Ablation Study",
+      "locator": "https://arxiv.org/html/2402.16288v1#S5.T6.2",
+      "passage": "Models NR IR CR MAP Corr. MAP Corr MAP Corr. Baichuan2-7B 0.132 0.051 0.396 0.225 0.782 0.581 Qwen-7B 0.131 0.057 0.390 0.221 0.786 0.574 ChatGLM2 0.128 0.054 0.396 0.248 0.738 0.523 ChatGLM3 0.130 0.060 0.365 0.216 0.754 0.561 ChatGPT 0.156 0.088 0.375 0.252 0.842 0.609"
+    },
+    {
+      "heading": "5.1 Ablation Study",
+      "locator": "https://arxiv.org/html/2402.16288v1#S5.T7.2",
+      "passage": "Semantic Memory Episodic Memory MAP Corr. Coh. MAP Corr. Coh. gpt-3.5-turbo 0.242 0.150 0.834 0.721 0.543 0.966"
+    },
+    {
+      "heading": "Limitations",
+      "locator": "https://arxiv.org/html/2402.16288v1#Sx1.p1",
+      "passage": "In this work, we utilize gpt-3.5-turbo to generate a memory-based dataset and evaluate its ability to generate responses based on memory in three distinct subtasks. However, we acknowledge the following limitations: 1. The process of generating memory data in the PerLTQA memory database could be varied. We have only implemented a step-by-step generation method based on memory types. Furthermore, the prompts used during the generation process still have room for optimization. 2. All the content is fictional. Despite our thorough manual screening, there may still be instances where the common knowledge presented does not align with reality. 3. Our evaluations are limited to four open-source LLMs that are less than 10B in size and ChatGPT. We do not evaluate other LLMs of varying scales and types. 4. For the evaluation of the correctness and coherence of response generation, we adopted the evaluation methods of LLMs. However, this metric may still have uncertainties in accurately measuring the quality of responses."
+    },
+    {
+      "heading": "6 Conclusion",
+      "locator": "https://arxiv.org/html/2402.16288v1#S6.p1",
+      "passage": "Our study introduces the PerLTQA dataset, which features a memory database and memory-based QA pairs. This dataset encompasses personal long-term memory, including profiles, social relationships, events, and dialogues, divided into semantic and episodic memory categories. We also outline three subtasks: memory classification, retrieval, and synthesis, and report on baseline experiments with five LLMs and three retrievers. Our findings reveal that Bert-based memory classification surpasses other LLMs in categorizing memory types. We also note considerable differences among LLMs in generating accurate memory-based answers. This research significantly deepens the understanding and evaluation of LLMs in the context of personal long-term memory."
+    }
+  ],
+  "primary_sha256": "27990b7eb12cbf9b1bdf0167b0f5eb4324bf5e96b89e58ad99fdae62041d6281",
+  "enrichment_source": "alphaxiv-overview",
+  "enrichment_url": "https://www.alphaxiv.org/overview/2402.16288.md",
+  "enrichment_attempts": [
+    [
+      "alphaxiv-overview",
+      "ok"
+    ]
+  ],
+  "evidence_status": "READABLE_PRIMARY_EVIDENCE",
+  "verification_status": "PRIMARY_ID_TITLE_AUTHORS_AND_SECOND_RECORD_MATCH",
+  "local_note_paths": [],
+  "local_pdf_path": null
+}

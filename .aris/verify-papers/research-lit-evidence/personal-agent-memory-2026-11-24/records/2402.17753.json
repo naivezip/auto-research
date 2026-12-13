@@ -1,0 +1,60 @@
+{
+  "paper_id": "arxiv:2402.17753",
+  "dedup_key": "arxiv:2402.17753",
+  "title": "Evaluating Very Long-Term Conversational Memory of LLM Agents",
+  "authors": [
+    "Adyasha Maharana",
+    "Dong-Ho Lee",
+    "Sergey Tulyakov",
+    "Mohit Bansal",
+    "Francesco Barbieri",
+    "Yuwei Fang"
+  ],
+  "year": 2024,
+  "venue": "ACL 2024",
+  "venue_url": "https://aclanthology.org/2024.acl-long.747/",
+  "source_url": "https://arxiv.org/abs/2402.17753v1",
+  "arxiv_version": "v1",
+  "arxiv_history": "[Submitted on 27 Feb 2024]",
+  "arxiv_first_date": "2024/02/27",
+  "secondary": {
+    "kind": "archived-openalex-title + fresh arxiv author list",
+    "url": "https://openalex.org/W4402684150",
+    "title": "Evaluating Very Long-Term Conversational Memory of LLM Agents",
+    "doi": "https://doi.org/10.18653/v1/2024.acl-long.747",
+    "checked_on": "2026-11-22"
+  },
+  "abstract": "Existing works on long-term open-domain dialogues focus on evaluating model responses within contexts spanning no more than five chat sessions. Despite advancements in long-context large language models (LLMs) and retrieval augmented generation (RAG) techniques, their efficacy in very long-term dialogues remains unexplored. To address this research gap, we introduce a machine-human pipeline to generate high-quality, very long-term dialogues by leveraging LLM-based agent architectures and grounding their dialogues on personas and temporal event graphs. Moreover, we equip each agent with the capability of sharing and reacting to images. The generated conversations are verified and edited by human annotators for long-range consistency and grounding to the event graphs. Using this pipeline, we collect LoCoMo, a dataset of very long-term conversations, each encompassing 300 turns and 9K tokens on avg., over up to 35 sessions. Based on LoCoMo, we present a comprehensive evaluation benchmark to measure long-term memory in models, encompassing question answering, event summarization, and multi-modal dialogue generation tasks. Our experimental results indicate that LLMs exhibit challenges in understanding lengthy conversations and comprehending long-range temporal and causal dynamics within dialogues. Employing strategies like long-context LLMs or RAG can offer improvements but these models still substantially lag behind human performance.",
+  "source_excerpt": [
+    {
+      "locator": "https://arxiv.org/abs/2402.17753",
+      "passage": [
+        "Our experimental results indicate that LLMs exhibit challenges in understanding lengthy conversations and comprehending long-range temporal and causal dynamics within dialogues.",
+        "Employing strategies like long-context LLMs or RAG can offer improvements but these models still substantially lag behind human performance."
+      ]
+    },
+    {
+      "heading": "6 Experimental Results",
+      "locator": "https://arxiv.org/html/2402.17753v1#S6.p1",
+      "passage": "We evaluate and analyze the comprehensive performance of all baseline methods for question answering (§6.1), event graph summarization (§6.2), and multi-modal dialogue generation (§6.3)."
+    },
+    {
+      "heading": "7 Conclusion",
+      "locator": "https://arxiv.org/html/2402.17753v1#S7.p1",
+      "passage": "We develop a human-machine pipeline to collect LoCoMo, a datset of 50 high-quality very long conversations, each encompassing 300 turns and 9K tokens on avg., over up to 35 sessions, and propose an evaluation framework consisting of three tasks that evaluate models’ proficiency in long conversations. Our experiments show that LLMs struggle to comprehend long-term narratives within the dialog and fail to draw temporal and causal connections between events discussed by speakers."
+    }
+  ],
+  "primary_sha256": "3f2440b433fc21e820e7982d1c7517d713f66e3c981aebf834b101128e25f7f9",
+  "enrichment_source": "alphaxiv-overview",
+  "enrichment_url": "https://www.alphaxiv.org/overview/2402.17753.md",
+  "enrichment_attempts": [
+    [
+      "alphaxiv-overview",
+      "ok"
+    ]
+  ],
+  "evidence_status": "READABLE_PRIMARY_EVIDENCE",
+  "verification_status": "PRIMARY_ID_TITLE_AUTHORS_AND_SECOND_RECORD_MATCH",
+  "local_note_paths": [],
+  "local_pdf_path": null
+}

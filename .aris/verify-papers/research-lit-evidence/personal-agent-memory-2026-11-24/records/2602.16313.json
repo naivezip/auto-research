@@ -1,0 +1,64 @@
+{
+  "paper_id": "arxiv:2602.16313",
+  "dedup_key": "arxiv:2602.16313",
+  "title": "MemoryArena: Benchmarking Agent Memory in Interdependent Multi-Session Agentic Tasks",
+  "authors": [
+    "Zexue He",
+    "Yu Wang",
+    "Churan Zhi",
+    "Yuanzhe Hu",
+    "Tzu-Ping Chen",
+    "Lang Yin",
+    "Ze Chen",
+    "Tong Arthur Wu",
+    "Siru Ouyang",
+    "Zihan Wang",
+    "Jiaxin Pei",
+    "Julian McAuley",
+    "Yejin Choi",
+    "Alex Pentland"
+  ],
+  "year": 2026,
+  "venue": "ICML 2026",
+  "venue_url": "https://icml.cc/virtual/2026/poster/64842",
+  "source_url": "https://arxiv.org/abs/2602.16313v2",
+  "arxiv_version": "v2",
+  "arxiv_history": "[Submitted on 18 Feb 2026 (v1), last revised 17 Sep 2026 (this version, v2)]",
+  "arxiv_first_date": "2026/02/18",
+  "secondary": {
+    "kind": "archived-openalex-title + fresh arxiv author list",
+    "url": "https://openalex.org/W7130567193",
+    "title": "MemoryArena: Benchmarking Agent Memory in Interdependent Multi-Session Agentic Tasks",
+    "doi": "https://doi.org/10.48550/arxiv.2602.16313",
+    "checked_on": "2026-11-22"
+  },
+  "abstract": "Existing evaluations of agents with memory typically assess memorization and action in isolation. One class of benchmarks evaluates memorization by testing recall of past conversations or text but fails to capture how memory is used to guide future decisions. Another class focuses on agents acting in single-session tasks without the need for long-term memory. However, in realistic settings, memorization and action are tightly coupled: agents acquire memory while interacting with the environment, and subsequently rely on that memory to solve future tasks. To capture this setting, we introduce MemoryArena, a unified evaluation gym for benchmarking agent memory in multi-session Memory-Agent-Environment loops. The benchmark consists of human-crafted agentic tasks with explicitly interdependent subtasks, where agents must learn from earlier actions and feedback by distilling experiences into memory, and subsequently use that memory to guide later actions to solve the overall task. MemoryArena supports evaluation across web navigation, preference-constrained planning, progressive information search, and sequential formal reasoning, and reveals that agents with near-saturated performance on existing long-context memory benchmarks like LoCoMo perform poorly in our agentic setting, exposing a gap in current evaluations for agents with memory. MemoryArena is now released at https://memoryarena.github.io/.",
+  "source_excerpt": [
+    {
+      "locator": "https://arxiv.org/html/2602.16313#S4.T3",
+      "caption": "Table 3: Main results on task agent (gpt-5.1-mini) with long-context memory, memory agent, and RAG agent over four agentic environments MemoryArena. We bold the global best methods and underline the group best ones within each category. 0D: raw context without any processing; 1D: flat memory, 2D: structured memory. SR: Success Rate. PS: Progress Score (defined in Section 4.2). sPS: soft Process Score (we provided sPS here for more informative compression as PS is all near-zero in Group Travel Planning. See Section 4.2 for more details.)",
+      "rows": [
+        "Mem0 1D 0.00 0.45 0.00 0.00 0.24 0.24 0.09 0.18 0.28 0.25 0.43 0.13",
+        "Text-Embedding-3-Small 0D 0.00 0.55 0.00 0.01 0.50 0.23 0.09 0.25 0.33 0.50 0.68 0.20"
+      ]
+    },
+    {
+      "heading": "5 Conclusions",
+      "locator": "https://arxiv.org/html/2602.16313v2#S5.p1",
+      "passage": "We introduce MemoryArena, an evaluation gym for agent memory with curated multi-session tasks featuring interdependent subtasks, designed to assess whether memory can effectively support agent decision-making within a memory–agent–environment execution loop. Moving beyond recall-based memory benchmarks and single-session agent evaluations, MemoryArena treats memory as a functional component of agentic tasks. Empirically, state-of-the-art agent memory methods achieve low success rates in MemoryArena, revealing persistent challenges in maintaining and reusing memory across interdependent sessions and underscoring the need for testbeds that evaluate memory as a functionally coherent component of LLM agents."
+    }
+  ],
+  "primary_sha256": "c08a18ec87619b60b7db4cca436f1b55f4fde9b81077ac142c634ff7e81296ba",
+  "enrichment_source": "alphaxiv-overview",
+  "enrichment_url": "https://www.alphaxiv.org/overview/2602.16313.md",
+  "enrichment_attempts": [
+    [
+      "alphaxiv-overview",
+      "ok"
+    ]
+  ],
+  "evidence_status": "READABLE_PRIMARY_EVIDENCE",
+  "verification_status": "PRIMARY_ID_TITLE_AUTHORS_AND_SECOND_RECORD_MATCH",
+  "local_note_paths": [],
+  "local_pdf_path": null
+}

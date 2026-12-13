@@ -1,0 +1,245 @@
+[
+  {
+    "paper_id": "arxiv:2304.03442",
+    "url": "https://www.alphaxiv.org/overview/2304.03442.md",
+    "source": "alphaxiv-overview",
+    "length_chars": 25120,
+    "sha256": "4b5a34c0dacd4e3c5c0c0f91a293e23f0bfb6d00065446f76fe317a398e346f3",
+    "lead": "## Research Paper Analysis: Generative Agents: Interactive Simulacra of Human Behavior This report provides a detailed analysis of the research paper \"Generative Agents: Interactive Simulacra of Human Behavior\" by Park et al., published in UIST ’23. It covers the authors and their institutional context, how the work fits into the broader research landscape, its key objectives, methodology, main findings, and its significance and potential impact. ### 1. Authors, Institution(s), and Notable Context The paper features a collaborative authorship team primarily from Stanford University, with contributions from Google Research and Google DeepMind. * **Joon Sung Park** (Stanford University) and **Joseph C. O’Brien** (Stanford University) are the lead authors, both affiliated with Stanford University. Joon Sung Park is notably supported by the Microsoft Research PhD Fellowship, indicating a promising academic career and recognition within the field. * **Carrie J. Cai** (Google Research) and **Meredith Ringel Morris** (Google DeepMind) represent the industry contingent of the team. Their involvement from major AI research arms like Google Research and Google DeepMind suggests acces",
+    "identity_in_text": true
+  },
+  {
+    "paper_id": "arxiv:2305.10250",
+    "url": "https://www.alphaxiv.org/overview/2305.10250.md",
+    "source": "alphaxiv-overview",
+    "length_chars": 23130,
+    "sha256": "dd2b2925d849925350c67edf9b7125541ae7c30af43c8f4e63522552a3a297a8",
+    "lead": "## Research Paper Analysis: MemoryBank: Enhancing Large Language Models with Long-Term Memory This report provides a detailed analysis of the research paper \"MemoryBank: Enhancing Large Language Models with Long-Term Memory\" by Wanjun Zhong, Lianghong Guo, Qiqi Gao, He Ye, and Yanlin Wang. It covers the authors' affiliations, the work's position in the broader research landscape, its objectives, methodology, findings, and overall significance. ### 1. Authors, Institution(s), and Notable Context The research paper lists authors from three distinct academic institutions: * **Sun Yat-Sen University:** Wanjun Zhong, Lianghong Guo, and Yanlin Wang. Yanlin Wang is identified as the corresponding author, suggesting a leading role in this research effort. Sun Yat-Sen University is a prominent public research university in Guangzhou, Guangdong, China, known for its strong research programs across various disciplines, including computer science. * **Harbin Institute of Technology:** Qiqi Gao. Harbin Institute of Technology (HIT) is another highly regarded public research university in China, particularly recognized for its engineering and computer science programs. * **KTH Royal Ins",
+    "identity_in_text": true
+  },
+  {
+    "paper_id": "arxiv:2305.16291",
+    "url": "https://www.alphaxiv.org/overview/2305.16291.md",
+    "source": "alphaxiv-overview",
+    "length_chars": 23423,
+    "sha256": "ed298938a2620e236b154a79976755f5a3ec7fc8d3bbcfa64aeac45f0a8d959d",
+    "lead": "## Research Report: VOYAGER – An Open-Ended Embodied Agent with Large Language Models This report provides a detailed analysis of the research paper \"VOYAGER: An Open-Ended Embodied Agent with Large Language Models,\" which introduces a novel AI agent capable of lifelong learning and open-ended exploration in the complex world of Minecraft. ### 1. Authors, Institution(s), and Notable Context About the Research Group The paper lists eight authors from a mix of leading academic institutions and a prominent industry research lab: * **Guanzhi Wang**: NVIDIA, Caltech (Corresponding author, Equal contribution) * **Yuqi Xie**: UT Austin * **Yunfan Jiang**: Stanford (Equal contribution) * **Ajay Mandlekar**: NVIDIA (Equal contribution) * **Chaowei Xiao**: NVIDIA, UW Madison * **Yuke Zhu**: NVIDIA, UT Austin * **Linxi “Jim” Fan**: NVIDIA (Corresponding author, Equal advising) * **Anima Anandkumar**: NVIDIA, Caltech (Equal advising) The primary institutional affiliation for most authors is **NVIDIA**, specifically its research division, which is at the forefront of AI, machine learning, and embodied AI. NVIDIA has significant investments in developing advanced AI capabilit",
+    "identity_in_text": true
+  },
+  {
+    "paper_id": "arxiv:2310.08560",
+    "url": "https://www.alphaxiv.org/overview/2310.08560.md",
+    "source": "alphaxiv-overview",
+    "length_chars": 22583,
+    "sha256": "ab8b8d6f5b9292c1f2ca4a373d8198b52abc391aec8f4644547c744367b78254",
+    "lead": "## Research Paper Report: MemGPT: Towards LLMs as Operating Systems This report provides a detailed analysis of the research paper \"MemGPT: Towards LLMs as Operating Systems\" by Charles Packer, Sarah Wooders, Kevin Lin, Vivian Fang, Shishir G. Patil, Ion Stoica, and Joseph E. Gonzalez. The paper introduces MemGPT, a novel system that addresses the inherent limitations of large language models (LLMs) related to their fixed and limited context windows by drawing inspiration from hierarchical memory systems in traditional operating systems. --- ### 1. Authors, Institution(s), and Research Group Context All seven authors of the paper are affiliated with the **University of California, Berkeley**. This institutional context is highly significant given the paper's core proposition: integrating operating system (OS) principles into LLM design. UC Berkeley has a long-standing and globally renowned reputation for its contributions to computer science, particularly in the fields of operating systems, distributed systems, and more recently, artificial intelligence and machine learning systems. Among the authors, **Ion Stoica** and **Joseph E. Gonzalez** are particularly notable. Ion Stoi",
+    "identity_in_text": true
+  },
+  {
+    "paper_id": "arxiv:2402.16288",
+    "url": "https://www.alphaxiv.org/overview/2402.16288.md",
+    "source": "alphaxiv-overview",
+    "length_chars": 23895,
+    "sha256": "cdd929a0a46f4eb4f96e823a862bb4fa2350d6f85adb8862fa61168566f27e3a",
+    "lead": "## Research Paper Analysis: PerLTQA: A Personal Long-Term Memory Dataset for Memory Classification, Retrieval, and Synthesis in Question Answering This report provides a detailed analysis of the research paper \"PerLTQA: A Personal Long-Term Memory Dataset for Memory Classification, Retrieval, and Synthesis in Question Answering,\" authored by Yiming Du et al. The paper introduces a novel dataset and a comprehensive framework to evaluate the integration of personalized long-term memory in Large Language Models (LLMs) for question answering tasks. ### 1. Authors, Institution(s), and Notable Context About the Research Group The research paper is a collaborative effort between **The Chinese University of Hong Kong (CUHK)** and **Huawei Noah’s Ark Lab**. * **The Chinese University of Hong Kong (CUHK)**: Yiming Du, Hongru Wang, Zhengyi Zhao, Bin Liang, Zezhong Wang, and Kam-Fai Wong are affiliated with CUHK. CUHK is a globally recognized research-intensive university, particularly strong in computer science and engineering. Professor Kam-Fai Wong, indicated by an asterisk, is likely the corresponding author and a senior researcher in the group. He is a prominent figure in the field",
+    "identity_in_text": true
+  },
+  {
+    "paper_id": "arxiv:2402.17753",
+    "url": "https://www.alphaxiv.org/overview/2402.17753.md",
+    "source": "alphaxiv-overview",
+    "length_chars": 13846,
+    "sha256": "456a32787c1e61a6f65c9b716cd056f19ff6525b1676b2aec1947c46345670a8",
+    "lead": "## Introduction The ability to recall past interactions is fundamental to meaningful human conversations. We remember when a friend mentioned their allergy to cats or the name of the book they recommended weeks ago. However, current conversational AI systems struggle to maintain such memory over extended interactions, often forgetting important details from earlier conversations. The paper \"Evaluating Very Long-Term Conversational Memory of LLM Agents\" addresses this critical limitation by introducing LOCOMO, a comprehensive framework for assessing how well large language models (LLMs) can maintain conversational memory across very long dialogues spanning multiple sessions and hundreds of turns. ![Persona driven dialog with image sharing and response behavior](https://paper-assets.alphaxiv.org/figures/2402.17753/x1.png) *Figure 1: Example from the LOCOMO dataset showing persona-driven dialogue with image sharing and response behavior. The conversation maintains consistency with personas (Joanna being allergic to pets) across multiple sessions spanning months.* As shown in Figure 1, the researchers create conversations between agents with consistent personas who interact over ex",
+    "identity_in_text": true
+  },
+  {
+    "paper_id": "arxiv:2410.10813",
+    "url": "https://www.alphaxiv.org/overview/2410.10813.md",
+    "source": "alphaxiv-overview",
+    "length_chars": 27803,
+    "sha256": "19a3dca2825a82d8bab59e9c22a7dff272ba90cbb19f4ed70d74cc9a049e175d",
+    "lead": "## Research Paper Analysis: LONGMEMEVAL: Benchmarking Chat Assistants on Long-Term Interactive Memory ### 1. Authors, Institution(s), and Notable Context about the Research Group This research paper, \"LONGMEMEVAL: Benchmarking Chat Assistants on Long-Term Interactive Memory,\" is a collaborative effort between prominent academic institutions and a leading industry AI lab. The authors and their affiliations are: * **Di Wu:** University of California, Los Angeles (UCLA) * **Hongwei Wang:** Tencent AI Lab Seattle * **Wenhao Yu:** Tencent AI Lab Seattle * **Yuwei Zhang:** University of California San Diego (UC San Diego) * **Kai-Wei Chang:** UCLA * **Dong Yu:** Tencent AI Lab Seattle **Notable Context:** The author list reveals a strong blend of academic rigor and industrial application focus. Di Wu, the first author, is noted to have conducted this work during an internship at Tencent AI Lab, mentored by Hongwei Wang and Wenhao Yu. This academic-industry collaboration is a significant aspect, indicating that the research is likely informed by real-world challenges encountered in deploying and optimizing large language model (LLM)-based chat assistants. **UCLA** is a to",
+    "identity_in_text": true
+  },
+  {
+    "paper_id": "arxiv:2502.09597",
+    "url": "https://www.alphaxiv.org/overview/2502.09597.md",
+    "source": "alphaxiv-overview",
+    "length_chars": 13864,
+    "sha256": "fec76869639e27b606b3555f6d6dc3e78401c710f54c65e46d630a1f81503ac6",
+    "lead": "## Introduction ![PrefEval Benchmark Overview](https://paper-assets.alphaxiv.org/figures/2502.09597/x1.png) *Figure 1: The PrefEval benchmark framework showing the conversation setup, preference forms (explicit and implicit), evaluation tasks, and error categorization.* Large Language Models (LLMs) have demonstrated remarkable capabilities across various tasks, but their ability to personalize responses based on user preferences remains limited. This paper introduces PrefEval, a comprehensive benchmark designed to evaluate how well LLMs can recognize, remember, and follow user preferences in long conversational contexts. The research addresses a critical gap in current AI systems: while LLMs can engage in sophisticated dialogue, they often fail to adapt their responses to individual user preferences expressed during conversations. The benchmark evaluates models across 20 diverse topics including entertainment, travel, lifestyle, shopping, and education, providing a realistic assessment of preference-following capabilities in practical applications. ## What is PrefEval ![Topic Distribution](https://paper-assets.alphaxiv.org/figures/2502.09597/x2.png) *Figure 2: Distribution of",
+    "identity_in_text": false
+  },
+  {
+    "paper_id": "arxiv:2502.12110",
+    "url": "https://www.alphaxiv.org/overview/2502.12110.md",
+    "source": "alphaxiv-overview",
+    "length_chars": 17389,
+    "sha256": "1f6308837f65845c3bacaa8b76a42107738f52fcf853510fe963a5ecdc36cfca",
+    "lead": "## Research Paper Report: A-Mem: Agentic Memory for LLM Agents ### 1. Authors, Institution(s), and Notable Context about the Research Group The paper \"A-Mem: Agentic Memory for LLM Agents\" is authored by Wujiang Xu, Zujie Liang, Kai Mei, Hang Gao, Juntao Tan, and Yongfeng Zhang. The primary affiliation for most authors is **Rutgers University**, specifically referencing \"Rutgers University\" for Wujiang Xu, Kai Mei, Hang Gao, Juntao Tan, and Yongfeng Zhang. Yongfeng Zhang, a senior author, also holds an affiliation with the **AIOS Foundation**. Zujie Liang is listed as an \"Independent Researcher.\" The consistent affiliation with Rutgers University, particularly with Yongfeng Zhang's leadership, suggests a robust research group focused on large language model (LLM) agents and related infrastructure. Yongfeng Zhang is a well-recognized researcher in the field of recommender systems and information retrieval, and his group has increasingly ventured into the burgeoning area of LLM agents. The mention of the AIOS Foundation in connection with Yongfeng Zhang is notable. \"AIOS\" (LLM Agent Operating System) is referenced in the paper's citations [23] as \"AIOS: Llm agent operating system\"",
+    "identity_in_text": true
+  },
+  {
+    "paper_id": "arxiv:2503.08026",
+    "url": "https://www.alphaxiv.org/overview/2503.08026.md",
+    "source": "alphaxiv-overview",
+    "length_chars": 24230,
+    "sha256": "4911f3512e505bd9f998375e3609d448b291d713b3f8d0dc466c3e5da50d2089",
+    "lead": "## Detailed Report: Reflective Memory Management for Long-term Personalized Dialogue Agents ### 1. Authors, Institution(s), and Notable Context The research paper \"In Prospect and Retrospect: Reflective Memory Management for Long-term Personalized Dialogue Agents\" is a collaborative effort involving researchers from prominent academic institutions and a major technology company, Google. The primary authors and their affiliations are: * **Zhen Tan**: Arizona State University. Notably, Zhen Tan conducted this work as a Research Intern at Google Cloud AI Research, highlighting a valuable collaboration between academia and industry. * **Jun Yan, I-Hung Hsu, Rujun Han, Zifeng Wang, Long T. Le, Yiwen Song, Yanfei Chen, Hamid Palangi, George Lee, Chen-Yu Lee, and Tomas Pfister**: Google Cloud AI Research. This large contingent from Google Cloud AI Research underscores the significant institutional investment and focus on advancing AI capabilities, particularly in areas relevant to cloud services and large-scale AI deployment. Their collective expertise likely spans various facets of natural language processing, machine learning, and AI system design. * **Anand Iyer**: Google Clou",
+    "identity_in_text": true
+  },
+  {
+    "paper_id": "arxiv:2504.14225",
+    "url": "https://www.alphaxiv.org/overview/2504.14225.md",
+    "source": "alphaxiv-overview",
+    "length_chars": 19638,
+    "sha256": "f823610d643a9cc562218a5784b4d133ecb0587e5edc285f1c491378d5cf558e",
+    "lead": "## Research Paper Analysis: Know Me, Respond to Me: Benchmarking LLMs for Dynamic User Profiling and Personalized Responses at Scale This report provides a detailed analysis of the research paper \"Know Me, Respond to Me: Benchmarking LLMs for Dynamic User Profiling and Personalized Responses at Scale,\" published as a conference paper at COLM 2025. ### 1. Authors, Institution(s), and Notable Context About the Research Group The paper is authored by Bowen Jiang, Zhuoqun Hao, Young-Min Cho, Bryan Li, Yuan Yuan, Lyle Ungar, Camillo J. Taylor, and Dan Roth from the University of Pennsylvania, Philadelphia, PA, with Sihao Chen from Microsoft, Redmond, WA. The authorship indicates a strong collaboration between a prominent academic institution and a leading technology company. Bowen Jiang and Zhuoqun Hao are credited with equal contribution as first authors, suggesting significant hands-on involvement in the research and development of the benchmark. Camillo J. Taylor and Dan Roth are noted as equal advising senior authors, highlighting their leadership and guidance over the project. The University of Pennsylvania (UPenn) is renowned for its cutting-edge research in fields such as Co",
+    "identity_in_text": true
+  },
+  {
+    "paper_id": "arxiv:2504.19413",
+    "url": "https://www.alphaxiv.org/overview/2504.19413.md",
+    "source": "alphaxiv-overview",
+    "length_chars": 20178,
+    "sha256": "c2b70506e2e7805da2a55b26314d2ee9ffd54953e7cee74ae1b7f4f10fcca0fb",
+    "lead": "## Research Paper Analysis: Mem0: Building Production-Ready AI Agents with Scalable Long-Term Memory This report provides a detailed analysis of the research paper \"Mem0: Building Production-Ready AI Agents with Scalable Long-Term Memory\" by Prateek Chhikara, Dev Khant, Saket Aryan, Taranjeet Singh, and Deshraj Yadav. The paper introduces novel memory architectures designed to overcome the inherent limitations of fixed context windows in Large Language Models (LLMs) for long-term conversational coherence. ### 1. Authors, Institution(s), and Notable Context The authors of this research paper are Prateek Chhikara, Dev Khant, Saket Aryan, Taranjeet Singh, and Deshraj Yadav. Their affiliation is indicated by the contact email `research@mem0.ai`. This strongly suggests that the research is conducted by an internal research division or a dedicated research team within a company named \"Mem0.\" The name \"Mem0\" itself is the central theme of the paper, referring to the proposed memory-centric architecture. The title \"Building Production-Ready AI Agents\" further reinforces the commercial and practical orientation of this research. This context is significant because it indicates a focus n",
+    "identity_in_text": true
+  },
+  {
+    "paper_id": "arxiv:2507.05257",
+    "url": "https://www.alphaxiv.org/overview/2507.05257.md",
+    "source": "alphaxiv-overview",
+    "length_chars": 22167,
+    "sha256": "5963d5c505c30169429572fc5aa19a09a5767f727fe4ea76466c5ea7972eaeff",
+    "lead": "## Research Paper Analysis: Evaluating Memory in LLM Agents via Incremental Multi-Turn Interactions ### 1. Authors and Institution(s) The research paper was authored by Yuanzhe Hu, Yu Wang, and Julian McAuley. All authors are affiliated with the University of California, San Diego. Yuanzhe Hu and Yu Wang are indicated as having contributed equally and are joint corresponding authors. ### 2. How This Work Fits into the Broader Research Landscape Large Language Model (LLM) agents have evolved beyond basic chatbots to capable systems that can perform complex tasks such as software development, browser control, and multi-modal reasoning. Existing benchmarks, including GAIA and SWE-Bench, primarily assess an agent's reasoning, planning, execution, and tool-use capabilities. However, a crucial aspect of agent intelligence—memory, encompassing the processes of memorizing, updating, and retrieving long-term information—remains largely under-evaluated. The field has seen a rise in memory-centric architectures, ranging from parametric memory systems (e.g., MemoryLLM, M+) to commercial token-level memory solutions (e.g., MemGPT, Mem0, MIRIX). Despite this growing interest, there has been",
+    "identity_in_text": true
+  },
+  {
+    "paper_id": "arxiv:2508.07664",
+    "url": "https://www.alphaxiv.org/abs/2508.07664.md",
+    "source": "alphaxiv-abs",
+    "length_chars": 64875,
+    "sha256": "d77b4af50866d9b4b7e953948449f5af78f517261b7fc4dfa4aeb8c8924572f3",
+    "lead": "Understanding Users’ Privacy Perceptions Towards LLM’s RAG-based Memory Shuning Zhang zsn23@mails.tsinghua.edu.cn Tsinghua University Beijing, China Rongjun Ma rongjun.ma@aalto.fi Aalto University Espoo, Finland Ying Ma ying.ma1@student.unimelb.edu.au School of Computing and Information Systems University of Melbourne Melbourne, Australia Shixuan Li li-sx24@mails.tsinghua.edu.cn Tsinghua University Beijing, China Yiqun Xu xuyiqun22@mails.tsinghua.edu.cn Tsinghua University Beijing, China Xin Yi ∗ yixin@tsinghua.edu.cn Tsinghua University Beijing, China Hewu Li lihewu@cernet.edu.cn Tsinghua University Beijing, China Abstract Large Language Models (LLMs) are increasingly integrating mem- ory functionalities to provide personalized and context-aware inter- actions. However, user understanding, practices and expectations regarding these memory systems are not yet well understood. This paper presents a thematic analysis of semi-structured interviews with 18 users to explore their mental models of LLM’s Retrieval Aug- mented Generation (RAG)-based memory, current usage practices, perceived benefits and drawbacks, privacy concerns and expecta- tions for future memory systems. Our findings",
+    "identity_in_text": true
+  },
+  {
+    "paper_id": "arxiv:2512.06688",
+    "url": "https://www.alphaxiv.org/overview/2512.06688.md",
+    "source": "alphaxiv-overview",
+    "length_chars": 22769,
+    "sha256": "ec8d52dd87ac8e525a6caac4d5eab3797051541aff1bdb329c62f56e1bdaff41",
+    "lead": "## Research Report: PersonaMem-v2: Towards Personalized Intelligence via Learning Implicit User Personas and Agentic Memory ### 1. Authors, Institution(s), and Notable Context about the Research Group This research paper, \"PersonaMem-v2: Towards Personalized Intelligence via Learning Implicit User Personas and Agentic Memory,\" is a highly collaborative effort involving a large team of fifteen authors from a diverse set of academic and industry institutions. The primary affiliations listed include the University of Pennsylvania (seven authors), Massachusetts Institute of Technology, University of Washington, University of California Santa Barbara, Meta, University of Southern California, University of North Carolina at Chapel Hill, and Microsoft Corporation. The University of Pennsylvania appears to be the lead institution, housing several key contributors including Bowen Jiang (the first author), Yuan Yuan, Zhuoqun Hao, Jiashu He, Lyle Ungar, Dan Roth, and Camillo J. Taylor. Notably, Lyle Ungar and Dan Roth are distinguished figures in the fields of natural language processing and machine learning, known for their extensive contributions. Camillo J. Taylor, from the University o",
+    "identity_in_text": true
+  },
+  {
+    "paper_id": "arxiv:2601.01885",
+    "url": "https://www.alphaxiv.org/overview/2601.01885.md",
+    "source": "alphaxiv-overview",
+    "length_chars": 17563,
+    "sha256": "7b63794bc48d91a4a274980d4cebd9e74bb7fce7317095875064d9d91b8c02bd",
+    "lead": "This report provides a detailed analysis of the research paper \"Agentic Memory: Learning Unified Long-Term and Short-Term Memory Management for Large Language Model Agents.\" --- ## Detailed Research Report: Agentic Memory ### 1. Authors and Institution(s) The research was conducted by: * **Yi Yu**: School of Cyber Science and Engineering, Wuhan University, and Alibaba Group. * **Liuyi Yao**: Alibaba Group. (Corresponding author) * **Yuexiang Xie**: Alibaba Group. * **Qingquan Tan**: School of Cyber Science and Engineering, Wuhan University. * **Jiaqi Feng**: School of Cyber Science and Engineering, Wuhan University. * **Yaliang Li**: Alibaba Group. * **Libing Wu**: School of Cyber Science and Engineering, Wuhan University. (Corresponding author) ### 2. How This Work Fits into the Broader Research Landscape Large Language Model (LLM) agents are increasingly applied to long-horizon, multi-step reasoning tasks. A fundamental limitation in these applications is the finite context window of LLMs, which restricts the amount of information an agent can attend to at any given time. This constraint necessitates effective memory management to enable LLMs to operate over e",
+    "identity_in_text": true
+  },
+  {
+    "paper_id": "arxiv:2601.13722",
+    "url": "https://www.alphaxiv.org/abs/2601.13722.md",
+    "source": "alphaxiv-abs",
+    "length_chars": 153705,
+    "sha256": "7a21d3147803b63b88c9ea106232c88a23b71b0d476a1351a6e4bd76779ab7f7",
+    "lead": "OP-Bench: Benchmarking Over-Personalization for Memory-Augmented Personalized Conversational Agents Yulin Hu, Zimo Long, Jiahe Guo, Xingyu Sui, Xing Fu Weixiang Zhao, Yanyan Zhao * , Bing Qin Harbin Institute of Technology {ylhu, yyzhao}@ir.hit.edu.cn Abstract Memory-augmented conversational agents en- able personalized interactions using long-term user memory and have gained substantial trac- tion. However, existing benchmarks primarily focus on whether agents can recall and apply user information, while overlooking whether such personalization is used appropriately. In fact, agents may overuse personal information, producing responses that feel forced, intrusive, or socially inappropriate to users. We refer to this issue as over-personalization. In this work, we formalize over-personalization into three types: Irrelevance, Repetition, and Sycophancy, and introduce OP-Bench 1 , a benchmark of 1,700 verified instances constructed from long- horizon dialogue histories. Using OP-Bench, we evaluate multiple large language models and memory-augmentation methods, and find that over-personalization is widespread when memory is introduced. Further analysis reveals that agents tend to retr",
+    "identity_in_text": true
+  },
+  {
+    "paper_id": "arxiv:2602.16313",
+    "url": "https://www.alphaxiv.org/overview/2602.16313.md",
+    "source": "alphaxiv-overview",
+    "length_chars": 13248,
+    "sha256": "a9c1e51772f794d2386b613fc7337f286ce1a20d0421374ca15ed5b43d4ed216",
+    "lead": "# Report: *Benchmarking Agent Memory in Interdependent Multi-Session Agentic Tasks* ## 1. Authors and Institutions The paper is authored by Zexue He, Yu Wang, Churan Zhi, Yuanzhe Hu, Tzu-Ping Chen, Lang Yin, Ze Chen, Tong Arthur Wu, Siru Ouyang, Zihan Wang, Jiaxin Pei, Julian McAuley, Yejin Choi, and Alex Pentland. Zexue He and Yu Wang are identified as equal contributors. The affiliations are: - **Stanford University:** Zexue He, Jiaxin Pei, Yejin Choi, and Alex Pentland. - **University of California, San Diego:** Yu Wang, Churan Zhi, Yuanzhe Hu, Tzu-Ping Chen, and Julian McAuley. - **University of Illinois Urbana-Champaign:** Lang Yin and Siru Ouyang. - **Princeton University:** Ze Chen. - **University of Pittsburgh:** Tong Arthur Wu. - **2077AI:** Zihan Wang. The paper appears in the Proceedings of the 43rd International Conference on Machine Learning, PMLR volume 306, 2026. ## 2. Position Within the Broader Research Landscape The work addresses a gap between two established areas of evaluation for large language model (LLM) agents. The first area consists of **long-context and memory benchmarks**, such as LoCoMo, LongMemEval, MemoryAgentBench, and MemoryBench. These ben",
+    "identity_in_text": false
+  },
+  {
+    "paper_id": "arxiv:2603.23231",
+    "url": "https://www.alphaxiv.org/overview/2603.23231.md",
+    "source": "alphaxiv-overview",
+    "length_chars": 23707,
+    "sha256": "622840514ee613f1b8a6718e83b9d5dbea3880ed949f5673325825325fed9b77",
+    "lead": "This report provides a detailed analysis of the research paper \"PERMA: Benchmarking Personalized Memory Agents via Event-Driven Preference and Realistic Task Environments.\" --- ### 1. Authors and Institution(s) The research was conducted by a collaborative team from several institutions: * **University of Science and Technology of China:** Shuochen Liu, Long Shu, Junda Lin, Yuhao Chen, Haotian Zhang, Chao Zhang, Derong Xu, Bo Tang, Enhong Chen, Tong Xu. * **ESAT-PSI, KU Leuven:** Junyi Zhu. * **City University of Hong Kong:** Chao Zhang, Derong Xu. * **Northeastern University:** Jia Li. * **MemTensor (Shanghai) Technology Co., Ltd.:** Bo Tang, Zhiyu Li, Feiyu Xiong. Bo Tang and Tong Xu are identified as the corresponding authors. ### 2. How This Work Fits into the Broader Research Landscape The rapid evolution of large language models (LLMs) has led to a paradigm shift towards interactive agents capable of sustained engagement. A critical requirement for these agents is long-term memory, not merely for factual retrieval, but for continuously constructing and updating a consistent user persona that reflects evolving preferences and behavioral tendencies. Existing re",
+    "identity_in_text": true
+  },
+  {
+    "paper_id": "arxiv:2605.12493",
+    "url": "https://www.alphaxiv.org/overview/2605.12493.md",
+    "source": "alphaxiv-overview",
+    "length_chars": 23749,
+    "sha256": "bebd44b296a9a7fa6343952883d2e07b562b25815e3dfbdcd09919668ab2bdb7",
+    "lead": "This report provides a detailed analysis of the research paper \"LongMemEval-V2: Evaluating Long-Term Agent Memory Toward Experienced Colleagues.\" ### 1. Authors and Institution(s) The authors of this paper are Di Wu, Zixiang Ji, Asmi Kawatkar, Bryan Kwan, Jia-Chen Gu, Nanyun Peng, and Kai-Wei Chang. All authors are affiliated with the University of California, Los Angeles. ### 2. How This Work Fits into the Broader Research Landscape The development of long-term memory systems is a critical area for enhancing the capabilities of large language models (LLMs), particularly when these models operate as agents in complex, specialized environments. LLMs are inherently limited by their context windows and parametric knowledge, necessitating external memory to store and recall information over extended periods. In agent systems, where LLMs interact with dynamic environments across numerous steps, the ability to internalize task procedures, interface affordances, and recurring failure modes is important for performance. Existing memory benchmarks for LLMs and agents primarily address several aspects: * **General Long Context:** These benchmarks focus on evaluating retrieval and reas",
+    "identity_in_text": true
+  },
+  {
+    "paper_id": "arxiv:2606.23127",
+    "url": "https://www.alphaxiv.org/overview/2606.23127.md",
+    "source": "alphaxiv-overview",
+    "length_chars": 20819,
+    "sha256": "8e135c1a7574d7f9cfd63174789e319286891e63a2d4852de49a61df684fdcc9",
+    "lead": "This report provides a detailed analysis of the research paper \"Managing Procedural Memory in LLM Agents: Control, Adaptation, and Evaluation.\" ### 1. Authors and Institution(s) The authors of this paper are Julia Belikova, Rauf Parchiev, Evgeny Egorov, Grigorii Davydenko, Gleb Gusev, Andrey Savchenko, and Maksim Makarenko. The paper does not explicitly state their institutional affiliations within the provided text. ### 2. How This Work Fits into the Broader Research Landscape The development of Large Language Models (LLMs) represents a significant trend in artificial intelligence. While scaling training data and computational resources has yielded broad improvements in LLMs, this scaling approach may encounter limitations due to finite human-generated data. Concurrently, LLM-based agents are increasingly employed in practical applications. These agents often dedicate considerable inference-time computation to tasks such as planning, tool use, reflection, and retries. In industrial contexts, many tasks are characterized by recurring procedures—examples include document processing, spreadsheet manipulation, database querying, infrastructure configuration, and code testing. Thi",
+    "identity_in_text": true
+  },
+  {
+    "paper_id": "arxiv:2608.16551",
+    "url": "https://www.alphaxiv.org/overview/2608.16551.md",
+    "source": "alphaxiv-overview",
+    "length_chars": 20600,
+    "sha256": "3affe1a620fe9306d38f1f98a0ca0e02d0defe432fae6482b06bf1e9f16902d1",
+    "lead": "This report provides a detailed analysis of the research paper titled \"What to Remember, What to Reveal: Privacy-Aware Memory for Conversational Agents.\" ### 1. Authors and Institution(s) The authors of this research paper are Wenjie Wang, Wenhe Si, Xinyue Xu, and Yue Xu. All authors are affiliated with ShanghaiTech University. Wenjie Wang and Wenhe Si are noted as contributing equally to the work, and Yue Xu is identified as the corresponding author. ### 2. How This Work Fits into the Broader Research Landscape Conversational agents increasingly rely on long-term memory to maintain context and provide personalized interactions across multiple sessions. This capability is considered fundamental for advanced agent design, enabling a shift from isolated prompt-response interactions to continuous, user-adaptive systems. Existing memory-augmented agent frameworks predominantly focus on optimizing memory utility, aiming to extract and summarize user facts and preferences for efficient retrieval and application. However, a critical challenge arises from the nature of user data: it often comprises both non-sensitive preferences and highly sensitive personal information, such as perso",
+    "identity_in_text": true
+  },
+  {
+    "paper_id": "arxiv:2608.21381",
+    "url": "https://www.alphaxiv.org/overview/2608.21381.md",
+    "source": "alphaxiv-overview",
+    "length_chars": 12399,
+    "sha256": "997b25c6f60a22c1eea820c34619ffaf5aaa178829fbe8c9c8b819d4c13fc3f0",
+    "lead": "# Research Report: *PersonaMem-v3: Toward Omni-Platform Personal Intelligence for Holistic User Understanding, Recommendation, and Agentic Tasks* ## 1. Authors and Affiliations The authors are Bowen Jiang, Yuan Yuan, Zhuoqun Hao, Yuchen Liu, Maohao Shen, Sihao Chen, Gregory Wornell, Chris Callison-Burch, Lyle Ungar, Dan Roth, Iordanis Fostiropoulos, Qi Guo, Xiangjun Fan, Camillo J. Taylor, and Hanchao Yu, the project lead. Affiliations are Meta Recommendation Systems, the University of Pennsylvania, and the Massachusetts Institute of Technology. ## 2. Position in the Research Landscape PersonaMem-v3 addresses a limitation shared by several active research areas: most benchmarks examine a single aspect of personalization, such as recalling conversational facts, adapting responses to stated preferences, or ranking recommended items. The paper instead treats personalization as a broader, continuing interaction between a user and an AI system across multiple digital settings. The work sits at the intersection of long-term memory for language-model agents, personalized text generation, recommendation systems, and proactive personal assistants. Earlier personalization benchmarks of",
+    "identity_in_text": true
+  },
+  {
+    "paper_id": "arxiv:2610.18052",
+    "url": "https://www.alphaxiv.org/abs/2610.18052.md",
+    "source": "alphaxiv-abs",
+    "length_chars": 91055,
+    "sha256": "49f39cd4eb7c70cd759c8a83e76e01e923fbf6052e4674f9bb9f10957ddc65b4",
+    "lead": "Preprint. CAN AGENTS FORGET WHEN ASKED? A BENCH- MARK FOR MEMORY UNLEARNING IN LLM AGENTS Bofan Xie 1 Chaokun Wang 1 Guanchen Ge 1 Songyao Wang 1 Fang Niu 1 Hang Zhang 1 Wei Wang 2 1 Tsinghua University 2 Sina Weibo ABSTRACT Long-term memory has become a core component of large language model (LLM) agents. As agents accumulate personal information over long-term use, users in- creasingly ask them to delete sensitive or outdated facts. A memory system should honor such requests. It should remove exactly what was requested and keep the rest of its memory intact. However, existing memory benchmarks evaluate only memory writing, retrieval, and organization, so whether agents can forget at the user’s explicit request remains under-evaluated. To address this gap, we propose BEMULA, the first benchmark dedicated to memory unlearning. It comprises 50 multi-session dialogue instances, 135 forget requests of six types, and 1,742 test questions. Each dialogue has a control version without the requests, so that only systems that have stored the target can earn credit for forgetting. Across the paired versions, five test suites measure storage, removal of the requested information, preser",
+    "identity_in_text": true
+  },
+  {
+    "paper_id": "arxiv:2611.25673",
+    "url": "https://www.alphaxiv.org/abs/2611.25673.md",
+    "source": "alphaxiv-abs",
+    "length_chars": 176132,
+    "sha256": "936ae1795b813a74b0c8d1fa4ea4856c89273ceb38c9a8a1f224120762c7cc3c",
+    "lead": "2026-11-20 CompAct-Bench: A Benchmark for Working-Context Compaction in Long-Horizon Agent Tasks Jiayi Chen 1,2* , Lizhe Chen 3* , Yujia Chen 1 , Shihan Dou 1,2 , Ming Zhang 1,2 , Chendi Ge 2 , Shiguang Ni 3 , Tao Gui 1† , Qi Zhang 1 , Xuanjing Huang 1 , Maxm Pan 2† 1 Fudan University 2 Hunyuan Team, Tencent 3 SIGS, Tsinghua University Project website: https://compaction-eval.github.io/CompAct-Bench/ ABSTRACT Long-horizon agents increasingly rely on context compaction as growing interaction histories ap- proach model context limits. Most existing systems delegate this process to an LM that converts the accumulated history into a shorter working context, yet the compaction capability of current models remains poorly understood. To this end, we introduce CompAct-Bench, a 200-task process- level benchmark spanning information seeking, software engineering, and workspace automation through BrowseComp, SWE-bench, and an internal CompanyBench suite. For each instance, an evaluated LM compacts the history at an intermediate boundary, and a fixed executor resumes from the corresponding environment state under a matched action budget. We evaluate twelve frontier LMs as compactors. Althoug",
+    "identity_in_text": true
+  },
+  {
+    "paper_id": "arxiv:2611.25855",
+    "url": "https://www.alphaxiv.org/abs/2611.25855.md",
+    "source": "alphaxiv-abs",
+    "length_chars": 87713,
+    "sha256": "3c73008b67628de149e3ca2084e295283546366b2fa857e7ea5e3cc6acc000f7",
+    "lead": "HabitusMem: Belief Memory over Evolving User Preferences for LLM Agents Yifan Lu 1,* , Gaoyang Guo 2 , Wen Chen 2,† , Ziyun Zou 1 , Jian Wu 2 , Han Zhu 2 , Imran Razzak 1 1 Mohamed bin Zayed University of Artificial Intelligence 2 Alibaba Group Personalized LLM agents must act on a user’s current preferences, which change across interactions and are rarely stated in full. Existing memory systems store and retrieve content from the interaction history and leave the agent to work out which preferences still hold and where they apply. Such content does not indicate whether a preference is still current or where it applies, so agents often act on outdated or misapplied preferences. We instead treat memory as the assistant’s belief about the user. Following Bourdieu’s account of habitus as durable but revisable dispositions, we model the user as a latent preference state that every interaction, including the current request, both reveals and updates. The belief summarizes what the history supports about this state, and memory consists of the individual beliefs that bear on the agent’s current decision, each with its evidence, scope, and status. We implement this view in HabitusMem, a tr",
+    "identity_in_text": true
+  },
+  {
+    "paper_id": "arxiv:2611.26361",
+    "url": "https://www.alphaxiv.org/abs/2611.26361.md",
+    "source": "alphaxiv-abs",
+    "length_chars": 37267,
+    "sha256": "41bccd530fc4a9ef11dcc53cb5f70823170f71706e8e34192db1fbde712c20f0",
+    "lead": "How Much Should an Agent Remember? Deployment Lessons from Self-Distilled Memory for LLM Agents K. R. Jayaram, Vatche Isahagian, Aswath Vaithinathan Aravindan, Vinod Muthusamy, Punleuk Oum, Gaodan Fang, Michal Ulewicz, Gegi Thomas, and Evelyn Duesterwald IBM Abstract LLM agents on long-horizon tasks fail in recurring, procedu- ral ways. They mis-paginate an API, resolve the wrong entity, or answer when no answer was asked. We built a pipeline that lets an agent learn from its own history. It first mines short lessons from the agent’s own trajectories, one to three per episode. It then consolidates those lessons into a smaller set of guidelines, where each guideline records how many lessons it merged. At inference the agent receives either all guidelines or a selected subset. The pipeline ships in the open-source altk-evolve library and is deployed in IBM’s CUGA agent and watsonx Orchestrate platform. We report what we learned building, measuring, and productizing it. Our primary instru- ment is the AppWorld benchmark, across models spanning 40–92% baseline task completion. The central finding is that the right amount of memory is a property of the model, not the memory. A strong mo",
+    "identity_in_text": true
+  }
+]

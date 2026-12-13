@@ -1,0 +1,78 @@
+{
+  "paper_id": "arxiv:2508.07664",
+  "dedup_key": "arxiv:2508.07664",
+  "title": "Understanding Users' Privacy Perceptions Towards LLM's RAG-based Memory",
+  "authors": [
+    "Shuning Zhang",
+    "Rongjun Ma",
+    "Ying Ma",
+    "Shixuan Li",
+    "Yiqun Xu",
+    "Xin Yi",
+    "Hewu Li"
+  ],
+  "year": 2025,
+  "venue": "HAIPS 2025 (workshop)",
+  "venue_url": "https://doi.org/10.1145/3733816.3760750",
+  "source_url": "https://arxiv.org/abs/2508.07664v1",
+  "arxiv_version": "v1",
+  "arxiv_history": "[Submitted on 11 Aug 2025]",
+  "arxiv_first_date": "2025/08/11",
+  "secondary": {
+    "kind": "crossref-publisher",
+    "url": "https://doi.org/10.1145/3733816.3760750",
+    "doi": "10.1145/3733816.3760750",
+    "title": "Understanding Users' Privacy Perceptions Towards LLM's RAG-based Memory",
+    "authors": [
+      "Zhang",
+      "Ma",
+      "Ma",
+      "Li",
+      "Xu",
+      "Yi",
+      "Li"
+    ],
+    "venue": [
+      "Proceedings of the 2025 Workshop on Human-Centered AI Privacy and Security"
+    ],
+    "publication_date": {
+      "date-parts": [
+        [
+          2025,
+          10,
+          13
+        ]
+      ]
+    }
+  },
+  "abstract": "Large Language Models (LLMs) are increasingly integrating memory functionalities to provide personalized and context-aware interactions. However, user understanding, practices and expectations regarding these memory systems are not yet well understood. This paper presents a thematic analysis of semi-structured interviews with 18 users to explore their mental models of LLM's Retrieval Augmented Generation (RAG)-based memory, current usage practices, perceived benefits and drawbacks, privacy concerns and expectations for future memory systems. Our findings reveal diverse and often incomplete mental models of how memory operates. While users appreciate the potential for enhanced personalization and efficiency, significant concerns exist regarding privacy, control and the accuracy of remembered information. Users express a desire for granular control over memory generation, management, usage and updating, including clear mechanisms for reviewing, editing, deleting and categorizing memories, as well as transparent insight into how memories and inferred information are used. We discuss design implications for creating more user-centric, transparent, and trustworthy LLM memory systems.",
+  "source_excerpt": [
+    {
+      "heading": "5. Discussions and Future Work",
+      "locator": "https://arxiv.org/html/2508.07664v1#S5.p1",
+      "passage": "Our study reveals a significant disconnect between the functionality of emerging LLM memory systems and the mental models, expectations, and concerns of users. The findings highlight a critical need for more transparent, controllable, and user-centric memory designs. In this section, we discuss the core tensions emerging from our data, the discrepancy between user mental models and system reality, and the perennial challenge of balancing personalization with privacy, before outlining concrete design implications and directions for future work."
+    },
+    {
+      "heading": "5.4. Limitations",
+      "locator": "https://arxiv.org/html/2508.07664v1#S5.SS4.p1",
+      "passage": "We acknowledged that this paper has two limitaitons. As our study is certered on Chinese users under Chinese regulations, there may be regulatory nuances and difference (e.g., GDPR-applied regions or CCPA-related regions). Our participants are also biased towards young students, which possess higher education and literacy than the average. As we find they are subject ot privacy risks, we believe more efforts is needed to investigate and prevent the privacy risks associated with memories for the generic public. We acknowledged that different cultures has nuanced privacy preferences differences and regard the trade-offs’ examination in other cultures and regions as our future work. Besides, we primarily target ChatGPT, which is the product most participants has used which has memory features. There are other products like Gemini or open-sourced agent frameworks which may have different implementations of memory features. We regarded them as the future work."
+    }
+  ],
+  "primary_sha256": "b6a85a1abbdab21d614efc4fbb7377ec686a3843f1f7ed7fb15524c02b3ee08f",
+  "enrichment_source": "alphaxiv-abs",
+  "enrichment_url": "https://www.alphaxiv.org/abs/2508.07664.md",
+  "enrichment_attempts": [
+    [
+      "alphaxiv-overview",
+      "HTTP Error 404: Not Found"
+    ],
+    [
+      "alphaxiv-abs",
+      "ok"
+    ]
+  ],
+  "evidence_status": "READABLE_PRIMARY_EVIDENCE",
+  "verification_status": "PRIMARY_ID_TITLE_AUTHORS_AND_SECOND_RECORD_MATCH",
+  "local_note_paths": [],
+  "local_pdf_path": null
+}

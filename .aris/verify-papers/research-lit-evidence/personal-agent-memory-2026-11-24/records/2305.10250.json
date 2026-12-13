@@ -1,0 +1,70 @@
+{
+  "paper_id": "arxiv:2305.10250",
+  "dedup_key": "arxiv:2305.10250",
+  "title": "MemoryBank: Enhancing Large Language Models with Long-Term Memory",
+  "authors": [
+    "Wanjun Zhong",
+    "Lianghong Guo",
+    "Qiqi Gao",
+    "He Ye",
+    "Yanlin Wang"
+  ],
+  "year": 2024,
+  "venue": "AAAI 2024",
+  "venue_url": "https://doi.org/10.1609/aaai.v38i17.29946",
+  "source_url": "https://arxiv.org/abs/2305.10250v3",
+  "arxiv_version": "v3",
+  "arxiv_history": "[Submitted on 17 May 2023 (v1), last revised 21 May 2023 (this version, v3)]",
+  "arxiv_first_date": "2023/05/17",
+  "secondary": {
+    "kind": "crossref-publisher",
+    "url": "https://doi.org/10.1609/aaai.v38i17.29946",
+    "doi": "10.1609/aaai.v38i17.29946",
+    "title": "MemoryBank: Enhancing Large Language Models with Long-Term Memory",
+    "authors": [
+      "Zhong",
+      "Guo",
+      "Gao",
+      "Ye",
+      "Wang"
+    ],
+    "venue": [
+      "Proceedings of the AAAI Conference on Artificial Intelligence"
+    ],
+    "publication_date": {
+      "date-parts": [
+        [
+          2024,
+          3,
+          24
+        ]
+      ]
+    }
+  },
+  "abstract": "Revolutionary advancements in Large Language Models have drastically reshaped our interactions with artificial intelligence systems. Despite this, a notable hindrance remains-the deficiency of a long-term memory mechanism within these models. This shortfall becomes increasingly evident in situations demanding sustained interaction, such as personal companion systems and psychological counseling. Therefore, we propose MemoryBank, a novel memory mechanism tailored for LLMs. MemoryBank enables the models to summon relevant memories, continually evolve through continuous memory updates, comprehend, and adapt to a user personality by synthesizing information from past interactions. To mimic anthropomorphic behaviors and selectively preserve memory, MemoryBank incorporates a memory updating mechanism, inspired by the Ebbinghaus Forgetting Curve theory, which permits the AI to forget and reinforce memory based on time elapsed and the relative significance of the memory, thereby offering a human-like memory mechanism. MemoryBank is versatile in accommodating both closed-source models like ChatGPT and open-source models like ChatGLM. We exemplify application of MemoryBank through the creation of an LLM-based chatbot named SiliconFriend in a long-term AI Companion scenario. Further tuned with psychological dialogs, SiliconFriend displays heightened empathy in its interactions. Experiment involves both qualitative analysis with real-world user dialogs and quantitative analysis with simulated dialogs. In the latter, ChatGPT acts as users with diverse characteristics and generates long-term dialog contexts covering a wide array of topics. The results of our analysis reveal that SiliconFriend, equipped with MemoryBank, exhibits a strong capability for long-term companionship as it can provide emphatic response, recall relevant memories and understand user personality.",
+  "source_excerpt": [
+    {
+      "heading": "6 Conclusion",
+      "locator": "https://arxiv.org/html/2305.10250v3#S6.p1",
+      "passage": "We present MemoryBank, a novel long-term memory mechanism designed to address the memory limitation of LLMs. MemoryBank enhances the ability to maintain context over time, recall relevant information, and understand user personality. Besides, the memory updating mechanism of MemoryBank draws inspiration from the Ebbinghaus Forgetting Curve theory, a psychological principle that describes the nature of memory retention and forgetting over time. This design improves the anthropomorphism of AI in long-term interactions scenarios. The versatility of MemoryBank is demonstrated through its accommodation of both open-source models such as ChatGLM and BELLE, and close-source models like ChatGPT."
+    },
+    {
+      "heading": "6 Conclusion",
+      "locator": "https://arxiv.org/html/2305.10250v3#S6.p2",
+      "passage": "We further illustrate the practical application of MemoryBank through the development of SiliconFriend, an LLM-based chatbot designed to serve as a long-term AI companion. Equipped with MemoryBank, SiliconFriend can establish a deeper understanding of users, offering more personalized and meaningful interactions, emphasizing the potential for MemoryBank to humanize AI interactions. The tuning of SiliconFriend with psychological dialogue data enables it to provide empathetic emotional support. Extensive experiments including both qualitative and quantitative methods validate the effectiveness of MemoryBank. The findings demonstrate that MemoryBank empowers SiliconFriend with memory recall capabilities and deepens the understanding of user behaviors. Besides, SiliconFriend can provide empathetic companionship of higher quality."
+    }
+  ],
+  "primary_sha256": "c91247a969a69df7dc8bd356ee6fcdad7a95787564b47d5bbc1ace454c60580e",
+  "enrichment_source": "alphaxiv-overview",
+  "enrichment_url": "https://www.alphaxiv.org/overview/2305.10250.md",
+  "enrichment_attempts": [
+    [
+      "alphaxiv-overview",
+      "ok"
+    ]
+  ],
+  "evidence_status": "READABLE_PRIMARY_EVIDENCE",
+  "verification_status": "PRIMARY_ID_TITLE_AUTHORS_AND_SECOND_RECORD_MATCH",
+  "local_note_paths": [],
+  "local_pdf_path": null
+}

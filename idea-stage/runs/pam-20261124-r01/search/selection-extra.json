@@ -1,0 +1,13 @@
+{
+  "reason":"From the extra query formulations, prioritize only neighboring experiments that could materially change the boundary; not additional ideas or empirical tests.",
+  "papers":[
+    {"id":"2608.14375","for":["N01"],"title":"Wrong but Useful: Trajectory Value Beyond Answer Correctness in Multi-Agent Messages","terms":["correct","incorrect","trajectory","final answer","message","recipient","intervention"]},
+    {"id":"2608.11242","for":["N02"],"title":"Lost in Compaction: Evaluating Side-Constraint Loss under Context Compaction","terms":["constraint","paired","loss","compaction","tool","handoff","retention"]},
+    {"id":"2610.02886","for":["N03","N01"],"title":"Misinformation Without Triggers: From Factual Answers to Downstream Decisions","terms":["decision","choice","latent","indirect","mention","counterfactual","behavior"]},
+    {"id":"2603.23840","for":["N04","N01"],"title":"VehicleMemBench: An Executable Benchmark for Multi-User Long-Term Memory in In-Vehicle Agents","terms":["passenger","speaker","beneficiary","attribution","role","user","multi-user","execution"]},
+    {"id":"2609.33321","for":["N07"],"title":"Separating Memory and Workflow Effects in Predicting Individual Answers","terms":["shuffl","swap","other person","matched","retest","holdout","permutation","other-user","wrong person"]},
+    {"id":"2606.02798","for":["N07"],"title":"BehaviorBench: Modeling Real-World User Decisions from Behavioral Traces","terms":["individual","wrong user","shuffle","swap","matched","held-out","baselines","personalization"]},
+    {"id":"2410.06401","for":["N08"],"title":"Trajectory Improvement and Reward Learning from Comparative Language Feedback","terms":["user study","comparative language","binary","generaliz","preference","human","unseen","feature"]},
+    {"id":"2606.13174","for":["N08"],"title":"Getting Better at Working With You: Compiling User Corrections into Runtime Enforcement for Coding Agents","terms":["correction","intent","transfer","false positive","held-out","scope","unrelated","feedback"]}
+  ]
+}

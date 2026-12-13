@@ -1,0 +1,58 @@
+{
+  "paper_id": "arxiv:2611.25855",
+  "dedup_key": "arxiv:2611.25855",
+  "title": "HabitusMem: Belief Memory over Evolving User Preferences for LLM Agents",
+  "authors": [
+    "Yifan Lu",
+    "Gaoyang Guo",
+    "Wen Chen",
+    "Ziyun Zou",
+    "Jian Wu",
+    "Han Zhu",
+    "Imran Razzak"
+  ],
+  "year": 2026,
+  "venue": "arXiv preprint",
+  "venue_url": null,
+  "source_url": "https://arxiv.org/abs/2611.25855v1",
+  "arxiv_version": "v1",
+  "arxiv_history": "[Submitted on 19 Nov 2026]",
+  "arxiv_first_date": "2026/11/19",
+  "secondary": {
+    "kind": "openalex-preprint",
+    "url": "https://openalex.org/W7237269694",
+    "title": "HabitusMem: Belief Memory over Evolving User Preferences for LLM Agents",
+    "doi": "https://doi.org/10.48550/arxiv.2611.25855",
+    "publication_date": "2026-11-19"
+  },
+  "abstract": "Personalized LLM agents must act on a user's current preferences, which change across interactions and are rarely stated in full. Existing memory systems store and retrieve content from the interaction history and leave the agent to work out which preferences still hold and where they apply. Such content does not indicate whether a preference is still current or where it applies, so agents often act on outdated or misapplied preferences. We instead treat memory as the assistant's belief about the user. Following Bourdieu's account of habitus as durable but revisable dispositions, we model the user as a latent preference state that every interaction, including the current request, both reveals and updates. The belief summarizes what the history supports about this state, and memory consists of the individual beliefs that bear on the agent's current decision, each with its evidence, scope, and status. We implement this view in HabitusMem, a trained writer that states these beliefs as text records for a frozen agent. Across two agent families, HabitusMem achieves the best results among memory systems on both PersonaMem-v2 and VitaBench 2.0. Controlled analyses show that learned request conditioning drives the answering gain, while auxiliary training tasks improve tool use.",
+  "source_excerpt": [
+    {
+      "heading": "Limitations.",
+      "locator": "https://arxiv.org/html/2611.25855v1#S5.SS0.SSS0.Px1.p1",
+      "passage": "HabitusMem has three main limitations. First, its fixed input budget may exclude relevant evidence from long interaction histories. Second, belief extraction and application remain imperfect, particularly for retracted preferences and precise execution constraints. Third, we have not yet evaluated HabitusMem in broader applications, including email composition, personalized recommendations, and scheduling."
+    },
+    {
+      "heading": "5 Conclusion",
+      "locator": "https://arxiv.org/html/2611.25855v1#S5.p1",
+      "passage": "We treated personalized memory as the assistant’s belief about an evolving user state, conveyed as the part relevant to the current decision with the evidence, scope, and status of each claim. With one writer shared across benchmarks and two agent families, HabitusMem is the most accurate evaluated compact memory on PersonaMem-v2 and achieves the highest all-success among non-privileged VitaBench conditions. The component analysis separates the sources of these results: learned request conditioning is central to answering, the auxiliary tasks improve tool use, and structured fields provide an answering gain."
+    }
+  ],
+  "primary_sha256": "7f9003b090abcd474fce73f081471525a9a6ca1a0cae086e645eec734fb1054a",
+  "enrichment_source": "alphaxiv-abs",
+  "enrichment_url": "https://www.alphaxiv.org/abs/2611.25855.md",
+  "enrichment_attempts": [
+    [
+      "alphaxiv-overview",
+      "HTTP Error 404: Not Found"
+    ],
+    [
+      "alphaxiv-abs",
+      "ok"
+    ]
+  ],
+  "evidence_status": "READABLE_PRIMARY_EVIDENCE",
+  "verification_status": "PRIMARY_ID_TITLE_AUTHORS_AND_SECOND_RECORD_MATCH",
+  "local_note_paths": [],
+  "local_pdf_path": null
+}

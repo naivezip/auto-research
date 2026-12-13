@@ -1,0 +1,134 @@
+[
+  {
+    "url": "https://arxiv.org/html/2610.21170v1",
+    "status": 200,
+    "repositories": [
+      "https://github.com/google/langfun",
+      "https://github.com/xbench-ai/xbench-evals",
+      "https://github.com/arXiv/html_feedback/issues",
+      "https://github.com/brucemiller/LaTeXML/wiki/Porting-LaTeX-packages-for-LaTeXML",
+      "https://github.com/brucemiller/LaTeXML/issues"
+    ],
+    "section_titles": [
+      "<span class=\"ltx_tag ltx_tag_section\">1 </span>Introduction",
+      "<span class=\"ltx_tag ltx_tag_section\">2 </span>Related Work",
+      "<span class=\"ltx_tag ltx_tag_section\">3 </span>Method",
+      "<span class=\"ltx_tag ltx_tag_section\">4 </span>Experiments",
+      "<span class=\"ltx_tag ltx_tag_section\">5 </span>Conclusion",
+      "References",
+      "<span class=\"ltx_tag ltx_tag_appendix\">Appendix A </span>Patch-Agent Repair Prompt",
+      "<span class=\"ltx_tag ltx_tag_appendix\">Appendix B </span>Repair Cases and Evidence",
+      "Instructions for reporting errors"
+    ]
+  },
+  {
+    "url": "https://arxiv.org/html/2607.27773v2",
+    "status": 200,
+    "repositories": [
+      "https://github.com/arXiv/html_feedback/issues",
+      "https://github.com/brucemiller/LaTeXML/wiki/Porting-LaTeX-packages-for-LaTeXML",
+      "https://github.com/brucemiller/LaTeXML/issues"
+    ],
+    "section_titles": [
+      "<span class=\"ltx_tag ltx_tag_section\">1. </span>Introduction",
+      "<span class=\"ltx_tag ltx_tag_section\">2. </span>Related Work",
+      "<span class=\"ltx_tag ltx_tag_section\">3. </span>System Design of ChronoMem: The Natural Language “Undo” Button of Agent Memory",
+      "<span class=\"ltx_tag ltx_tag_section\">4. </span>Experiment Setup",
+      "<span class=\"ltx_tag ltx_tag_section\">5. </span>Evaluation",
+      "<span class=\"ltx_tag ltx_tag_section\">6. </span>Conclusion",
+      "Limitations",
+      "References",
+      "Instructions for reporting errors"
+    ]
+  },
+  {
+    "url": "https://arxiv.org/html/2608.28363v2",
+    "status": 200,
+    "repositories": [
+      "https://github.com/cordiverse/paper",
+      "https://github.com/arXiv/html_feedback/issues",
+      "https://github.com/brucemiller/LaTeXML/wiki/Porting-LaTeX-packages-for-LaTeXML",
+      "https://github.com/brucemiller/LaTeXML/issues"
+    ],
+    "section_titles": [
+      "<span class=\"ltx_tag ltx_tag_section\">1 </span>Introduction",
+      "<span class=\"ltx_tag ltx_tag_section\">2 </span>Problem Formulation",
+      "<span class=\"ltx_tag ltx_tag_section\">3 </span>EvoUndo",
+      "<span class=\"ltx_tag ltx_tag_section\">4 </span>Experimental Setup",
+      "<span class=\"ltx_tag ltx_tag_section\">5 </span>Controlled and Natural Recovery Results",
+      "<span class=\"ltx_tag ltx_tag_section\">6 </span>Grounding–Expressivity Factorial Results",
+      "<span class=\"ltx_tag ltx_tag_section\">7 </span>Fresh-Holdout Validation and Robustness",
+      "<span class=\"ltx_tag ltx_tag_section\">8 </span>Discussion and Limitations",
+      "<span class=\"ltx_tag ltx_tag_section\">9 </span>Conclusion",
+      "References",
+      "<span class=\"ltx_tag ltx_tag_appendix\">Appendix A </span>Extended Related Work",
+      "<span class=\"ltx_tag ltx_tag_appendix\">Appendix B </span>EvoUndo Implementation Details"
+    ]
+  },
+  {
+    "url": "https://arxiv.org/html/2609.08279v1",
+    "status": 200,
+    "repositories": [
+      "https://github.com/megagonlabs/restore-counterfactual",
+      "https://github.com/arXiv/html_feedback/issues",
+      "https://github.com/brucemiller/LaTeXML/wiki/Porting-LaTeX-packages-for-LaTeXML",
+      "https://github.com/brucemiller/LaTeXML/issues"
+    ],
+    "section_titles": [
+      "<span class=\"ltx_tag ltx_tag_section\">1 </span>Introduction",
+      "<span class=\"ltx_tag ltx_tag_section\">2 </span>Related work",
+      "<span class=\"ltx_tag ltx_tag_section\">3 </span>The restore counterfactual",
+      "<span class=\"ltx_tag ltx_tag_section\">4 </span>Experimental setup",
+      "<span class=\"ltx_tag ltx_tag_section\">5 </span>Results",
+      "<span class=\"ltx_tag ltx_tag_section\">6 </span>Discussion",
+      "<span class=\"ltx_tag ltx_tag_section\">7 </span>Conclusion",
+      "References",
+      "<span class=\"ltx_tag ltx_tag_appendix\">Appendix A </span>Protocol constants &amp; reproducibility",
+      "<span class=\"ltx_tag ltx_tag_appendix\">Appendix B </span>Extended results &amp; artifact",
+      "<span class=\"ltx_tag ltx_tag_appendix\">Appendix C </span>Reader robustness, residual analysis &amp; the restore-tightness ablation",
+      "<span class=\"ltx_tag ltx_tag_appendix\">Appendix D </span>Prompts"
+    ]
+  },
+  {
+    "url": "https://api.openalex.org/works?search=meta-harness&per_page=5",
+    "status": 200,
+    "items": [
+      [
+        "Meta-Harness: End-to-End Optimization of Model Harnesses",
+        "https://doi.org/10.48550/arxiv.2603.28052"
+      ],
+      [
+        "SaehwanPark/meta-harness: Meta Harness v0.9.2",
+        "https://doi.org/10.5281/zenodo.22166548"
+      ],
+      [
+        "Appendix DD-MH ── Dualbind Meta-Harness",
+        "https://doi.org/10.5281/zenodo.20334167"
+      ],
+      [
+        "AutoDesign: Meta-Harness Optimization for Long-Horizon Agentic Design",
+        "https://doi.org/10.48550/arxiv.2608.13560"
+      ],
+      [
+        "EmoHarness: Boosting Multimodal Emotion Understanding with Meta-Harness Evolving",
+        "https://doi.org/10.48550/arxiv.2611.11994"
+      ]
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/ace-agent/ace",
+    "status": 403
+  },
+  {
+    "url": "https://api.github.com/repos/stanfordnlp/dspy",
+    "status": 403
+  },
+  {
+    "url": "https://api.github.com/repos/mem0ai/mem0",
+    "status": 403
+  },
+  {
+    "url": "https://api.github.com/repos/mem0ai/mem0/commits?path=mem0/memory/main.py&per_page=15",
+    "status": 403
+  }
+]

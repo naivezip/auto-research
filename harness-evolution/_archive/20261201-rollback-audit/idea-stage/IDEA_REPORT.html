@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Harness Evolution 研究发现报告</title>
+
+<meta name="generator" content="ARIS render-html (academic, v1)">
+<meta name="aris:source-path" content="idea-stage\IDEA_REPORT.md">
+<meta name="aris:source-sha256" content="b99cef4fd250e1add2d21f70137d1100c67983f6c11402052bf8f0fbfe39b347">
+<meta name="aris:generated-at" content="2026-12-01 13:23 UTC">
+
+<!-- offline mode: MathJax + highlight.js skipped; math and code blocks render as plain text -->
+
+<style>
+:root {
+  --bg: #fdfcf7;
+  --bg-soft: #f4f1ea;
+  --bg-code: #f8f5ec;
+  --ink: #1a1a1a;
+  --ink-soft: #4a4a4a;
+  --ink-muted: #6b6b6b;
+  --primary: #1a4a8c;
+  --primary-soft: #2d6cb8;
+  --accent: #b8390e;
+  --warn: #b45309;
+  --warn-bg: #fef3c7;
+  --info-bg: #dbeafe;
+  --good-bg: #d1fae5;
+  --good: #065f46;
+  --bad-bg: #fee2e2;
+  --bad: #991b1b;
+  --border: #d6d0c0;
+  --border-soft: #e8e3d5;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: "Source Serif Pro", "Source Serif 4", "Crimson Pro", "Georgia", "Songti SC", "STSong", serif;
+  line-height: 1.65;
+  color: var(--ink);
+  background: var(--bg);
+  margin: 0;
+  padding: 0;
+  font-size: 16px;
+}
+
+.layout {
+  max-width: 1280px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 260px 1fr;
+  gap: 48px;
+  padding: 40px 32px;
+}
+
+nav.toc {
+  position: sticky;
+  top: 24px;
+  align-self: start;
+  font-size: 13px;
+  max-height: calc(100vh - 48px);
+  overflow-y: auto;
+  border-right: 1px solid var(--border-soft);
+  padding-right: 16px;
+}
+nav.toc h3 {
+  margin: 0 0 12px;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--ink-muted);
+  font-weight: 600;
+}
+nav.toc ol { list-style: none; padding: 0; margin: 0; counter-reset: toc; }
+nav.toc ol li { margin: 5px 0; counter-increment: toc; }
+nav.toc ol li::before { content: counter(toc) ". "; color: var(--ink-muted); margin-right: 4px; }
+nav.toc a {
+  color: var(--ink-soft);
+  text-decoration: none;
+  border-bottom: 1px dotted transparent;
+}
+nav.toc a:hover { color: var(--primary); border-bottom-color: var(--primary); }
+nav.toc ul { list-style: none; padding-left: 14px; margin: 3px 0; font-size: 12px; }
+nav.toc ul li::before { content: "→ "; color: var(--border); }
+
+main { min-width: 0; }
+
+header.hero {
+  border-bottom: 3px double var(--primary);
+  padding-bottom: 24px;
+  margin-bottom: 32px;
+}
+header.hero .eyebrow {
+  color: var(--accent);
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+header.hero h1 {
+  font-size: 32px;
+  line-height: 1.2;
+  margin: 0 0 12px;
+  color: var(--ink);
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+header.hero .subtitle {
+  font-size: 16px;
+  color: var(--ink-soft);
+  margin: 0 0 8px;
+  font-style: italic;
+}
+header.hero .byline {
+  font-size: 14px;
+  color: var(--ink-soft);
+  margin: 0 0 20px;
+}
+header.hero .byline strong {
+  color: var(--ink);
+  font-weight: 600;
+}
+header.hero .meta {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  font-size: 12px;
+  color: var(--ink-muted);
+  border-top: 1px solid var(--border-soft);
+  padding-top: 14px;
+}
+header.hero .meta span strong { color: var(--ink-soft); }
+header.hero .meta code {
+  font-family: "JetBrains Mono", "SF Mono", "Menlo", "Consolas", monospace;
+  font-size: 11px;
+  background: var(--bg-soft);
+  padding: 1px 5px;
+  border-radius: 3px;
+  border: 1px solid var(--border-soft);
+}
+
+h2 {
+  font-size: 24px;
+  margin: 44px 0 14px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--border);
+  color: var(--ink);
+  font-weight: 700;
+}
+h2 .num { color: var(--primary); font-weight: 600; margin-right: 8px; }
+h3 { font-size: 19px; margin: 28px 0 10px; color: var(--primary); font-weight: 600; }
+h4 { font-size: 16px; margin: 20px 0 8px; color: var(--ink); font-weight: 600; }
+
+p { margin: 10px 0; }
+ul, ol { padding-left: 22px; margin: 10px 0; }
+ul li, ol li { margin: 4px 0; }
+ul li::marker { color: var(--primary); }
+
+strong { color: var(--accent); font-weight: 600; }
+em { color: var(--ink-soft); }
+
+a { color: var(--primary); }
+a:hover { color: var(--accent); }
+
+code:not(.hljs) {
+  font-family: "JetBrains Mono", "SF Mono", "Menlo", "Consolas", monospace;
+  font-size: 0.86em;
+  background: var(--bg-code);
+  padding: 1px 5px;
+  border-radius: 3px;
+  border: 1px solid var(--border-soft);
+  color: var(--accent);
+}
+
+pre {
+  background: #fafaf6;
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--primary);
+  padding: 0;
+  overflow-x: auto;
+  border-radius: 4px;
+  margin: 14px 0;
+}
+pre code, pre code.hljs {
+  background: transparent !important;
+  display: block;
+  padding: 14px 18px !important;
+  font-size: 13px;
+  line-height: 1.55;
+  font-family: "JetBrains Mono", "SF Mono", "Menlo", monospace;
+  color: var(--ink);
+}
+pre.diagram {
+  background: #f9f6ed;
+  border-left: 4px solid var(--accent);
+  font-size: 12.5px;
+  line-height: 1.4;
+}
+
+.callout {
+  margin: 16px 0;
+  padding: 12px 16px;
+  border-radius: 4px;
+  border-left: 4px solid;
+  font-size: 15px;
+}
+.callout-title {
+  font-weight: 600;
+  margin-bottom: 6px;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+.callout-info { background: var(--info-bg); border-left-color: var(--primary); }
+.callout-info .callout-title { color: var(--primary); }
+.callout-warn { background: var(--warn-bg); border-left-color: var(--warn); }
+.callout-warn .callout-title { color: var(--warn); }
+.callout-good { background: var(--good-bg); border-left-color: var(--good); }
+.callout-good .callout-title { color: var(--good); }
+.callout-bad { background: var(--bad-bg); border-left-color: var(--bad); }
+.callout-bad .callout-title { color: var(--bad); }
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 16px 0;
+  font-size: 14px;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  overflow: hidden;
+}
+thead { background: var(--primary); color: white; }
+th, td {
+  text-align: left;
+  padding: 9px 12px;
+  border-bottom: 1px solid var(--border-soft);
+  vertical-align: top;
+}
+th { font-weight: 600; font-size: 13px; letter-spacing: 0.02em; }
+tr:last-child td { border-bottom: none; }
+tbody tr:nth-child(even) { background: var(--bg-soft); }
+
+details.qa, details {
+  background: white;
+  border: 1px solid var(--border-soft);
+  border-radius: 6px;
+  margin: 10px 0;
+  padding: 0;
+}
+details summary {
+  cursor: pointer;
+  padding: 10px 14px;
+  font-weight: 600;
+  font-size: 14px;
+  color: var(--primary);
+  list-style: none;
+  user-select: none;
+}
+details summary::-webkit-details-marker { display: none; }
+details summary::before {
+  content: "▸ ";
+  margin-right: 4px;
+  display: inline-block;
+  transition: transform 0.15s;
+}
+details[open] summary::before { transform: rotate(90deg); }
+details[open] summary { border-bottom: 1px solid var(--border-soft); }
+details > :not(summary) { padding: 10px 14px; }
+details p:first-of-type { margin-top: 8px; }
+
+mjx-container[display="true"] { margin: 12px 0 !important; }
+
+footer.aris-footer {
+  margin-top: 60px;
+  padding-top: 20px;
+  border-top: 1px solid var(--border);
+  font-size: 12px;
+  color: var(--ink-muted);
+}
+footer.aris-footer a { color: var(--ink-muted); border-bottom: 1px dotted var(--border); }
+
+@media (max-width: 900px) {
+  .layout { grid-template-columns: 1fr; gap: 20px; padding: 20px 16px; }
+  nav.toc {
+    position: static;
+    max-height: none;
+    border-right: none;
+    border-bottom: 1px solid var(--border-soft);
+    padding-right: 0;
+    padding-bottom: 14px;
+  }
+  header.hero h1 { font-size: 24px; }
+  h2 { font-size: 20px; }
+}
+@media print {
+  nav.toc { display: none; }
+  .layout { grid-template-columns: 1fr; padding: 0; }
+  body { background: white; }
+  header.hero { border-bottom-color: var(--ink); }
+}
+</style>
+</head>
+<body>
+<div class="layout">
+
+<nav class="toc">
+  <h3>Contents</h3>
+  <ol>
+<li><a href="#literature-landscape">Literature Landscape</a>
+</li>
+<li><a href="#ranked-ideas">Ranked Ideas</a>
+</li>
+<li><a href="#novelty-verification">Novelty Verification</a>
+</li>
+<li><a href="#external-critical-review">External Critical Review</a>
+</li>
+<li><a href="#refined-proposal">Refined Proposal</a>
+</li>
+<li><a href="#运行记录">运行记录</a>
+</li>
+<li><a href="#evidence-gate">Evidence Gate</a>
+</li>
+</ol>
+</nav>
+
+<main>
+<header class="hero">
+  
+  <h1>Harness Evolution 研究发现报告</h1>
+  
+  
+  <div class="meta">
+    <span><strong>Source:</strong> <code>idea-stage\IDEA_REPORT.md</code></span>
+    <span><strong>SHA256:</strong> <code>b99cef4fd250</code></span>
+    <span><strong>Rendered:</strong> 2026-12-01 13:23 UTC</span>
+    
+  </div>
+</header>
+
+<h1 id="harness-evolution-研究发现报告">Harness Evolution 研究发现报告</h1>
+<p>2026-12-01 · <code>harness-evolution-20261201</code> · 中文研究报告</p>
+<p><strong>首选研究问题：回滚代码后，子版本写下的记忆还能用吗？</strong> 对同一个事实窗口让父、子版本分别写库，再让父版本在相同预算下回答未见问题。这使“保留子版写入”与“始终由父版写入”的结果可以直接比较。已有研究覆盖可逆编辑、记忆快照及不同记忆组件的组合；真实父子谱系下的这项有向比较仍值得小试。</p>
+<p>八项候选中，两项经过独立查新。批判性外审要求替换一个因源码缺陷无法检验机制的例子，复核后同意进入小试。<strong>本轮 0 项实证 / 待后续验证</strong>。本文不报告模型成绩、回滚损失率或论文级验收。</p>
+<h2 id="literature-landscape">Literature Landscape</h2>
+<p>24 篇核心文献覆盖固定接口、自动工作流、外环代码编辑、模型与 harness 协同演化及独立验证。HDA 已分解过拟合与额外采样的贡献，HarnessLens 已选择行为相关验证题，TransHarness 已展示跨基准迁移。因而优先寻找单次更新的目标端发布决策、验证漏检与持久状态恢复等可单独测量的问题。<a href="../LIT_LANDSCAPE.md">完整综述与书目</a></p>
+<h2 id="ranked-ideas">Ranked Ideas</h2>
+<p>首选 A1，备选 A3。按对同类工作的增量、最低成本测试能否反驳核心机制、失败后能否形成有意义的边界排序。8 项均来自 Astra 创意生成会话，没有机械重复或因算力而淘汰的候选。技能指定的第二生成模型 GPT-6.1-Sol 在当前路由不可用，按技能单模型回退。没有基于经验收益的排序。每项的实施步骤、估计工期和风险见<a href="evidence/generator-astra.md">原始创意卡</a>。</p>
+<table><thead><tr><th>排名</th><th>候选及最小判别实验</th><th>最近先例与降级条件</th></tr></thead><tbody><tr><td>1 · A1</td><td>同一父版本读取父、子各自在同一输入流写出的记忆，交叉搭配父子读取器；比较后续任务正确率</td><td>EvoUndo、ChronoMem。若只测到格式错误或两份记忆都不影响任务，则收窄或停止</td></tr><tr><td>2 · A3</td><td>在定向验证排除集保留随机抽查；固定预算，重演各策略的发布决定</td><td>HarnessLens、经典分层抽样。若均匀抽样同样好，放弃新选择器主张</td></tr><tr><td>3 · A4</td><td>固定得分表，仅交换编辑说明，比较发布损失</td><td>AHE 的预期效果、Phantom Guardrails；置换说明若明显不匹配，结果不能代表真实发布</td></tr><tr><td>4 · A5</td><td>随机使迁移策略可见，测曝光和后续遵循</td><td>Harness Updating Is Not Harness Benefit 已区分两个阶段；干预还改变显著性</td></tr><tr><td>5 · A7</td><td>等轮次下随机提交无关写入，测知识挤出</td><td>ACE、What Eviction Destroys；容量未满时判别力低</td></tr><tr><td>6 · A6</td><td>多个实际工具预算下独立运行父子版本，查采用决定翻转</td><td>HDA、等预算研究；只有实际采用区间内的交叉才有意义</td></tr><tr><td>7 · A2</td><td>从父快照重放升级期间的观察，在事实保留与兼容性上比较</td><td>ChronoMem、事件溯源；重建结论依赖子版实际观察</td></tr><tr><td>8 · A8</td><td>在全新数据表上交叉评价科研报告文本评分与可重算数值</td><td>AARRI-Bench、autoresearch 消融；外推限于可重算问题</td></tr></tbody></table>
+<p>8 项生成，2 项进入独立深查，另 6 项保留为低优先级。0 项实证 / 待后续验证。两位数的任务规模均为未来设计值。选择 A1 的理由是它可以冻结同一消费端并真实交换状态；A3 的效应容易与经典抽样设计重合。</p>
+<h2 id="novelty-verification">Novelty Verification</h2>
+<p>独立审读给 A1 6/10、PROCEED，A3 5/10、PROCEED WITH CAUTION。评分为审稿人的新颖性判断。A1 最接近 MemScope，它会在局部升级时继承存量记忆，其受控比较从各自空库起步，代码与库同时变化。MemTools 已混搭记忆组件，ChronoMem 已在恢复后问答，EvoUndo 已测试撤销，AWS 已系统讨论旧代码读取新数据。剩余增量是冻结同一自然父子修改，让双方从相同观察分别写库，再以同一旧读取端处理独立后续任务。观察到父端变差仅支持条件性遗留损害；版本特异的不兼容须有读写交互。 <a href="https://arxiv.org/html/2610.21170v1">MemScope</a> · <a href="https://arxiv.org/html/2607.21404v1">MemTools</a> · <a href="https://aws.amazon.com/builders-library/ensuring-rollback-safety-during-deployments/">AWS</a></p>
+<p>A3 的选样机制和偏差校正已有先例。HarnessLens 按行为选题，轨迹子集研究以父运行成败等特征预测真实更新的全量正确率。剩余问题是被排除集合的隐藏回归究竟使哪些预定义发布决定翻转、损失多少。保留 A3 为备选；须在全量父子配对面板上同预算比较纯定向、均匀、成败分层抽样。 <a href="https://arxiv.org/html/2609.24928v2">Trajectory-Aware Benchmark Subset Selection</a> · <a href="https://proceedings.mlr.press/v139/kossen21a.html">Active Testing</a> · <a href="../.aris/traces/novelty-check/2026-12-01_run01/001-novelty.response.md">查新原文</a></p>
+<h2 id="external-critical-review">External Critical Review</h2>
+<p>首轮外审 6.5/10，REVISE。源码复核发现 #1535 父、子都以 <code>memory</code> 保存旧事实，但组装写入提示时投影 <code>text</code>，旧事实正文丢失。故“新旧事实冲突时比较提示”的机制不可检验。评审还指出，如果只改写入器，升级收益在期望上等于父消费者下的写入史效应；这种设计不能同时证明升级有益且切回代码有害。<a href="../.aris/traces/research-review/2026-12-01_run01/001-critical.response.md">首轮原文</a></p>
+<p>已撤下 #1535。主试验改用 #1818 跨语言写入及 #2876 新事实非空而旧检索为空；核对物理库、实际命中和同版本独立重写噪声。两个例子仅检验写入史；以后有真正改变读取器的版本，才固定同一子库测切回代码的效应。第二轮 8/10，PROCEED，仅同意进入小试。A3 保留备选；其新颖性取决于能否在真实发布损失上超过轨迹与分层抽样。外审和查新为不同上下文、同模型家族，尚无投稿或实证验收。<a href="../.aris/traces/research-review/2026-12-01_run01/002-critical.response.md">复评原文</a> · <a href="evidence/critical-revision.md">方案修订</a></p>
+<h2 id="refined-proposal">Refined Proposal</h2>
+<p>首选名称为<strong>持久记忆的版本回滚审计</strong>。对同一事实流，两个真实版本独立写库；用相同父版本的原生检索、相同冻结答题器比较同一组留出问题。主量 <code>D = 父端读子库的正确率 − 父端读父重放库的正确率</code>。D 的符号不预设。若父库不可重建并实际部署，D 只描述写入历史影响；保留子库和恢复升级前快照之间的实际选择需另做直接比较。两个 writer-only 提交不能证明切回代码本身导致损失。<a href="../refine-logs/FINAL_PROPOSAL.md">完整方法</a></p>
+<p>首轮核验 #1818 与 #2876 各 8 段独立前缀，每段 3 题，两库共 96 次主要读取，额外运行空库和同版本重写对照。开发期每编辑独立指定的 8 题，父库至少正确 6 题、空库至多正确 1 题，才进入确认。确认预设每编辑 64 个独立前缀，逐编辑计算配对差及保守 95% 区间，界限为 ±10 个百分点。区间不能区分时报告未定。两个人工修改只支持各自案例；自动生成版本须有可核验的开发反馈、父子谱系和选取记录。方法精炼三轮为 7.80、8.85、9.08/10，终判 READY。<a href="../refine-logs/EXPERIMENT_PLAN.md">实验计划</a> · <a href="../refine-logs/EXPERIMENT_TRACKER.md">运行跟踪</a> · <a href="../refine-logs/REVIEW_SUMMARY.md">精炼记录</a></p>
+<h2 id="运行记录">运行记录</h2>
+<p>运行号 <code>harness-evolution-20261201</code>。文献、候选、方法规划为 done；查新和批判性外审的实际模型均为 <code>newapi/gpt-6.2-astra</code>、ultra，分别来自两个全新审稿上下文。实际模型和完成事件由宿主会话元数据核对。两项回执为同家族 provisional。仅最终证据门禁检查五个产物定位和两张合法回执。通用 resume 命令仍会指向首个没有单独质量验收的 done 阶段；本次流程以文末专用门禁为准。 <a href="../.aris/runs/harness-evolution-20261201.json">状态 JSON</a> · <a href="../MANIFEST.md">全部产出</a></p>
+<p>0 项实证 / 待后续验证。本地 RTX 5060 Laptop 共 8151 MiB 显存，本轮未启动训练或任务级 API 评测。下一步从 R001 的历史版本重放开始。<a href="docs/research_contract.md">研究合同</a></p>
+<p>&lt;!-- ARIS_IDEA_DISCOVERY_EVIDENCE_GATE:START --&gt;</p>
+<h2 id="evidence-gate">Evidence Gate</h2>
+<p><strong>Status:</strong> PASS</p>
+<p>All required stage records, review receipts, artifacts, and report sections are present. &lt;!-- ARIS_IDEA_DISCOVERY_EVIDENCE_GATE:END --&gt;</p>
+
+<footer class="aris-footer">
+  Generated by <a href="https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/main/skills/render-html/SKILL.md">ARIS <code>/render-html</code></a> ·
+  source path <code>idea-stage\IDEA_REPORT.md</code> ·
+  SHA256 <code>b99cef4fd250</code> ·
+  generated at 2026-12-01 13:23 UTC.
+  This is a generated view — edit the source Markdown, then re-render.
+</footer>
+</main>
+
+</div>
+</body>
+</html>

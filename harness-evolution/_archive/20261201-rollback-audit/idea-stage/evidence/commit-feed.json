@@ -1,0 +1,92 @@
+[
+ {
+  "title": "feat(oss): port v3 pipeline with hybrid search, entity extraction, an…",
+  "url": "https://github.com/mem0ai/mem0/commit/a488e19044e4de9322a4e82be8d49ee67a322151",
+  "date": "2026-04-14T12:30:58Z"
+ },
+ {
+  "title": "Mem0 1.0.0 (#3545)",
+  "url": "https://github.com/mem0ai/mem0/commit/394203d1b5f56385d28690ea27c0d746007ff940",
+  "date": "2025-10-16T10:20:20Z"
+ },
+ {
+  "title": "Fix/new mem mistaken for current fixing #2875 (#2876)",
+  "url": "https://github.com/mem0ai/mem0/commit/97fd320bbff7a021cca56d9021af741234f0ccdf",
+  "date": "2025-09-01T14:16:01Z"
+ },
+ {
+  "title": "Minor fixes in procedural memory (#2469)",
+  "url": "https://github.com/mem0ai/mem0/commit/c1f5a655ba1e728d2aac75563a54b03a584d20f9",
+  "date": "2025-03-30T00:20:58Z"
+ },
+ {
+  "title": "Add support for procedural memory (#2460)",
+  "url": "https://github.com/mem0ai/mem0/commit/72bb631bb511aff16a7a054b9ecb2307f20bfc52",
+  "date": "2025-03-29T22:58:12Z"
+ },
+ {
+  "title": "tools fix and formatting (#2441)",
+  "url": "https://github.com/mem0ai/mem0/commit/2004427acd86ec88e3dd64345379b4f214f61339",
+  "date": "2025-03-26T05:55:03Z"
+ },
+ {
+  "title": "Support Custom Prompt for Memory Action Decision (#2371)",
+  "url": "https://github.com/mem0ai/mem0/commit/66d3f9b93ca530c873dfbe74311ec00d6a09aa0b",
+  "date": "2025-03-18T05:13:01Z"
+ },
+ {
+  "title": "Fixing the fact extraction prompt (#2037)",
+  "url": "https://github.com/mem0ai/mem0/commit/400b1f4eac04939ea89f025cb38827ef339b3839",
+  "date": "2024-12-13T01:12:25Z"
+ },
+ {
+  "title": "Replace UUID with indexes to reduce hallucinations (#2004)",
+  "url": "https://github.com/mem0ai/mem0/commit/a6ac4a669897bdb84372cb0929a9818dc99c1e2a",
+  "date": "2024-11-02T07:10:55Z"
+ },
+ {
+  "title": "fix typo in the prompt of get_update_memory_messages (#2000)",
+  "url": "https://github.com/mem0ai/mem0/commit/6668be3d5bf8748b927b5172ae74c2c2125982ff",
+  "date": "2024-11-01T04:04:59Z"
+ },
+ {
+  "title": "[Misc] Lint code and fix code smells (#1871)",
+  "url": "https://github.com/mem0ai/mem0/commit/55c54beeab46cd50db62238b9161dd73222968a2",
+  "date": "2024-09-17T00:39:54Z"
+ },
+ {
+  "title": "Fixing memory adding errors (#1848)",
+  "url": "https://github.com/mem0ai/mem0/commit/5eeeb4e38cf8dbe8627b128a9a958ee91b419ca0",
+  "date": "2024-09-10T21:37:44Z"
+ },
+ {
+  "title": "feat(memory): keep memory language (#1818)",
+  "url": "https://github.com/mem0ai/mem0/commit/965f7a373554433f9f83b666f65abaa7d817e611",
+  "date": "2024-09-05T16:20:53Z"
+ },
+ {
+  "title": "Update add method and prompts (#1775)",
+  "url": "https://github.com/mem0ai/mem0/commit/f21ca9b7650ef225242d2ca8e05aa26ce013cdd8",
+  "date": "2024-09-04T00:12:35Z"
+ },
+ {
+  "title": "Add OpenAI proxy (#1503)",
+  "url": "https://github.com/mem0ai/mem0/commit/419dc6598c53ff75dfb02a444418485926577303",
+  "date": "2024-08-02T14:44:27Z"
+ },
+ {
+  "title": "correcting prompt for UPDATE_MEMORY_PROMPT (#1535)",
+  "url": "https://github.com/mem0ai/mem0/commit/ab4f872502ee3ed0de1f83e6317d4c7cb4d73006",
+  "date": "2024-08-01T19:42:11Z"
+ },
+ {
+  "title": "[Mem0] Fix issues and update docs (#1477)",
+  "url": "https://github.com/mem0ai/mem0/commit/4ec51f2dd6bde86423ca5a4be4924000a0b85a95",
+  "date": "2024-07-15T05:21:07Z"
+ },
+ {
+  "title": "Rename embedchain to mem0 and open sourcing code for long term memory…",
+  "url": "https://github.com/mem0ai/mem0/commit/f842a92e25e4abc9fbc783f55a71ee1bf2dcfa0f",
+  "date": "2024-07-12T14:51:33Z"
+ }
+]

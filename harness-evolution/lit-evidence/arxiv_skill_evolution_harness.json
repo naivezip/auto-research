@@ -1,0 +1,324 @@
+[
+  {
+    "arxiv_id": "2607.01709v1",
+    "title": "COMFYCLAW: Self-Evolving Skill Harnesses for Image Generation Workflows",
+    "published": "2026-07-02",
+    "authors": [
+      "Zongxia Li",
+      "Dawei Liu",
+      "Fuxiao Liu",
+      "Yuhang Zhou",
+      "Xiyang Wu"
+    ],
+    "abstract": "Agents are increasingly used to construct workflows and assist humans in completing recurring tasks more efficiently. As these workflows become repeated and domain-specific, agent memory and reusable skills become increasingly important: agents should be able to recall workflow patterns, execution constraints, and user preferences from previous runs. We study this problem in workflow-based image generation and introduce COMFYCLAW, an agentic skill evolution harness for controlling ComfyUI workflows. COMFYCLAW formulates workflow construction as typed graph editing, exposes tools organized by c"
+  },
+  {
+    "arxiv_id": "2606.03143v1",
+    "title": "FederatedSkill: Federated Learning for Agentic Skill Evolution",
+    "published": "2026-06-02",
+    "authors": [
+      "Jingbo Yang",
+      "Guanyu Yao",
+      "Yang Zhang",
+      "Ramana Rao Kompella",
+      "Gaowen Liu"
+    ],
+    "abstract": "Modern LLM agents increasingly rely on skill libraries to handle complex tasks, making skill evolution a primary driver of self-improvement. However, isolated single-user task streams lack the diversity required to build comprehensive skills. While cross-user collaboration can overcome this data bottleneck, current trajectory-sharing approaches compromise user privacy and impose a uniform global library that fails to accommodate client heterogeneity. We introduce FederatedSkill, a privacy-preserving framework for collaborative agent evolution. Moving beyond raw trajectory sharing, FederatedSki"
+  },
+  {
+    "arxiv_id": "2609.32731v1",
+    "title": "SkillVine: Agent Skill Evolution via Branching Exploration",
+    "published": "2026-09-26",
+    "authors": [
+      "Kaiwei Liu",
+      "Jiqian Dong",
+      "Liran Dong",
+      "Shuai Mao",
+      "Mingming Zhao"
+    ],
+    "abstract": "Agent skills encapsulate reusable procedural knowledge that enables LLM agents to perform tasks, and they can be improved automatically using trajectories from interactions with the environment. This is the classic problem of skill evolution. Existing approaches predominately follow a linear evolution paradigm, in which updates are sequentially applied to the latest skill-library version. As a result, they inevitably fall into local optima, leaving many promising evolution paths unexplored. We propose SkillVine, an automatic skill-evolution framework that formulates skill evolution as a graph "
+  },
+  {
+    "arxiv_id": "2610.28386v1",
+    "title": "VisualEvolve: A Skill Self-Evolution Framework for Visual Reasoning",
+    "published": "2026-10-20",
+    "authors": [
+      "Jiawei Wang",
+      "Yucun Li",
+      "Xueqi Li",
+      "Shenghao Wang",
+      "Xinquan Gong"
+    ],
+    "abstract": "Visual tool use enables vision-language models (VLMs) to acquire task-relevant evidence, but its effectiveness can be limited by predefined visual operations and the tool-use strategies learned during training. Representing these operations and strategies as reusable external skills allows them to be refined through self-evolution without updating model parameters. However, skill refinement can introduce performance regressions. Meanwhile, inspecting accumulated task execution trajectories together with skill evolution history may lead to evolution evidence overload. To address these challenge"
+  },
+  {
+    "arxiv_id": "2608.08303v1",
+    "title": "Query-Only Backdoor Attacks on Self-Evolving Skills via Trajectory Poisoning",
+    "published": "2026-08-08",
+    "authors": [
+      "Yuyang Luo",
+      "Haoran Wang",
+      "Kai Shu"
+    ],
+    "abstract": "Agentic skills improve large language model (LLM) agents by encoding reusable procedures for complex tasks. However, manually authored skills often adapt poorly to long-horizon tasks and changing environments. To address the limitation, self-evolving skill systems have been developed to automatically construct and update skills from execution trajectories, shifting skill acquisition from external marketplaces to a trusted evolution pipeline. By replacing external skill acquisition with trusted internal construction, self-evolving skill systems reduce exposure to skill injection attacks that re"
+  },
+  {
+    "arxiv_id": "2610.24630v1",
+    "title": "Selm: Self-Evolving Library Management for Multi-Skill Agent Optimization",
+    "published": "2026-10-17",
+    "authors": [
+      "Mengxi Hu",
+      "Yuxuan Hu",
+      "Jinbo Su",
+      "Ke Wang",
+      "Honghao Shi"
+    ],
+    "abstract": "Large language model (LLM) agents increasingly use skills as a lightweight way to acquire task-specific knowledge. Recent work enables skills to evolve from task trajectories. However, these methods often lack systematic management of evolved skills, making it difficult for agents to reuse and accumulate skills across domains, thus limiting performance on subsequent tasks.To reliably accumulate, reuse, and maintain useful skills across tasks, we present SELM (Self-Evolving Library Management), a framework that formulates skill evolution as library-level management. SELM jointly manages skill r"
+  },
+  {
+    "arxiv_id": "2610.35616v1",
+    "title": "Hierarchical Skill Evolution for Coding Agent",
+    "published": "2026-10-26",
+    "authors": [
+      "Jun Gao",
+      "Yun Peng",
+      "Changhai Zhou",
+      "Yuhan Zhu",
+      "Xiangyu Zeng"
+    ],
+    "abstract": "Skills provide agents with reusable experience to guide future decisions without modifying the underlying model. However, coding trajectories are often entangled with task- and repository-specific contexts, making it challenging to distill procedural skills that generalize across diverse coding environments. To address this challenge, we present Hierarchical Skill Evolution (HSE), which progressively distills procedural knowledge from coding trajectories through hierarchical evidence aggregation. HSE first extracts task-level evidence from individual trajectories, then aggregates recurring evi"
+  },
+  {
+    "arxiv_id": "2611.33909v1",
+    "title": "EGSE: Evidence-Grounded Skill Evolution for Medical Reasoning Agents",
+    "published": "2026-11-25",
+    "authors": [
+      "Mingyuan Li",
+      "Tong Jia",
+      "Ziyuan Yang",
+      "Wenbo Qi",
+      "Haoran Wang"
+    ],
+    "abstract": "Medical reasoning agents combine foundation models with specialized tools to interpret medical images, yet reusing their historical experience remains challenging. A correct final answer can conceal flawed reasoning or tool use, synthesized advice may lack source support, and superficially similar cases may require different diagnostic procedures. In this paper, we propose EGSE, an evidence-grounded skill evolution framework that distills historical dialogues from similar cases into reusable conditional workflows and progressively refines a multi-faceted skill library through supported and val"
+  },
+  {
+    "arxiv_id": "2607.26598v2",
+    "title": "Living-Harness Is an Interactive-Agent Evolver",
+    "published": "2026-07-29",
+    "authors": [
+      "Yuetian Du",
+      "Yucheng Wang",
+      "He Xu",
+      "Jiexu Xu",
+      "Shanwen Tan"
+    ],
+    "abstract": "Large language model (LLM) agents may recover from a failure within an episode or after a retry, yet the same execution failure can recur in later tasks because post-episode feedback rarely revises the persistent harness that guides future interactions. Static harnesses improve reliability through fixed tools, context, memory, and workflow structures, but remain unchanged after deployment. We propose $\\textbf{Living-Harness}$, a self-evolving agent harness that converts each completed trajectory and its evaluator signals into posterior evidence for bounded harness updates. Guided by a domain-l"
+  },
+  {
+    "arxiv_id": "2606.11435v2",
+    "title": "Agent Skill Evaluation and Evolution: Frameworks and Benchmarks",
+    "published": "2026-06-09",
+    "authors": [
+      "Kexin Ding",
+      "Yang Zhou",
+      "Can Jin",
+      "Feng Tong",
+      "Mu Zhou"
+    ],
+    "abstract": "The growth of agent skills has transformed how agentic systems are built, evaluated, and deployed. As skill libraries continue to scale, rigorous evaluation becomes critical to ensuring their utility, quality, and safety in real-world applications. Consequently, the field is undergoing an emerging paradigm shift from isolated skill creation to automated, evaluation-driven skill evolution. In this survey, we systematically examine the landscape of skill evolution and evaluation beyond foundational skill creation. We categorize evolution into four distinct paradigms, spanning execution feedback,"
+  },
+  {
+    "arxiv_id": "2610.02616v1",
+    "title": "VERSE: Verified Self-Evolving Optimizer for Agent Harnesses",
+    "published": "2026-10-02",
+    "authors": [
+      "Zekai Wang",
+      "Yingqiang Ge",
+      "Zekun Wang",
+      "Hai Wang",
+      "Yuhui Xu"
+    ],
+    "abstract": "Harness evolution improves an LLM agent's prompts, tools, and workflow, while the optimizer's own tools and procedures often remain fixed. We study whether an optimizer can improve another agent more effectively by also improving how it diagnoses failures, develops edits, and tests their effects. Two observations guide our design. In a controlled study, optimizer self-evolution fails to improve performance without execution-based verification, but achieves the best result of that study when verification is available. Across five executors, self-evolving optimizers build their own tools for fai"
+  },
+  {
+    "arxiv_id": "2609.04865v2",
+    "title": "CoSkill: Joint Reinforcement Learning of Reasoning and Meta-Skill Agents for Hierarchical Skill Evolution",
+    "published": "2026-09-04",
+    "authors": [
+      "Jinyuan Feng",
+      "Dongmin Li",
+      "Yiqun Chen",
+      "Yang Gao",
+      "Xing Chen"
+    ],
+    "abstract": "Skill libraries improve the sample efficiency of agentic reinforcement learning (RL) by enabling large language model (LLM) agents to reuse procedural knowledge. Yet existing paradigms exhibit structural shortcomings: they either decouple skill evolution from policy optimization or instantiate meta-skills as fixed workflows. Both treat skills as passive objects to be managed, limiting the flexible evolution of skills and their co-adaptation with the reasoning agent. To address the limitations, we propose CoSkill, a unified multi-agent RL framework that recasts the static meta-skill workflow as"
+  },
+  {
+    "arxiv_id": "2608.30910v1",
+    "title": "S3C-LLM: Skill-Code Guided Agentic Language Models for Spectrum-to-Structure Elucidation",
+    "published": "2026-08-31",
+    "authors": [
+      "Xuanle Zhao",
+      "Xinyuan Cai",
+      "Xiang Cheng",
+      "Bo Xu"
+    ],
+    "abstract": "Spectroscopic structure elucidation is central to molecular analysis, but recent Large Language Model (LLM)-based methods mostly formulate it as direct spectrum-to-SMILES generation. Although this paradigm can leverage paired spectral data, it does not explicitly model the analytical workflow used by spectroscopists, such as diagnostic peak interpretation, fragment reasoning, formula constraints, and chemical consistency checking. In this paper, we introduce S3C-LLM, a skill-guided and code-grounded agentic LLM for spectrum-to-structure elucidation. Rather than directly predicting a molecule, "
+  },
+  {
+    "arxiv_id": "2605.24117v1",
+    "title": "SkillEvolBench: Benchmarking the Evolution from Episodic Experience to Procedural Skills",
+    "published": "2026-05-22",
+    "authors": [
+      "Yingtie Lei",
+      "Zhongwei Wan",
+      "Jiankun Zhang",
+      "Samiul Alam",
+      "Zixuan Zhong"
+    ],
+    "abstract": "Large language model (LLM) agents accumulate rich episodic trajectories while solving real-world tasks, but it remains unclear whether such experience can be distilled into reusable procedural skills. We introduce SkillEvolBench, a diagnostic benchmark for evaluating this step from experience reuse to skill formation. It contains 180 tasks across six real-world agent environments, organized into role-conditioned task families with shared latent procedures. Agents learn from acquisition tasks, update an external skill library using compacted trajectories and verifier feedback, and then face fro"
+  },
+  {
+    "arxiv_id": "2610.36188v1",
+    "title": "Skill Dreaming: Evolving Repository Skills through Pull Request Streams",
+    "published": "2026-10-26",
+    "authors": [
+      "Xinyuan Song",
+      "Hasibul Haque",
+      "Jay Somasundaram",
+      "Ryan Turner",
+      "Bowen Zhu"
+    ],
+    "abstract": "Large language model (LLM) agents increasingly rely on reusable skills for complex software engineering tasks, making skill libraries essential for repository development and maintenance. However, repository-specific skills must evolve with changing code structures, implementation conventions, and maintenance requirements. Pull requests (PRs) provide a natural source of such knowledge by recording how repositories evolve through implementation and review. Meanwhile, new PRs must follow repository-specific implementation patterns, modify related components consistently, and ensure that existing"
+  },
+  {
+    "arxiv_id": "2605.09341v2",
+    "title": "SkillMAS: Skill Co-Evolution with LLM-based Multi-Agent System",
+    "published": "2026-05-10",
+    "authors": [
+      "Shuai Pan",
+      "Yixiang Liu",
+      "Jiaye Gao",
+      "Te Gao",
+      "Weiwen Liu"
+    ],
+    "abstract": "Large language model (LLM) agent systems are increasingly expected to improve after deployment, but existing work often decouples two adaptation targets: skill evolution and multi-agent system (MAS) restructuring. This separation can create organization bottlenecks, context pressure, and mis-specialization. We present SkillMAS, a non-parametric framework for adaptive specialization in multi-agent systems that couples skill evolution with MAS restructuring. SkillMAS uses Utility Learning to assign credit from verified execution traces, bounded skill evolution to refine reusable procedures witho"
+  },
+  {
+    "arxiv_id": "2610.11655v1",
+    "title": "Harness Evolution Hits a Ceiling: When Weight Training Should Begin",
+    "published": "2026-10-08",
+    "authors": [
+      "Yuan Tian",
+      "Bing Hu",
+      "Hao Wang",
+      "Binghang Lu",
+      "Fang Wu"
+    ],
+    "abstract": "Improving a long-horizon LLM agent means evolving the harness around a frozen model or training its weights. We let a self-evolving harness make the system stronger first, then cross seed and evolved harnesses with base and trained weights to learn which gains the trained model keeps and which still need the runtime. We show that the right lever can be read off the agent's failure composition: labelling failed trajectories by the first signal that fires separates process failures (blocked calls, loops, exhausted step budgets) from content failures (a delivered plan that is poor). Harness evolu"
+  },
+  {
+    "arxiv_id": "2604.03964v1",
+    "title": "SKILLFOUNDRY: Building Self-Evolving Agent Skill Libraries from Heterogeneous Scientific Resources",
+    "published": "2026-04-05",
+    "authors": [
+      "Shuaike Shen",
+      "Wenduo Cheng",
+      "Mingqian Ma",
+      "Alistair Turcan",
+      "Martin Jinye Zhang"
+    ],
+    "abstract": "Modern scientific ecosystems are rich in procedural knowledge across repositories, APIs, scripts, notebooks, documentation, databases, and papers, yet much of this knowledge remains fragmented across heterogeneous artifacts that agents cannot readily operationalize. This gap between abundant scientific know-how and usable agent capabilities is a key bottleneck for building effective scientific agents. We present SkillFoundry, a self-evolving framework that converts such resources into validated agent skills, reusable packages that encode task scope, inputs and outputs, execution steps, environ"
+  },
+  {
+    "arxiv_id": "2605.14089v2",
+    "title": "SkillFlow: Flow-Driven Recursive Skill Evolution for Agentic Orchestration",
+    "published": "2026-05-13",
+    "authors": [
+      "Mingda Zhang",
+      "Tiesunlong Shen",
+      "Haoran Luo",
+      "Wenjin Liu",
+      "Zikai Xiao"
+    ],
+    "abstract": "In recent years, a variety of powerful LLM-based agentic systems have been applied to automate complex tasks through task orchestration. However, existing orchestration methods still face key challenges, including strategy collapse under reward maximization, high gradient variance with opaque credit assignment, and unguided skill evolution whose decisions are typically made by directly prompting an LLM to judge rather than derived from principled training signals. To address these challenges, we propose SkillFlow, a flow-based framework that takes a trainable Supervisor as the agent and a stru"
+  },
+  {
+    "arxiv_id": "2610.25858v1",
+    "title": "Are Self-Evolving Agents Continual Learners?",
+    "published": "2026-10-19",
+    "authors": [
+      "Xiaoyin Chen",
+      "Yizheng Huang",
+      "Yinglun Xu",
+      "Ziyun Zhao",
+      "Emmett McQuinn"
+    ],
+    "abstract": "Large language model agents are often deployed in environments where new knowledge, tools, and workflows keep arriving. Such an agent is therefore expected to adapt continually, learning new tasks as they arrive without forgetting earlier ones. This resembles the continual learning problem, but at a pace that conventional gradient updates cannot sustain. Nonparametric self-evolving agents are a natural alternative: they adapt by rewriting their own harness, such as prompts, memory, and skills, from task feedback while the model weights stay frozen. We study whether such agents are effective co"
+  },
+  {
+    "arxiv_id": "2608.30429v2",
+    "title": "EvoSkill Injection: Red-Teaming Autonomous Skill Generation and Evolution in Self-Evolving Agents",
+    "published": "2026-08-31",
+    "authors": [
+      "Doyun Kim",
+      "Chanwoo Kim",
+      "Sugyeong Eo",
+      "Yeo-Chan Yoon",
+      "Chanjun Park"
+    ],
+    "abstract": "LLM-based agent systems increasingly adopt skill-based architectures to reduce repetitive reasoning costs and improve stable, efficient task execution. Recent studies propose self-evolving agents that autonomously generate, refine, and reuse skills from past experiences to enable continuous capability evolution. However, autonomous skill evolution introduces a new attack surface in which malicious capabilities are generated, stored, and reused as legitimate skills. In this paper, we define EvoSkill Injection as a threat model targeting the autonomous skill generation and evolution pipeline of "
+  },
+  {
+    "arxiv_id": "2609.13543v1",
+    "title": "Asclepius: An Adaptive Harness for Long-Horizon Clinical Agents",
+    "published": "2026-09-11",
+    "authors": [
+      "Grace Chang Yuan",
+      "Xiaoman Zhang",
+      "Sung Eun Kim",
+      "Luyang Luo",
+      "Pranav Rajpurkar"
+    ],
+    "abstract": "LLM agents are predominantly benchmarked on short, single-task trajectories, yet real deployments run for hours under contention, surfacing a different class of failures. We use the Clinical Environment Simulator (CES), in which an agent manages an entire emergency-department shift under continuous time and resource pressure, as a testbed: long-horizon execution failures manifest measurably in a single rollout under structured, multi-dimensional grading. On CES, current agents reach the correct diagnosis in most cases yet fail to deliver complete and timely critical actions, revealing an execu"
+  },
+  {
+    "arxiv_id": "2509.26354v2",
+    "title": "Your Agent May Misevolve: Emergent Risks in Self-evolving LLM Agents",
+    "published": "2025-09-30",
+    "authors": [
+      "Shuai Shao",
+      "Qihan Ren",
+      "Chen Qian",
+      "Boyi Wei",
+      "Dadi Guo"
+    ],
+    "abstract": "Advances in Large Language Models (LLMs) have enabled a new class of self-evolving agents that autonomously improve through interaction with the environment, demonstrating strong capabilities. However, self-evolution also introduces novel risks overlooked by current safety research. In this work, we study the case where an agent's self-evolution deviates in unintended ways, leading to undesirable or even harmful outcomes. We refer to this as Misevolution. To provide a systematic investigation, we evaluate misevolution along four key evolutionary pathways: model, memory, tool, and workflow. Our"
+  },
+  {
+    "arxiv_id": "2604.01480v2",
+    "title": "A Self-Evolving Agentic Framework for Metasurface Inverse Design",
+    "published": "2026-04-01",
+    "authors": [
+      "Yi Huang",
+      "Bowen Zheng",
+      "Yunxi Dong",
+      "Hong Tang",
+      "Huan Zhao"
+    ],
+    "abstract": "Metasurface inverse design can realize complex optical functionality, but turning a target optical response into executable optimization code still requires substantial expertise in computational electromagnetics and solver-specific software engineering. We present a self-evolving agentic framework that lowers this barrier by coupling a coding agent, explicit human-readable skill files, and a deterministic physics-based evaluator. Rather than updating model weights, it revises the skill files from solver-grounded feedback, while the base model and differentiable solver, which provides the phys"
+  },
+  {
+    "arxiv_id": "2610.15150v1",
+    "title": "Harmony Harness: Multi-Objective Self-Evolution of Agent Harnesses",
+    "published": "2026-10-10",
+    "authors": [
+      "Weichen Yu",
+      "Lesly Miculicich",
+      "Bhavana Dalvi Mishra",
+      "Jiefeng Chen",
+      "Shuo Li"
+    ],
+    "abstract": "Recent work on self-evolving LLM agents treats the agent harness as an optimization target that can be iteratively improved through execution feedback. Existing approaches, however, largely optimize a single objective and evolve the harness as a monolithic artifact, limiting their ability to handle competing goals and to separate transferable design from environment-specific adaptation. We introduce Harmony Harness, a framework for multi-objective, compositional harness evolution. Harmony Harness formulates harness evolution as a multi-objective optimization problem and uses decomposition-base"
+  }
+]

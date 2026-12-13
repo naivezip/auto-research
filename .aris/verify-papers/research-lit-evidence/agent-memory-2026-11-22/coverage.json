@@ -1,0 +1,24 @@
+{
+  "topic": "LLM agent memory",
+  "date": "2026-11-22",
+  "requested_sources": ["web", "semantic-scholar", "openalex"],
+  "planned_shard_ids": ["shard-01", "shard-02", "shard-03"],
+  "completed_shard_ids": ["shard-01", "shard-02", "shard-03"],
+  "failed_shard_ids": [],
+  "planned_unit_ids": ["arxiv:2304.03442", "arxiv:2305.16291", "arxiv:2310.08560", "arxiv:2402.17753", "arxiv:2410.10813", "arxiv:2502.12110", "arxiv:2504.19413", "arxiv:2507.05257", "arxiv:2601.01885", "arxiv:2602.16313", "arxiv:2605.12493", "arxiv:2606.23127", "arxiv:2610.18052", "arxiv:2611.25673", "arxiv:2611.26361"],
+  "covered_by_shard": {
+    "shard-01": ["arxiv:2304.03442", "arxiv:2305.16291", "arxiv:2310.08560", "arxiv:2402.17753", "arxiv:2410.10813"],
+    "shard-02": ["arxiv:2502.12110", "arxiv:2504.19413", "arxiv:2507.05257", "arxiv:2601.01885", "arxiv:2602.16313"],
+    "shard-03": ["arxiv:2605.12493", "arxiv:2606.23127", "arxiv:2610.18052", "arxiv:2611.25673", "arxiv:2611.26361"]
+  },
+  "uncovered_unit_ids": [],
+  "coverage_complete": true,
+  "source_contributions": {
+    "web": "15 primary arXiv records; HTML tables and venue records checked where cited. arXiv keyword API returned 429; public HTML records were available.",
+    "semantic-scholar": "Keyword and bulk searches rate-limited (HTTP 429); DOI lookup returned paperId 5278a8eb2ba2429d4029745caf4e661080073c81, with title, arXiv ID, DOI, venue and year. One included paper matched, not a full source search.",
+    "openalex": "Topic search succeeded; all 15 chosen records matched on normalized title. The ECAI proceedings and arXiv records for Mem0 were counted once.",
+    "batch_id_verifier": "55-second deadline expired without a batch verdict. Separate checks matched citation_arxiv_id on each arXiv page and the exact normalized title in OpenAlex; this is not a successful batch API verdict."
+  },
+  "downloads": 0,
+  "scope": "Only the selected papers; not proof of completeness of the field or experimental replication."
+}

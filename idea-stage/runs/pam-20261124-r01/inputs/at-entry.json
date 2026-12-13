@@ -1,0 +1,46 @@
+[
+  {
+    "path": "RESEARCH_BRIEF.md",
+    "sha256": "ab0f27ad3ba1cc25ab3da19bbf74fd764b7f1c49afbff7849cc2a6c08ea74ed4"
+  },
+  {
+    "path": "LIT_LANDSCAPE.md",
+    "sha256": "a3f875ee4d5394a51fb7bb1b18f4de6f0c9a6a939c1daa53dc47948224e60886"
+  },
+  {
+    "path": "research-wiki/query_pack.md",
+    "sha256": "e341e5e13bfbc7464d18f9fc7bc02cbe09632e89d9ffbc23449cb6982ab4bcf7"
+  },
+  {
+    "path": "research-wiki/index.md",
+    "sha256": "a38df3ad807f723b868d4df5bf009fdc6475caca01eaa417c109eb56a0e9fa21"
+  },
+  {
+    "path": "research-wiki/gap_map.md",
+    "sha256": "a8426cb0188657cecdfa11a8db30844dcd5a85539b8ced70d47a27a4a0c61f96"
+  },
+  {
+    "path": "research-wiki/graph/edges.jsonl",
+    "sha256": "c2cb6d89ce1c6a01ee0700a981944d8edd0377930e6f81ecd802db14b882cddf"
+  },
+  {
+    "path": "idea-stage/IDEA_REPORT_20261122_135802.md",
+    "sha256": "887f36509f755af2809cfdc310be4733b8d92d3557ac7597fba84b20172b4717"
+  },
+  {
+    "path": "research-wiki/ideas/purpose-revocation-independent-support.md",
+    "sha256": "17cd0f93c708904dc7635dbbba45a5a4519c073704f1a9bad96bd357397cc1c3"
+  },
+  {
+    "path": "research-wiki/ideas/default-induced-personal-memory.md",
+    "sha256": "dbda55ec7366599058356c64846bfc48bb0d98982497a274d1b6c8d146dfdae9"
+  },
+  {
+    "path": "research-wiki/ideas/cross-task-clarification-reuse.md",
+    "sha256": "d384df060e5bec87fdafb20d545d5cf854c72aa65ea2191d8a5b5a74eeb765b1"
+  },
+  {
+    "path": "research-wiki/ideas/conditional-futures-after-memory-compaction.md",
+    "sha256": "1e576205d726e4ab2b901138fc73783c50caa03f351229cdf58cdbc3b1759902"
+  }
+]
