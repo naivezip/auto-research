@@ -148,7 +148,9 @@ class TraceGateStore:
         """Evaluate first post-edit re-run of cmd_family in an episode.
 
         Returns True iff the record was revoked (distinct disconfirming episodes >= k).
-        Ignores pre-edit re-runs (e.g., verbose repros) and caps at 1 evaluation per episode.
+        Any non-zero failure of cmd_family (rerun_error_class is not None) counts as a
+        disconfirmation so error-class-shifting regressions (e.g., KeyError -> AssertionError)
+        are also caught and bounded by k=2.
         """
         with self._connect() as conn:
             rec = conn.execute(
@@ -165,7 +167,7 @@ class TraceGateStore:
             if not ep or not ep["had_edit"] or ep["evaluated"]:
                 return False
 
-            disconfirmed = 1 if (rerun_error_class == rec["error_class"]) else 0
+            disconfirmed = 1 if (rerun_error_class is not None) else 0
             conn.execute(
                 """
                 UPDATE tracegate_episodes
