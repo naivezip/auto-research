@@ -1,0 +1,43 @@
+{
+  "eval_type": "controlled_executable_multifile_benchmark",
+  "model": "deepseek-v4.1-flash",
+  "c2_diag": {
+    "n_tasks": 8,
+    "all_pass_drifted": 8,
+    "all_include_probe_file": 8
+  },
+  "c2_summary": {
+    "B0_binary_delete": {
+      "resolved": 8,
+      "n": 8,
+      "resolve_rate": 1.0,
+      "mean_steps": 2.75,
+      "mean_reads": 1.62,
+      "mean_prompt_tokens": 1153.1
+    },
+    "B1_blind_replay": {
+      "resolved": 8,
+      "n": 8,
+      "resolve_rate": 1.0,
+      "mean_steps": 2.62,
+      "mean_reads": 1.5,
+      "mean_prompt_tokens": 1497.6
+    },
+    "TraceGate_drifted": {
+      "resolved": 7,
+      "n": 8,
+      "resolve_rate": 0.875,
+      "mean_steps": 2.62,
+      "mean_reads": 1.38,
+      "mean_prompt_tokens": 1479.4
+    }
+  },
+  "c3_revocation_v0_2_before_fix": {
+    "NoRevoke_k_inf": {"mean_poisoned_injections": 4.0, "max_poisoned_injections": 4, "revoked_count": 0},
+    "TraceGate_k2": {"mean_poisoned_injections": 2.5, "max_poisoned_injections": 4, "revoked_count": 3}
+  },
+  "c3_revocation_v0_3_after_fix": {
+    "NoRevoke_k_inf": {"mean_poisoned_injections": 4.0, "max_poisoned_injections": 4, "revoked_count": 0},
+    "TraceGate_k2": {"mean_poisoned_injections": 2.0, "max_poisoned_injections": 2, "revoked_count": 4}
+  }
+}

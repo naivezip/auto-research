@@ -205,6 +205,21 @@ class TestTraceGateM0(unittest.TestCase):
             dec = evaluate_gate(records, "KeyError", "pytest", "src/auth/other.py")
             self.assertEqual(dec.status, "ABSTAIN")
 
+    def test_error_class_shifting_failure_revokes(self) -> None:
+        with tempfile.TemporaryDirectory() as td:
+            ob_db = Path(td) / "obelisk.sqlite"
+            _create_obelisk_fixture_db(ob_db)
+            rec = extract_records_from_events(load_session_events(ob_db, "sess_1"))[0]
+            store = TraceGateStore(Path(td) / "tracegate.sqlite", revoke_threshold_k=2)
+            store.upsert_record(rec)
+            rid = rec.record_id
+            for ep in ("ep1", "ep2"):
+                store.mark_episode_injected(rid, ep)
+                store.mark_episode_edit(rid, ep)
+                revoked = store.record_cmd_rerun(rid, ep, "AssertionError")
+            self.assertTrue(revoked)
+            self.assertEqual(len(store.list_active_records()), 0)
+
 
 if __name__ == "__main__":
     unittest.main()
