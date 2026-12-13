@@ -1,0 +1,47 @@
+{
+  "pipeline": "ARIS W1 (/idea-discovery -> /novelty-check -> /research-review -> /research-refine-pipeline -> /experiment-plan)",
+  "effort": "max",
+  "assurance": "submission",
+  "generated_at": "2026-12-13T12:28:50Z",
+  "audited_input_hashes": {
+    "TraceGate_FINAL_PROPOSAL.md": "sha256:af8573bb2b457a8cb7698b31e34cb5c0d9ae3b1ada97e598dcd135e0c29e9502",
+    "TraceGate_EXPERIMENT_PLAN.md": "sha256:6379ef5e91defe40ec546e26ad63a779119d93032baf1fd4050ae3efaa7ac34e",
+    "TraceGate_EXTERNAL_REVIEW_HANDOFF.md": "sha256:871ab7eb17f8d94b8ab3f2e487c7c09c3c364726c8d01090ac4a2dc2a1eb0efd"
+  },
+  "audits": [
+    {
+      "audit_skill": "novelty-check",
+      "verdict": "PASS",
+      "initial_verdict": "WARN (NEEDS_REPOSITIONING on v0)",
+      "reason_code": "repositioned_to_procedural_drift_3_claims_verified_in_round2",
+      "summary": "Verified against 20 primary arXiv 2026 papers; v0 component overlap with Scroll/AMV-Guard/2609.25130 resolved in v1.1 via unified Procedural Drift thesis and framework-agnostic abstraction.",
+      "executor_model": "gemini",
+      "executor_family": "google",
+      "reviewer_model": "gemini-cold-context-auditor",
+      "reviewer_family": "google",
+      "review_independence": "same-family",
+      "acceptance_status": "provisional"
+    },
+    {
+      "audit_skill": "research-review-round2",
+      "verdict": "PASS",
+      "initial_verdict": "MAJOR_REVISION_NEEDED (Round 1: Soundness 4/10 -> Round 2: Soundness 7/10, Clarity 8/10, Feasibility 8/10)",
+      "reason_code": "all_round1_blockers_and_round2_operational_definitions_locked",
+      "summary": "Round 2 AC approved MINOR_REVISIONS_THEN_READY; both final operational definitions (witness_files intersection + m=3 probes; distinct-episode k=2 post-edit revocation) locked into TraceGate_FINAL_PROPOSAL.md.",
+      "executor_model": "gemini",
+      "executor_family": "google",
+      "reviewer_model": "gemini-cold-context-ac-round2",
+      "reviewer_family": "google",
+      "review_independence": "same-family",
+      "acceptance_status": "provisional"
+    },
+    {
+      "audit_skill": "experiment-audit",
+      "verdict": "NOT_APPLICABLE",
+      "reason_code": "w1_ideation_and_planning_stage_zero_experiments_executed",
+      "summary": "No experimental runs executed yet; M0-M4 plan and kill criteria locked in TraceGate_EXPERIMENT_PLAN.md.",
+      "review_independence": "deterministic",
+      "acceptance_status": "accepted"
+    }
+  ]
+}
