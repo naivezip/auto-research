@@ -74,13 +74,6 @@ def _create_obelisk_fixture_db(db_path: Path) -> None:
         "INSERT INTO sessions VALUES ('sess_1', 'Fix auth KeyError', 'demo-repo', '/repo', '2026-12-10T10:00:00Z', '2026-12-10T10:05:00Z', 'main', 'claude')"
     )
 
-    # Sequence:
-    # 1. pytest fails with KeyError in src/auth/token.py
-    # 2. 4 read probes (should keep only last m=3 targeting witness_files/target_scope, ignoring unrelated README.md)
-    # 3. Dead-end edit on src/auth/scratch.py followed by git checkout -- src/auth/scratch.py (must be excluded)
-    # 4. Unrelated interleaved edit on docs/notes.md (must be excluded by witness_files intersection)
-    # 5. Winning edit on src/auth/token.py
-    # 6. pytest turns green
     steps = [
         ("m1", "2026-12-10T10:00:01Z", "tc1", "Bash", {"command": "pytest -vv tests/test_auth.py"}, None,
          'Traceback (most recent call last):\n  File "src/auth/token.py", line 42, in parse\n    return payload["sub"]\nKeyError: \'sub\'', 1),
@@ -136,9 +129,7 @@ class TestTraceGateM0(unittest.TestCase):
             self.assertEqual(rec.predicate.error_class, "KeyError")
             self.assertEqual(rec.predicate.cmd_family, "pytest")
             self.assertEqual(rec.predicate.target_scope, "src/auth")
-            # Witness intersection excludes docs/notes.md (interleaved) and src/auth/scratch.py (reverted)
             self.assertEqual(rec.witness_files, ["src/auth/token.py"])
-            # Diagnostic probes exclude README.md and cap at last m=3
             self.assertEqual(len(rec.span.diagnostic_probes), 3)
             self.assertFalse(any("README.md" in p for p in rec.span.diagnostic_probes))
             self.assertIn('payload.get("sub", "")', rec.span.net_edit_diff)
@@ -163,18 +154,15 @@ class TestTraceGateM0(unittest.TestCase):
             _create_obelisk_fixture_db(db)
             records = extract_records_from_events(load_session_events(db, "sess_1"), provenance_commit=base_sha)
 
-            # 1. Fresh state -> PASS_FRESH with Net Recovery Edit intact & <= 600 tokens
             fresh = evaluate_gate(records, "KeyError", "pytest", "src/auth/token.py", repo_path=repo)
             self.assertEqual(fresh.status, "PASS_FRESH")
             self.assertIn("Net Recovery Edit:", fresh.hydrated_prompt)
             self.assertLessEqual(fresh.estimated_tokens, 650)
 
-            # 2. Mismatched error_class -> ABSTAIN (default-safe silence)
             abstain = evaluate_gate(records, "ValueError", "pytest", "src/auth/token.py", repo_path=repo)
             self.assertEqual(abstain.status, "ABSTAIN")
             self.assertEqual(abstain.hydrated_prompt, "")
 
-            # 3. Mutate witness file in git -> PASS_DRIFTED with edit stripped!
             target.write_text('def parse(p): return p.get("subject")\n')
             subprocess.run(["git", "-C", str(repo), "add", "."], check=True)
             subprocess.run(["git", "-C", str(repo), "commit", "-m", "refactor token"], check=True, capture_output=True)
@@ -196,22 +184,26 @@ class TestTraceGateM0(unittest.TestCase):
             store.upsert_record(rec)
             rid = rec.record_id
 
-            # Episode 1: pre-edit repro re-run must be IGNORED
             store.mark_episode_injected(rid, "ep1")
             self.assertFalse(store.record_cmd_rerun(rid, "ep1", "KeyError"))
 
-            # Episode 1: edit happens, then first re-run still fails with KeyError -> 1 disconfirmation
             store.mark_episode_edit(rid, "ep1")
             self.assertFalse(store.record_cmd_rerun(rid, "ep1", "KeyError"))
-            # Second retry in SAME episode must NOT trigger revocation (capped at 1/episode)
             self.assertFalse(store.record_cmd_rerun(rid, "ep1", "KeyError"))
             self.assertEqual(len(store.list_active_records()), 1)
 
-            # Episode 2: edit + same KeyError persists -> reaches k=2 distinct episodes -> REVOKED!
             store.mark_episode_injected(rid, "ep2")
             store.mark_episode_edit(rid, "ep2")
             self.assertTrue(store.record_cmd_rerun(rid, "ep2", "KeyError"))
             self.assertEqual(len(store.list_active_records()), 0)
+
+    def test_sibling_file_does_not_collide(self) -> None:
+        with tempfile.TemporaryDirectory() as td:
+            db = Path(td) / "obelisk.sqlite"
+            _create_obelisk_fixture_db(db)
+            records = extract_records_from_events(load_session_events(db, "sess_1"), provenance_commit="abc1234")
+            dec = evaluate_gate(records, "KeyError", "pytest", "src/auth/other.py")
+            self.assertEqual(dec.status, "ABSTAIN")
 
 
 if __name__ == "__main__":

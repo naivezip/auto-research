@@ -36,7 +36,6 @@ def detect_git_drift(
     for line in proc.stdout.splitlines():
         parts = line.split("\t")
         if len(parts) >= 2:
-            # For renames (R100\told\tnew), flag the original witness file path
             changed = parts[1].strip().lstrip("./")
             if changed in files and changed not in drifted:
                 drifted.append(changed)
@@ -44,12 +43,7 @@ def detect_git_drift(
 
 
 def hydrate_span(record: TraceGateRecord, drifted_files: list[str]) -> GateDecision:
-    """Hydrate a matched record with zero-LLM drift-induced representation degradation.
-
-    - Fresh (drifted_files empty): inject full 4-slot Net-Recovery Span.
-    - Drifted (drifted_files non-empty): deterministically strip net_edit_diff,
-      retaining only trigger + diagnostic_probes + verification_cmd.
-    """
+    """Hydrate a matched record with zero-LLM drift-induced representation degradation."""
     probes_block = "\n".join(f"  - {p}" for p in record.span.diagnostic_probes) or "  - (none)"
     if drifted_files:
         prompt = (
@@ -80,6 +74,14 @@ def hydrate_span(record: TraceGateRecord, drifted_files: list[str]) -> GateDecis
     )
 
 
+def _looks_like_file(scope: str) -> bool:
+    s = scope.strip().strip("/")
+    if not s:
+        return False
+    base = s.rsplit("/", 1)[-1]
+    return "." in base
+
+
 def evaluate_gate(
     records: Iterable[TraceGateRecord],
     error_class: str,
@@ -91,16 +93,25 @@ def evaluate_gate(
     """Evaluate active TraceGate records deterministically in O(1) per record (zero LLM).
 
     Returns ABSTAIN (default-safe silence) if no active structured predicate matches.
+    When current_scope is a concrete file path and a record carries witness_files,
+    require exact witness-file membership to prevent sibling-file collisions in shared stores.
     """
+    norm_curr = current_scope.strip().lstrip("./").strip("/")
+    curr_is_file = _looks_like_file(norm_curr)
+
     for rec in records:
         if not rec.active:
             continue
         if not rec.predicate.matches(
             error_class=error_class,
             cmd_family=cmd_family,
-            current_scope=current_scope,
+            current_scope=norm_curr,
         ):
             continue
+        if curr_is_file and rec.witness_files:
+            norm_witness = {w.strip().lstrip("./").strip("/") for w in rec.witness_files}
+            if norm_curr not in norm_witness:
+                continue
 
         if changed_files_override is not None:
             drifted = [f for f in rec.witness_files if f in changed_files_override]
