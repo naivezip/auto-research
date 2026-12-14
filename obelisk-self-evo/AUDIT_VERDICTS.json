@@ -1,8 +1,8 @@
 {
-  "pipeline": "ARIS W1 (/idea-discovery -> /novelty-check -> /research-review -> /research-refine-pipeline -> /experiment-plan)",
+  "pipeline": "ARIS W1 -> W1.5 (M0/M1/M1.5 + M2/M3/M4 Harness) -> Layer 2 Result-to-Claim Audit",
   "effort": "max",
   "assurance": "submission",
-  "generated_at": "2026-12-13T12:28:50Z",
+  "generated_at": "2026-12-14T08:41:00Z",
   "audited_input_hashes": {
     "TraceGate_FINAL_PROPOSAL.md": "sha256:af8573bb2b457a8cb7698b31e34cb5c0d9ae3b1ada97e598dcd135e0c29e9502",
     "TraceGate_EXPERIMENT_PLAN.md": "sha256:6379ef5e91defe40ec546e26ad63a779119d93032baf1fd4050ae3efaa7ac34e",
@@ -36,12 +36,34 @@
       "acceptance_status": "provisional"
     },
     {
-      "audit_skill": "experiment-audit",
-      "verdict": "NOT_APPLICABLE",
-      "reason_code": "w1_ideation_and_planning_stage_zero_experiments_executed",
-      "summary": "No experimental runs executed yet; M0-M4 plan and kill criteria locked in TraceGate_EXPERIMENT_PLAN.md.",
-      "review_independence": "deterministic",
-      "acceptance_status": "accepted"
+      "audit_skill": "experiment-audit-m1_5",
+      "verdict": "BLOCKED",
+      "reason_code": "summary_json_only_per_task_logs_and_m2_runs_pending",
+      "summary": "M0 + M2/M3/M4 harness deterministic unit tests pass (10/10 OK), but m1_v3_statistical_analysis.json lacks per-arm attribution for truncated_runs=4 and live M2/M3/M4 per-task logs are pending local execution.",
+      "executor_model": "gemini",
+      "executor_family": "google",
+      "reviewer_model": "gemini-cold-context-auditor",
+      "reviewer_family": "google",
+      "review_independence": "same-family",
+      "acceptance_status": "provisional"
+    },
+    {
+      "audit_skill": "result-to-claim-m1_5",
+      "verdict": "FAIL",
+      "reason_code": "c2b_contradicted_c1_c2a_unsupported_c3_partial_and_spec_mismatch",
+      "summary": "Cold-context audit on M1-v3 (n=24) + M1.5-A/B (n=8, n=4): C1 UNSUPPORTED (ceiling effect, p=0.0625 vs B0, p=1.0 vs B1), C2a UNSUPPORTED (prose/raw baselines not yet run), C2b CONTRADICTED (7/8 vs 8/8 for B0/B1 at +326.3 tokens), C3 PARTIALLY_SUPPORTED (4/4 revoked at max=2 but n=4, unmeasured FP eviction, and v0.3 any-failure rule diverges from v1.1 identical-error_class prose). Hold /paper-write until M2/M3/M4 live runs complete.",
+      "executor_model": "gemini",
+      "executor_family": "google",
+      "reviewer_model": "gemini-cold-context-auditor",
+      "reviewer_family": "google",
+      "review_independence": "same-family",
+      "acceptance_status": "provisional",
+      "details": {
+        "C1": "UNSUPPORTED",
+        "C2a": "UNSUPPORTED",
+        "C2b": "CONTRADICTED",
+        "C3": "PARTIALLY_SUPPORTED"
+      }
     }
   ]
 }

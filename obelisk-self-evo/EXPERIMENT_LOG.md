@@ -2,11 +2,11 @@
 
 > **Integrity Rule (ARIS)**: Never record estimated, simulated, or placeholder numbers as real benchmark results. Every figure below traces directly to saved raw JSON logs executed in the sandbox against real `unittest` and `git` repositories.
 
-## M0 — Deterministic Core Verification (CPU-only, $0)
+## M0 — Deterministic Core & Harness Verification (CPU-only, $0)
 
-- **Date**: 2026-12-13
+- **Date**: 2026-12-13 (v0.3 core) / 2026-12-14 (M2/M3/M4 harness + analyzer)
 - **Command**: `python3 -m unittest discover -s tests -v`
-- **Result**: **Ran 6 tests in 0.058s — OK** (includes regression tests for v0.2 sibling-file non-collision and v0.3 error-class-shifting revocation).
+- **Result**: **Ran 10 tests in 0.171s — OK** (6 core M0 tests covering v0.2 sibling-file non-collision and v0.3 error-class-shifting revocation + 4 M2/M3/M4 harness tests covering 6-arm 2×2 routing & token parity, 4 drift policies, M4 longitudinal revocation CLI dry-run, and statistical analyzer math/LaTeX).
 
 ## M1 — Controlled Executable Repo Benchmark (`deepseek-v4.1-flash`, `N = 24`, 96 runs/iteration)
 
@@ -22,7 +22,7 @@
 - `B0_binary_delete`: **8/8 (100%)** | mean steps: **2.75** | mean reads: **1.62** | mean prompt tokens: **1153.1**
 - `B1_blind_replay`: **8/8 (100%)** | mean steps: **2.62** | mean reads: **1.50** | mean prompt tokens: **1497.6**
 - `TraceGate_drifted`: **7/8 (87.5%)** | mean steps: **2.62** | mean reads: **1.38** (lowest reads) | mean prompt tokens: **1479.4**
-- **Honest Finding**: `TraceGate_drifted` reduced mean file reads (`1.38` vs `1.62`), but descriptive filenames (`policy_v2.py`, `tariff_table.py`) let `B0` still reach 100%, and on `c2_01_auth_policy` `TraceGate_drifted` skipped reading (`reads=0`) and failed. Multi-file real-repo scale (M2 MemDev-Bench) is required to break the `B0` ceiling on C2.
+- **Honest Finding (Layer 2 Audit: `CONTRADICTED` on C2b)**: `TraceGate_drifted` reduced mean file reads (`1.38` vs `1.62`), but dropped to 7/8 (`87.5%`) while spending `+326.3` more prompt tokens than `B0_binary_delete`. Harder non-ceiling multi-file repos in M3 are required to test whether C2b holds or must be downgraded/cut.
 
 ### M1.5-B: Live Multi-Episode Sequential Revocation (`4` poisoned spans × `4` sequential episodes)
 - **Before v0.3 Fix** (exact `error_class` persistence check):
@@ -30,7 +30,9 @@
   - `TraceGate_k2` (v0.2): `mean = 2.5`, `revoked = 3/4` — **caught real failure mode** on `c2_01_auth_policy`: poisoned patch masked `KeyError` into `AssertionError`, bypassing exact-class persistence!
 - **After v0.3 Fix** (`store.py`: any non-zero post-edit failure of `cmd_family` disconfirms):
   - `NoRevoke_k_inf`: `mean = 4.0`, `max = 4`, `revoked = 0/4`
-  - `TraceGate_k2` (v0.3): **`mean = 2.0`, `max = 2`, `revoked = 4/4`** (strictly bounded at `<= 2` failures per stale span!).
+  - `TraceGate_k2` (v0.3): **`mean = 2.0`, `max = 2`, `revoked = 4/4`** (strictly bounded at `<= 2` failures per stale span; false-positive eviction rate on valid spans pending M4).
 
-## M2 — MemDev-Bench Full / Stratified Evaluation (Pending Local Docker Execution)
-- **Status**: `TODO`
+## M2 / M3 / M4 — MemDev-Bench Stratified Evaluation & Ablations (Harness Ready; Pending Local Execution)
+- **Status**: `HARNESS_READY_PENDING_LOCAL_EXECUTION`
+- **Implemented & Verified (2026-12-14)**: `tracegate/baselines.py`, `scripts/run_m2_m3_m4_harness.py`, `scripts/analyze_m2_results.py`, `tests/test_m2_harness.py`, `LOCAL_M2_RUNBOOK.md`, `PAPER_PLAN.md`, `RESEARCH_CONTRACT.md`.
+- **Next Step**: Execute `LOCAL_M2_RUNBOOK.md` locally (RTX 5060 Ollama or OpenAI-compatible API + checked-out MemDev-Bench repos) and push raw `results/m2_*.json` & `results/m3_*.json` back to `aris/obelisk-tracegate` for Layer 2 re-audit and `/paper-write`.
