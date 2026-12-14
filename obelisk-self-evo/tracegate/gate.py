@@ -49,8 +49,11 @@ def hydrate_span(record: TraceGateRecord, drifted_files: list[str]) -> GateDecis
         prompt = (
             f"[TraceGate: {record.record_id} | DRIFTED_WITNESS: EDIT_OMITTED]\n"
             f"Drifted files since provenance: {', '.join(drifted_files)}\n"
+            "ACTION REQUIRED: Prior edit was omitted because witness files changed. "
+            "You MUST read/inspect the current drifted files above BEFORE proposing any patch; "
+            "do NOT guess edits from the previous trigger.\n"
             f"Previous Trigger:\n{record.span.trigger}\n"
-            f"Diagnostic Probes (verify against current code):\n{probes_block}\n"
+            f"Diagnostic Probes (run/verify against current code first):\n{probes_block}\n"
             f"Verification Command: {record.span.verification_cmd}"
         )
         status = "PASS_DRIFTED"

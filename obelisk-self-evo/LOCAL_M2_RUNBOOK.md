@@ -1,6 +1,29 @@
 # Local M2 / M3 / M4 Execution Runbook (TraceGate)
 
-This runbook bridges the cloud-verified ARIS harness (`scripts/run_m2_m3_m4_harness.py` + `scripts/analyze_m2_results.py`) to your local workstation (RTX 5060 8GB Ollama or OpenAI-compatible API + local git/Docker repos).
+This runbook bridges the cloud-verified ARIS harness (`scripts/run_m2_m3_m4_harness.py` + `scripts/analyze_m2_results.py`) to your local workstation (RTX 5060 8GB Ollama) or a CPU server (8–16 vCPU, 32 GB RAM, 100–200 GB SSD + Docker/venv).
+
+## 0. Step 0 — Prepare Stratified Task JSONL from MemDev-Bench or SWE-bench
+
+Convert raw MemDev-Bench or SWE-bench Lite/Verified exports (optionally sliced to 2–3 lightweight Python repos) into the harness JSONL schema:
+
+```bash
+# Option 1: From MemDev-Bench export
+python3 scripts/prepare_benchmark_jsonl.py \
+  --source memdev-bench \
+  --input data/memdev_bench_raw.jsonl \
+  --repo-root /data/repos \
+  --max-tasks 120 \
+  --output data/memdev_stratified_120.jsonl
+
+# Option 2: Lightweight slice from SWE-bench Lite/Verified (2-3 pure-Python repos, no Docker needed)
+python3 scripts/prepare_benchmark_jsonl.py \
+  --source swe-bench \
+  --input data/swe_bench_verified.jsonl \
+  --repos pytest-dev/pytest,psf/requests,pallets/flask \
+  --repo-root /data/repos \
+  --max-tasks 60 \
+  --output data/memdev_stratified_60.jsonl
+```
 
 ## 1. Input JSONL Schema (`data/memdev_stratified_120.jsonl`)
 

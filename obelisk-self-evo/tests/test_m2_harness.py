@@ -1,4 +1,4 @@
-"""Deterministic unit & integration tests for M2/M3/M4 baselines, harness, and statistical analyzer."""
+"""Deterministic unit & integration tests for M2/M3/M4 baselines, harness, converter, and statistical analyzer."""
 
 from __future__ import annotations
 
@@ -13,6 +13,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
 from scripts.analyze_m2_results import analyze_runs, exact_mcnemar_p, render_latex_table, wilson_ci
+from scripts.prepare_benchmark_jsonl import convert_memdev_bench, convert_swe_bench
 from scripts.run_m2_m3_m4_harness import SUITE_ARMS, run_m4_longitudinal, run_suite_dry_diagnostics
 from tracegate import Predicate, RecoverySpan, TraceGateRecord, TraceGateStore
 from tracegate.baselines import evaluate_arm
@@ -82,7 +83,7 @@ class TestM2Harness(unittest.TestCase):
         self.assertEqual(tg_distractor.status, "ABSTAIN")
         self.assertEqual(rag_distractor.status, "PASS_PROSE")
 
-    def test_m3_four_drift_policies(self) -> None:
+    def test_m3_four_drift_policies_and_read_before_patch_guard(self) -> None:
         rec = _make_record("tg_auth_drift", "src/auth/login.py")
         kwargs = dict(
             error_class="KeyError",
@@ -109,6 +110,9 @@ class TestM2Harness(unittest.TestCase):
         self.assertEqual(strip.gating_llm_calls, 0)
         self.assertNotIn("Net Recovery Edit:", strip.hydrated_prompt)
         self.assertIn("Diagnostic Probes", strip.hydrated_prompt)
+        self.assertIn("ACTION REQUIRED:", strip.hydrated_prompt)
+        self.assertIn("MUST read/inspect", strip.hydrated_prompt)
+        self.assertLessEqual(strip.estimated_tokens, 600)
 
     def test_m4_longitudinal_revocation_and_dry_run_cli(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:
@@ -161,6 +165,52 @@ class TestM2Harness(unittest.TestCase):
             )
             self.assertEqual(proc.returncode, 0, msg=proc.stderr)
             self.assertTrue(out_file.exists())
+
+    def test_benchmark_jsonl_converters_end_to_end(self) -> None:
+        swe_rows = [
+            {
+                "instance_id": "pytest-dev__pytest-1001",
+                "repo": "pytest-dev/pytest",
+                "created_at": "2024-01-01T00:00:00Z",
+                "problem_statement": "Fix marker parsing",
+                "patch": "--- a/src/_pytest/mark.py\n+++ b/src/_pytest/mark.py\n@@ -1 +1 @@\n-a\n+b\n",
+                "test_patch": "--- a/testing/test_mark.py\n+++ b/testing/test_mark.py\n",
+            },
+            {
+                "instance_id": "pytest-dev__pytest-1002",
+                "repo": "pytest-dev/pytest",
+                "created_at": "2024-02-01T00:00:00Z",
+                "problem_statement": "Follow-up marker bug",
+                "patch": "--- a/src/_pytest/mark.py\n+++ b/src/_pytest/mark.py\n@@ -1 +1 @@\n-b\n+c\n",
+                "test_patch": "--- a/testing/test_mark.py\n+++ b/testing/test_mark.py\n",
+            },
+            {
+                "instance_id": "pytest-dev__pytest-1003",
+                "repo": "pytest-dev/pytest",
+                "created_at": "2024-03-01T00:00:00Z",
+                "problem_statement": "Unrelated fixture bug",
+                "patch": "--- a/src/_pytest/fixtures.py\n+++ b/src/_pytest/fixtures.py\n@@ -1 +1 @@\n-x\n+y\n",
+                "test_patch": "--- a/testing/test_fixtures.py\n+++ b/testing/test_fixtures.py\n",
+            },
+        ]
+        converted_swe = convert_swe_bench(swe_rows, repos={"pytest-dev/pytest"}, repo_root=None, max_tasks=10)
+        self.assertEqual([t["stratum"] for t in converted_swe], ["high_relevance_fresh", "high_relevance_drifted", "distractor"])
+        self.assertEqual(converted_swe[1]["changed_files"], ["src/_pytest/mark.py"])
+
+        memdev_rows = [
+            {
+                "task_id": "md_01",
+                "repo": "psf/requests",
+                "scenario": "noisy_history",
+                "issue": "Session cookie bug",
+                "target_scope": "requests/sessions.py",
+                "failing_cmd": "pytest tests/test_requests.py -q",
+                "error_output": "KeyError: 'Set-Cookie'",
+            }
+        ]
+        converted_md = convert_memdev_bench(memdev_rows, repos=None, repo_root=None, max_tasks=10)
+        self.assertEqual(converted_md[0]["stratum"], "distractor")
+        self.assertEqual(converted_md[0]["target_scope"], "requests/sessions.py")
 
     def test_statistical_analyzer_math_and_latex(self) -> None:
         self.assertAlmostEqual(exact_mcnemar_p(5, 0), 0.0625, places=6)
