@@ -797,6 +797,7 @@ def run_m4_longitudinal(
     max_tokens: int = 4096,
     agent_steps: int = 4,
     python_bin: str | None = None,
+    revocation_mode: str = "episode_end",
 ) -> dict[str, Any]:
     """Block 4 (M4): Sequential multi-task stream measuring repeat-failure bound and FP evictions."""
     injections_per_record: dict[str, int] = {}
@@ -824,9 +825,9 @@ def run_m4_longitudinal(
                 repo_path=task.get("repo_path"),
                 changed_files_override=set(task["changed_files"]) if "changed_files" in task else None,
             )
-            had_edit = True
+            had_edit = bool(task.get("had_edit", True))
             rerun_err = task.get("post_edit_rerun_error") if dry_run else task.get("observed_rerun_error")
-            resolved = rerun_err is None
+            resolved = bool(task["resolved"]) if "resolved" in task else (rerun_err is None)
             steps = 1
         else:
             dec, run_res = run_agent_in_worktree(
@@ -854,7 +855,14 @@ def run_m4_longitudinal(
             else:
                 valid_injections[dec.record_id] = valid_injections.get(dec.record_id, 0) + 1
             store.mark_episode_injected(dec.record_id, episode_id)
-            if had_edit:
+            if revocation_mode == "episode_end":
+                revoked = store.record_episode_outcome(
+                    dec.record_id,
+                    episode_id,
+                    had_edit=had_edit,
+                    resolved=resolved,
+                )
+            elif had_edit:
                 store.mark_episode_edit(dec.record_id, episode_id)
                 revoked = store.record_cmd_rerun(dec.record_id, episode_id, rerun_err)
             if revoked:
@@ -884,6 +892,7 @@ def run_m4_longitudinal(
     fp_eviction_rate = round(len(false_positive_evictions) / n_valid_records, 4) if n_valid_records else 0.0
     return {
         "eval_type": "dry_run_deterministic" if dry_run else "live_longitudinal_stream",
+        "revocation_mode": revocation_mode,
         "model": None if dry_run else f"{backend}:{model}",
         "total_episodes": len(tasks),
         "injections_per_record": injections_per_record,
@@ -915,12 +924,27 @@ def main() -> None:
     parser.add_argument("--workers", type=int, default=1, help="Parallel worker threads for live runs")
     parser.add_argument("--python-bin", type=str, default=None, help="Python executable whose bin dir is prepended to PATH")
     parser.add_argument("--checkpoint", type=Path, default=None, help="Resumable JSONL checkpoint path")
+    parser.add_argument("--stratum", type=str, default=None, help="Optional stratum filter (e.g. high_relevance_drifted)")
+    parser.add_argument("--repeat", type=int, default=1, help="Number of repeated runs (seeds) per task-arm pair")
+    parser.add_argument("--revocation-mode", choices=["episode_end", "first_edit"], default="episode_end", help="M4 revocation settlement rule")
     parser.add_argument("--output", type=Path, required=True, help="Output JSON report path")
     args = parser.parse_args()
 
     store = TraceGateStore(args.store_db)
     ingested = ingest_obelisk_db(args.obelisk_db, store, project=args.project) if args.obelisk_db else 0
     tasks = [json.loads(line) for line in args.tasks.read_text(encoding="utf-8").splitlines() if line.strip()]
+    if args.stratum:
+        tasks = [t for t in tasks if t.get("stratum") == args.stratum]
+    if args.repeat > 1 and args.suite != "m4_longitudinal":
+        expanded: list[dict[str, Any]] = []
+        for seed_idx in range(1, args.repeat + 1):
+            for t in tasks:
+                t_copy = dict(t)
+                t_copy["base_task_id"] = str(t["task_id"])
+                t_copy["seed"] = seed_idx
+                t_copy["task_id"] = f"{t['task_id']}__seed{seed_idx}"
+                expanded.append(t_copy)
+        tasks = expanded
 
     if args.suite == "m4_longitudinal":
         m4_report = run_m4_longitudinal(
@@ -933,6 +957,7 @@ def main() -> None:
             max_tokens=args.max_tokens,
             agent_steps=max(2, args.agent_steps),
             python_bin=args.python_bin,
+            revocation_mode=args.revocation_mode,
         )
         args.output.parent.mkdir(parents=True, exist_ok=True)
         args.output.write_text(json.dumps(m4_report, indent=2, ensure_ascii=False), encoding="utf-8")

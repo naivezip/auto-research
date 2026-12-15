@@ -189,3 +189,60 @@ class TraceGateStore:
                 )
                 return True
             return False
+
+    def record_episode_outcome(
+        self,
+        record_id: str,
+        episode_id: str,
+        *,
+        had_edit: bool,
+        resolved: bool,
+    ) -> bool:
+        """Episode-level final-outcome settlement (v0.4).
+
+        An episode disconfirms a record iff the agent actually applied an edit
+        (`had_edit=True`) AND failed to resolve the task at episode end (`resolved=False`).
+        Intermediate post-edit test failures that eventually resolve (`resolved=True`)
+        do NOT penalize the record, eliminating false-positive evictions during normal
+        multi-step debugging. Unedited stalls (`had_edit=False`) do not trigger hard
+        revocation to avoid credit-assignment false positives on hard/truncated tasks.
+
+        Returns True iff the record was revoked (distinct disconfirming episodes >= k).
+        """
+        with self._connect() as conn:
+            rec = conn.execute(
+                "SELECT active FROM tracegate_records WHERE record_id = ?",
+                (record_id,),
+            ).fetchone()
+            if not rec or not rec["active"]:
+                return False
+
+            ep = conn.execute(
+                "SELECT evaluated FROM tracegate_episodes WHERE record_id = ? AND episode_id = ?",
+                (record_id, episode_id),
+            ).fetchone()
+            if not ep or ep["evaluated"]:
+                return False
+
+            disconfirmed = 1 if (had_edit and not resolved) else 0
+            conn.execute(
+                """
+                UPDATE tracegate_episodes
+                SET had_edit = ?, evaluated = 1, disconfirmed = ?
+                WHERE record_id = ? AND episode_id = ?
+                """,
+                (1 if had_edit else 0, disconfirmed, record_id, episode_id),
+            )
+
+            count = conn.execute(
+                "SELECT COUNT(*) AS c FROM tracegate_episodes WHERE record_id = ? AND disconfirmed = 1",
+                (record_id,),
+            ).fetchone()["c"]
+
+            if count >= self.revoke_threshold_k:
+                conn.execute(
+                    "UPDATE tracegate_records SET active = 0 WHERE record_id = ?",
+                    (record_id,),
+                )
+                return True
+            return False

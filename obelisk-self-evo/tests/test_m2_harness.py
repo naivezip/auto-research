@@ -233,5 +233,99 @@ class TestM2Harness(unittest.TestCase):
         self.assertIn(r"cell\_2\_2\_tracegate", tex)
 
 
+    def test_v04_episode_level_revocation_eliminates_false_positives(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            tmp_path = Path(tmp)
+            store = TraceGateStore(tmp_path / "tg_v04.sqlite", revoke_threshold_k=2)
+            store.upsert_record(_make_record("tg_valid_1", "src/auth/login.py"))
+            store.upsert_record(_make_record("tg_stale_2", "src/auth/tokens.py", scope="src/auth/tokens.py"))
+
+            # Valid record has 2 episodes where first edit failed tests, yet episode ultimately resolved=True
+            valid_stream = [
+                {
+                    "task_id": f"valid_ep_{i}",
+                    "stratum": "high_relevance_fresh",
+                    "failing_cmd": "pytest src/auth/login.py",
+                    "error_output": "KeyError: 'token_exp'",
+                    "target_scope": "src/auth/login.py",
+                    "changed_files": [],
+                    "had_edit": True,
+                    "post_edit_rerun_error": "AssertionError",
+                    "resolved": True,
+                    "is_stale_span": False,
+                }
+                for i in range(3)
+            ]
+            # Stale record fails to resolve twice after editing -> must be revoked at k=2
+            stale_stream = [
+                {
+                    "task_id": f"stale_ep_{i}",
+                    "stratum": "high_relevance_drifted",
+                    "failing_cmd": "pytest src/auth/tokens.py",
+                    "error_output": "KeyError: 'token_exp'",
+                    "target_scope": "src/auth/tokens.py",
+                    "changed_files": ["src/auth/tokens.py"],
+                    "had_edit": True,
+                    "post_edit_rerun_error": "AssertionError",
+                    "resolved": False,
+                    "is_stale_span": True,
+                }
+                for i in range(4)
+            ]
+            m4 = run_m4_longitudinal(valid_stream + stale_stream, store, dry_run=True, revocation_mode="episode_end")
+            self.assertEqual(m4["revocation_mode"], "episode_end")
+            self.assertEqual(m4["false_positive_evictions"], [])
+            self.assertEqual(m4["false_positive_eviction_rate"], 0.0)
+            self.assertEqual(m4["revoked_stale_records"], ["tg_stale_2"])
+            self.assertEqual(m4["max_stale_injections_per_record"], 2)
+
+    def test_cli_stratum_filter_and_repeat_multiseed(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            tmp_path = Path(tmp)
+            store = TraceGateStore(tmp_path / "tg_ms.sqlite")
+            store.upsert_record(_make_record("tg_ms_1", "src/auth/login.py"))
+            tasks = [
+                {
+                    "task_id": "t_fresh",
+                    "stratum": "high_relevance_fresh",
+                    "failing_cmd": "pytest src/auth/login.py",
+                    "error_output": "KeyError: 'token_exp'",
+                    "target_scope": "src/auth/login.py",
+                    "changed_files": [],
+                },
+                {
+                    "task_id": "t_drift",
+                    "stratum": "high_relevance_drifted",
+                    "failing_cmd": "pytest src/auth/login.py",
+                    "error_output": "KeyError: 'token_exp'",
+                    "target_scope": "src/auth/login.py",
+                    "changed_files": ["src/auth/login.py"],
+                },
+            ]
+            tasks_file = tmp_path / "tasks.jsonl"
+            tasks_file.write_text("\n".join(json.dumps(t) for t in tasks), encoding="utf-8")
+            out_file = tmp_path / "out_ms.json"
+            proc = subprocess.run(
+                [
+                    sys.executable,
+                    str(ROOT / "scripts" / "run_m2_m3_m4_harness.py"),
+                    "--suite", "m2",
+                    "--tasks", str(tasks_file),
+                    "--store-db", str(tmp_path / "tg_ms.sqlite"),
+                    "--stratum", "high_relevance_drifted",
+                    "--repeat", "3",
+                    "--dry-run",
+                    "--output", str(out_file),
+                ],
+                capture_output=True,
+                text=True,
+                check=False,
+            )
+            self.assertEqual(proc.returncode, 0, msg=proc.stderr)
+            report = json.loads(out_file.read_text(encoding="utf-8"))
+            self.assertEqual(report["n_tasks"], 3)
+            self.assertEqual(report["diagnostics"]["cell_2_2_tracegate"]["strata"]["high_relevance_drifted"]["drifted"], 3)
+
+
 if __name__ == "__main__":
     unittest.main()
