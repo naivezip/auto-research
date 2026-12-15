@@ -1,0 +1,69 @@
+{
+  "pipeline": "ARIS W1 -> W1.5 (M0/M1/M1.5 + M2/M3/M4 Harness) -> Layer 2 Result-to-Claim Audit",
+  "effort": "max",
+  "assurance": "submission",
+  "generated_at": "2026-12-14T08:41:00Z",
+  "audited_input_hashes": {
+    "TraceGate_FINAL_PROPOSAL.md": "sha256:af8573bb2b457a8cb7698b31e34cb5c0d9ae3b1ada97e598dcd135e0c29e9502",
+    "TraceGate_EXPERIMENT_PLAN.md": "sha256:6379ef5e91defe40ec546e26ad63a779119d93032baf1fd4050ae3efaa7ac34e",
+    "TraceGate_EXTERNAL_REVIEW_HANDOFF.md": "sha256:871ab7eb17f8d94b8ab3f2e487c7c09c3c364726c8d01090ac4a2dc2a1eb0efd"
+  },
+  "audits": [
+    {
+      "audit_skill": "novelty-check",
+      "verdict": "PASS",
+      "initial_verdict": "WARN (NEEDS_REPOSITIONING on v0)",
+      "reason_code": "repositioned_to_procedural_drift_3_claims_verified_in_round2",
+      "summary": "Verified against 20 primary arXiv 2026 papers; v0 component overlap with Scroll/AMV-Guard/2609.25130 resolved in v1.1 via unified Procedural Drift thesis and framework-agnostic abstraction.",
+      "executor_model": "gemini",
+      "executor_family": "google",
+      "reviewer_model": "gemini-cold-context-auditor",
+      "reviewer_family": "google",
+      "review_independence": "same-family",
+      "acceptance_status": "provisional"
+    },
+    {
+      "audit_skill": "research-review-round2",
+      "verdict": "PASS",
+      "initial_verdict": "MAJOR_REVISION_NEEDED (Round 1: Soundness 4/10 -> Round 2: Soundness 7/10, Clarity 8/10, Feasibility 8/10)",
+      "reason_code": "all_round1_blockers_and_round2_operational_definitions_locked",
+      "summary": "Round 2 AC approved MINOR_REVISIONS_THEN_READY; both final operational definitions (witness_files intersection + m=3 probes; distinct-episode k=2 post-edit revocation) locked into TraceGate_FINAL_PROPOSAL.md.",
+      "executor_model": "gemini",
+      "executor_family": "google",
+      "reviewer_model": "gemini-cold-context-ac-round2",
+      "reviewer_family": "google",
+      "review_independence": "same-family",
+      "acceptance_status": "provisional"
+    },
+    {
+      "audit_skill": "experiment-audit-m1_5",
+      "verdict": "BLOCKED",
+      "reason_code": "summary_json_only_per_task_logs_and_m2_runs_pending",
+      "summary": "M0 + M2/M3/M4 harness deterministic unit tests pass (10/10 OK), but m1_v3_statistical_analysis.json lacks per-arm attribution for truncated_runs=4 and live M2/M3/M4 per-task logs are pending local execution.",
+      "executor_model": "gemini",
+      "executor_family": "google",
+      "reviewer_model": "gemini-cold-context-auditor",
+      "reviewer_family": "google",
+      "review_independence": "same-family",
+      "acceptance_status": "provisional"
+    },
+    {
+      "audit_skill": "result-to-claim-m1_5",
+      "verdict": "FAIL",
+      "reason_code": "c2b_contradicted_c1_c2a_unsupported_c3_partial_and_spec_mismatch",
+      "summary": "Cold-context audit on M1-v3 (n=24) + M1.5-A/B (n=8, n=4): C1 UNSUPPORTED (ceiling effect, p=0.0625 vs B0, p=1.0 vs B1), C2a UNSUPPORTED (prose/raw baselines not yet run), C2b CONTRADICTED (7/8 vs 8/8 for B0/B1 at +326.3 tokens), C3 PARTIALLY_SUPPORTED (4/4 revoked at max=2 but n=4, unmeasured FP eviction, and v0.3 any-failure rule diverges from v1.1 identical-error_class prose). Hold /paper-write until M2/M3/M4 live runs complete.",
+      "executor_model": "gemini",
+      "executor_family": "google",
+      "reviewer_model": "gemini-cold-context-auditor",
+      "reviewer_family": "google",
+      "review_independence": "same-family",
+      "acceptance_status": "provisional",
+      "details": {
+        "C1": "UNSUPPORTED",
+        "C2a": "UNSUPPORTED",
+        "C2b": "CONTRADICTED",
+        "C3": "PARTIALLY_SUPPORTED"
+      }
+    }
+  ]
+}

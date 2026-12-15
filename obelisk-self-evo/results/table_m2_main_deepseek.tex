@@ -1,0 +1,17 @@
+\begin{table}[t]
+\centering
+\caption{Main De-Confounded $2\times 2$ Evaluation on Stratified Benchmark.}
+\label{tab:m2_main}
+\begin{tabular}{lccccccc}
+\toprule
+Arm & Resolved (\%) & Rescue (\%) & Harm (\%) & Net Gain & Coverage (\%) & Mean Steps & Mean Tokens \\
+\midrule
+cell\_0\_stateless & 39.2 & 0.0 & 0.0 & +0.0 & 0.0 & 3.75 & 11480 \\
+cell\_1\_1\_rag\_prose & 38.2 & 10.8 & 11.8 & -1.0 & 100.0 & 3.69 & 10753 \\
+cell\_1\_2\_rag\_span & 37.2 & 12.8 & 14.7 & -2.0 & 100.0 & 3.67 & 12098 \\
+cell\_2\_1\_pred\_prose & 36.3 & 12.8 & 15.7 & -2.9 & 66.7 & 3.71 & 10072 \\
+cell\_2\_2\_tracegate & 41.2 & 18.6 & 16.7 & +2.0 & 66.7 & 3.83 & 12827 \\
+cross\_session\_scroll & 42.2 & 14.7 & 11.8 & +2.9 & 100.0 & 3.68 & 12444 \\
+\bottomrule
+\end{tabular}
+\end{table}

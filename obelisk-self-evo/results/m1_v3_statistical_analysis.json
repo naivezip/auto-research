@@ -1,0 +1,17 @@
+{
+  "model": "deepseek-v4.1-flash",
+  "eval_type": "controlled_executable_repo_benchmark",
+  "n_tasks": 24,
+  "truncated_runs": 4,
+  "arms": {
+    "B0_stateless": {"resolved": 19, "n": 24, "resolve_rate": 0.7917, "wilson_95_ci": [0.5953, 0.9076], "mean_prompt_tokens": 297.0},
+    "B1_rag_blind": {"resolved": 23, "n": 24, "resolve_rate": 0.9583, "wilson_95_ci": [0.7976, 0.9926], "mean_prompt_tokens": 361.2},
+    "A1_tracegate_no_drift": {"resolved": 24, "n": 24, "resolve_rate": 1.0, "wilson_95_ci": [0.862, 1.0], "mean_prompt_tokens": 398.5},
+    "TraceGate_full": {"resolved": 24, "n": 24, "resolve_rate": 1.0, "wilson_95_ci": [0.862, 1.0], "mean_prompt_tokens": 394.8}
+  },
+  "paired_mcnemar": {
+    "TraceGate_full_vs_B0_stateless": {"TraceGate_full_only": 5, "B0_stateless_only": 0, "exact_two_sided_p": 0.0625},
+    "TraceGate_full_vs_B1_rag_blind": {"TraceGate_full_only": 1, "B1_rag_blind_only": 0, "exact_two_sided_p": 1.0},
+    "TraceGate_full_vs_A1_tracegate_no_drift": {"TraceGate_full_only": 0, "A1_tracegate_no_drift_only": 0, "exact_two_sided_p": 1.0}
+  }
+}
