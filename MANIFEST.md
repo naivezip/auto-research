@@ -45,3 +45,9 @@
 | 2026-11-24 17:15 | /research-wiki | [edges.jsonl](research-wiki/graph/edges.jsonl) | idea-discovery | 53 → 79，新增 16 条 inspired_by、10 条 addresses_gap |
 | 2026-11-24 17:15 | /research-wiki | [index.md](research-wiki/index.md) | idea-discovery | 27 论文、4 个旧节点和 8 个新节点；[检索包](research-wiki/query_pack.md)、[写入日志](research-wiki/log.md) |
 | 2026-11-24 17:15 | /idea-discovery | [verify_delivery.py](idea-stage/runs/pam-20261124-r01/verify_delivery.py) | idea-discovery | 本轮只读离线验收，非替代官方 Evidence Gate；[验收回执](idea-stage/runs/pam-20261124-r01/delivery-check.json) |
+| 2026-12-15 20:40 | /research-lit | [RESEARCH_BRIEF.md](evomembench-agent/RESEARCH_BRIEF.md) | idea-discovery | `LexiSQL vs. DenseRAG` 研究简报（DreamBench-SWE v2.1 + EvoMemBench） |
+| 2026-12-15 20:40 | /research-lit | [LIT_SURVEY.md](evomembench-agent/LIT_SURVEY.md) | literature-review | 2026 关系记忆/门控文献综述与 DreamBench-SWE `DF-hybrid` 源码根因分析 |
+| 2026-12-15 20:40 | /idea-creator | [IDEA_CANDIDATES.md](evomembench-agent/IDEA_CANDIDATES.md) | idea-discovery | 4 个正交候选与冷上下文主席终审打分（锁定 Idea 4） |
+| 2026-12-15 20:40 | /novelty-check | [NOVELTY_CHECK.md](evomembench-agent/NOVELTY_CHECK.md) | idea-discovery | 对比 APEX-MEM / BELIEFMEM / MemTier / SuperLocalMemory / SEDM 的精确 Delta |
+| 2026-12-15 20:40 | /research-refine | [FINAL_PROPOSAL.md](evomembench-agent/FINAL_PROPOSAL.md) | implementation | 锁定提案：3 表 SQLite+FTS5 关系卫生引擎与两步残差门控 |
+| 2026-12-15 20:40 | /experiment-plan | [EXPERIMENT_PLAN.md](evomembench-agent/EXPERIMENT_PLAN.md) | implementation | Claim Map、40 题 5 臂 Minimal Killer Pilot 及预注册 Go/Kill 判据 |
