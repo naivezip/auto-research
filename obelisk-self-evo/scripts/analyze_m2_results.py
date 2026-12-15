@@ -3,7 +3,7 @@
 
 Computes:
   - Per-arm Resolved (%), Wilson 95% CI, Rescue Rate, Harm Rate, Net Gain (Rescue - Harm),
-    Reuse Coverage, Mean Prompt Tokens, Truncation Count, and Gating LLM Calls.
+    Reuse Coverage, Mean Steps, Mean Reads, Mean Prompt Tokens, Truncation Count, and Gating LLM Calls.
   - Paired Bootstrap 95% CIs (10,000 resamples) and Exact Two-Sided McNemar p-values
     against `cell_0_stateless` and `cell_1_1_rag_prose`.
   - Stratified breakdown across `high_relevance_fresh`, `high_relevance_drifted`, and `distractor`.
@@ -68,10 +68,19 @@ def paired_bootstrap_diff_ci(
     return (round(obs, 4), round(lo, 4), round(hi, 4))
 
 
-def analyze_runs(runs: list[dict[str, Any]], baseline_arm: str = "cell_0_stateless") -> dict[str, Any]:
+def _analyze_subset(runs: list[dict[str, Any]], baseline_arm: str = "cell_0_stateless") -> dict[str, Any]:
     by_arm: dict[str, dict[str, dict[str, Any]]] = defaultdict(dict)
     for row in runs:
         by_arm[row["arm"]][row["task_id"]] = row
+
+    if baseline_arm not in by_arm and by_arm:
+        # Fallback baseline for M3 suites without cell_0_stateless
+        for cand in ("m3_drift_binary_delete", "m3_timing_ambient", "cell_2_2_tracegate"):
+            if cand in by_arm:
+                baseline_arm = cand
+                break
+        else:
+            baseline_arm = sorted(by_arm.keys())[0]
 
     base_map = by_arm.get(baseline_arm, {})
     arm_metrics: dict[str, Any] = {}
@@ -81,9 +90,14 @@ def analyze_runs(runs: list[dict[str, Any]], baseline_arm: str = "cell_0_statele
         rows = list(task_map.values())
         n = len(rows)
         resolved = sum(1 for r in rows if r.get("resolved") is True)
+        applied = sum(1 for r in rows if r.get("applied") is True)
         triggered = sum(1 for r in rows if r.get("gate_status") != "ABSTAIN")
         truncated = sum(1 for r in rows if r.get("finish_reason") == "length")
         mean_prompt_toks = round(sum(r.get("prompt_tokens", 0) for r in rows) / n, 1) if n else 0.0
+        mean_comp_toks = round(sum(r.get("completion_tokens", 0) for r in rows) / n, 1) if n else 0.0
+        mean_steps = round(sum(r.get("steps", 1) for r in rows) / n, 2) if n else 0.0
+        mean_reads = round(sum(r.get("reads", 0) for r in rows) / n, 2) if n else 0.0
+        mean_latency = round(sum(r.get("latency_s", 0.0) for r in rows) / n, 2) if n else 0.0
         gating_calls = sum(int(r.get("gating_llm_calls", 0)) for r in rows)
 
         rescue = 0
@@ -108,6 +122,7 @@ def analyze_runs(runs: list[dict[str, Any]], baseline_arm: str = "cell_0_statele
         arm_metrics[arm] = {
             "n": n,
             "resolved": resolved,
+            "applied": applied,
             "resolve_rate": round(resolved / n, 4) if n else 0.0,
             "wilson_95_ci": list(wilson_ci(resolved, n)),
             "reuse_coverage": round(triggered / n, 4) if n else 0.0,
@@ -116,7 +131,11 @@ def analyze_runs(runs: list[dict[str, Any]], baseline_arm: str = "cell_0_statele
             "rescue_rate": rescue_rate,
             "harm_rate": harm_rate,
             "net_gain": round(rescue_rate - harm_rate, 4),
+            "mean_steps": mean_steps,
+            "mean_reads": mean_reads,
             "mean_prompt_tokens": mean_prompt_toks,
+            "mean_completion_tokens": mean_comp_toks,
+            "mean_latency_s": mean_latency,
             "gating_llm_calls": gating_calls,
             "truncated_runs": truncated,
         }
@@ -131,18 +150,60 @@ def analyze_runs(runs: list[dict[str, Any]], baseline_arm: str = "cell_0_statele
                 "bootstrap_diff_95_ci": [diff, lo, hi],
             }
 
+    # Additional head-to-head comparison vs cell_1_1_rag_prose when present
+    if "cell_1_1_rag_prose" in by_arm and baseline_arm != "cell_1_1_rag_prose":
+        rag_map = by_arm["cell_1_1_rag_prose"]
+        for arm in ("cell_2_2_tracegate", "cell_2_1_pred_prose", "cell_1_2_rag_span"):
+            if arm not in by_arm:
+                continue
+            a_vec, b_vec = [], []
+            a_only = b_only = 0
+            for tid, r in sorted(by_arm[arm].items()):
+                if tid in rag_map and r.get("resolved") is not None and rag_map[tid].get("resolved") is not None:
+                    a_ok = int(bool(r["resolved"]))
+                    b_ok = int(bool(rag_map[tid]["resolved"]))
+                    a_vec.append(a_ok)
+                    b_vec.append(b_ok)
+                    if a_ok == 1 and b_ok == 0:
+                        a_only += 1
+                    elif a_ok == 0 and b_ok == 1:
+                        b_only += 1
+            if a_vec:
+                diff, lo, hi = paired_bootstrap_diff_ci(a_vec, b_vec)
+                paired_tests[f"{arm}_vs_cell_1_1_rag_prose"] = {
+                    "paired_n": len(a_vec),
+                    "arm_only": a_only,
+                    "baseline_only": b_only,
+                    "exact_mcnemar_p": exact_mcnemar_p(a_only, b_only),
+                    "bootstrap_diff_95_ci": [diff, lo, hi],
+                }
+
     return {"baseline_arm": baseline_arm, "arms": arm_metrics, "paired_tests": paired_tests}
+
+
+def analyze_runs(runs: list[dict[str, Any]], baseline_arm: str = "cell_0_stateless") -> dict[str, Any]:
+    overall = _analyze_subset(runs, baseline_arm=baseline_arm)
+    strata_groups: dict[str, list[dict[str, Any]]] = defaultdict(list)
+    for row in runs:
+        if "stratum" in row:
+            strata_groups[str(row["stratum"])].append(row)
+    if strata_groups:
+        overall["by_stratum"] = {
+            st: _analyze_subset(st_rows, baseline_arm=baseline_arm)
+            for st, st_rows in sorted(strata_groups.items())
+        }
+    return overall
 
 
 def render_latex_table(analysis: dict[str, Any]) -> str:
     lines = [
         r"\begin{table}[t]",
         r"\centering",
-        r"\caption{Main De-Confounded $2\times 2$ Evaluation on Stratified MemDev-Bench.}",
+        r"\caption{Main De-Confounded $2\times 2$ Evaluation on Stratified Benchmark.}",
         r"\label{tab:m2_main}",
-        r"\begin{tabular}{lcccccc}",
+        r"\begin{tabular}{lccccccc}",
         r"\toprule",
-        r"Arm & Resolved (\%) & Rescue (\%) & Harm (\%) & Net Gain & Coverage (\%) & Mean Tokens \\",
+        r"Arm & Resolved (\%) & Rescue (\%) & Harm (\%) & Net Gain & Coverage (\%) & Mean Steps & Mean Tokens \\",
         r"\midrule",
     ]
     for arm, m in analysis["arms"].items():
@@ -150,7 +211,7 @@ def render_latex_table(analysis: dict[str, Any]) -> str:
         lines.append(
             f"{arm_esc} & {m['resolve_rate']*100:.1f} & {m['rescue_rate']*100:.1f} & "
             f"{m['harm_rate']*100:.1f} & {m['net_gain']*100:+.1f} & "
-            f"{m['reuse_coverage']*100:.1f} & {m['mean_prompt_tokens']:.0f} \\\\"
+            f"{m['reuse_coverage']*100:.1f} & {m.get('mean_steps', 1.0):.2f} & {m['mean_prompt_tokens']:.0f} \\\\"
         )
     lines.extend([r"\bottomrule", r"\end{tabular}", r"\end{table}"])
     return "\n".join(lines) + "\n"
