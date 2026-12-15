@@ -1,32 +1,36 @@
-# ARIS Layer 1 & Layer 2 Audit Summary (`EXPERIMENT_AUDIT` + `RESULT_TO_CLAIM`)
+# Experiment & Claim Audit Report (Jetson M2/M3/M4 — Commit `5880f41`)
 
-> **Provenance**: `review_independence: "same-family"` | `acceptance_status: "provisional"` (independent cold-context Gemini subagents auditing raw claims and raw JSON logs with zero executor framing).
+`[ARIS effort: max | assurance: submission | date: 2026-12-15]`
+- **Review Provenance**: Fresh cold-context independent subagent (`review_independence: "same-family"`, `acceptance_status: "provisional"`).
+- **Layer 1 (`/experiment-audit`) Verdict**: **`FAIL`** (confounded by DeepSeek truncation, single-seed variance, and single-repo Django skew; zero harness routing bugs confirmed by Gate 0 forensics).
+- **Layer 2 (`/result-to-claim`) Verdict**: **`FAIL`** (`C1: CONTRADICTED`, `C2a: CONTRADICTED`, `C2b: UNSUPPORTED`, `C3: CONTRADICTED`).
+- **`/novelty-check` Verdict**: **`NEEDS_REPOSITIONING`** (genuine narrow niche beyond MemTrace `arXiv:2610.04838`, but unsubstantiated until proven head-to-head against binary invalidation on an evolving multi-repo benchmark).
 
-## 1. Layer 1 — Experiment Integrity Audit (`/experiment-audit`)
-- **M1-v1 Initial Audit Verdict**: `WARN` (`TOKEN_TRUNCATION_CONFOUNDER_AND_UNDERPOWERED_ABLATIONS`)
-  - **Remediation Completed in M1-v2 / M1-v3**:
-    1. Raised `max_tokens` from `1200` to `4096` and logged `finish_reason`.
-    2. Unified all 24 sessions into one shared `tracegate.sqlite` store; fixed TraceGate v0.1 directory-scope sibling-file collision bug in `tracegate/gate.py` (`v0.2` witness-file anchoring).
-- **M1-v3 / M1.5 Follow-Up Layer 1 Status**: `BLOCKED` (for final submission sign-off)
-  - `m1_v3_statistical_analysis.json` reports `"truncated_runs": 4` without per-arm attribution. Per-task JSONL logs and live M2/M3 harness logs must be audited before `/paper-write`.
+## 1. Layer 1 (`/experiment-audit`) Findings
 
-## 2. Layer 2 — Result-to-Claim Audit (`/result-to-claim`) on M1-v3 + M1.5-A/B
+### Sound / Verified
+- Ground-truth evaluation uses real executable `test_patch` verification (`real_gt`), not synthetic proxies.
+- Pre-flight gating invariants pass cleanly (`cell_2_2_tracegate`: `68/68` high-relevance trigger, `0/34` distractor trigger, `max_hydrated_tokens = 472 <= 600`, `gating_llm_calls = 0`).
+- `qwen3.8-flash` completed all 612 M2 runs with `0` truncations.
+- **Gate 0 Forensics (Passed — No Gating Bug)**: Direct inspection of `results/m3_drift_results.json` and `results/m2_main_deepseek.json` confirms `30/30` `PASS_FRESH` on `m3_drift_binary_delete` fresh controls and `34/34` `ABSTAIN` on `cell_2_2_tracegate` distractors. The `17/30` vs `11/30` (+20 pp) M3 fresh swing and `13/34` vs `10/34` (-8.8 pp) distractor swing are caused strictly by `deepseek-v4.1-flash` sampling stochasticity and `20.6%–30.4%` truncation (`5–10` truncated runs per 30–34 task slice).
 
-- **Overall Submission Readiness Verdict**: **`FAIL`** (hold `/paper-write` until M2/M3/M4 live runs complete and pass re-audit).
+### Blocking Defects
+1. **Severe Truncation Confound on Sole Ablation Model (`deepseek-v4.1-flash`)**: `21–31/102` runs per arm truncate at `max_tokens=6144`. Because DeepSeek was the sole model for M3 and M4, M3 fresh controls swung by `±20 pp` and M4 ended with `75.0% (27/36)` stale and `60.0% (18/30)` valid episodes in `no_edit`.
+2. **Distractor Stratum Polarity Reversal**: 100%-triggered distractor arms (`cell_1_1_rag_prose`, `cross_session_scroll`) outperformed `cell_0_stateless` by `+11.8 pp` to `+14.7 pp` on `qwen3.8-flash` (`23/34`, `24/34` vs `19/34`), indicating same-repo historical records act as helpful domain priming rather than harmful distractors.
+3. **Repo Skew & Retired Benchmark**: The 128-task pool is **89.1% Django** (`114/128`), and SWE-bench Verified was retired by OpenAI in Feb 2026.
+4. **Statistical Pooling Caveat**: Pooling Model A + Model B into `N=68` paired McNemar tests treats model-task pairs as independent observations without accounting for within-task correlation or multiple comparisons across 5 baselines.
 
-| Claim | Classification | Exact Numeric Justification |
+## 2. Layer 2 (`/result-to-claim`) Verdicts (Frozen v1 Contract)
+
+| Claim | Verdict | Primary Evidence |
 | :--- | :--- | :--- |
-| **C1** (Zero-LLM Structured Predicates) | `UNSUPPORTED` | `TraceGate_full` `24/24` (100%) vs `B1_rag_blind` `23/24` (95.8%, McNemar `1 vs 0`, `p=1.0`) and vs `B0_stateless` `19/24` (79.2%, `5 vs 0`, `p=0.0625`). Severe ceiling effect (`B1` at 95.8%) and missing direct harm/coverage/latency metrics at scale. |
-| **C2a** (Net-Recovery Span Slicing) | `UNSUPPORTED` | No prose-summary or un-sliced raw-trajectory baseline arm has been executed yet (implemented now in `tracegate/baselines.py` & `scripts/run_m2_m3_m4_harness.py`). |
-| **C2b** (Drift-Induced Degradation) | `CONTRADICTED` | On M1.5-A (`n=8`), `TraceGate_drifted` scored `7/8` (87.5%) vs `B0_binary_delete` `8/8` (100%) and `B1_blind_replay` `8/8` (100%), while using `+326.3` more prompt tokens than `B0_binary_delete` (`1479.4` vs `1153.1`). |
-| **C3** (Bounded-Mistake Revocation) | `PARTIALLY_SUPPORTED` | `v0.3` achieved `max=2`, `mean=2.0`, `4/4` revoked vs `NoRevoke_k_inf` (`mean=4.0`, `0/4` revoked), but only at `n=4` poisoned spans with **zero measurement of false-positive eviction on valid spans**. |
+| **C1** (Zero-LLM Structured Predicates) | **`CONTRADICTED`** | Pooled TG (`109/204 = 53.43%`) trails `cross_session_scroll` (`111/204 = 54.41%`, `p=0.8974`) and is non-significant vs stateless (`102/204 = 50.00%`, `p=0.4500`). On distractors, TG trails `cell_1_1` and `scroll` on both models. |
+| **C2a** (Net-Recovery Span Slicing) | **`CONTRADICTED`** | `(2,2)` vs `(2,1)` increases steps on both models (`3.83` vs `3.71`; `3.55` vs `3.47`). `(1,2)` vs `(1,1)` loses overall accuracy on both models. |
+| **C2b** (Drift-Induced Edit-Stripping) | **`UNSUPPORTED`** | M3 drifted is `9/30` vs `8/30` (`p=1.0`) under `N=30` (below contract `N=40–60`). M2 pooled drifted TG vs `cell_1_2_rag_span` (`p=0.0127`) conflates predicate gating with edit-stripping. |
+| **C3** (Bounded-Mistake Local Revocation) | **`CONTRADICTED`** | v0.3 fails both bounds (`max_stale_inj=9`, `1/7` revoked, `FP=13.33%`). Counterfactual v0.4a fixes FP (`0.0%`) but retains `max_stale_inj=9` (`1/7` revoked) due to `75%` `no_edit` stalls; v0.4b cuts `max_stale_inj=4` (`6/7` revoked) but blows up FP to `53.3% (8/15)`. |
 
-## 3. Claim-to-Implementation Discrepancies Flagged by Auditor
-1. **C3 Trigger Semantics Mismatch (`v0.2` vs `v0.3`)**: `FINAL_PROPOSAL.md` §2.3 still states "identical `error_class = E`", whereas `tracegate/store.py` v0.3 broadened disconfirmation to *any* non-zero failure of `cmd_family` on the first post-edit re-run (to catch error-class-shifting regressions). The paper claim must be aligned to v0.3 and its false-positive eviction risk on valid spans must be measured in M4.
-2. **C3 Bound Conditioning**: Avoid unconditional "guarantees $\le 2$ failures"; state the exact scope (bounded at $k=2$ episodes in which the agent edits and re-runs `cmd_family` with a non-zero exit).
-
-## 4. Exact Blocking Requirements Before `/paper-write`
-1. **M2 Main 2×2** (`N >= 100` non-saturated tasks, $\ge 2$ model families) via `scripts/run_m2_m3_m4_harness.py --suite m2` + `scripts/analyze_m2_results.py`.
-2. **M3 1D Ablations** (`N >= 40–60` harder multi-file drifted tasks) testing `m3_drift`, `m3_timing`, `m3_fallback`. **Kill/Downgrade Rule for C2b**: if `TraceGate_drifted` still does not outperform `B0_binary_delete` on resolve rate or net step/token efficiency, downgrade or cut C2b honestly rather than defending it rhetorically.
-3. **M4 Mixed Valid + Stale Stream** (`N >= 30` each) measuring both `max_injections_per_record` and `false_positive_evictions`.
-4. **Layer 1 & Layer 4 Pre-Write Gates**: Re-run `/experiment-audit` on raw per-task JSONL logs and `/citation-audit` on all 2026 arXiv references before drafting LaTeX.
+## 3. Required Closing Gates (Gate 1 -> Gate 3)
+1. **Gate 0 (Done)**: Confirmed zero gating bug; root cause is DeepSeek truncation/stochasticity. Implemented `v0.4a` episode-level settlement (`tracegate/store.py`) and `--stratum` / `--repeat` multi-seed CLI (`scripts/run_m2_m3_m4_harness.py`), verified by 13/13 passing unit tests.
+2. **Gate 1 (`M3-v2`, Decisive Kill-Gate)**: Run `{stateless, binary_invalidation, edit_stripping}` on `qwen3.8-flash` (0% truncation, `temperature=0`, `agent_steps=6`) over **SWE-EVO (46 evolving Python tasks)** or 3-seed `high_relevance_drifted` (`N=102`). Pass bar: `edit_stripping > binary_invalidation` (`p < 0.05`).
+3. **Gate 2 (`M4-v2`)**: Run episode-level revocation (and memory-grounded failure attribution) on non-truncating `qwen3.8-flash` (`agent_steps=6`). Pass bar: `max_stale_injections <= 2–3` AND `FP_valid <= 10%`.
+4. **Gate 3 (`M2-v2`, Only After Gates 1–2 Pass)**: 4-arm (`stateless`, `cross_session_scroll`, `binary_invalidation`, `tracegate_v2`) × SWE-EVO (46 tasks) × 2 non-truncating models (`368` runs total), reporting per-model exact McNemar p-values and paired Harm/Gain rates.

@@ -1,69 +1,55 @@
 {
-  "pipeline": "ARIS W1 -> W1.5 (M0/M1/M1.5 + M2/M3/M4 Harness) -> Layer 2 Result-to-Claim Audit",
-  "effort": "max",
-  "assurance": "submission",
-  "generated_at": "2026-12-14T08:41:00Z",
-  "audited_input_hashes": {
-    "TraceGate_FINAL_PROPOSAL.md": "sha256:af8573bb2b457a8cb7698b31e34cb5c0d9ae3b1ada97e598dcd135e0c29e9502",
-    "TraceGate_EXPERIMENT_PLAN.md": "sha256:6379ef5e91defe40ec546e26ad63a779119d93032baf1fd4050ae3efaa7ac34e",
-    "TraceGate_EXTERNAL_REVIEW_HANDOFF.md": "sha256:871ab7eb17f8d94b8ab3f2e487c7c09c3c364726c8d01090ac4a2dc2a1eb0efd"
-  },
-  "audits": [
-    {
-      "audit_skill": "novelty-check",
-      "verdict": "PASS",
-      "initial_verdict": "WARN (NEEDS_REPOSITIONING on v0)",
-      "reason_code": "repositioned_to_procedural_drift_3_claims_verified_in_round2",
-      "summary": "Verified against 20 primary arXiv 2026 papers; v0 component overlap with Scroll/AMV-Guard/2609.25130 resolved in v1.1 via unified Procedural Drift thesis and framework-agnostic abstraction.",
-      "executor_model": "gemini",
-      "executor_family": "google",
-      "reviewer_model": "gemini-cold-context-auditor",
-      "reviewer_family": "google",
-      "review_independence": "same-family",
-      "acceptance_status": "provisional"
-    },
-    {
-      "audit_skill": "research-review-round2",
-      "verdict": "PASS",
-      "initial_verdict": "MAJOR_REVISION_NEEDED (Round 1: Soundness 4/10 -> Round 2: Soundness 7/10, Clarity 8/10, Feasibility 8/10)",
-      "reason_code": "all_round1_blockers_and_round2_operational_definitions_locked",
-      "summary": "Round 2 AC approved MINOR_REVISIONS_THEN_READY; both final operational definitions (witness_files intersection + m=3 probes; distinct-episode k=2 post-edit revocation) locked into TraceGate_FINAL_PROPOSAL.md.",
-      "executor_model": "gemini",
-      "executor_family": "google",
-      "reviewer_model": "gemini-cold-context-ac-round2",
-      "reviewer_family": "google",
-      "review_independence": "same-family",
-      "acceptance_status": "provisional"
-    },
-    {
-      "audit_skill": "experiment-audit-m1_5",
-      "verdict": "BLOCKED",
-      "reason_code": "summary_json_only_per_task_logs_and_m2_runs_pending",
-      "summary": "M0 + M2/M3/M4 harness deterministic unit tests pass (10/10 OK), but m1_v3_statistical_analysis.json lacks per-arm attribution for truncated_runs=4 and live M2/M3/M4 per-task logs are pending local execution.",
-      "executor_model": "gemini",
-      "executor_family": "google",
-      "reviewer_model": "gemini-cold-context-auditor",
-      "reviewer_family": "google",
-      "review_independence": "same-family",
-      "acceptance_status": "provisional"
-    },
-    {
-      "audit_skill": "result-to-claim-m1_5",
+  "schema_version": "aris-assurance-v1",
+  "project": "TraceGate (obelisk-self-evo)",
+  "audited_commit": "5880f41f863cbdcdcd7905470ce2bc9fadb81d82",
+  "generated_at": "2026-12-15T06:52:00Z",
+  "executor_model": "gemini",
+  "executor_family": "google",
+  "reviewer_model": "gemini-subagent",
+  "reviewer_family": "google",
+  "review_independence": "same-family",
+  "acceptance_status": "provisional",
+  "audits": {
+    "experiment_audit": {
+      "audit_skill": "experiment-audit",
       "verdict": "FAIL",
-      "reason_code": "c2b_contradicted_c1_c2a_unsupported_c3_partial_and_spec_mismatch",
-      "summary": "Cold-context audit on M1-v3 (n=24) + M1.5-A/B (n=8, n=4): C1 UNSUPPORTED (ceiling effect, p=0.0625 vs B0, p=1.0 vs B1), C2a UNSUPPORTED (prose/raw baselines not yet run), C2b CONTRADICTED (7/8 vs 8/8 for B0/B1 at +326.3 tokens), C3 PARTIALLY_SUPPORTED (4/4 revoked at max=2 but n=4, unmeasured FP eviction, and v0.3 any-failure rule diverges from v1.1 identical-error_class prose). Hold /paper-write until M2/M3/M4 live runs complete.",
-      "executor_model": "gemini",
-      "executor_family": "google",
-      "reviewer_model": "gemini-cold-context-auditor",
-      "reviewer_family": "google",
-      "review_independence": "same-family",
-      "acceptance_status": "provisional",
+      "reason_code": "truncation_variance_and_repo_skew_confounds",
+      "summary": "Real test_patch GT and pre-flight gating invariants verified (Gate 0 confirmed 0 gating bugs on M3 fresh and M2 distractor slices), but 20.6%-30.4% DeepSeek truncation on the sole M3/M4 model, +-20pp fresh-control variance, 89.1% Django skew on retired SWE-bench Verified, and distractor polarity reversal block submission.",
       "details": {
-        "C1": "UNSUPPORTED",
-        "C2a": "UNSUPPORTED",
-        "C2b": "CONTRADICTED",
-        "C3": "PARTIALLY_SUPPORTED"
+        "gate_0_forensics": {
+          "m3_edit_stripping_fresh": {"n": 30, "resolved": 17, "pass_fresh": 30, "truncated": 5},
+          "m3_binary_delete_fresh": {"n": 30, "resolved": 11, "pass_fresh": 30, "truncated": 7},
+          "ds_stateless_distractor": {"n": 34, "resolved": 13, "abstain": 34, "truncated": 9},
+          "ds_tracegate_distractor": {"n": 34, "resolved": 10, "abstain": 34, "truncated": 10}
+        }
+      }
+    },
+    "result_to_claim": {
+      "audit_skill": "result-to-claim",
+      "verdict": "FAIL",
+      "reason_code": "frozen_v1_claims_contradicted_or_unsupported",
+      "summary": "Against the frozen v1 RESEARCH_CONTRACT, C1, C2a, and C3 are CONTRADICTED and C2b is UNSUPPORTED on M3 drifted (9/30 vs 8/30, p=1.0). Pooled M2 high_relevance_drifted (37/68 vs 26/68, p=0.0127 vs rag_span) motivates the v2 repositioned contract.",
+      "details": {
+        "C1": "CONTRADICTED",
+        "C2a": "CONTRADICTED",
+        "C2b": "UNSUPPORTED",
+        "C3": "CONTRADICTED"
+      }
+    },
+    "novelty_check": {
+      "audit_skill": "novelty-check",
+      "verdict": "WARN",
+      "reason_code": "needs_repositioning_beyond_memtrace_2026",
+      "summary": "MemTrace (arXiv:2610.04838) scoops within-session binary state-alignment; TraceGate v2 retains a genuine narrow niche in cross-session graceful degradation (edit-stripping) and episode-level self-revocation, pending head-to-head proof on SWE-EVO or multi-repo MemDev-Bench.",
+      "details": {
+        "novelty_verdict": "NEEDS_REPOSITIONING",
+        "closest_prior_art": [
+          "arXiv:2610.04838 (MemTrace, Oct 2026)",
+          "arXiv:2604.27283 (RSCB-MC, Apr 2026)",
+          "arXiv:2610.05241 (StateWise, Oct 2026)",
+          "openreview:vagovELSsT (NeurIPS 2026 Memory Consolidation Degradation)"
+        ]
       }
     }
-  ]
+  }
 }
