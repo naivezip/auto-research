@@ -98,6 +98,7 @@ def call_llm(
     base_url: str | None = None,
     max_tokens: int = 4096,
     temperature: float = 0.0,
+    seed: int | None = None,
     retries: int = 4,
 ) -> dict[str, Any]:
     """Call local Ollama or OpenAI-compatible API, recording finish_reason to catch truncation."""
@@ -117,7 +118,11 @@ def call_llm(
                         "model": model,
                         "prompt": prompt_str,
                         "stream": False,
-                        "options": {"temperature": temperature, "num_predict": max_tokens},
+                        "options": {
+                            "temperature": temperature,
+                            "num_predict": max_tokens,
+                            **({"seed": int(seed)} if seed is not None else {}),
+                        },
                     }
                 ).encode("utf-8")
                 req = urllib.request.Request(url, data=payload, headers={"Content-Type": "application/json"})
@@ -140,14 +145,15 @@ def call_llm(
                 else prompt
             )
             url = (base_url or "https://api.openai.com/v1").rstrip("/") + "/chat/completions"
-            payload = json.dumps(
-                {
-                    "model": model,
-                    "messages": messages,
-                    "temperature": temperature,
-                    "max_tokens": max_tokens,
-                }
-            ).encode("utf-8")
+            body: dict[str, Any] = {
+                "model": model,
+                "messages": messages,
+                "temperature": temperature,
+                "max_tokens": max_tokens,
+            }
+            if seed is not None:
+                body["seed"] = int(seed)
+            payload = json.dumps(body).encode("utf-8")
             req = urllib.request.Request(
                 url,
                 data=payload,
@@ -475,6 +481,8 @@ def run_agent_in_worktree(
     agent_steps: int,
     judge_fn: Any | None,
     python_bin: str | None = None,
+    temperature: float = 0.0,
+    seed: int | None = None,
 ) -> tuple[ArmDecision, dict[str, Any]]:
     """Run a bounded multi-step READ/GREP/EDIT agent inside an isolated git worktree at base_commit."""
     repo = Path(task["repo_path"]).resolve()
@@ -576,7 +584,8 @@ def run_agent_in_worktree(
                     messages,
                     base_url=base_url,
                     max_tokens=max_tokens,
-                    temperature=0.0,
+                    temperature=temperature,
+                    seed=seed,
                 )
                 total_prompt_toks += llm_out["prompt_tokens"]
                 total_comp_toks += llm_out["completion_tokens"]
@@ -798,6 +807,7 @@ def run_m4_longitudinal(
     agent_steps: int = 4,
     python_bin: str | None = None,
     revocation_mode: str = "episode_end",
+    temperature: float = 0.0,
 ) -> dict[str, Any]:
     """Block 4 (M4): Sequential multi-task stream measuring repeat-failure bound and FP evictions."""
     injections_per_record: dict[str, int] = {}
@@ -829,6 +839,12 @@ def run_m4_longitudinal(
             rerun_err = task.get("post_edit_rerun_error") if dry_run else task.get("observed_rerun_error")
             resolved = bool(task["resolved"]) if "resolved" in task else (rerun_err is None)
             steps = 1
+            reads = 0
+            edit_attempts = 1 if had_edit else 0
+            finish_reason = str(task.get("finish_reason", "stop"))
+            prompt_tokens = int(task.get("prompt_tokens", 0))
+            completion_tokens = int(task.get("completion_tokens", 0))
+            latency_s = float(task.get("latency_s", 0.0))
         else:
             dec, run_res = run_agent_in_worktree(
                 "cell_2_2_tracegate",
@@ -841,11 +857,19 @@ def run_m4_longitudinal(
                 agent_steps=agent_steps,
                 judge_fn=None,
                 python_bin=python_bin,
+                temperature=temperature,
+                seed=task.get("seed"),
             )
             had_edit = bool(run_res["applied"])
             rerun_err = run_res["first_post_edit_error"]
             resolved = bool(run_res["resolved"])
             steps = int(run_res["steps"])
+            reads = int(run_res.get("reads", 0))
+            edit_attempts = int(run_res.get("edit_attempts", 0))
+            finish_reason = str(run_res.get("finish_reason", "unknown"))
+            prompt_tokens = int(run_res.get("prompt_tokens", 0))
+            completion_tokens = int(run_res.get("completion_tokens", 0))
+            latency_s = float(run_res.get("latency_s", 0.0))
 
         revoked = False
         if dec.record_id is not None and dec.status != "ABSTAIN":
@@ -882,6 +906,12 @@ def run_m4_longitudinal(
                 "first_post_edit_error": rerun_err,
                 "resolved": resolved,
                 "steps": steps,
+                "reads": reads,
+                "edit_attempts": edit_attempts,
+                "finish_reason": finish_reason,
+                "prompt_tokens": prompt_tokens,
+                "completion_tokens": completion_tokens,
+                "latency_s": latency_s,
                 "revoked_after_episode": revoked,
             }
         )
@@ -890,11 +920,18 @@ def run_m4_longitudinal(
     max_stale_inj = max(stale_injections.values()) if stale_injections else 0
     n_valid_records = len(valid_injections)
     fp_eviction_rate = round(len(false_positive_evictions) / n_valid_records, 4) if n_valid_records else 0.0
+    truncated_runs = sum(1 for ep in trace if ep.get("finish_reason") == "length")
+    n_eps = len(trace)
+    mean_prompt_toks = round(sum(ep.get("prompt_tokens", 0) for ep in trace) / n_eps, 1) if n_eps else 0.0
+    mean_comp_toks = round(sum(ep.get("completion_tokens", 0) for ep in trace) / n_eps, 1) if n_eps else 0.0
     return {
         "eval_type": "dry_run_deterministic" if dry_run else "live_longitudinal_stream",
         "revocation_mode": revocation_mode,
         "model": None if dry_run else f"{backend}:{model}",
         "total_episodes": len(tasks),
+        "truncated_runs": truncated_runs,
+        "mean_prompt_tokens": mean_prompt_toks,
+        "mean_completion_tokens": mean_comp_toks,
         "injections_per_record": injections_per_record,
         "stale_injections_per_record": stale_injections,
         "valid_injections_per_record": valid_injections,
@@ -920,6 +957,7 @@ def main() -> None:
     parser.add_argument("--model", type=str, default="qwen2.5-coder:7b")
     parser.add_argument("--base-url", type=str, default=None)
     parser.add_argument("--max-tokens", type=int, default=4096)
+    parser.add_argument("--temperature", type=float, default=0.0, help="Sampling temperature (use >0 e.g. 0.2 with --repeat >1 if API is deterministic at 0)")
     parser.add_argument("--agent-steps", type=int, default=1, help="1=single-shot diff; >1=multi-step READ/GREP/EDIT loop")
     parser.add_argument("--workers", type=int, default=1, help="Parallel worker threads for live runs")
     parser.add_argument("--python-bin", type=str, default=None, help="Python executable whose bin dir is prepended to PATH")
@@ -958,6 +996,7 @@ def main() -> None:
             agent_steps=max(2, args.agent_steps),
             python_bin=args.python_bin,
             revocation_mode=args.revocation_mode,
+            temperature=args.temperature,
         )
         args.output.parent.mkdir(parents=True, exist_ok=True)
         args.output.write_text(json.dumps(m4_report, indent=2, ensure_ascii=False), encoding="utf-8")
@@ -976,6 +1015,8 @@ def main() -> None:
         "mode": "dry_run_zero_llm" if args.dry_run else f"{args.backend}:{args.model}",
         "eval_type": "dry_run_diagnostics" if args.dry_run else "live_swebench_memdev_benchmark",
         "agent_steps": args.agent_steps,
+        "temperature": args.temperature,
+        "repeat": args.repeat,
         "ingested_records": ingested,
         "n_tasks": len(tasks),
         "arms": arms,
@@ -1015,9 +1056,13 @@ def main() -> None:
                     agent_steps=args.agent_steps,
                     judge_fn=judge_fn,
                     python_bin=args.python_bin,
+                    temperature=args.temperature,
+                    seed=task.get("seed"),
                 )
                 row = {
                     "task_id": tid,
+                    "base_task_id": str(task.get("base_task_id", tid)),
+                    "seed": int(task.get("seed", 1)),
                     "stratum": task.get("stratum", "high_relevance_fresh"),
                     "arm": arm,
                     "gate_status": dec.status,
@@ -1068,6 +1113,8 @@ def main() -> None:
                     full_prompt,
                     base_url=args.base_url,
                     max_tokens=args.max_tokens,
+                    temperature=args.temperature,
+                    seed=task.get("seed"),
                 )
                 verification: dict[str, Any] = {"applied": None, "resolved": None}
                 if task.get("repo_path") and task.get("verify_cmd"):
@@ -1082,6 +1129,8 @@ def main() -> None:
                     )
                 row = {
                     "task_id": tid,
+                    "base_task_id": str(task.get("base_task_id", tid)),
+                    "seed": int(task.get("seed", 1)),
                     "stratum": task.get("stratum", "high_relevance_fresh"),
                     "arm": arm,
                     "gate_status": dec.status,

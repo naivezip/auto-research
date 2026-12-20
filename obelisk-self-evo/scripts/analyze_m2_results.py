@@ -17,6 +17,7 @@ import argparse
 import json
 import math
 import random
+import re
 from collections import defaultdict
 from pathlib import Path
 from typing import Any
@@ -42,9 +43,22 @@ def exact_mcnemar_p(b: int, c: int) -> float:
     return round(min(1.0, 2.0 * tail), 6)
 
 
+_SEED_SUFFIX_RE = re.compile(r"^(.*)__seed(\d+)$")
+
+
+def _split_task_seed(row: dict[str, Any]) -> tuple[str, int]:
+    tid = str(row["task_id"])
+    if "base_task_id" in row and "seed" in row:
+        return str(row["base_task_id"]), int(row["seed"])
+    m = _SEED_SUFFIX_RE.match(tid)
+    if m:
+        return m.group(1), int(m.group(2))
+    return tid, int(row.get("seed", 1))
+
+
 def paired_bootstrap_diff_ci(
-    a_vals: list[int],
-    b_vals: list[int],
+    a_vals: list[float] | list[int],
+    b_vals: list[float] | list[int],
     n_resamples: int = 10000,
     seed: int = 42,
 ) -> tuple[float, float, float]:
@@ -54,11 +68,11 @@ def paired_bootstrap_diff_ci(
     if n == 0:
         return (0.0, 0.0, 0.0)
     rng = random.Random(seed)
-    diffs = [a - b for a, b in zip(a_vals, b_vals)]
+    diffs = [float(a) - float(b) for a, b in zip(a_vals, b_vals)]
     obs = sum(diffs) / n
     samples: list[float] = []
     for _ in range(n_resamples):
-        total = 0
+        total = 0.0
         for _j in range(n):
             total += diffs[rng.randrange(n)]
         samples.append(total / n)
@@ -119,8 +133,35 @@ def _analyze_subset(runs: list[dict[str, Any]], baseline_arm: str = "cell_0_stat
 
         rescue_rate = round(rescue / paired_n, 4) if paired_n else 0.0
         harm_rate = round(harm / paired_n, 4) if paired_n else 0.0
+
+        # Multi-seed aggregation (prevents pseudo-replication when --repeat > 1)
+        by_seed: dict[int, list[dict[str, Any]]] = defaultdict(list)
+        by_base: dict[str, list[int]] = defaultdict(list)
+        for r in rows:
+            btid, s_idx = _split_task_seed(r)
+            by_seed[s_idx].append(r)
+            if r.get("resolved") is not None:
+                by_base[btid].append(int(bool(r["resolved"])))
+        n_seeds = len(by_seed)
+        n_unique_tasks = len(by_base)
+        seed_rates = {
+            str(s): round(sum(1 for r in s_rows if r.get("resolved") is True) / len(s_rows), 4)
+            for s, s_rows in sorted(by_seed.items())
+            if s_rows
+        }
+        std_resolve: float | None = None
+        if n_seeds > 1:
+            rate_vals = list(seed_rates.values())
+            mean_r = sum(rate_vals) / len(rate_vals)
+            std_resolve = round(
+                math.sqrt(sum((x - mean_r) ** 2 for x in rate_vals) / (len(rate_vals) - 1)),
+                4,
+            )
+
         arm_metrics[arm] = {
             "n": n,
+            "n_unique_tasks": n_unique_tasks,
+            "n_seeds": n_seeds,
             "resolved": resolved,
             "applied": applied,
             "resolve_rate": round(resolved / n, 4) if n else 0.0,
@@ -139,16 +180,54 @@ def _analyze_subset(runs: list[dict[str, Any]], baseline_arm: str = "cell_0_stat
             "gating_llm_calls": gating_calls,
             "truncated_runs": truncated,
         }
+        if n_seeds > 1:
+            arm_metrics[arm]["seed_resolve_rates"] = seed_rates
+            arm_metrics[arm]["std_resolve_rate"] = std_resolve
 
         if arm != baseline_arm and paired_n > 0:
-            diff, lo, hi = paired_bootstrap_diff_ci(a_vec, b_vec)
-            paired_tests[f"{arm}_vs_{baseline_arm}"] = {
-                "paired_n": paired_n,
-                "arm_only": rescue,
-                "baseline_only": harm,
-                "exact_mcnemar_p": exact_mcnemar_p(rescue, harm),
-                "bootstrap_diff_95_ci": [diff, lo, hi],
-            }
+            if n_seeds > 1:
+                # Task-level paired bootstrap over independent base_task_ids (no pseudo-replication)
+                base_by_seed: dict[int, dict[str, int]] = defaultdict(dict)
+                arm_by_seed: dict[int, dict[str, int]] = defaultdict(dict)
+                base_by_task: dict[str, list[int]] = defaultdict(list)
+                arm_by_task: dict[str, list[int]] = defaultdict(list)
+                for tid, r in sorted(task_map.items()):
+                    if tid in base_map and r.get("resolved") is not None and base_map[tid].get("resolved") is not None:
+                        btid, s_idx = _split_task_seed(r)
+                        a_ok = int(bool(r["resolved"]))
+                        b_ok = int(bool(base_map[tid]["resolved"]))
+                        arm_by_seed[s_idx][btid] = a_ok
+                        base_by_seed[s_idx][btid] = b_ok
+                        arm_by_task[btid].append(a_ok)
+                        base_by_task[btid].append(b_ok)
+                shared_base = sorted(set(arm_by_task.keys()) & set(base_by_task.keys()))
+                a_task_means = [sum(arm_by_task[b]) / len(arm_by_task[b]) for b in shared_base]
+                b_task_means = [sum(base_by_task[b]) / len(base_by_task[b]) for b in shared_base]
+                t_diff, t_lo, t_hi = paired_bootstrap_diff_ci(a_task_means, b_task_means)
+                per_seed_p: dict[str, float] = {}
+                for s_idx in sorted(arm_by_seed.keys()):
+                    sb = sum(1 for btid, v in arm_by_seed[s_idx].items() if v == 1 and base_by_seed[s_idx].get(btid) == 0)
+                    sc = sum(1 for btid, v in arm_by_seed[s_idx].items() if v == 0 and base_by_seed[s_idx].get(btid) == 1)
+                    per_seed_p[str(s_idx)] = exact_mcnemar_p(sb, sc)
+                paired_tests[f"{arm}_vs_{baseline_arm}"] = {
+                    "paired_n": paired_n,
+                    "paired_n_unique_tasks": len(shared_base),
+                    "n_seeds": n_seeds,
+                    "arm_only": rescue,
+                    "baseline_only": harm,
+                    "per_seed_mcnemar_p": per_seed_p,
+                    "task_level_bootstrap_diff_95_ci": [t_diff, t_lo, t_hi],
+                    "exploratory_pooled_mcnemar_p": exact_mcnemar_p(rescue, harm),
+                }
+            else:
+                diff, lo, hi = paired_bootstrap_diff_ci(a_vec, b_vec)
+                paired_tests[f"{arm}_vs_{baseline_arm}"] = {
+                    "paired_n": paired_n,
+                    "arm_only": rescue,
+                    "baseline_only": harm,
+                    "exact_mcnemar_p": exact_mcnemar_p(rescue, harm),
+                    "bootstrap_diff_95_ci": [diff, lo, hi],
+                }
 
     # Additional head-to-head comparison vs cell_1_1_rag_prose when present
     if "cell_1_1_rag_prose" in by_arm and baseline_arm != "cell_1_1_rag_prose":
@@ -208,8 +287,13 @@ def render_latex_table(analysis: dict[str, Any]) -> str:
     ]
     for arm, m in analysis["arms"].items():
         arm_esc = arm.replace("_", r"\_")
+        res_str = (
+            f"{m['resolve_rate']*100:.1f} $\\pm$ {m['std_resolve_rate']*100:.1f}"
+            if m.get("std_resolve_rate") is not None
+            else f"{m['resolve_rate']*100:.1f}"
+        )
         lines.append(
-            f"{arm_esc} & {m['resolve_rate']*100:.1f} & {m['rescue_rate']*100:.1f} & "
+            f"{arm_esc} & {res_str} & {m['rescue_rate']*100:.1f} & "
             f"{m['harm_rate']*100:.1f} & {m['net_gain']*100:+.1f} & "
             f"{m['reuse_coverage']*100:.1f} & {m.get('mean_steps', 1.0):.2f} & {m['mean_prompt_tokens']:.0f} \\\\"
         )

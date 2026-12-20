@@ -326,6 +326,86 @@ class TestM2Harness(unittest.TestCase):
             self.assertEqual(report["n_tasks"], 3)
             self.assertEqual(report["diagnostics"]["cell_2_2_tracegate"]["strata"]["high_relevance_drifted"]["drifted"], 3)
 
+    def test_m4_records_truncation_and_token_telemetry(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            tmp_path = Path(tmp)
+            store = TraceGateStore(tmp_path / "tg_m4_tel.sqlite", revoke_threshold_k=2)
+            store.upsert_record(_make_record("tg_tel_1", "src/auth/login.py"))
+            stream = [
+                {
+                    "task_id": "ep_trunc_1",
+                    "failing_cmd": "pytest src/auth/login.py",
+                    "error_output": "KeyError: 'token_exp'",
+                    "target_scope": "src/auth/login.py",
+                    "changed_files": [],
+                    "had_edit": False,
+                    "resolved": False,
+                    "finish_reason": "length",
+                    "prompt_tokens": 1200,
+                    "completion_tokens": 6144,
+                    "is_stale_span": True,
+                },
+                {
+                    "task_id": "ep_ok_2",
+                    "failing_cmd": "pytest src/auth/login.py",
+                    "error_output": "KeyError: 'token_exp'",
+                    "target_scope": "src/auth/login.py",
+                    "changed_files": [],
+                    "had_edit": True,
+                    "resolved": True,
+                    "finish_reason": "stop",
+                    "prompt_tokens": 800,
+                    "completion_tokens": 300,
+                    "is_stale_span": False,
+                },
+            ]
+            m4 = run_m4_longitudinal(stream, store, dry_run=True, revocation_mode="episode_end")
+            self.assertEqual(m4["truncated_runs"], 1)
+            self.assertEqual(m4["mean_prompt_tokens"], 1000.0)
+            self.assertEqual(m4["trace"][0]["finish_reason"], "length")
+            self.assertEqual(m4["trace"][1]["finish_reason"], "stop")
+
+    def test_multiseed_analyzer_avoids_pseudoreplication(self) -> None:
+        runs = []
+        for s in (1, 2, 3):
+            for i in range(6):
+                runs.append(
+                    {
+                        "task_id": f"t{i}__seed{s}",
+                        "base_task_id": f"t{i}",
+                        "seed": s,
+                        "arm": "m3_drift_binary_delete",
+                        "gate_status": "ABSTAIN",
+                        "resolved": i < 2,
+                        "prompt_tokens": 300,
+                        "finish_reason": "stop",
+                    }
+                )
+                runs.append(
+                    {
+                        "task_id": f"t{i}__seed{s}",
+                        "base_task_id": f"t{i}",
+                        "seed": s,
+                        "arm": "m3_drift_edit_stripping",
+                        "gate_status": "PASS_DRIFTED",
+                        "resolved": i < (4 if s < 3 else 5),
+                        "prompt_tokens": 420,
+                        "finish_reason": "stop",
+                    }
+                )
+        res = analyze_runs(runs)
+        arm = res["arms"]["m3_drift_edit_stripping"]
+        self.assertEqual(arm["n_seeds"], 3)
+        self.assertEqual(arm["n_unique_tasks"], 6)
+        self.assertIn("std_resolve_rate", arm)
+        self.assertGreater(arm["std_resolve_rate"], 0.0)
+        pt = res["paired_tests"]["m3_drift_edit_stripping_vs_m3_drift_binary_delete"]
+        self.assertEqual(pt["paired_n_unique_tasks"], 6)
+        self.assertEqual(set(pt["per_seed_mcnemar_p"].keys()), {"1", "2", "3"})
+        self.assertIn("task_level_bootstrap_diff_95_ci", pt)
+        tex = render_latex_table(res)
+        self.assertIn(r"$\pm$", tex)
+
 
 if __name__ == "__main__":
     unittest.main()
